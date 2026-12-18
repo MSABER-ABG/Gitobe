@@ -1,0 +1,338 @@
+// Website reverse-engineering pipeline. Study -> Build -> Check -> Ready (the same four stages Craft Anything uses),
+// executed by agents in sequence with a real headless browser, a live preview server and a visual check at three widths.
+import { spawn } from "node:child_process";
+import http from "node:http";
+import { mkdirSync, writeFileSync, readFileSync, existsSync, readdirSync, statSync, copyFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { createHash } from "node:crypto";
+import { transformSync } from "esbuild";
+import { chromium } from "playwright-core";
+import { PNG } from "pngjs";
+import { RUNS, saveJob, loadJob, learning, recordRun } from "./store.mjs";
+import { makeHandler, apiKey } from "./mirror-handler.mjs";
+import { craftBin, craftSession, collect } from "./craft.mjs";
+import { profileDir, hasSession, isLoginOpen, openRealChrome } from "./sessions.mjs";
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36";
+const TAR = process.platform === "win32" ? join(process.env.SystemRoot || "C:\\Windows", "System32", "tar.exe") : "tar";
+const WIDTHS = [[1280, 800], [768, 1024], [390, 844]];
+export const STEPS = [["compliance", "Compliance Officer"], ["triage", "Triage Analyst"], ["toolsmith", "Toolsmith"], ["capture", "Browser Capture Agent"], ["craft", "Craft Anything Engine"], ["static", "Static Analyst"], ["tracer", "Feature Tracer"], ["specwriter", "Spec Writer"], ["builder", "Builder"], ["checker", "Visual Checker"], ["verifier", "Verifier"], ["documenter", "Documenter"]];
+
+export const findBrowser = () => [process.env.GITOBE_BROWSER, "C:/Program Files/Google/Chrome/Application/chrome.exe", "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe", "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe", "C:/Program Files/Microsoft/Edge/Application/msedge.exe", "/usr/bin/google-chrome", "/usr/bin/chromium", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"].find((p) => p && existsSync(p)) || null;
+
+// Bot-protection interstitials: the page is a small "prove you are human" document, not the site.
+const CHALLENGES = [[/awsWafCookieDomainList|gokuProps|awswaf\.com/i, "AWS WAF"], [/Just a moment\.\.\.|cf-chl|challenge-platform|cf_chl_opt|Attention Required! \| Cloudflare/i, "Cloudflare"], [/px-captcha|_pxhd|perimeterx/i, "PerimeterX"], [/captcha-delivery\.com|datadome/i, "DataDome"], [/bm-verify|Reference\s*(&#35;|#)\s*\d+\.[0-9a-f]+/i, "Akamai"]];
+export const isChallenge = (html) => { if (!html || html.length > 70000) return null; for (const [re, name] of CHALLENGES) if (re.test(html)) return name; return null; };
+
+const log = (job, line) => { job.logs.push(`[${new Date().toLocaleTimeString("en-GB")}] ${line}`); };
+const sh = (cmd, args) => new Promise((ok, no) => { const p = spawn(cmd, args, { windowsHide: true }); let e = ""; p.stderr.on("data", (d) => { e += d; }); p.on("error", no); p.on("close", (c) => (c === 0 ? ok() : no(new Error(`${cmd} exit ${c}: ${e.slice(0, 200)}`)))); });
+const sha = (f) => createHash("sha256").update(readFileSync(f)).digest("hex");
+function walk(dir, base = dir, out = []) {
+  for (const e of readdirSync(dir, { withFileTypes: true })) { const f = join(dir, e.name); if (e.isDirectory()) walk(f, base, out); else out.push(f.slice(base.length + 1).replace(/\\/g, "/")); }
+  return out;
+}
+const safeName = (u) => { const x = new URL(u); let n = (x.hostname + x.pathname).replace(/[^\w./-]+/g, "_").replace(/\/+$/, ""); if (x.search) n += "_" + createHash("md5").update(x.search).digest("hex").slice(0, 6); return n.replace(/^\/+/, "").slice(0, 160) || "index"; };
+
+export function rewriteHtml(html, assets, pathPrefix = "") {
+  let h = html.replace(/<base[^>]*>/gi, "");
+  for (const [u, rel] of Object.entries(assets)) {
+    const x = new URL(u);
+    for (const v of new Set([u, x.pathname + x.search, x.pathname])) h = h.split(`"${v}"`).join(`"${pathPrefix}${rel}"`).split(`'${v}'`).join(`'${pathPrefix}${rel}'`);
+  }
+  return h.replace(/\s(integrity|crossorigin)=["'][^"']*["']/gi, "");
+}
+
+// ---------- live preview servers (one per project, started on demand) ----------
+const previews = new Map();
+export async function startPreview(id) {
+  if (previews.has(id)) return previews.get(id);
+  const job = loadJob(id); if (!job?.outDir || !existsSync(join(job.outDir, "mirror"))) return null;
+  const cfg = JSON.parse(readFileSync(join(job.outDir, "serve.config.json"), "utf8"));
+  const apiFile = join(job.outDir, "capture", "api.json");
+  const api = existsSync(apiFile) ? JSON.parse(readFileSync(apiFile, "utf8")) : {};
+  const proxied = new Set();
+  const server = http.createServer(makeHandler({ root: join(job.outDir, "mirror"), origin: cfg.origin, host: cfg.host, api, offline: cfg.offline, onProxy: (x) => proxied.add(x), inject: existsSync(join(job.outDir, "capture", "inject.html")) ? readFileSync(join(job.outDir, "capture", "inject.html"), "utf8") : "" }));
+  await new Promise((r) => server.listen(0, "127.0.0.1", r));
+  const pv = { server, port: server.address().port, proxied }; previews.set(id, pv); return pv;
+}
+export const stopPreview = (id) => { const p = previews.get(id); if (p) { p.server.close(); previews.delete(id); } };
+
+export async function zipOut(job) {
+  const zip = join(RUNS, job.id, `${job.name.replace(/[^\w.-]/g, "_")}-gitobe.zip`);
+  await sh(TAR, ["-a", "-cf", zip, "-C", job.outDir, "."]); job.zip = zip; if (!job.files.includes(zip)) job.files.push(zip);
+}
+
+function compare(aBuf, bBuf) {
+  const a = PNG.sync.read(aBuf), b = PNG.sync.read(bBuf); const w = Math.min(a.width, b.width), h = Math.min(a.height, b.height); let same = 0;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const i = (y * a.width + x) * 4, j = (y * b.width + x) * 4;
+    if (Math.abs(a.data[i] - b.data[j]) <= 16 && Math.abs(a.data[i + 1] - b.data[j + 1]) <= 16 && Math.abs(a.data[i + 2] - b.data[j + 2]) <= 16) same++;
+  }
+  return Math.round((100 * same) / (w * h));
+}
+
+// Capture one page in a real browser: every script/css/image/font it loads, the API calls it makes, its look and its links.
+async function capturePage(br, url, { settleMs, recordApi, ctx, save, challengeWaitMs = 25000, onWait }) {
+  const page = await br.newPage({ viewport: { width: 1280, height: 800 }, userAgent: UA });
+  let docHtml = null; const docs = []; const origin = new URL(url).origin;
+  page.on("response", async (r) => {
+    try {
+      const req = r.request(), u = r.url(), rt = req.resourceType();
+      if (!/^https?:/.test(u) || r.status() >= 400) return;
+      if (rt === "document" && req.frame() === page.mainFrame()) { try { const body = await r.text(); docs.push({ status: r.status(), body: body.slice(0, 4e6) }); } catch { /* redirect */ } return; }
+      if (rt === "fetch" || rt === "xhr") {
+        const x = new URL(u); const b = await r.body();
+        if (recordApi && b.length < 2e6) {
+          const same = x.origin === origin, pq = same ? `${x.pathname}${x.search}` : `/__proxy/${x.host}${x.pathname}${x.search}`;
+          ctx.apiRec[apiKey(req.method(), pq, req.postData() || "")] = { status: r.status(), ct: r.headers()["content-type"] || "application/json", body: b.toString("base64") };
+          if (!same) { ctx.crossApis.add(`${req.method()} ${x.origin}${x.pathname}`); (ctx.apiHosts ||= new Set()).add(x.host); }
+        }
+        return;
+      }
+      if (["script", "stylesheet", "image", "font", "media", "manifest", "other"].includes(rt) && !ctx.assets[u] && ctx.bytes < 80e6) { const b = await r.body(); if (b.length < 15e6) { if (save(u, b)) ctx.bytes += b.length; } }
+    } catch { /* body unavailable */ }
+  });
+  await page.goto(url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {});
+  // a challenge page resolves itself in a real browser (non-interactive checks); wait for the real site to replace it
+  let blocked = null, told = false; const t0 = Date.now();
+  while (Date.now() - t0 < challengeWaitMs) { const cur = await page.content().catch(() => ""); blocked = isChallenge(cur); if (!blocked) break; if (!told) { told = true; onWait?.(); } await page.waitForTimeout(1500); }
+  if (blocked) return { page, docHtml: null, info: { title: "", text: "", tokens: {}, links: [], headings: [] }, blocked };
+  docHtml = [...docs].reverse().find((d) => d.status < 300 && !isChallenge(d.body))?.body ?? null;
+  if (!docHtml) { const live = await page.content().catch(() => ""); if (live && !isChallenge(live)) docHtml = live; }
+  await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); } window.scrollTo(0, 0); }).catch(() => {});
+  await page.waitForTimeout(settleMs);
+  const info = await page.evaluate(() => {
+    const pick = (sel) => { const e = document.querySelector(sel); if (!e) return null; const c = getComputedStyle(e); return { font: c.fontFamily, size: c.fontSize, weight: c.fontWeight, color: c.color, background: c.backgroundColor }; };
+    const hasLogin = !!document.querySelector("input[type=password]"); const links = [...document.querySelectorAll("a[href]")].map((a) => a.href).filter((h) => h.startsWith(location.origin) && !h.includes("#") && !/\.(pdf|zip|png|jpe?g|gif|svg)(\?|$)/i.test(h));
+    return { hasLogin, title: document.title, text: document.body.innerText.slice(0, 4000), tokens: { body: pick("body"), h1: pick("h1"), h2: pick("h2"), a: pick("a"), button: pick("button") }, links: [...new Set(links)].slice(0, 40), headings: [...document.querySelectorAll("h1,h2,h3")].map((h) => h.innerText.trim()).filter(Boolean).slice(0, 30) };
+  }).catch(() => ({ title: "", text: "", tokens: {}, links: [], headings: [] }));
+  let snap = null;
+  if (ctx.wantSnap) snap = await page.evaluate(() => {
+    for (const sh of document.styleSheets) { const n = sh.ownerNode; if (n && n.tagName === "STYLE" && !n.textContent.trim()) { try { n.textContent = [...sh.cssRules].map((r) => r.cssText).join(" "); } catch { /* cross-origin */ } } }
+    const c = document.documentElement.cloneNode(true);
+    c.querySelectorAll("script,noscript,link[rel=preload],link[rel=modulepreload],link[rel=prefetch]").forEach((e) => e.remove());
+    return "<!DOCTYPE html>" + c.outerHTML;
+  }).catch(() => null);
+  return { page, docHtml, snap, info, blocked: null };
+}
+
+export async function runWeb(job, target, { mode = "deep", projKind = "demo", headed = false, useSession = false } = {}) {
+  const base = new URL(target); const root = join(RUNS, job.id); const out = join(root, "out"); const mir = join(out, "mirror");
+  mkdirSync(join(out, "checks"), { recursive: true }); mkdirSync(join(out, "capture"), { recursive: true });
+  const clean = mode === "clean"; if (!clean) mkdirSync(mir, { recursive: true });
+  const cfg = learning().config;
+  useSession = useSession && hasSession(base.hostname);
+  Object.assign(job, { name: base.hostname, mode, projKind, headed, useSession, outDir: out, metrics: {}, checks: [], suggestions: [], steps: STEPS.map(([id, name]) => ({ id, name, status: "waiting", note: "" })) });
+  saveJob(job);
+  const ctx = { assets: {}, bytes: 0, apiRec: {}, crossApis: new Set(), apis: [], routes: [], maps: [], recovered: 0, readable: 0, pages: {}, extraLinks: [] };
+  const save = (u, body) => { if (clean) return null; const rel = "assets/" + safeName(u); const f = join(mir, rel); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, body); ctx.assets[u] = rel; return rel; };
+  const get = async (u, text = false) => { const r = await fetch(u, { headers: { "user-agent": UA, accept: "*/*" }, redirect: "follow", signal: AbortSignal.timeout(20000) }); if (!r.ok) throw new Error(`HTTP ${r.status} ${u}`); return text ? { r, body: await r.text() } : { r, body: Buffer.from(await r.arrayBuffer()) }; };
+  const step = async (id, fn, skip) => {
+    const st = job.steps.find((x) => x.id === id);
+    if (skip) { st.status = "skipped"; st.note = skip; saveJob(job); return; }
+    st.status = "running"; log(job, `▶ ${st.name}`); saveJob(job); const t0 = Date.now();
+    try { st.note = (await fn()) || ""; st.status = "done"; st.ms = Date.now() - t0; log(job, `✔ ${st.name}: ${st.note}`); }
+    catch (e) { st.status = "failed"; st.note = String(e.message || e); saveJob(job); throw e; }
+    saveJob(job);
+  };
+  let br = null;
+  try {
+    await step("compliance", async () => {
+      let robots = "غير موجود";
+      try { const { body } = await get(new URL("/robots.txt", base), true); robots = /Disallow:\s*\/\s*$/m.test(body) ? "يمنع الزحف الشامل" : "موجود"; } catch { /* none */ }
+      return `${clean ? "الغرفة النظيفة (بصري فقط)" : "الوضع العميق"} · ${base.hostname} · robots.txt: ${robots} · بلا تسجيل دخول`;
+    });
+    await step("triage", async () => {
+      try { const { r, body } = await get(base, true); ctx.html = body; ctx.final = new URL(r.url); ctx.headers = Object.fromEntries(r.headers); }
+      catch (e) { ctx.final = base; ctx.headers = {}; log(job, "الجلب المباشر مرفوض، سيعتمد النظام على المتصفح: " + String(e.message).slice(0, 60)); }
+      const ch0 = isChallenge(ctx.html); if (ch0) { log(job, `الجلب المباشر أعاد صفحة تحقق (${ch0}) وليس الموقع؛ سيُستخدم المتصفح`); ctx.html = null; ctx.preChallenge = ch0; }
+      ctx.title = ((ctx.html || "").match(/<title[^>]*>([^<]*)/i) || [])[1]?.trim() || "";
+      return ctx.html ? `${(ctx.html.length / 1024).toFixed(0)} KB · «${ctx.title.slice(0, 60)}»` : "بدون HTML مباشر";
+    });
+    await step("toolsmith", async () => {
+      const bin = findBrowser(); ctx.browser = cfg.browserCapture ? bin : null;
+      const h = ctx.html || "", hd = ctx.headers; const tech = [];
+      if (/__NEXT_DATA__|_next\/static/.test(h)) tech.push("Next.js"); if (/id=["']root["']/.test(h)) tech.push("React"); if (/ng-version|ng-app/.test(h)) tech.push("Angular");
+      if (/data-v-|__vue/.test(h)) tech.push("Vue"); if (/\/_nuxt\//.test(h)) tech.push("Nuxt"); if (/type=["']module["']/.test(h)) tech.push("ES modules/Vite");
+      if (hd.server) tech.push("server:" + hd.server); if (/cloudflare/i.test(hd.server || "") || hd["cf-ray"]) tech.push("Cloudflare");
+      ctx.tech = tech; return `${tech.join(" · ") || "تقنية غير معروفة"} · المتصفح: ${ctx.browser ? ctx.browser.split(/[\\/]/).pop() : "غير متوفر"}`;
+    });
+    await step("capture", async () => {
+      if (!ctx.browser) { if (!ctx.html) { job.blocked = { vendor: ctx.preChallenge || "unknown", headed }; throw new Error("لا متصفح، والجلب المباشر لم يعطِ الموقع."); } return "لا متصفح — الاعتماد على الجلب المباشر"; }
+      if (useSession && isLoginOpen(base.hostname)) throw new Error("أغلق نافذة تسجيل الدخول المفتوحة (اضغط «تم») قبل التشغيل.");
+      br = useSession ? (log(job, "نفتح Chrome الحقيقي بملف جلستك (نافذة مرئية) لاستخراج الموقع من الداخل…"), await openRealChrome(base.hostname, ctx.browser)) : headed ? await chromium.launchPersistentContext(join(root, "profile"), { executablePath: ctx.browser, headless: false, viewport: { width: 1280, height: 800 } }) : await chromium.launch({ executablePath: ctx.browser, headless: true });
+      ctx.wantSnap = useSession; const first = await capturePage(br, ctx.final.href, { settleMs: cfg.settleMs, recordApi: cfg.apiReplay || useSession, ctx, save, challengeWaitMs: headed ? 240000 : 25000, onWait: () => log(job, headed ? "أكمل التحقق في نافذة المتصفح المفتوحة (حتى 4 دقائق)…" : "صفحة تحقق من الروبوتات: ننتظر حلّها التلقائي…") });
+      if (first.blocked) { job.blocked = { vendor: first.blocked, headed }; await first.page.close().catch(() => {}); throw new Error(`الموقع محمي بتحقق روبوتات (${first.blocked}) ولم يُجتز. لا يمكن التقاط الموقع الحقيقي، وسيُمنع نسخ صفحة التحقق على أنها الموقع.${headed ? "" : " جرّب «إعادة المحاولة بنافذة مرئية» لتحلّ التحقق بنفسك."}`); }
+      const { page, docHtml, info } = first; ctx.snap = first.snap;
+      ctx.info = info; ctx.html = docHtml || ctx.html || ""; ctx.title ||= info.title;
+      if (!ctx.html || isChallenge(ctx.html)) { job.blocked = { vendor: isChallenge(ctx.html) || ctx.preChallenge || "bot-protection", headed }; throw new Error("لم يُلتقط HTML حقيقي للموقع (صفحة تحقق فقط)."); }
+      if (info.hasLogin && !useSession) { job.needsLogin = true; log(job, "الصفحة تحتوي حقل كلمة مرور: غالباً تتطلب تسجيل دخول"); }
+      for (const [w, h] of WIDTHS) { await page.setViewportSize({ width: w, height: h }); await page.waitForTimeout(500); writeFileSync(join(out, "checks", `original-${w}.png`), await page.screenshot()); }
+      if (useSession) {
+        try {
+          const st = await br.storageState(); const ls = (st.origins || []).find((o) => o.origin === ctx.final.origin)?.localStorage || [];
+          ctx.local = Object.fromEntries(ls.filter((e) => !/token|auth|session|jwt|secret|password|cred/i.test(e.name)).map((e) => [e.name, e.value]));
+          log(job, `بيانات الواجهة المحفوظة: ${Object.keys(ctx.local).length} مفتاح (استُبعدت مفاتيح الدخول/الرموز)`);
+        } catch { /* optional */ }
+      }
+      await page.close();
+      ctx.extraLinks = info.links.filter((l) => new URL(l).pathname !== "/" && new URL(l).pathname !== ctx.final.pathname);
+      for (const l of ctx.extraLinks.slice(0, cfg.crawlExtra)) {
+        const p2 = await capturePage(br, l, { settleMs: 800, recordApi: cfg.apiReplay || useSession, ctx, save });
+        if (p2.docHtml && !clean) { ctx.pages[new URL(l).pathname] = p2.docHtml; if (p2.snap) (ctx.snapPages ||= {})[new URL(l).pathname] = p2.snap; } await p2.page.close();
+      }
+      log(job, `اللقطات الأصلية: ${WIDTHS.map(([w]) => w).join(" / ")}px`);
+      return `${Object.keys(ctx.assets).length} أصل · ${Object.keys(ctx.apiRec).length} رد API مسجّل · ${Object.keys(ctx.pages).length} صفحة إضافية · لقطات بـ3 عروض`;
+    });
+    await step("craft", async () => {
+      const cdir = join(out, "craft"); mkdirSync(cdir, { recursive: true }); const notes = [];
+      const sess = await craftSession({ deep: true, allowRun: true });
+      try {
+        await sess.call("web_site_open", { url: ctx.final.href, settle_ms: 2500, width: 1440 }, 90000); notes.push("فتح الموقع");
+        try { await sess.call("web_site_capture", { output_directory: join(cdir, "capture"), widths: [1280, 768, 390], timeout_secs: 120 }, 150000); notes.push("التقاط التصميم"); } catch (e) { log(job, "craft capture: " + String(e.message).slice(0, 120)); }
+        try { const js = await sess.call("web_page_js_analyze", { limit: 300, load_source_maps: true }, 120000); writeFileSync(join(cdir, "js-analysis.json"), JSON.stringify(js, null, 1)); const eps = collect(js, /endpoint|route|url/i); ctx.craftEndpoints = [...eps].filter((x) => /^(https?:\/\/|\/)/.test(x)).slice(0, 200); notes.push(`تحليل JS: ${ctx.craftEndpoints.length} مسار/نقطة`); } catch (e) { log(job, "craft js: " + String(e.message).slice(0, 120)); }
+        try { const mt = await sess.call("web_modules_trace", { limit: 300 }, 90000); writeFileSync(join(cdir, "modules.json"), JSON.stringify(mt, null, 1)); notes.push("خريطة الوحدات"); } catch (e) { log(job, "craft modules: " + String(e.message).slice(0, 120)); }
+        try { await sess.call("web_site_close", {}, 30000); } catch { /* ignore */ }
+      } finally { sess.close(); }
+      const capReadme = join(cdir, "capture", "README.md"); if (existsSync(capReadme)) ctx.craftReadme = readFileSync(capReadme, "utf8").slice(0, 3500);
+      ctx.craftNotes = notes; return `Craft Anything v${sess.version}: ${notes.join(" · ") || "بلا نتائج"}`;
+    }, clean ? "الغرفة النظيفة: أدوات الشيفرة غير مسموحة" : useSession ? "جلسة مسجّلة: متصفح Craft لا يشارك الجلسة" : !craftBin() ? "Craft Anything غير مثبّت" : null);
+    await step("static", async () => {
+      const urls = new Set();
+      for (const m of (ctx.html || "").matchAll(/(?:src|href)=["']([^"'#]+)["']/gi)) { try { const u = new URL(m[1], ctx.final); if (/^https?:$/.test(u.protocol) && /\.(m?js|css|png|jpe?g|svg|gif|webp|ico|woff2?|ttf|json|webmanifest)(\?|$)/i.test(u.pathname)) urls.add(u.href); } catch { /* skip */ } }
+      const queue = [...urls]; let n = 0;
+      while (queue.length && n < 250 && ctx.bytes < 80e6) {
+        const u = queue.shift(); if (ctx.assets[u]) continue;
+        try {
+          const { body } = await get(u); n++; ctx.bytes += body.length; save(u, body);
+          const isJs = /\.m?js(\?|$)/i.test(u), isCss = /\.css(\?|$)/i.test(u);
+          if (isJs || isCss) {
+            const txt = body.toString("utf8"); const m = txt.match(/[#@]\s*sourceMappingURL=([^\s*]+)/); if (m && !m[1].startsWith("data:")) ctx.maps.push(new URL(m[1], u).href);
+            if (isJs) for (const c of txt.matchAll(/["']([\w./@-]*[\w-]+\.[\w-]{3,}\.(?:chunk\.)?m?js|[\w./@-]*\.chunk\.js)["']/g)) { try { const cu = new URL(c[1], new URL("./", u).href).href; if (!ctx.assets[cu] && queue.length < 400) queue.push(cu); } catch { /* skip */ } }
+            if (isCss) for (const c of txt.matchAll(/url\(\s*["']?([^"')]+)["']?\s*\)/g)) if (!c[1].startsWith("data:")) try { queue.push(new URL(c[1], u).href); } catch { /* skip */ }
+          }
+        } catch { /* skip */ }
+      }
+      for (const u of Object.keys(ctx.assets)) if (/\.(m?js|css)(\?|$)/i.test(u)) { const t = readFileSync(join(mir, ctx.assets[u]), "utf8"); const m = t.match(/[#@]\s*sourceMappingURL=([^\s*]+)/); if (m && !m[1].startsWith("data:")) { try { ctx.maps.push(new URL(m[1], u).href); } catch { /* skip */ } } }
+      ctx.maps = [...new Set(ctx.maps)];
+      return `${Object.keys(ctx.assets).length} أصلاً (${(ctx.bytes / 1048576).toFixed(1)} MB) · ${ctx.maps.length} خريطة مصدر`;
+    }, clean ? "الغرفة النظيفة: لا تُقرأ الشيفرة" : null);
+    await step("tracer", async () => {
+      const apis = new Set(), routes = new Set(); const texts = [ctx.html || ""];
+      for (const [u, rel] of Object.entries(ctx.assets)) if (/\.m?js(\?|$)/i.test(u)) texts.push(readFileSync(join(mir, rel), "utf8"));
+      for (const t of texts) {
+        for (const m of t.matchAll(/["'`](https?:\/\/[\w.-]+(?:\/[\w\-./%?=&:+]*)?|\/(?:api|v\d|graphql|rest|_next\/data)[\w\-./%?=&:+]*)["'`]/g)) { if (/\.(png|jpe?g|svg|gif|css|woff2?|ico)(\?|$)/i.test(m[1]) || /w3\.org|schema\.org|reactjs\.org|github\.com\/facebook/.test(m[1])) continue; apis.add(m[1]); }
+        for (const m of t.matchAll(/path\s*:\s*["'](\/[\w\-/:*]*)["']/g)) routes.add(m[1]);
+      }
+      ctx.apis = [...apis].slice(0, 200); ctx.routes = [...routes].slice(0, 100);
+      return `${ctx.apis.length} رابط API محتمل · ${ctx.routes.length} مسار · ${ctx.crossApis.size} واجهة خارجية مرصودة بالمتصفح`;
+    }, clean ? "الغرفة النظيفة: لا تُقرأ الشيفرة" : null);
+    await step("specwriter", async () => {
+      const srcDir = join(out, "recovered-source"); mkdirSync(srcDir, { recursive: true });
+      if (!clean) {
+        for (const mu of ctx.maps.slice(0, 60)) { try { const { body } = await get(mu, true); const j = JSON.parse(body); (j.sources || []).forEach((src, i) => { const c = j.sourcesContent?.[i]; if (!c) return; const cl = String(src).replace(/^(webpack:\/\/[^/]*\/|\.\.?\/)+/, "").replace(/[^\w./@-]+/g, "_").replace(/^\/+/, ""); if (cl.includes("node_modules")) return; const f = join(srcDir, cl); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, c); ctx.recovered++; }); } catch { /* no map */ } }
+        if (cfg.readable) {
+          const rd = join(srcDir, "_readable"); mkdirSync(rd, { recursive: true });
+          for (const [u, rel] of Object.entries(ctx.assets)) {
+            const isJs = /\.m?js(\?|$)/i.test(u), isCss = /\.css(\?|$)/i.test(u); if (!isJs && !isCss) continue;
+            try { const code = readFileSync(join(mir, rel), "utf8"); if (code.length > 12e6) continue; writeFileSync(join(rd, rel.split("/").pop().replace(/[?&=]/g, "_")), transformSync(code, { loader: isCss ? "css" : "js", minify: false, legalComments: "inline", logLevel: "silent" }).code); ctx.readable++; } catch { /* skip */ }
+          }
+        }
+      }
+      const tk = ctx.info?.tokens || {};
+      writeFileSync(join(out, "SPEC.md"), `# ${ctx.title || base.hostname}\n\nالمصدر: ${ctx.final.href}\nالوضع: ${clean ? "غرفة نظيفة (أدلة بصرية فقط)" : "عميق"}\n\n## التقنيات\n${(ctx.tech || []).map((x) => `- ${x}`).join("\n") || "—"}\n\n## رموز التصميم (من الأنماط المحسوبة)\n${Object.entries(tk).filter(([, v]) => v).map(([k, v]) => `- ${k}: ${v.font} · ${v.size}/${v.weight} · لون ${v.color} · خلفية ${v.background}`).join("\n") || "—"}\n\n## العناوين الظاهرة\n${(ctx.info?.headings || []).map((x) => `- ${x}`).join("\n") || "—"}\n\n## نص الصفحة\n${(ctx.info?.text || "").slice(0, 1500)}\n\n## تحليل Craft Anything\n${ctx.craftNotes ? ctx.craftNotes.join(" · ") : "—"}\n${(ctx.craftEndpoints || []).slice(0, 60).map((x) => `- ${x}`).join("\n")}\n\n${ctx.craftReadme ? "### ملخص الالتقاط\n" + ctx.craftReadme + "\n" : ""}\n## المسارات\n${ctx.routes.map((x) => `- ${x}`).join("\n") || "—"}\n\n## واجهات API\n${ctx.apis.map((x) => `- ${x}`).join("\n") || "—"}\n\n## استعادة الشيفرة\n${ctx.recovered ? ctx.recovered + " ملف أصلي من source maps" : "لا source maps عامة"}${ctx.readable ? `\n${ctx.readable} ملف أُعيد تنسيقه في recovered-source/_readable/` : ""}\n\n## ما لا يمكن استعادته\nكود الخادم وقواعد البيانات لا يظهر للمتصفح.\n`);
+      return clean ? "SPEC.md من الأدلة البصرية" : `${ctx.recovered} ملف أصلي · ${ctx.readable} ملف مقروء`;
+    });
+    await step("builder", async () => {
+      const localLinks = (h) => h.split(`"${ctx.final.origin}/`).join('"/').split(`'${ctx.final.origin}/`).join("'/");
+      if (ctx.snap) {
+        // signed-in session: the readable copy is the rendered, logged-in page (data baked in, no login or scripts needed)
+        writeFileSync(join(mir, "index.html"), localLinks(rewriteHtml(ctx.snap, ctx.assets, "/")));
+        writeFileSync(join(mir, "live.html"), rewriteHtml(ctx.html, ctx.assets));
+        for (const [p, h] of Object.entries(ctx.snapPages || {})) { const f = join(mir, p.replace(/^\/+/, ""), "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, localLinks(rewriteHtml(h, ctx.assets, "/"))); delete ctx.pages[p]; }
+      } else writeFileSync(join(mir, "index.html"), rewriteHtml(ctx.html, ctx.assets));
+      for (const [p, h] of Object.entries(ctx.pages)) { const f = join(mir, p.replace(/^\/+/, ""), "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, rewriteHtml(h, ctx.assets, "/")); }
+      writeFileSync(join(out, "serve.config.json"), JSON.stringify({ origin: ctx.final.origin, host: ctx.final.hostname, offline: !!useSession }));
+      { const hosts = [...(ctx.apiHosts || [])]; const inj = `<script>(function(){var H=${JSON.stringify(hosts)},L=${JSON.stringify(ctx.local || {}).replace(/</g, "\u003c")};try{for(var k in L)if(localStorage.getItem(k)==null)localStorage.setItem(k,L[k]);}catch(e){}function fx(u){try{var x=new URL(u,location.href);if(H.indexOf(x.host)>-1)return "/__proxy/"+x.host+x.pathname+x.search;}catch(e){}return u;}var f=window.fetch;window.fetch=function(i,o){if(typeof i==="string")i=fx(i);else if(i&&i.url){var n=fx(i.url);if(n!==i.url)i=new Request(n,i);}return f.call(this,i,o);};var oo=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){arguments[1]=fx(u);return oo.apply(this,arguments);};})();</script>`; writeFileSync(join(out, "capture", "inject.html"), inj); }
+      writeFileSync(join(out, "capture", "api.json"), JSON.stringify(ctx.apiRec)); writeFileSync(join(out, "capture", "assets.json"), JSON.stringify(ctx.assets));
+      copyFileSync(join(HERE, "mirror-handler.mjs"), join(out, "mirror-handler.mjs"));
+      writeFileSync(join(out, "serve.mjs"), `import http from "node:http";import fs from "node:fs";import path from "node:path";import {fileURLToPath} from "node:url";import {makeHandler} from "./mirror-handler.mjs";\nconst d=path.dirname(fileURLToPath(import.meta.url));const cfg=JSON.parse(fs.readFileSync(path.join(d,"serve.config.json"),"utf8"));\nconst af=path.join(d,"capture","api.json");const api=fs.existsSync(af)?JSON.parse(fs.readFileSync(af,"utf8")):{};\nhttp.createServer(makeHandler({root:path.join(d,"mirror"),origin:cfg.origin,host:cfg.host,api,offline:cfg.offline,inject:fs.existsSync(path.join(d,"capture","inject.html"))?fs.readFileSync(path.join(d,"capture","inject.html"),"utf8"):""})).listen(process.env.PORT||8080,()=>console.log("running on port "+(process.env.PORT||8080)));\n`);
+      writeFileSync(join(out, "README.md"), `# نسخة محلية من ${base.hostname}\n\n\`\`\`\nnode serve.mjs\n\`\`\`\nثم افتح http://localhost:8080\n\nردود الـ API المسجّلة تُعاد من capture/api.json؛ أي طلب غير مسجّل يمرَّر للموقع الأصلي. الخادم الأصلي لا يُنسخ.\n`);
+      return `mirror/ + serve.mjs · ${Object.keys(ctx.pages).length + 1} صفحة`;
+    }, clean ? "الغرفة النظيفة: لا نسخة من الأصل" : null);
+    await step("checker", async () => {
+      const pv = await startPreview(job.id); if (!pv) throw new Error("تعذر تشغيل المعاينة");
+      if (!br || !cfg.visualCheck) return "لا متصفح للفحص البصري";
+      const page = await br.newPage({ viewport: { width: 1280, height: 800 } });
+      await page.goto(`http://127.0.0.1:${pv.port}/`, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {}); await page.waitForTimeout(cfg.settleMs);
+      for (const [w, h] of WIDTHS) {
+        await page.setViewportSize({ width: w, height: h }); await page.waitForTimeout(500);
+        const shot = await page.screenshot(); writeFileSync(join(out, "checks", `copy-${w}.png`), shot);
+        const score = compare(readFileSync(join(out, "checks", `original-${w}.png`)), shot); job.checks.push({ w, score }); log(job, `مطابقة بصرية ${w}px: ${score}%`);
+      }
+      await page.close(); job.metrics.proxied = pv.proxied.size;
+      return job.checks.map((c) => `${c.w}px ${c.score}%`).join(" · ") + ` · ${pv.proxied.size} طلب مُمرَّر للأصل`;
+    }, clean ? "لا نسخة للمقارنة" : null);
+    await step("verifier", async () => {
+      const files = walk(mir); const manifest = {}; for (const f of files) manifest[f] = sha(join(mir, f));
+      writeFileSync(join(out, "MANIFEST.sha256.json"), JSON.stringify(manifest, null, 1));
+      const pv = await startPreview(job.id); const refs = [...readFileSync(join(mir, "index.html"), "utf8").matchAll(/(?:src|href)=["'](assets\/[^"']+)["']/g)].map((m) => m[1]); let ok = 0, bad = 0;
+      for (const p of ["/", ...refs.map((r) => "/" + r)]) { const r = await fetch(`http://127.0.0.1:${pv.port}${p}`); const ct = r.headers.get("content-type") || ""; (r.ok && (p === "/" || !ct.includes("text/html")) ? ok++ : bad++); }
+      ctx.verified = `${files.length} ملف بـ SHA-256 · تشغيل فعلي: ${ok} ناجح، ${bad} فاشل`; return ctx.verified;
+    }, clean ? "لا ملفات للتحقق" : null);
+    await step("documenter", async () => {
+      const m = job.metrics; Object.assign(m, { assets: Object.keys(ctx.assets).length, recovered: ctx.recovered, readable: ctx.readable, apis: ctx.apis.length, apiRecorded: Object.keys(ctx.apiRec).length, internalLinks: Math.max(0, ctx.extraLinks.length - Object.keys(ctx.pages).length) });
+      const minScore = job.checks.length ? Math.min(...job.checks.map((c) => c.score)) : null; const S = job.suggestions;
+      if (!clean && m.proxied > 0 && !m.apiRecorded) S.push({ id: "record-api", kind: "auto", status: "pending", title: { ar: "تسجيل ردود الـ API لتعمل النسخة بدون اتصال", en: "Record API responses so the copy works offline" }, why: { ar: `${m.proxied} طلباً تمرّ الآن للموقع الأصلي.`, en: `${m.proxied} requests are forwarded to the original site.` } });
+      if (!clean && m.internalLinks > 0) S.push({ id: "crawl-more", kind: "auto", status: "pending", title: { ar: `التقاط ${Math.min(8, m.internalLinks)} صفحة داخلية إضافية`, en: `Capture ${Math.min(8, m.internalLinks)} more internal pages` }, why: { ar: "النسخة تحتوي الصفحة الرئيسية فقط.", en: "The copy only holds the home page." } });
+      if (minScore !== null && minScore < 95) S.push({ id: "agent-visual", kind: "manual", status: "pending", title: { ar: "مراجعة الفروق البصرية بوكيل برمجة", en: "Review visual differences with a coding agent" }, why: { ar: `أقل مطابقة ${minScore}%. يكتب النظام مهمة جاهزة لوكيل البرمجة.`, en: `Lowest match ${minScore}%. A ready task is written for a coding agent.` } });
+      if (!clean && !m.recovered) S.push({ id: "agent-modules", kind: "manual", status: "pending", title: { ar: "إعادة تسمية وتقسيم الشيفرة المقروءة إلى وحدات", en: "Rename and split the readable code into modules" }, why: { ar: "لا source maps: الأسماء مصغّرة. وكيل برمجة يستطيع اقتراح أسماء ووحدات بموافقتك.", en: "No source maps: names are minified. A coding agent can propose names and modules with your approval." } });
+      if (!clean && craftBin()) S.push({ id: "craft-rebuild", kind: "auto", status: "pending", title: { ar: "إعادة بناء نظيفة بمحرك Craft Anything ووكيل Claude Code", en: "Clean rebuild with Craft Anything and the Claude Code agent" }, why: { ar: "ينتج مشروعاً جديداً في craft-rebuild/ ويقارنه بالأصل. يستهلك حصة حساب Claude الخاص بك ويستغرق عدة دقائق.", en: "Builds a new project in craft-rebuild/ and checks it against the original. Uses your own Claude account quota and takes several minutes." } });
+      writeFileSync(join(out, "REPORT.md"), `# تقرير Gitobe\n\n- الموقع: ${ctx.final.href}\n- الوضع: ${mode}\n- التحقق: ${ctx.verified || "—"}\n- المطابقة البصرية: ${job.checks.map((c) => `${c.w}px ${c.score}%`).join(" · ") || "—"}\n\n${job.logs.join("\n")}\n`);
+      await zipOut(job); return `${job.zip.split(/[\\/]/).pop()} (${(statSync(job.zip).size / 1024).toFixed(0)} KB) · ${S.length} اقتراح بانتظار الموافقة`;
+    });
+    job.status = "done";
+  } catch (e) { job.status = "failed"; job.error = String(e.message || e); log(job, "error: " + job.error); }
+  finally { try { await br?.close(); } catch { /* ignore */ } saveJob(job); try { recordRun(job); } catch { /* ignore */ } }
+}
+
+// ---------- apply a suggestion after the project manager approves it ----------
+export async function applySuggestion(job, sug) {
+  const out = job.outDir; const base = new URL(job.target); const cfg = learning().config;
+  const assetsFile = join(out, "capture", "assets.json"); const apiFile = join(out, "capture", "api.json");
+  const assets = existsSync(assetsFile) ? JSON.parse(readFileSync(assetsFile, "utf8")) : {};
+  const apiRec = existsSync(apiFile) ? JSON.parse(readFileSync(apiFile, "utf8")) : {};
+  const ctx = { assets, bytes: 0, apiRec, crossApis: new Set() };
+  const save = (u, body) => { const rel = "assets/" + safeName(u); const f = join(out, "mirror", rel); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, body); ctx.assets[u] = rel; return rel; };
+  if (sug.id === "record-api" || sug.id === "crawl-more") {
+    const bin = findBrowser(); if (!bin) throw new Error("لا يوجد متصفح");
+    const br = await chromium.launch({ executablePath: bin, headless: true });
+    try {
+      const first = await capturePage(br, base.href, { settleMs: cfg.settleMs, recordApi: true, ctx, save });
+      let note = `${Object.keys(ctx.apiRec).length} رد API مسجّل`;
+      if (sug.id === "crawl-more") {
+        const links = first.info.links.filter((l) => new URL(l).pathname !== "/").slice(0, 8); let n = 0;
+        for (const l of links) { const p2 = await capturePage(br, l, { settleMs: 800, recordApi: true, ctx, save }); if (p2.docHtml) { const f = join(out, "mirror", new URL(l).pathname.replace(/^\/+/, ""), "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, rewriteHtml(p2.docHtml, ctx.assets, "/")); n++; } await p2.page.close(); }
+        note = `${n} صفحة داخلية إضافية · ${note}`;
+      }
+      await first.page.close();
+      writeFileSync(apiFile, JSON.stringify(ctx.apiRec)); writeFileSync(assetsFile, JSON.stringify(ctx.assets));
+      stopPreview(job.id); await zipOut(job); return note;
+    } finally { await br.close(); }
+  }
+  if (sug.id === "craft-rebuild") {
+    const bin = craftBin(); if (!bin) throw new Error("Craft Anything غير مثبّت");
+    const dir = join(out, "craft-rebuild"); mkdirSync(dir, { recursive: true });
+    const args = ["--deep", "rebuild", job.target, "Recreate this website as a clean, maintainable project", "--backend", "Claude Code", "--unattended", "--rounds", "1", "--projects-dir", dir, "--json"];
+    log(job, "craft-anything-cli " + args.slice(0, 5).join(" ") + " …");
+    const code = await new Promise((ok) => { const p = spawn(bin, args, { windowsHide: true }); const t = setTimeout(() => p.kill(), 30 * 60 * 1000); p.stdout.on("data", (d) => String(d).split(/\r?\n/).filter(Boolean).slice(-2).forEach((l) => log(job, "craft: " + l.slice(0, 200)))); p.stderr.on("data", (d) => String(d).split(/\r?\n/).filter(Boolean).slice(-1).forEach((l) => log(job, "craft: " + l.slice(0, 200)))); p.on("close", (c) => { clearTimeout(t); ok(c); }); p.on("error", () => ok(-1)); });
+    await zipOut(job); const n = walk(dir).length; if (code !== 0 && !n) throw new Error(`فشل craft rebuild (exit ${code})`);
+    return `${n} ملف في craft-rebuild/ (exit ${code})`;
+  }
+  // manual suggestions: write a ready, scoped task for a coding agent
+  const task = `# مهمة لوكيل البرمجة — ${job.name}\n\nالاقتراح: ${sug.title.ar}\nالسبب: ${sug.why.ar}\n\nالمدخلات: SPEC.md، recovered-source/_readable/، checks/ (لقطات الأصل والنسخة بـ3 عروض).\nالقيود: لا تنسخ شعارات أو صوراً أو نصوصاً محمية؛ اعمل من الأدلة. اعرض خطتك على مدير المشروع قبل أي تعديل.\n`;
+  writeFileSync(join(out, `AGENT_TASK_${sug.id}.md`), task); await zipOut(job);
+  return `كُتبت المهمة في AGENT_TASK_${sug.id}.md`;
+}
