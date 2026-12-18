@@ -106,6 +106,17 @@ async function capturePage(br, url, { settleMs, recordApi, ctx, save, challengeW
     } catch { /* body unavailable */ }
   });
   await page.goto(url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {});
+  // signed-in capture: if the site bounced us to its login page and offers single sign-on, press it once and wait (the identity
+  // provider's own session lives in the saved profile; no passwords are typed or stored by Gitobe)
+  if (ctx.wantSnap && !ctx.ssoTried && /\/(login|signin|sign-in)\b/i.test(new URL(page.url()).pathname)) {
+    ctx.ssoTried = true; const sso = page.getByText(/sso|single sign/i).first();
+    if (await sso.isVisible().catch(() => false)) {
+      onWait?.(); await sso.click({ timeout: 10000 }).catch(() => {});
+      for (let i = 0; i < 40; i++) { await page.waitForTimeout(1500); let u; try { u = new URL(page.url()); } catch { continue; } if (u.origin === new URL(url).origin && !/\/(login|signin|sign-in)\b/i.test(u.pathname)) break; }
+      await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+      if (new URL(page.url()).pathname !== new URL(url).pathname) await page.goto(url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {});
+    }
+  }
   // a challenge page resolves itself in a real browser (non-interactive checks); wait for the real site to replace it
   let blocked = null, told = false; const t0 = Date.now();
   while (Date.now() - t0 < challengeWaitMs) { const cur = await page.content().catch(() => ""); blocked = isChallenge(cur); if (!blocked) break; if (!told) { told = true; onWait?.(); } await page.waitForTimeout(1500); }

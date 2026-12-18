@@ -52,7 +52,7 @@ export async function featureScan(page) {
 // ---------- click-through discovery of JS-routed pages ----------
 // Only navigation-looking controls inside menus/sidebars are clicked; anything that creates, changes, sends or pays is skipped,
 // and every non-GET request (except GraphQL queries) is blocked while exploring, so nothing can be modified on the site.
-const MUTATING = /(log-?out|sign-?out|delete|remove|destroy|create|new\b|add\b|invite|upgrade|buy|pay|purchase|subscribe|save|publish|send|submit|generate|import|upload|duplicate|share|cancel|trash|archive|deactivate|disconnect|revoke|حذف|إنشاء|انشاء|جديد|إضافة|اضافة|دعوة|ترقية|شراء|دفع|حفظ|نشر|إرسال|ارسال|خروج)/i;
+const MUTATING = /(log-?out|sign-?out|delete|remove|destroy|create|new\b|add\b|invite|upgrade|buy|pay|purchase|subscribe|save|publish|send|submit|generate|import|upload|duplicate|share|cancel|trash|archive|deactivate|disconnect|revoke|حذف|إنشاء|انشاء|جديد|إضافة|اضافة|دعوة|ترقية|شراء|دفع|حفظ|نشر|إرسال|ارسال|خروج|^(en|de|ar|fr|es|it|tr)$|deutsch|english|français|español|العربية|language|lang\b|theme|dark|light|appearance|mode\b|اللغة|المظهر)/i;
 export async function exploreNav(page, { startUrl, takeSnap, max = 30, log = () => {} }) {
   const origin = new URL(startUrl).origin; const startPath = pathKey(startUrl); const found = [];
   const guard = async (route) => {
@@ -78,6 +78,7 @@ export async function exploreNav(page, { startUrl, takeSnap, max = 30, log = () 
       for (const root of roots) for (const el of root.querySelectorAll("a:not([href]),a[href='#'],a[href^='javascript'],[role=menuitem],[role=tab],[role=link],button,li[tabindex],div[tabindex],li[class*=item i],[class*=nav-item i],[class*=menu-item i]")) {
         const r = el.getBoundingClientRect(); if ((!r.width || !r.height) && !el.closest("[id*=sidebar i],[class*=sidebar i],aside,nav")) continue;
         const t = (el.innerText || el.getAttribute("aria-label") || "").trim().replace(/\s+/g, " "); if (!t || t.length > 40 || seen.has(t) || bad.test(t) || bad.test(el.getAttribute("aria-label") || "")) continue;
+        if (!el.closest("[id*=sidebar i],[class*=sidebar i],aside") && el.closest("header,[class*=lang i],[class*=theme i],[class*=dropdown i],[class*=topbar i],[class*=profile i],[class*=user i],[class*=setting i]")) continue;
         if (el.closest("form,[class*=ag-chart i],[class*=chart i],[class*=legend i],canvas,svg") || el.matches("[type=submit]")) continue;
         seen.add(t); (el.closest("[id*=sidebar i],[class*=sidebar i],aside") ? side : out).push(t);
       }
