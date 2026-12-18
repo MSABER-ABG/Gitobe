@@ -30,6 +30,88 @@ export async function motionProbe(page) {
   }).catch(() => null);
 }
 
+// ---------- features ----------
+export async function featureScan(page) {
+  return page.evaluate(() => {
+    const vis = (e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
+    const txt = (e) => (e.innerText || e.getAttribute("aria-label") || e.value || "").trim().replace(/\s+/g, " ").slice(0, 60);
+    const uniq = (a) => [...new Set(a.filter(Boolean))];
+    return {
+      title: document.title, path: location.pathname,
+      headings: uniq([...document.querySelectorAll("h1,h2,h3")].filter(vis).map(txt)).slice(0, 30),
+      nav: uniq([...document.querySelectorAll("nav a,nav button,aside a,aside button,[role=menuitem],[role=tab]")].filter(vis).map(txt)).slice(0, 60),
+      buttons: uniq([...document.querySelectorAll("button,[role=button]")].filter(vis).map(txt)).slice(0, 60),
+      inputs: uniq([...document.querySelectorAll("input,select,textarea")].filter((e) => e.type !== "hidden" && vis(e)).map((e) => `${e.tagName.toLowerCase()}${e.type ? ":" + e.type : ""} ${e.name || e.placeholder || e.getAttribute("aria-label") || ""}`.trim())).slice(0, 40),
+      tables: [...document.querySelectorAll("table")].filter(vis).map((t) => [...t.querySelectorAll("th")].map((h) => h.innerText.trim()).filter(Boolean)).slice(0, 10),
+      charts: document.querySelectorAll("canvas,.recharts-wrapper,.apexcharts-canvas,svg[role=img]").length,
+      cards: uniq([...document.querySelectorAll("[class*=card i] h2,[class*=card i] h3,[class*=card i] [class*=title i]")].filter(vis).map(txt)).slice(0, 30),
+    };
+  }).catch(() => null);
+}
+
+// ---------- click-through discovery of JS-routed pages ----------
+// Only navigation-looking controls inside menus/sidebars are clicked; anything that creates, changes, sends or pays is skipped,
+// and every non-GET request (except GraphQL queries) is blocked while exploring, so nothing can be modified on the site.
+const MUTATING = /(log-?out|sign-?out|delete|remove|destroy|create|new\b|add\b|invite|upgrade|buy|pay|purchase|subscribe|save|publish|send|submit|generate|import|upload|duplicate|share|cancel|trash|archive|deactivate|disconnect|revoke|حذف|إنشاء|انشاء|جديد|إضافة|اضافة|دعوة|ترقية|شراء|دفع|حفظ|نشر|إرسال|ارسال|خروج)/i;
+export async function exploreNav(page, { startUrl, takeSnap, max = 30, log = () => {} }) {
+  const origin = new URL(startUrl).origin; const startPath = pathKey(startUrl); const found = [];
+  const guard = async (route) => {
+    const r = route.request(); const m = r.method();
+    if (m === "GET" || m === "HEAD" || m === "OPTIONS") return route.continue();
+    const body = r.postData() || "";
+    if (m === "POST" && /"query"\s*:/.test(body) && !/\bmutation\b/.test(body)) return route.continue();
+    return route.abort("blockedbyclient");
+  };
+  await page.route("**/*", guard);
+  const openMenus = () => page.evaluate(() => {
+    let n = 0; const re = /(open|toggle|expand|show)[^a-z]*(side ?bar|menu|navigation|nav|drawer)|hamburger|menu-?toggle|sidebar-?toggle/i;
+    for (const el of document.querySelectorAll("button,[role=button],a:not([href])")) { const t = `${el.getAttribute("aria-label") || ""} ${el.title || ""} ${el.innerText || ""} ${el.className || ""}`; if (re.test(t) && el.getBoundingClientRect().width > 0 && !/close/i.test(t)) { el.click(); n++; if (n >= 2) break; } }
+    for (const g of document.querySelectorAll("nav [aria-expanded=false],aside [aria-expanded=false],[class*=sidebar i] [aria-expanded=false],[id*=sidebar i] [aria-expanded=false]")) { if (g.getBoundingClientRect().width > 0 && !/(log-?out|sign-?out|خروج)/i.test(g.innerText || "")) { g.click(); n++; } }
+    return n;
+  }).catch(() => 0);
+  try {
+    if (await openMenus()) await page.waitForTimeout(800);
+    found.menuLinks = await page.evaluate(() => [...document.querySelectorAll("a[href]")].map((a) => a.href).filter((h) => h.startsWith(location.origin) && !h.includes("#"))).catch(() => []);
+    const listLabels = () => page.evaluate((src) => {
+      const bad = new RegExp(src, "i"); const out = []; const side = []; const seen = new Set();
+      const roots = document.querySelectorAll("nav,aside,[role=navigation],[role=tablist],[class*=sidebar i],[class*=sidenav i],[class*=menu i],[class*=navbar i],header");
+      for (const root of roots) for (const el of root.querySelectorAll("a:not([href]),a[href='#'],a[href^='javascript'],[role=menuitem],[role=tab],[role=link],button,li[tabindex],div[tabindex],li[class*=item i],[class*=nav-item i],[class*=menu-item i]")) {
+        const r = el.getBoundingClientRect(); if ((!r.width || !r.height) && !el.closest("[id*=sidebar i],[class*=sidebar i],aside,nav")) continue;
+        const t = (el.innerText || el.getAttribute("aria-label") || "").trim().replace(/\s+/g, " "); if (!t || t.length > 40 || seen.has(t) || bad.test(t) || bad.test(el.getAttribute("aria-label") || "")) continue;
+        if (el.closest("form,[class*=ag-chart i],[class*=chart i],[class*=legend i],canvas,svg") || el.matches("[type=submit]")) continue;
+        seen.add(t); (el.closest("[id*=sidebar i],[class*=sidebar i],aside") ? side : out).push(t);
+      }
+      return [...side, ...out];
+    }, MUTATING.source).catch(() => []);
+    const done = new Set();
+    for (let pass = 0; pass < 3; pass++) {
+    const labels = (await listLabels()).filter((l) => !done.has(l)); if (!labels.length) break; log(`عناصر تنقّل مرشّحة (جولة ${pass + 1}): ${labels.length} — ${labels.slice(0, 12).join(" | ")}`);
+    for (const label of labels.slice(0, max)) {
+      done.add(label);
+      if (pathKey(page.url()) !== startPath) { await page.goto(startUrl, { waitUntil: "domcontentloaded", timeout: 30000 }).catch(() => {}); await page.waitForTimeout(1200); await openMenus(); await page.waitForTimeout(500); }
+      const before = page.url();
+      const clicked = await page.evaluate((t) => {
+        const els = document.querySelectorAll("a:not([href]),a[href='#'],a[href^='javascript'],[role=menuitem],[role=tab],[role=link],button,li[tabindex],div[tabindex],li,[class*=nav-item i],[class*=menu-item i]");
+        for (const el of els) { const x = (el.innerText || el.getAttribute("aria-label") || "").trim().replace(/\s+/g, " "); if (x === t) { el.click(); return true; } }
+        return false;
+      }, label).catch(() => false);
+      if (!clicked) continue;
+      for (let k = 0; k < 10 && page.url() === before; k++) await page.waitForTimeout(300);
+      await page.waitForTimeout(400);
+      const now = page.url(); let np; try { np = pathKey(now); } catch { np = null; }
+      if (np && new URL(now).origin === origin && np !== startPath && !found.some((f) => f.path === np) && !UNSAFE_LINK.test(np)) {
+        await page.waitForLoadState("networkidle", { timeout: 6000 }).catch(() => {});
+        const snap = await takeSnap(page); const feat = await featureScan(page);
+        const links = await page.evaluate(() => [...document.querySelectorAll("a[href]")].map((a) => a.href).filter((h) => h.startsWith(location.origin) && !h.includes("#"))).catch(() => []);
+        found.push({ path: np, label, snap, feat, links }); log(`صفحة جديدة بالنقر على «${label}» → ${np}`);
+        await page.goto(startUrl, { waitUntil: "domcontentloaded", timeout: 30000 }).catch(() => {}); await page.waitForTimeout(1500); if (await openMenus()) await page.waitForTimeout(800);
+      } else { await page.keyboard.press("Escape").catch(() => {}); if (page.url() !== before) await page.goBack().catch(() => {}); }
+    }
+    }
+  } finally { await page.unroute("**/*", guard).catch(() => {}); }
+  return found;
+}
+
 // ---------- backend inventory ----------
 const SEG_ID = /^(?:\d+|[0-9a-f]{8}-[0-9a-f-]{27}|[0-9a-f]{16,}|[A-Za-z0-9_-]{20,})$/i;
 function parseKey(k) {
