@@ -11,6 +11,7 @@ import { chromium } from "playwright-core";
 import { PNG } from "pngjs";
 import { RUNS, saveJob, loadJob, learning, recordRun } from "./store.mjs";
 import { makeHandler, apiKey } from "./mirror-handler.mjs";
+import { UNSAFE_LINK, pathKey, motionProbe, buildBackend, tileReport } from "./extras.mjs";
 import { craftBin, craftSession, collect } from "./craft.mjs";
 import { profileDir, hasSession, isLoginOpen, openRealChrome } from "./sessions.mjs";
 
@@ -86,7 +87,7 @@ async function capturePage(br, url, { settleMs, recordApi, ctx, save, challengeW
         const x = new URL(u); const b = await r.body();
         if (recordApi && b.length < 2e6) {
           const same = x.origin === origin, pq = same ? `${x.pathname}${x.search}` : `/__proxy/${x.host}${x.pathname}${x.search}`;
-          ctx.apiRec[apiKey(req.method(), pq, req.postData() || "")] = { status: r.status(), ct: r.headers()["content-type"] || "application/json", body: b.toString("base64") };
+          ctx.apiRec[apiKey(req.method(), pq, req.postData() || "")] = { status: r.status(), ct: r.headers()["content-type"] || "application/json", body: b.toString("base64"), req: (req.postData() || "").slice(0, 4000) || undefined };
           if (!same) { ctx.crossApis.add(`${req.method()} ${x.origin}${x.pathname}`); (ctx.apiHosts ||= new Set()).add(x.host); }
         }
         return;
@@ -169,7 +170,8 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
       ctx.info = info; ctx.html = docHtml || ctx.html || ""; ctx.title ||= info.title;
       if (!ctx.html || isChallenge(ctx.html)) { job.blocked = { vendor: isChallenge(ctx.html) || ctx.preChallenge || "bot-protection", headed }; throw new Error("لم يُلتقط HTML حقيقي للموقع (صفحة تحقق فقط)."); }
       if (info.hasLogin && !useSession) { job.needsLogin = true; log(job, "الصفحة تحتوي حقل كلمة مرور: غالباً تتطلب تسجيل دخول"); }
-      for (const [w, h] of WIDTHS) { await page.setViewportSize({ width: w, height: h }); await page.waitForTimeout(500); writeFileSync(join(out, "checks", `original-${w}.png`), await page.screenshot()); }
+      for (const [w, h] of WIDTHS) { await page.setViewportSize({ width: w, height: h }); await page.waitForTimeout(500); writeFileSync(join(out, "checks", `original-${w}.png`), await page.screenshot({ fullPage: true }).catch(() => page.screenshot())); }
+      ctx.motion = await motionProbe(page); if (ctx.motion) { writeFileSync(join(out, "capture", "motion.json"), JSON.stringify(ctx.motion, null, 1)); log(job, `الحركة والعناصر التفاعلية: ${ctx.motion.animations.length} حركة · ${ctx.motion.libraries.join("، ") || "بلا مكتبات حركة"} · نماذج ${ctx.motion.widgets.forms} · جداول ${ctx.motion.widgets.tables} · رسوم ${ctx.motion.widgets.charts}`); }
       if (useSession) {
         try {
           const st = await br.storageState(); const ls = (st.origins || []).find((o) => o.origin === ctx.final.origin)?.localStorage || [];
@@ -178,11 +180,18 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
         } catch { /* optional */ }
       }
       await page.close();
-      ctx.extraLinks = info.links.filter((l) => new URL(l).pathname !== "/" && new URL(l).pathname !== ctx.final.pathname);
-      for (const l of ctx.extraLinks.slice(0, cfg.crawlExtra)) {
+      // breadth-first discovery of every reachable page (never opens log-out / destructive links)
+      const seen = new Set([pathKey(ctx.final.href)]); const queue = [];
+      const enqueue = (links) => { for (const l of links || []) { try { const k = pathKey(l); if (!seen.has(k) && !UNSAFE_LINK.test(new URL(l).pathname)) { seen.add(k); queue.push(l); } } catch { /* bad url */ } } };
+      enqueue(info.links); ctx.extraLinks = [...queue];
+      const maxPages = clean ? 0 : useSession ? 60 : Math.max(cfg.crawlExtra, 25), t0 = Date.now(); let visited = 0;
+      while (queue.length && visited < maxPages && Date.now() - t0 < 6 * 60000) {
+        const l = queue.shift(); visited++;
         const p2 = await capturePage(br, l, { settleMs: 800, recordApi: cfg.apiReplay || useSession, ctx, save });
-        if (p2.docHtml && !clean) { ctx.pages[new URL(l).pathname] = p2.docHtml; if (p2.snap) (ctx.snapPages ||= {})[new URL(l).pathname] = p2.snap; } await p2.page.close();
+        if (p2.docHtml && !clean) { ctx.pages[new URL(l).pathname] = p2.docHtml; if (p2.snap) (ctx.snapPages ||= {})[new URL(l).pathname] = p2.snap; enqueue(p2.info.links); ctx.extraLinks.push(...p2.info.links.filter((x) => !ctx.extraLinks.includes(x))); }
+        await p2.page.close();
       }
+      if (queue.length) log(job, `بقيت ${queue.length} صفحة لم تُزحف (حد ${maxPages} صفحة أو 6 دقائق)`);
       log(job, `اللقطات الأصلية: ${WIDTHS.map(([w]) => w).join(" / ")}px`);
       return `${Object.keys(ctx.assets).length} أصل · ${Object.keys(ctx.apiRec).length} رد API مسجّل · ${Object.keys(ctx.pages).length} صفحة إضافية · لقطات بـ3 عروض`;
     });
@@ -259,8 +268,9 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
       writeFileSync(join(out, "capture", "api.json"), JSON.stringify(ctx.apiRec)); writeFileSync(join(out, "capture", "assets.json"), JSON.stringify(ctx.assets));
       copyFileSync(join(HERE, "mirror-handler.mjs"), join(out, "mirror-handler.mjs"));
       writeFileSync(join(out, "serve.mjs"), `import http from "node:http";import fs from "node:fs";import path from "node:path";import {fileURLToPath} from "node:url";import {makeHandler} from "./mirror-handler.mjs";\nconst d=path.dirname(fileURLToPath(import.meta.url));const cfg=JSON.parse(fs.readFileSync(path.join(d,"serve.config.json"),"utf8"));\nconst af=path.join(d,"capture","api.json");const api=fs.existsSync(af)?JSON.parse(fs.readFileSync(af,"utf8")):{};\nhttp.createServer(makeHandler({root:path.join(d,"mirror"),origin:cfg.origin,host:cfg.host,api,offline:cfg.offline,inject:fs.existsSync(path.join(d,"capture","inject.html"))?fs.readFileSync(path.join(d,"capture","inject.html"),"utf8"):""})).listen(process.env.PORT||8080,()=>console.log("running on port "+(process.env.PORT||8080)));\n`);
+      try { ctx.backend = buildBackend(ctx, out, { host: base.hostname }); log(job, `الواجهة الخلفية المرصودة: ${ctx.backend.endpoints} نقطة · ${ctx.backend.hosts} مضيف · ${ctx.backend.graphqlOps} عملية GraphQL`); } catch (e) { log(job, "backend: " + String(e.message).slice(0, 100)); }
       writeFileSync(join(out, "README.md"), `# نسخة محلية من ${base.hostname}\n\n\`\`\`\nnode serve.mjs\n\`\`\`\nثم افتح http://localhost:8080\n\nردود الـ API المسجّلة تُعاد من capture/api.json؛ أي طلب غير مسجّل يمرَّر للموقع الأصلي. الخادم الأصلي لا يُنسخ.\n`);
-      return `mirror/ + serve.mjs · ${Object.keys(ctx.pages).length + 1} صفحة`;
+      return `mirror/ + serve.mjs · ${Object.keys(ctx.pages).length + 1} صفحة` + (ctx.backend ? ` · backend/: ${ctx.backend.endpoints} نقطة` : "");
     }, clean ? "الغرفة النظيفة: لا نسخة من الأصل" : null);
     await step("checker", async () => {
       const pv = await startPreview(job.id); if (!pv) throw new Error("تعذر تشغيل المعاينة");
@@ -269,7 +279,8 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
       await page.goto(`http://127.0.0.1:${pv.port}/`, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {}); await page.waitForTimeout(cfg.settleMs);
       for (const [w, h] of WIDTHS) {
         await page.setViewportSize({ width: w, height: h }); await page.waitForTimeout(500);
-        const shot = await page.screenshot(); writeFileSync(join(out, "checks", `copy-${w}.png`), shot);
+        const shot = await page.screenshot({ fullPage: true }).catch(() => page.screenshot()); writeFileSync(join(out, "checks", `copy-${w}.png`), shot);
+        if (w === 1280) { try { const tr = tileReport(readFileSync(join(out, "checks", "original-1280.png")), shot); writeFileSync(join(out, "checks", "tiles-1280.json"), JSON.stringify({ tiles: tr.tiles, worst: tr.worst, heightOriginal: tr.heightA, heightCopy: tr.heightB }, null, 1)); if (tr.heat) writeFileSync(join(out, "checks", "worst-tile-diff-1280.png"), tr.heat); job.metrics.worstTile = tr.worst; log(job, `أسوأ شريحة 1280px: #${tr.worst?.i} بفارق ${tr.worst?.mismatch}% · ارتفاع الأصل ${tr.heightA} مقابل النسخة ${tr.heightB}`); } catch { /* optional */ } }
         const score = compare(readFileSync(join(out, "checks", `original-${w}.png`)), shot); job.checks.push({ w, score }); log(job, `مطابقة بصرية ${w}px: ${score}%`);
       }
       await page.close(); job.metrics.proxied = pv.proxied.size;
@@ -289,7 +300,7 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
       if (!clean && m.internalLinks > 0) S.push({ id: "crawl-more", kind: "auto", status: "pending", title: { ar: `التقاط ${Math.min(8, m.internalLinks)} صفحة داخلية إضافية`, en: `Capture ${Math.min(8, m.internalLinks)} more internal pages` }, why: { ar: "النسخة تحتوي الصفحة الرئيسية فقط.", en: "The copy only holds the home page." } });
       if (minScore !== null && minScore < 95) S.push({ id: "agent-visual", kind: "manual", status: "pending", title: { ar: "مراجعة الفروق البصرية بوكيل برمجة", en: "Review visual differences with a coding agent" }, why: { ar: `أقل مطابقة ${minScore}%. يكتب النظام مهمة جاهزة لوكيل البرمجة.`, en: `Lowest match ${minScore}%. A ready task is written for a coding agent.` } });
       if (!clean && !m.recovered) S.push({ id: "agent-modules", kind: "manual", status: "pending", title: { ar: "إعادة تسمية وتقسيم الشيفرة المقروءة إلى وحدات", en: "Rename and split the readable code into modules" }, why: { ar: "لا source maps: الأسماء مصغّرة. وكيل برمجة يستطيع اقتراح أسماء ووحدات بموافقتك.", en: "No source maps: names are minified. A coding agent can propose names and modules with your approval." } });
-      if (!clean && craftBin()) S.push({ id: "craft-rebuild", kind: "auto", status: "pending", title: { ar: "إعادة بناء نظيفة بمحرك Craft Anything ووكيل Claude Code", en: "Clean rebuild with Craft Anything and the Claude Code agent" }, why: { ar: "ينتج مشروعاً جديداً في craft-rebuild/ ويقارنه بالأصل. يستهلك حصة حساب Claude الخاص بك ويستغرق عدة دقائق.", en: "Builds a new project in craft-rebuild/ and checks it against the original. Uses your own Claude account quota and takes several minutes." } });
+      if (!clean && craftBin() && !useSession && !job.needsLogin) S.push({ id: "craft-rebuild", kind: "auto", status: "pending", title: { ar: "إعادة بناء نظيفة بمحرك Craft Anything ووكيل Claude Code", en: "Clean rebuild with Craft Anything and the Claude Code agent" }, why: { ar: "ينتج مشروعاً جديداً في craft-rebuild/ ويقارنه بالأصل. يستهلك حصة حساب Claude الخاص بك ويستغرق عدة دقائق.", en: "Builds a new project in craft-rebuild/ and checks it against the original. Uses your own Claude account quota and takes several minutes." } });
       writeFileSync(join(out, "REPORT.md"), `# تقرير Gitobe\n\n- الموقع: ${ctx.final.href}\n- الوضع: ${mode}\n- التحقق: ${ctx.verified || "—"}\n- المطابقة البصرية: ${job.checks.map((c) => `${c.w}px ${c.score}%`).join(" · ") || "—"}\n\n${job.logs.join("\n")}\n`);
       await zipOut(job); return `${job.zip.split(/[\\/]/).pop()} (${(statSync(job.zip).size / 1024).toFixed(0)} KB) · ${S.length} اقتراح بانتظار الموافقة`;
     });
