@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/api/notifications/unread-count",
+ "response": {
+  "unread_count": 0
+ }
+}

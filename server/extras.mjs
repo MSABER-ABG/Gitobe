@@ -262,6 +262,8 @@ export function anonymizeOut(out, pii = {}, log = () => {}) {
     if (CODE_EXT.test(f)) continue; if (statSync(f).size > 20e6) continue;
     try { note(readFileSync(f, "utf8")); } catch { /* skip */ }
   }
+  // the same address also travels URL-encoded in request bodies and query strings ("a%40b.com")
+  for (const [e, r] of [...emails]) { const ee = encodeURIComponent(e).toLowerCase(), er = encodeURIComponent(r); if (ee !== e && !emails.has(ee)) emails.set(ee, er); }
   const list = [...emails.keys()].sort((a, b) => b.length - a.length);
   const emailRx = list.length ? new RegExp(list.map(esc).join("|"), "gi") : null;
   const ids = [...(pii.ids || [])].filter((x) => x && x !== FAKE_ID);
@@ -269,7 +271,7 @@ export function anonymizeOut(out, pii = {}, log = () => {}) {
   const firstRx = nameRx(pii.first), lastRx = nameRx(pii.last);
   const KEY_RX = /(\\*"\w*?(first|last)[ _-]?name\w*\\*"\s*:\s*\\*")([^"\\]*)/gi;
   const scrub = (s, data) => {
-    if (emailRx && /@/.test(s)) s = s.replace(emailRx, (m) => emails.get(m.toLowerCase()) || m);
+    if (emailRx && /@|%40/i.test(s)) s = s.replace(emailRx, (m) => emails.get(m.toLowerCase()) || m);
     for (const id of ids) if (s.includes(id)) s = s.split(id).join(FAKE_ID);
     if (data) {
       s = s.replace(KEY_RX, (_m, a, w) => a + (/^first/i.test(w) ? "Demo" : "User"));

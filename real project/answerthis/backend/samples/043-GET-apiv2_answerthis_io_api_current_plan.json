@@ -1,0 +1,22 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/current_plan",
+ "response": {
+  "can_pause": false,
+  "is_pro": false,
+  "is_seat_holder": false,
+  "pause_eligibility": {
+   "message": "No active subscription found.",
+   "reason": "no_active_subscription",
+   "status": "ineligible"
+  },
+  "pause_end_date": null,
+  "pause_status": null,
+  "paused_plan_tier": null,
+  "plan_type": null,
+  "processor": null,
+  "seat_count": 0,
+  "subscription_paused": false
+ }
+}

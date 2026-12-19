@@ -1,0 +1,9 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/scheduled-answers/saved-research",
+ "response": {
+  "alerts": [],
+  "living_reviews": []
+ }
+}

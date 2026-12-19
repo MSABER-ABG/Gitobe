@@ -1,0 +1,9 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/api/chatgpt/connection",
+ "response": {
+  "plan_type": null,
+  "status": "none"
+ }
+}

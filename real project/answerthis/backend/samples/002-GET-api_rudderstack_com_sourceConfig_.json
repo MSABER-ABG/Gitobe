@@ -1,0 +1,216 @@
+{
+ "method": "GET",
+ "host": "api.rudderstack.com",
+ "path": "/sourceConfig/",
+ "response": {
+  "source": {
+   "id": "30MEezq1335A0jygq4jspah8N2Y",
+   "name": "frontendactual",
+   "writeKey": "30MEewHwXTjU44nBWY6m4Cg2lSS",
+   "config": {
+    "statsCollection": {
+     "errors": {
+      "enabled": false
+     },
+     "metrics": {
+      "enabled": false
+     }
+    }
+   },
+   "enabled": true,
+   "workspaceId": "30LN03jDMjxiGlWC4l1DkEaPrbo",
+   "destinations": [
+    {
+     "id": "30LnBqDCIzA7wxaW39w6l7HUbKN",
+     "name": "Facebook Pixel",
+     "enabled": true,
+     "config": {
+      "blacklistPiiProperties": [
+       {
+        "blacklistPiiProperties": "email",
+        "blacklistPiiHash": true
+       }
+      ],
+      "pixelId": "728171860090564",
+      "eventsToEvents": [
+       {
+        "from": "signup",
+        "to": "CompleteRegistration"
+       },
+       {
+        "from": "onboarding_started",
+        "to": "Lead"
+       },
+       {
+        "from": "Checkout Started",
+        "to": "InitiateCheckout"
+       },
+       {
+        "from": "Subscription Completed",
+        "to": "Subscribe"
+       }
+      ],
+      "valueFieldIdentifier": "properties.value",
+      "advancedMapping": true,
+      "legacyConversionPixelId": [],
+      "whitelistPiiProperties": [
+       {
+        "whitelistPiiProperties": ""
+       }
+      ],
+      "blacklistedEvents": [
+       {
+        "eventName": ""
+       }
+      ],
+      "whitelistedEvents": [
+       {
+        "eventName": "signup"
+       },
+       {
+        "eventName": "onboarding_started"
+       },
+       {
+        "eventName": "Checkout Started"
+       },
+       {
+        "eventName": "Subscription Completed"
+       }
+      ],
+      "consentManagement": [],
+      "eventFilteringOption": "whitelistedEvents",
+      "useUpdatedMapping": true,
+      "autoConfig": true
+     },
+     "destinationDefinitionId": "1aIXpsUVMU38nBFIE4QTiZu9Vxo",
+     "destinationDefinition": {
+      "name": "FACEBOOK_PIXEL",
+      "displayName": "Facebook Pixel"
+     },
+     "updatedAt": "2025-08-31T16:04:02.359Z",
+     "shouldApplyDeviceModeTransformation": false,
+     "propagateEventsUntransformedOnError": false,
+     "version": 1
+    },
+    {
+     "id": "33nZFVFli6uPzVs3AZwcq2GK0ss",
+     "name": "google analytics",
+     "enabled": false,
+     "config": {
+      "debugView": true,
+      "measurementId": "G-N0K75XTGJS",
+      "connectionMode": "device",
+      "capturePageView": "rs",
+      "whitelistedEvents": [
+       {
+        "eventName": ""
+       }
+      ],
+      "blacklistedEvents": [
+       {
+        "eventName": ""
+       }
+      ],
+      "useNativeSDKToSend": true,
+      "eventFilteringOption": "disable",
+      "extendPageViewParams": false,
+      "piiPropertiesToIgnore": [
+       {
+        "piiProperty": ""
+       }
+      ],
+      "overrideClientAndSessionId": false,
+      "consentManagement": [],
+      "sdkBaseUrl": "https://www.googletagmanager.com",
+      "serverContainerUrl": ""
+     },
+     "destinationDefinitionId": "1mQ0yXGAQM08MTdVxws7ENIPjYS",
+     "destinationDefinition": {
+      "name": "GA4",
+      "displayName": "Google Analytics 4 (GA4)"
+     },
+     "updatedAt": "2026-01-17T23:46:21.638Z",
+     "shouldApplyDeviceModeTransformation": false,
+     "propagateEventsUntransformedOnError": false,
+     "version": 1
+    },
+    {
+     "id": "38CKwzdqZaOX1tbGZ17ZlVQfQbf",
+     "name": "Google ads",
+     "enabled": false,
+     "config": {
+      "v2": true,
+      "allowIdentify": false,
+      "conversionID": "AW-16493884893",
+      "eventMappingFromConfig": [
+       {
+        "from": "Subscription Completed",
+        "to": "purchase"
+       },
+       {
+        "to": "Lead",
+        "from": "onboarding_started"
+       },
+       {
+        "to": "Checkout",
+        "from": "Checkout Started"
+       },
+       {
+        "to": "Signup",
+        "from": "signup"
+       }
+      ],
+      "defaultPageConversion": "",
+      "sendPageView": true,
+      "conversionLinker": true,
+      "disableAdPersonalization": false,
+      "blacklistedEvents": [],
+      "whitelistedEvents": [],
+      "eventFilteringOption": "disable",
+      "dynamicRemarketing": {},
+      "trackConversions": true,
+      "enableConversionEventsFiltering": false,
+      "trackDynamicRemarketing": false,
+      "allowEnhancedConversions": false,
+      "enableConversionLabel": false,
+      "consentManagement": [
+       {
+        "provider": "oneTrust",
+        "resolutionStrategy": "",
+        "consents": []
+       }
+      ]
+     },
+     "destinationDefinitionId": "1X6kXNpFwP2NmnjWGuVWb8qoJ8L",
+     "destinationDefinition": {
+      "name": "GOOGLEADS",
+      "displayName": "Google Ads"
+     },
+     "updatedAt": "2026-01-16T21:13:57.802Z",
+     "shouldApplyDeviceModeTransformation": false,
+     "propagateEventsUntransformedOnError": false,
+     "version": 1
+    }
+   ],
+   "updatedAt": "2026-08-19T21:10:17.127Z",
+   "dataplanes": {}
+  },
+  "updatedAt": "2026-08-19T21:10:17.268Z",
+  "consentManagementMetadata": {
+   "providers": [
+    {
+     "provider": "oneTrust",
+     "resolutionStrategy": "and"
+    },
+    {
+     "provider": "ketch",
+     "resolutionStrategy": "or"
+    },
+    {
+     "provider": "iubenda",
+     "resolutionStrategy": "or"
+    }
+   ]
+  }
+ }
+}

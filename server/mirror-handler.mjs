@@ -44,7 +44,7 @@ export function makeHandler({ root, origin, host, api = {}, offline = false, onP
     if (rec) { s.statusCode = rec.status; s.setHeader("content-type", rec.ct || "application/json"); s.setHeader("access-control-allow-origin", "*"); return s.end(Buffer.from(rec.body, "base64")); }
     if (q.method === "OPTIONS") { s.statusCode = 204; s.setHeader("access-control-allow-origin", "*"); s.setHeader("access-control-allow-headers", "*"); s.setHeader("access-control-allow-methods", "*"); return s.end(); }
     // the running copy of a signed-in app opens on its saved landing page (its own "/" would bounce to the login screen)
-    if (landing && u === "/" && q.method === "GET" && (q.headers.accept || "").includes("text/html")) { s.statusCode = 302; s.setHeader("location", landing); return s.end(); }
+    if (landing && landing !== "/" && u === "/" && q.method === "GET" && (q.headers.accept || "").includes("text/html")) { s.statusCode = 302; s.setHeader("location", landing); return s.end(); }
     // 2) saved file: same path, assets/<host>/<path>, or a saved page <path>/index.html
     if (u !== "/") {
       // assets saved with a query string (e.g. font.woff2?v=7.4) are stored as <name>_<md5(query)[:6]>

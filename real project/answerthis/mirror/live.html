@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="en" translate="no">
+
+<head>
+  <script>(() => {
+              if (navigator.vendor === 'Apple Computer, Inc.') return;
+              const chunks = {"/signup":["assets/Signup.DUw_xgZc.js","assets/useAuthSubmission.CgRchf01.js","assets/index.esm.OhUlApiW.js","assets/AuthFormError.C0oXnWSm.js","assets/alert.CYJY4oIJ.js","assets/AuthScreen.CaGil1Ks.js","assets/AuthPanel.BTNYNc8F.js","assets/TenantWordmark.DHzxYO7g.js","assets/SeoComp.CgHGLwdi.js","assets/logo.ZQSIlXFm.js","assets/useIsMobile.DBACiKZV.js","assets/AuthSidebar.cNH_K3yI.js","assets/assistant.CXkLXsW7.js","assets/emailAddress.DcAT7Wlu.js"],"/login":["assets/Login.C6tqNF3H.js","assets/PasswordFormError.Bwjxd7Ap.js","assets/alert.CYJY4oIJ.js","assets/useAuthSubmission.CgRchf01.js","assets/index.esm.OhUlApiW.js","assets/AuthFormError.C0oXnWSm.js","assets/AuthScreen.CaGil1Ks.js","assets/AuthPanel.BTNYNc8F.js","assets/TenantWordmark.DHzxYO7g.js","assets/AuthSidebar.cNH_K3yI.js","assets/assistant.CXkLXsW7.js","assets/emailAddress.DcAT7Wlu.js"],"/onboarding":["assets/OnboardingPage.DDF-CSop.js","assets/alert.CYJY4oIJ.js","assets/onboardingApi.BzZXV_4N.js","assets/InviteOffersTab.BlkUCslS.js","assets/popover.BQOmBcWv.js","assets/index.Bh2LZS88.js","assets/floating-ui.react-dom.B3eOTRf6.js","assets/floating-ui.dom.BdpzZI4y.js","assets/UserAvatar.CkM2VS6q.js"]}[location.pathname.replace(/\/+$/, '').toLowerCase()];
+              for (const chunk of chunks || []) {
+                const link = document.createElement('link');
+                link.rel = 'modulepreload';
+                link.crossOrigin = '';
+                link.setAttribute('referrerpolicy', 'strict-origin');
+                link.href = '/' + chunk;
+                document.head.appendChild(link);
+              }
+            })();</script>
+  <script type="module" async referrerpolicy="strict-origin" src="assets/app.answerthis.io/assets/onboardingSession.BvFeQ556.js"></script>
+
+  <meta charset="UTF-8" />
+  <!-- The browser can preload resources before inline scripts clean this URL. -->
+  <meta name="referrer" content="strict-origin" />
+  <!-- Brevo adds the reader's identity to every link in its emails: `_se` (their
+       email address in base64) on transactional emails and `_sc` on marketing
+       emails, for a Brevo website tracker this app does not run. They are dropped
+       from the address bar here, before any other script, so analytics, Sentry
+       and links built from this URL (sign-in returns, Stripe's cancel_url) never
+       get them. Other parameters stay exactly as sent. -->
+  <script>
+    (function () {
+      var pairs = location.search.slice(1).split('&');
+      // Keep only the invite fields for first-party capture in main.tsx.
+      var invite = [];
+      var kept = pairs.filter(function (pair) {
+        var key = new URLSearchParams(pair).keys().next().value;
+        if (key === 'invite' || key === 'invite_source' || key === 'invite_placement') {
+          invite.push(pair);
+          return false;
+        }
+        return !/^(_se|_sc)(=|$)/.test(pair);
+      });
+      if (invite.length) window.__inviteSearch = invite.join('&');
+      if (kept.length === pairs.length) return;
+      var search = kept.join('&');
+      history.replaceState(history.state, '', location.pathname + (search ? '?' + search : '') + location.hash);
+    })();
+  </script>
+  <script>
+    (function () {
+      var passwordPage = /^\/(reset_password)(?:\/([^/]+))?\/?$/i.exec(location.pathname);
+      var page = passwordPage ? 'reset_password' : (/^\/set-password\/?$/i.test(location.pathname) ? 'set-password' : '');
+      if (!page) return;
+      document.documentElement.setAttribute('data-password-link', '');
+      document.querySelector('meta[name=referrer]').content = 'no-referrer';
+
+      var query = new URLSearchParams(location.search);
+      var token = page === 'set-password' ? query.get('token') : null;
+      if (passwordPage && passwordPage[2]) {
+        try { token = decodeURIComponent(passwordPage[2]); } catch { /* malformed old link */ }
+      }
+      token = token || new URLSearchParams(location.hash.slice(1)).get('token');
+      if (token) window.__passwordLink = { page: page, token: token };
+      query.delete('token');
+      var search = query.toString();
+      history.replaceState(history.state, '', '/' + page + (search ? '?' + search : ''));
+      // Opening another email link in this tab can change only the fragment.
+      window.addEventListener('hashchange', function () {
+        if (location.pathname === '/' + page && new URLSearchParams(location.hash.slice(1)).has('token')) {
+          location.reload();
+        }
+      });
+    })();
+  </script>
+  <!-- Bank redirects can append Stripe credentials. Keep the recovery and sign-in
+       documents free of analytics and strip those credentials before startup. -->
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var recovery = /^\/renewal-recovery\/?$/i.test(location.pathname);
+      var signingIn = /^\/(login|signup)\/?$/i.test(location.pathname) &&
+        (params.has('renewal_recovery_intent') || params.has('renewal_recovery_attempt'));
+      var handingOff = /^\/handoff\/?$/i.test(location.pathname) &&
+        /^\/renewal-recovery(?:\/)?(?:[?#]|$)/i.test(params.get('next') || '');
+      if (!recovery && !signingIn && !handingOff) return;
+      document.documentElement.setAttribute('data-renewal-recovery', '');
+      var referrer = document.querySelector('meta[name=referrer]');
+      if (referrer) referrer.content = 'no-referrer';
+      if (!recovery) return;
+      var stripeFields = [
+        'payment_intent', 'payment_intent_client_secret',
+        'setup_intent', 'setup_intent_client_secret', 'redirect_status'
+      ];
+      if (!stripeFields.some(function (key) { return params.has(key); })) return;
+      stripeFields.forEach(function (key) { params.delete(key); });
+      var search = params.toString();
+      history.replaceState(history.state, '', location.pathname + (search ? '?' + search : '') + location.hash);
+    })();
+  </script>
+  <!-- Disable in-browser page translation (Google Translate et al.). Translate
+       rewrites React-owned text nodes into <font> wrappers, detaching nodes
+       React still tracks, which crashes React-DOM's commit phase with
+       removeChild/insertBefore NotFoundError. See report/active_bugs/18. -->
+  <meta name="google" content="notranslate" />
+  <!-- Authorization and its login detour share one telemetry-free document. -->
+  <script>
+    function isAuthorizationPath(path) {
+      if (typeof path !== 'string') return false;
+      try { return /^\/mcp\/authorize\/?$/i.test(decodeURI(path)); }
+      catch { return false; }
+    }
+    if (isAuthorizationPath(location.pathname) ||
+        isAuthorizationPath(history.state?.usr?.from?.pathname)) {
+      document.documentElement.setAttribute('data-mcp-authorization', '');
+      document.querySelector('meta[name=referrer]').content = 'no-referrer';
+    }
+  </script>
+  <!-- Remove invitation tokens from the address before trackers read it.
+       lib/auth/invitationLink.ts reads the saved tokens during sign-in. -->
+  <script>
+    (function () {
+      if (document.documentElement.hasAttribute('data-mcp-authorization')) return;
+      var key = 'answerthis:invitation';
+      var names = [
+        'invitation_token',
+        'team_invitation_token',
+        'slr_reviewer_token',
+      ];
+      function mentionsInvitation(text) {
+        // Decode ASCII alongside malformed escapes and keep other pairs verbatim.
+        for (var i = 0; i < 2; i++) {
+          text = text.replace(/%([0-9a-f]{2})/gi, function (_, hex) {
+            return String.fromCharCode(parseInt(hex, 16));
+          });
+        }
+        return /(?:invitation_token|slr_reviewer_token)=/i.test(text);
+      }
+      var pairs = location.search.slice(1).split('&');
+      var kept = pairs.filter(function (pair) {
+        return !mentionsInvitation(pair);
+      });
+      var hash = mentionsInvitation(location.hash) ? '' : location.hash;
+      if (kept.length !== pairs.length || hash !== location.hash) {
+        document.documentElement.setAttribute('data-invitation-link', '');
+        var original = location.search;
+        var search = kept.join('&');
+        history.replaceState(
+          history.state,
+          '',
+          location.pathname + (search ? '?' + search : '') + hash
+        );
+        var params = new URLSearchParams(original);
+        var tokens = {};
+        names.forEach(function (name) {
+          var value = params.get(name);
+          if (value) tokens[name] = value;
+        });
+        if (Object.keys(tokens).length) window.__invitation = tokens;
+        try {
+          if (window.__invitation)
+            sessionStorage.setItem(
+              key,
+              JSON.stringify({ path: location.pathname, tokens: tokens })
+            );
+          else sessionStorage.removeItem(key);
+        } catch (e) {
+          /* storage blocked */
+        }
+      } else {
+        try {
+          var saved = JSON.parse(sessionStorage.getItem(key));
+          if (
+            saved &&
+            (saved.path === location.pathname ||
+              /^\/(login|signup|forgotPassword)\/*$/i.test(location.pathname))
+          ) {
+            document.documentElement.setAttribute('data-invitation-link', '');
+            window.__invitation = saved.tokens;
+          } else if (saved) sessionStorage.removeItem(key);
+        } catch (e) {
+          /* storage unavailable */
+        }
+      }
+    })();
+  </script>
+  <!-- Change-email and undo tokens hold both emails, so they leave the URL before any tracker reads them. -->
+  <script>
+    (function () {
+      var page = /^\/change-email\/(confirm|undo)\/?$/i.exec(location.pathname);
+      if (!page) return;
+      var undo = page[1].toLowerCase() === 'undo';
+      var params = new URLSearchParams(location.search);
+      var token = params.get('token');
+      if (!token) return;
+      // Storage blocked: keep it in memory for this page load; the URL is cleaned either way.
+      try { sessionStorage.setItem(undo ? 'undoEmailChangeToken' : 'changeEmailToken', token); }
+      catch (e) { window[undo ? '__undoEmailChangeToken' : '__changeEmailToken'] = token; }
+      params.delete('token');
+      var search = params.toString();
+      history.replaceState(history.state, '', location.pathname + (search ? '?' + search : '') + location.hash);
+    })();
+  </script>
+  <script id="app-entry-recovery">
+    (function () {
+      const retryKey = 'answerthis:app-entry-retry';
+      const entrySelector = 'script[type="module"][src]:not([async])';
+      const styleSelector = 'head > link[rel="stylesheet"][crossorigin][href]';
+      // Vite emits the entry's static module preloads after its module script.
+      // Route hints are inserted earlier by the account warm-up script.
+      const preloadSelector = 'head > ' + entrySelector + ' ~ link[rel="modulepreload"][crossorigin][href]';
+      const startupSelector = [entrySelector, styleSelector, preloadSelector].join(', ');
+      const recoveryAttribute = 'data-app-entry-recovery';
+      let initialAssets;
+      let entryStarted = false;
+      let pendingStyle;
+      let mountApp;
+      let recoverySources;
+      let failureReported = false;
+      let navigating = false;
+      // Startup stylesheets whose load event has fired. It is read in later
+      // tasks, after an account page's own load listener has applied its
+      // nonblocking stylesheet.
+      const loadedStyles = new WeakSet();
+      const startupTimer = window.setTimeout(showSlowStartup, 30_000);
+
+      function recoveryState() {
+        return document.documentElement.getAttribute(recoveryAttribute);
+      }
+
+      function hasMemoryOnlyEmailLink() {
+        return Boolean(window.__changeEmailToken || window.__undoEmailChangeToken || window.__passwordLink);
+      }
+
+      // Account pages take typing in a static form before the app starts.
+      function hasReaderInput() {
+        return Array.from(document.querySelectorAll('#account-entry-shell input')).some(input =>
+          input.type === 'radio' || input.type === 'checkbox' ? input.checked : input.value);
+      }
+
+      function focusRecovery() {
+        const state = recoveryState();
+        if (state === 'email') document.getElementById('app-entry-email')?.focus();
+        if (state === 'failed') document.getElementById('app-entry-reload')?.focus();
+      }
+
+      function isAppAsset(source, entry = false) {
+        const url = new URL(source, window.location.href);
+        return url.origin === window.location.origin &&
+          (url.pathname.startsWith('/assets/') || (entry && url.pathname === '/src/main.tsx'));
+      }
+
+      function startupAssets() {
+        return Array.from(initialAssets || document.querySelectorAll(startupSelector)).filter(asset => {
+          const entry = asset.matches(entrySelector);
+          return isAppAsset(entry ? asset.src : asset.href, entry);
+        });
+      }
+
+      function startupSources() {
+        // One deploy can invalidate both the CSS and the module graph.
+        return [...new Set(startupAssets().map(asset => asset.src || asset.href))];
+      }
+
+      function showSlowStartup() {
+        const assets = startupAssets();
+        if (!assets.some(asset => asset.matches(entrySelector))) return;
+        document.documentElement.setAttribute(recoveryAttribute, 'slow');
+        document.documentElement.toggleAttribute('data-app-entry-email-memory', hasMemoryOnlyEmailLink());
+        const style = assets.find(asset => asset.matches(styleSelector));
+        if (!style || loadedStyles.has(style)) return;
+        // Let the browser paint and settle the module while the CSS downloads.
+        style.media = 'print';
+        awaitStylesheet(style);
+      }
+
+      // Mount after the stylesheet applies. Its error event starts recovery.
+      function awaitStylesheet(style) {
+        if (pendingStyle) return;
+        pendingStyle = style;
+        style.addEventListener('load', () => {
+          style.removeAttribute('media');
+          pendingStyle = undefined;
+          finishStartup();
+        }, { once: true });
+      }
+
+      function finishStartup() {
+        const state = recoveryState();
+        if (!mountApp || pendingStyle || (state && state !== 'slow')) return;
+        const style = startupAssets().find(asset => asset.matches(styleSelector));
+        // Account pages run the app before their stylesheet arrives.
+        if (style && !loadedStyles.has(style)) {
+          awaitStylesheet(style);
+          return;
+        }
+        // A stylesheet that loaded without its marker is stale or malformed.
+        if (style && !window.getComputedStyle(document.documentElement).getPropertyValue('--app-entry-css')) {
+          recover();
+          return;
+        }
+        window.clearTimeout(startupTimer);
+        document.documentElement.removeAttribute(recoveryAttribute);
+        document.documentElement.removeAttribute('data-app-entry-email-memory');
+        document.removeEventListener('error', onAssetError, true);
+        document.removeEventListener('load', onAssetLoad, true);
+        try {
+          sessionStorage.removeItem(retryKey);
+        } catch {
+          // Storage may be blocked.
+        }
+        mountApp();
+        mountApp = undefined;
+      }
+
+      function reportFailure(outcome) {
+        if (!recoverySources || failureReported) return;
+        failureReported = true;
+        const api = 'https://apiv2.answerthis.io/api'.replace(/\/$/, '');
+        const sameOrigin = api.startsWith('/') && !api.startsWith('//');
+        if (document.documentElement.matches('[data-mcp-authorization], [data-password-link], [data-renewal-recovery]') ||
+            (!sameOrigin && (!api.startsWith('https://') ||
+             document.documentElement.matches('[data-local-development]')))) return;
+        window.fetch(api + '/telemetry/app-entry', {
+          method: 'POST',
+          body: outcome,
+          credentials: 'omit',
+          referrerPolicy: 'no-referrer',
+          redirect: 'error',
+          keepalive: true,
+        }).catch(() => {});
+      }
+
+      // AbortSignal.timeout() needs Chrome 103 or Safari 16; the rest of this
+      // script runs from Chrome 80 and Safari 13.1.
+      async function withinDeadline(request) {
+        const controller = new AbortController();
+        const timer = window.setTimeout(() => controller.abort(), 1500);
+        try {
+          return await request(controller.signal);
+        } finally {
+          window.clearTimeout(timer);
+        }
+      }
+
+      async function reload(sources, automatic = false, fromSlowStartup = false) {
+        if (sources.length) {
+          // A successful HTTP response can have the wrong contents. Replace its
+          // cached body before navigating back to the same hashed assets. The
+          // refresh is best effort: a reader can still navigate.
+          await withinDeadline(signal => Promise.allSettled(sources.map(async source => {
+            const response = await window.fetch(source, {
+              cache: 'reload', referrerPolicy: 'no-referrer', redirect: 'error', signal,
+            });
+            await response.arrayBuffer();
+          })));
+        }
+        if (automatic) {
+          try {
+            // An automatic retry should keep this document if the page is unreachable.
+            const response = await withinDeadline(signal => window.fetch(window.location.href, {
+              method: 'HEAD', cache: 'no-store', referrerPolicy: 'no-referrer', signal,
+            }));
+            if (navigating) return;
+            if (!response.ok) {
+              showFailure('failed');
+              return;
+            }
+          } catch {
+            if (!navigating) showFailure('failed');
+            return;
+          }
+        }
+        if (navigating || (fromSlowStartup && !recoveryState())) return;
+        // The placeholder form stays editable while the retry checks the page.
+        if (automatic && hasReaderInput()) {
+          showFailure('failed');
+          return;
+        }
+        navigating = true;
+        reportFailure('retry');
+        window.location.reload();
+      }
+
+      function showFailure(state) {
+        document.documentElement.setAttribute(recoveryAttribute, state);
+        // A pending stylesheet in the head can block the fallback's first paint.
+        for (const style of document.querySelectorAll(styleSelector)) {
+          if (isAppAsset(style.href)) style.remove();
+        }
+        reportFailure('fallback');
+        focusRecovery();
+      }
+
+      function recover() {
+        if (navigating || (recoveryState() && recoveryState() !== 'slow')) return;
+        window.clearTimeout(startupTimer);
+        document.removeEventListener('error', onAssetError, true);
+        document.removeEventListener('load', onAssetLoad, true);
+        recoverySources = startupSources();
+        // These scrubbed links keep their token only in memory when storage
+        // is unavailable. Reloading would discard it.
+        if (hasMemoryOnlyEmailLink()) {
+          showFailure('email');
+          return;
+        }
+        // An automatic reload would discard what the reader typed; Reload is
+        // theirs to choose. reload() checks again before it navigates.
+        if (hasReaderInput()) {
+          showFailure('failed');
+          return;
+        }
+        document.documentElement.setAttribute(recoveryAttribute, 'retrying');
+        try {
+          if (!sessionStorage.getItem(retryKey)) {
+            sessionStorage.setItem(retryKey, '1');
+            void reload(recoverySources, true);
+            return;
+          }
+        } catch {
+          // Without a persistent guard, a reload could loop.
+        }
+        showFailure('failed');
+      }
+
+      function onAssetError(event) {
+        const asset = event.target;
+        if (!(asset instanceof HTMLElement) || (initialAssets && !initialAssets.has(asset))) return;
+        if (!asset.matches(startupSelector)) return;
+        const entry = asset.matches(entrySelector);
+        if (isAppAsset(entry ? asset.src : asset.href, entry)) recover();
+      }
+
+      function onAssetLoad(event) {
+        const asset = event.target;
+        if (asset instanceof HTMLElement && asset.matches(styleSelector)) loadedStyles.add(asset);
+      }
+
+      document.addEventListener('error', onAssetError, true);
+      document.addEventListener('load', onAssetLoad, true);
+      document.addEventListener('click', event => {
+        const state = recoveryState();
+        if (event.target?.id !== 'app-entry-reload' || event.target.disabled || (state !== 'failed' && state !== 'slow')) return;
+        if (hasMemoryOnlyEmailLink()) return;
+        event.target.disabled = true;
+        void reload(recoverySources || startupSources(), false, state === 'slow');
+      });
+      document.addEventListener('app-entry-assets-parsed', () => {
+        // Vite also sets crossorigin on lazy styles. Track only tags that
+        // were present before the deferred app module can start adding them.
+        initialAssets = new Set(document.querySelectorAll(startupSelector));
+        focusRecovery();
+      }, { once: true });
+      document.addEventListener('app-entry-start', event => {
+        event.preventDefault();
+        entryStarted = true;
+        mountApp = event.detail;
+        finishStartup();
+      }, { once: true });
+      // The deferred entry settles before this event. A nonblocking account
+      // stylesheet may not, so the slow-start deadline runs until the app mounts.
+      document.addEventListener('DOMContentLoaded', () => {
+        if (!entryStarted && startupAssets().some(asset => asset.matches(entrySelector))) recover();
+      }, { once: true });
+    })();
+  </script>
+  <!-- Only the two live app origins may initialize marketing tags. -->
+  <script>
+    if (location.origin !== 'https://app.answerthis.io' && location.origin !== 'https://new.answerthis.io')
+      document.documentElement.setAttribute('data-non-production', '');
+  </script>
+  <script>
+    (function () {
+      if (document.documentElement.matches('[data-mcp-authorization], [data-password-link], [data-renewal-recovery], [data-local-development], [data-non-production]')) return;
+      
+/* Site head, before any Google tag. Call from the site's verified preference provider.
+   Do not load via a GTM Custom HTML tag. Do not run alongside another Consent Mode owner. */
+(function(w,d) {
+  if (location.protocol !== 'https:' || !/^(www\.|info\.|app\.|new\.)?answerthis\.io$/.test(location.host) || w.atApplyConsent) return;
+  var queue=w.dataLayer=w.dataLayer||[];
+  function consent(){queue.push(arguments);}
+  consent('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});
+  var keys=['analytics_storage','ad_storage','ad_user_data','ad_personalization'];
+  function remove(){
+    w.answerThisAttributionConsent=false;
+    w.dispatchEvent(new Event('answerthis:attribution-consent'));
+    ['_at_first_v2','_at_paid_v2', '_at_ftattr'].forEach(function(k){
+      try{d.cookie=k+'=; Path=/; Domain=answerthis.io; Max-Age=0; Secure; SameSite=Lax';}catch(e){}
+    });
+  }
+  w.atApplyConsent=function(choice) {
+    if (!choice) return;
+    var next={};
+    keys.forEach(function(k){next[k]=choice[k]==='granted'?'granted':'denied';});
+    var ok=next.analytics_storage==='granted' && next.ad_storage==='granted';
+    w.atStorageDecision=ok;
+    if(!ok) remove();
+    consent('consent','update',next);
+    queue.push({event:ok?'at_storage_granted':'at_storage_revoked'});
+  };
+})(window,document);
+
+
+/* Restore preferences before tags. The app only shows controls on request. */
+(function (w, d) {
+  if (location.protocol !== 'https:' || !/^(www\.|info\.|app\.|new\.)?answerthis\.io$/.test(location.host)) return;
+  if (typeof w.atApplyConsent !== 'function' || w.atConsentBannerInstalled) return;
+  w.atConsentBannerInstalled = true;
+
+  const purposes = [
+    ['analytics_storage', 'Analytics cookies', 'Measure visits and how people use AnswerThis.'],
+    ['ad_storage', 'Advertising cookies', 'Remember ad clicks and measure which ads lead to signups and purchases.'],
+    ['ad_user_data', 'Advertising data', 'Allow data to be sent to Google for advertising purposes.'],
+    ['ad_personalization', 'Personalized ads', 'Allow Google to use your activity to personalize ads.']
+  ];
+  const prefix = '_at_consent_v1=';
+  function read() {
+    try {
+      const values = d.cookie.split(/;\s*/).filter(entry => entry.startsWith(prefix));
+      if (values.length !== 1) return null;
+      const bits = values[0].slice(prefix.length);
+      return /^[01]{4}$/.test(bits) ? bits : null;
+    } catch { return null; }
+  }
+  function apply(bits) {
+    const settings = {};
+    purposes.forEach(([key], index) => {
+      settings[key] = bits[index] === '1' ? 'granted' : 'denied';
+    });
+    w.atApplyConsent(settings);
+  }
+  // Restore synchronously before the document body or GTM has loaded.
+  let current = read();
+  if (current) apply(current);
+
+  let pageOnly = false;
+  function refresh() {
+    if (pageOnly) return;
+    const stored = read();
+    if (stored === current) return;
+    current = stored;
+    apply(current || '0000');
+  }
+  w.atCookiePreferences = {
+    purposes,
+    read() {
+      refresh();
+      return current || '0000';
+    },
+    save(bits) {
+      if (typeof bits !== 'string' || !/^[01]{4}$/.test(bits)) return false;
+      current = bits;
+      try {
+        d.cookie = prefix + bits + '; Domain=answerthis.io; Path=/; Secure; SameSite=Lax; Max-Age=15552000';
+      } catch { /* Apply in this tab if storage is unavailable. */ }
+      pageOnly = read() !== bits;
+      apply(bits);
+      return !pageOnly;
+    }
+  };
+  w.addEventListener('pageshow', refresh);
+  d.addEventListener('visibilitychange', () => { if (!d.hidden) refresh(); });
+})(window, document);
+
+    })();
+  </script>
+  <!-- Google Tag Manager -->
+  <script>
+    (function (w, l) {
+      if (document.documentElement.matches('[data-mcp-authorization], [data-password-link], [data-renewal-recovery], [data-local-development], [data-non-production]')) return;
+      w[l] = w[l] || [];
+      w[l].push({
+        'gtm.start': new Date().getTime(),
+        event: 'gtm.js',
+      });
+    })(window, 'dataLayer');
+  </script>
+
+
+
+  <!-- End Google Tag Manager -->
+
+  <!-- Google Ads (gtag.js) -->
+  <script>
+    if (!document.documentElement.matches('[data-mcp-authorization], [data-password-link], [data-renewal-recovery], [data-local-development], [data-non-production]')) {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    }
+  </script>
+  <!-- End Google Ads -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best AI research assistant | AnswerThis</title>
+  <meta name="robots" content="noindex,follow" />
+  <!-- Optional styles must not delay parsing the startup fallback. -->
+  <link href="assets/cdn.jsdelivr.net/npm/keen-slider_6.8.6/keen-slider.min.css" rel="stylesheet" media="print" onload="this.media='all'" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="assets/fonts.googleapis.com/css2_1ddfe0"
+    rel="stylesheet" media="print" onload="this.media='all'" />
+  <link href="assets/fonts.googleapis.com/css2_bb5ffa" rel="stylesheet" media="print" onload="this.media='all'" />
+  <!-- Only authored document text can select this legacy face; app UI uses Geist. -->
+  <link href="assets/fonts.googleapis.com/css2_849e25" rel="stylesheet" media="print" onload="this.media='all'" />
+  <link rel="icon" href="assets/app.answerthis.io/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/app.answerthis.io/favicon-32x32.png" />
+  <link rel="apple-touch-icon" href="assets/app.answerthis.io/apple-touch-icon.png" />
+  <!-- <meta property="og:title" content="AnswerThis | The Best AI research assistant" /> -->
+  <!-- <meta property="og:description"
+    content="The best AI researcher or consultant. Type a question and AnswerThis writes a comprehensive literature review from 300+ million papers." /> -->
+  <!-- <meta property="og:image" content="https://answerthis.io/img/hero.png" /> -->
+  <!-- <meta property="og:url" content="https://answerthis.io" /> -->
+  <meta property="og:type" content="website" />
+  <!-- The Meta, TikTok and X snippets below only define their command queues.
+       Their SDKs download after the app's first paint, or at once for a
+       conversion (src/lib/telemetry/thirdPartyTags.ts), and replay the queue. -->
+  <script>
+    !function (f, n) {
+      if (document.documentElement.matches('[data-mcp-authorization], [data-password-link], [data-renewal-recovery], [data-local-development], [data-non-production]')) return;
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+          n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = [];
+    }(window);
+    if (!document.documentElement.matches('[data-mcp-authorization], [data-password-link], [data-renewal-recovery], [data-local-development], [data-non-production]'))
+      fbq('init', '728171860090564');
+  </script>
+  <!-- TikTok Pixel Code Start -->
+  <script>
+    (function () {
+      if (document.documentElement.matches('[data-mcp-authorization], [data-password-link], [data-renewal-recovery], [data-local-development], [data-non-production]')) return;
+      var ttclid = new URLSearchParams(location.search).get('ttclid');
+      if (ttclid) {
+        // Cross-subdomain scope so a click id captured on answerthis.io is readable on
+        // app.answerthis.io. Mirrors cookieDomainAttr() in src/utils/acquisitionSource.ts.
+        document.cookie = '_at_ttclid=' + encodeURIComponent(ttclid) + '; max-age=7776000; path=/; SameSite=Lax; domain=answerthis.io; Secure';
+      }
+      // A legacy host-only _at_ttclid alongside the cross-subdomain one makes getCookie()
+      // return null (two same-name cookies), so drop the host-only copy before any reader
+      // runs. dropLegacyHostOnlyTtclid() in tiktokAdsConversions.ts covers later reads.
+      if (('; ' + document.cookie).split('; _at_ttclid=').length > 2) {
+        document.cookie = '_at_ttclid=; Max-Age=0; path=/; SameSite=Lax';
+      }
+    })();
+    !function (w, d, t) {
+      if (document.documentElement.matches('[data-mcp-authorization], [data-password-link], [data-renewal-recovery], [data-local-development], [data-non-production]')) return;
+      w.TiktokAnalyticsObject = t; var ttq = w[t] = w[t] || []; ttq.methods = ["page", "track", "identify", "instances", "debug", "on", "off", "once", "ready", "alias", "group", "enableCookie", "disableCookie", "holdConsent", "revokeConsent", "grantConsent"], ttq.setAndDefer = function (t, e) { t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } }; for (var i = 0; i < ttq.methods.length; i++)ttq.setAndDefer(ttq, ttq.methods[i]); ttq.instance = function (t) { for (
+        var e = ttq._i[t] || [], n = 0; n < ttq.methods.length; n++)ttq.setAndDefer(e, ttq.methods[n]); return e }, ttq.load = function (e, n) { var r = "https://analytics.tiktok.com/i18n/pixel/events.js"; ttq._i = ttq._i || {}, ttq._i[e] = [], ttq._i[e]._u = r, ttq._t = ttq._t || {}, ttq._t[e] = +new Date, ttq._o = ttq._o || {}, ttq._o[e] = n || {} };
+
+      ttq.load('D83284JC77U26NJHI7NG');
+      var sensitivePath = /\/(reset_password|reset-password|set-password|magic-login|verify_email|verify-email|invite|invites|change-email)/i.test(location.pathname);
+      var sensitiveQuery = /(^|[?&])(token|invitation_token|team_invitation_token)=/i.test(location.search);
+      if (!sensitivePath && !sensitiveQuery && !document.documentElement.hasAttribute('data-invitation-link')) ttq.page();
+    }(window, document, 'ttq');
+  </script>
+  <!-- TikTok Pixel Code End -->
+
+  <!-- X (Twitter) Pixel Code Start -->
+  <script>
+    (function () {
+      if (document.documentElement.matches('[data-mcp-authorization], [data-password-link], [data-renewal-recovery], [data-local-development], [data-non-production]')) return;
+      var twclid = new URLSearchParams(location.search).get('twclid');
+      if (twclid) {
+        // Cross-subdomain scope so a click id captured on answerthis.io is readable on
+        // app.answerthis.io. Mirrors cookieDomainAttr() in src/utils/acquisitionSource.ts.
+        document.cookie = '_at_twclid=' + encodeURIComponent(twclid) + '; max-age=7776000; path=/; SameSite=Lax; domain=answerthis.io; Secure';
+      }
+      // A legacy host-only _at_twclid alongside the cross-subdomain one makes getCookie()
+      // return null (two same-name cookies), so drop the host-only copy before any reader
+      // runs. captureClickId() in xAdsConversions.ts covers later reads.
+      if (('; ' + document.cookie).split('; _at_twclid=').length > 2) {
+        document.cookie = '_at_twclid=; Max-Age=0; path=/; SameSite=Lax';
+      }
+    })();
+    !function (e, s) {
+      if (document.documentElement.matches('[data-mcp-authorization], [data-password-link], [data-renewal-recovery], [data-local-development], [data-non-production]')) return;
+      e.twq || (s = e.twq = function () { s.exe ? s.exe.apply(s, arguments) : s.queue.push(arguments); },
+        s.version = '1.1', s.queue = [])
+    }(window);
+    (function () {
+      if (document.documentElement.matches('[data-mcp-authorization], [data-password-link], [data-renewal-recovery], [data-local-development], [data-non-production]')) return;
+      var sensitivePath = /\/(reset_password|reset-password|set-password|magic-login|verify_email|verify-email|invite|invites|change-email)/i.test(location.pathname);
+      var sensitiveQuery = /(^|[?&])(token|invitation_token|team_invitation_token)=/i.test(location.search);
+      if (!sensitivePath && !sensitiveQuery && !document.documentElement.hasAttribute('data-invitation-link')) window.twq('config', 'rcy7m');
+    })();
+  </script>
+  <!-- X (Twitter) Pixel Code End -->
+
+  <script type="module" crossorigin src="assets/app.answerthis.io/assets/index.B4KJdnIm.js"></script>
+  <link rel="modulepreload" crossorigin href="assets/app.answerthis.io/assets/utils.B3KshGJL.js">
+  <link rel="modulepreload" crossorigin href="assets/app.answerthis.io/assets/vendor.GQQ2lcjK.js">
+  <link rel="modulepreload" crossorigin href="assets/app.answerthis.io/assets/onboardingSession.BvFeQ556.js">
+  <link rel="stylesheet" crossorigin href="assets/app.answerthis.io/assets/index.Dvzc-cOM.css">
+</head>
+
+<body>
+  <style>
+    #app-entry-fallback, #app-entry-email, #app-entry-wait, #app-entry-wait-email { display: none; }
+    [data-app-entry-recovery="email"] #app-entry-email { display: block; }
+    [data-app-entry-recovery="slow"] #app-entry-wait { display: block; }
+    [data-app-entry-recovery="slow"][data-app-entry-email-memory] #app-entry-wait-email { display: block; }
+    [data-app-entry-recovery="email"] #app-entry-alert,
+    [data-app-entry-recovery="email"] #app-entry-reload,
+    [data-app-entry-recovery="email"] #root,
+    [data-app-entry-recovery="slow"][data-app-entry-email-memory] #app-entry-reload,
+    [data-app-entry-recovery="slow"] #app-entry-alert,
+    [data-app-entry-recovery="slow"] #root,
+    [data-app-entry-recovery="failed"] #root { display: none !important; }
+    [data-app-entry-recovery="email"] #app-entry-fallback,
+    [data-app-entry-recovery="slow"] #app-entry-fallback,
+    [data-app-entry-recovery="failed"] #app-entry-fallback {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-content: center;
+      justify-items: center;
+      gap: 16px;
+      padding: 24px;
+      background: #fff;
+      color: #171717;
+      font: 600 20px 'Geist', system-ui, sans-serif;
+      text-align: center;
+    }
+    #app-entry-reload {
+      padding: 10px 16px;
+      border: 0;
+      border-radius: 8px;
+      background: #A53E5A;
+      color: #fff;
+      font: 600 16px 'Geist', system-ui, sans-serif;
+      cursor: pointer;
+    }
+  </style>
+  <div id="app-entry-fallback">
+    <div id="app-entry-alert" role="alert">Couldn’t load AnswerThis.</div>
+    <div id="app-entry-wait" role="status">
+      AnswerThis is taking longer to load.
+      <span id="app-entry-wait-email">Reopen the original link in your email to try again.</span>
+    </div>
+    <button id="app-entry-reload" type="button">Reload</button>
+    <div id="app-entry-email" role="alert" tabindex="-1">
+      Couldn’t load AnswerThis. Reopen the original link in your email to continue.
+    </div>
+  </div>
+
+  <div id="root" class="notranslate" translate="no">
+    <!-- Static splash shown while the JS bundle downloads/parses; React's
+         createRoot().render() replaces #root's children on first commit.
+         Mirrors src/components/Spinner.tsx (Brand Maroon, see DESIGN.md). -->
+    <style>
+      @keyframes at-splash-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+    <div
+      style="position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; gap: 16px; color: #A53E5A; font-family: 'Geist', sans-serif; font-weight: 600;">
+      <div style="font-size: 22px;">Loading</div>
+      <div
+        style="height: 32px; width: 32px; border-radius: 9999px; border: 4px solid #A53E5A; border-right-color: transparent; animation: at-splash-spin 0.75s linear infinite;">
+      </div>
+    </div>
+  </div>
+  <script>
+    document.dispatchEvent(new Event('app-entry-assets-parsed'));
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,148 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/api/reader-connections/catalogue/search",
+ "response": {
+  "next_cursor": "Mi0xNg==",
+  "toolkits": [
+   {
+    "connectable": true,
+    "id": "zotero",
+    "name": "Zotero",
+    "tools": [
+     "list_collections",
+     "list_items",
+     "get_item"
+    ]
+   },
+   {
+    "connectable": true,
+    "id": "mendeley",
+    "name": "Mendeley",
+    "tools": [
+     "search_references",
+     "get_reference",
+     "add_reference"
+    ]
+   },
+   {
+    "connectable": true,
+    "id": "gmail",
+    "logo_url": "https://logos.composio.dev/api/gmail",
+    "name": "Gmail",
+    "tools": []
+   },
+   {
+    "connectable": false,
+    "id": "composio",
+    "logo_url": "https://logos.composio.dev/api/composio",
+    "name": "Composio",
+    "tools": []
+   },
+   {
+    "connectable": true,
+    "id": "github",
+    "logo_url": "https://logos.composio.dev/api/github",
+    "name": "GitHub",
+    "tools": []
+   },
+   {
+    "connectable": true,
+    "id": "googlecalendar",
+    "logo_url": "https://logos.composio.dev/api/googlecalendar",
+    "name": "Google Calendar",
+    "tools": []
+   },
+   {
+    "connectable": true,
+    "id": "notion",
+    "logo_url": "https://logos.composio.dev/api/notion",
+    "name": "Notion",
+    "tools": []
+   },
+   {
+    "connectable": true,
+    "id": "googlesheets",
+    "logo_url": "https://logos.composio.dev/api/googlesheets",
+    "name": "Google Sheets",
+    "tools": []
+   },
+   {
+    "connectable": true,
+    "id": "slack",
+    "logo_url": "https://logos.composio.dev/api/slack",
+    "name": "Slack",
+    "tools": []
+   },
+   {
+    "connectable": true,
+    "id": "supabase",
+    "logo_url": "https://logos.composio.dev/api/supabase",
+    "name": "Supabase",
+    "tools": []
+   },
+   {
+    "connectable": true,
+    "id": "outlook",
+    "logo_url": "https://logos.composio.dev/api/outlook",
+    "name": "Outlook",
+    "tools": []
+   },
+   {
+    "connectable": false,
+    "id": "perplexityai",
+    "logo_url": "https://logos.composio.dev/api/perplexityai",
+    "name": "Perplexity AI",
+    "tools": []
+   },
+   {
+    "connectable": false,
+    "id": "twitter",
+    "logo_url": "https://logos.composio.dev/api/twitter",
+    "name": "Twitter",
+    "tools": []
+   },
+   {
+    "connectable": true,
+    "id": "googledrive",
+    "logo_url": "https://logos.composio.dev/api/googledrive",
+    "name": "Google Drive",
+    "tools": []
+   },
+   {
+    "connectable": true,
+    "id": "googledocs",
+    "logo_url": "https://logos.composio.dev/api/googledocs",
+    "name": "Google Docs",
+    "tools": [
+     "GOOGLEDOCS_SEARCH_DOCUMENTS",
+     "GOOGLEDOCS_GET_DOCUMENT_PLAINTEXT"
+    ]
+   },
+   {
+    "connectable": true,
+    "id": "hubspot",
+    "logo_url": "https://logos.composio.dev/api/hubspot",
+    "name": "HubSpot",
+    "tools": []
+   },
+   {
+    "connectable": true,
+    "id": "linear",
+    "logo_url": "https://logos.composio.dev/api/linear",
+    "name": "Linear",
+    "tools": [
+     "LINEAR_LIST_LINEAR_ISSUES",
+     "LINEAR_GET_LINEAR_ISSUE"
+    ]
+   },
+   {
+    "connectable": true,
+    "id": "airtable",
+    "logo_url": "https://logos.composio.dev/api/airtable",
+    "name": "Airtable",
+    "tools": []
+   }
+  ]
+ }
+}

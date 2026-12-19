@@ -1,0 +1,14 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/api/teams/all-invitations",
+ "response": {
+  "ai_tool_count": 0,
+  "library_count": 0,
+  "pending_invitations": [],
+  "slr_reviewer_count": 0,
+  "team_count": 0,
+  "total_count": 0,
+  "writer_count": 0
+ }
+}

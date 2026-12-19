@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/api/mcp/connection",
+ "response": {
+  "endpoint": "https://api.answerthis.io/mcp"
+ }
+}

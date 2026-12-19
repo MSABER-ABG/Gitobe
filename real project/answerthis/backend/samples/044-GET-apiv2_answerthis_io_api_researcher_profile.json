@@ -1,0 +1,29 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/researcher-profile",
+ "response": {
+  "papers": [],
+  "papers_project_id": 917351,
+  "profile": {
+   "about": "",
+   "affiliation": "",
+   "citation_count": 0,
+   "education": [],
+   "experience": [],
+   "handle": "code-ai",
+   "headline": "",
+   "is_public": true,
+   "links": [],
+   "location": "",
+   "name": "Demo",
+   "paper_count": 0,
+   "photo_url": null,
+   "tags": [],
+   "working_on": "",
+   "workplace": ""
+  },
+  "public_url": "https://answerthis.io/@code-ai",
+  "share_path": "/researcher-profiles/visit/code-ai"
+ }
+}

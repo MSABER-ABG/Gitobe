@@ -1,0 +1,18 @@
+._indeterminate_17okw_1 {
+  width: 35%;
+  animation: _reading_17okw_1 1.4s ease-in-out infinite;
+}
+@keyframes _reading_17okw_1 {
+  0% {
+    transform: translate(-100%);
+  }
+  to {
+    transform: translate(286%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ._indeterminate_17okw_1 {
+    animation: none;
+    margin-inline: auto;
+  }
+}

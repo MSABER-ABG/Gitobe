@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/onboarding/seed_search",
+ "response": {
+  "state": "none"
+ }
+}

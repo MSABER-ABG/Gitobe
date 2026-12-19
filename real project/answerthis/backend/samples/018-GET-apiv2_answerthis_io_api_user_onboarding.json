@@ -1,0 +1,29 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/user/onboarding",
+ "response": {
+  "auto_welcome": false,
+  "chapters": {
+   "literature_review": false,
+   "project": false,
+   "sharing": false,
+   "systematic_review": false
+  },
+  "hidden": false,
+  "items": {
+   "ask_question": true,
+   "follow_up": false,
+   "import_draft": false,
+   "save_sources": false,
+   "upload_pdfs": false
+  },
+  "journeys": {},
+  "reward": {
+   "eligible": false,
+   "granted": false,
+   "questions": 5
+  },
+  "welcome": null
+ }
+}

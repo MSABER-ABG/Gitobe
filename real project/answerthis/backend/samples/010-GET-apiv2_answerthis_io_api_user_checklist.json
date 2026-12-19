@@ -1,0 +1,11 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/user/checklist",
+ "response": {
+  "completed_steps": [
+   "item:ask_question",
+   "onboarding"
+  ]
+ }
+}

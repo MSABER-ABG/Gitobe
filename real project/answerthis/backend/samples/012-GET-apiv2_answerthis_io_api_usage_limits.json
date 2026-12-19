@@ -1,0 +1,36 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/usage_limits",
+ "response": {
+  "library_uploads": {
+   "category": "library_uploads",
+   "limit": null,
+   "message": "",
+   "reset_at": null,
+   "used": 0
+  },
+  "max_queries": {
+   "category": "max_queries",
+   "limit": 0,
+   "message": "Max-tier queries are not available on your plan. Upgrade for access.",
+   "reset_at": null,
+   "used": 0
+  },
+  "research_questions": {
+   "category": "research_questions",
+   "limit": 10,
+   "message": "",
+   "reask_until": null,
+   "reset_at": null,
+   "used": 2
+  },
+  "systematic_reviews": {
+   "category": "systematic_reviews",
+   "limit": 0,
+   "message": "",
+   "reset_at": null,
+   "used": 0
+  }
+ }
+}

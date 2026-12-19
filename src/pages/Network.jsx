@@ -4,13 +4,14 @@ import { AGENTS, SKILLS, TEAMS, byId } from "../data.js";
 import { AGENTS_KEY, useStored } from "../state.js";
 import { Avatar, Loader, SrcBadge } from "../components/ui.jsx";
 import { AgentDrawer, allAgents } from "../components/Agents.jsx";
+import Flow from "./Flow.jsx";
 
 const api = (p, opt) => fetch("/api" + p, opt).then((r) => r.json());
 const STEP_AGENT = { compliance: "compliance", triage: "triage", toolsmith: "toolsmith", capture: "capturer", craft: "craftengine", static: "static", tracer: "tracer", specwriter: "specwriter", builder: "builder", checker: "checker", verifier: "verifier", documenter: "documenter" };
 const ORDER = ["command", "analysis", "quality", "build"];
 const GROUPS = ["craft", "gitobe", "rea", "provider", "skill", "ext"];
 
-export default function Network() {
+function NetworkGraph() {
   const [custom] = useStored(AGENTS_KEY, []);
   const agents = allAgents(custom);
   const [learn, setLearn] = useState(null);
@@ -145,6 +146,21 @@ export default function Network() {
         </section>
       </div>
       <AgentDrawer agent={drawer} onClose={() => setDrawer(null)} />
+    </div>
+  );
+}
+
+// Two views of the same agent system: the step-by-step decision path (default) and the full agent/skill graph.
+export default function Network() {
+  const [tab, setTab] = useState(() => sessionStorage.getItem("gitobe-net-tab") || "flow");
+  const go = (x) => { sessionStorage.setItem("gitobe-net-tab", x); setTab(x); };
+  return (
+    <div>
+      <div className="tabbar" role="tablist">
+        <button type="button" role="tab" aria-selected={tab === "flow"} className={tab === "flow" ? "on" : ""} onClick={() => go("flow")}>{L({ ar: "مسار العملية", en: "Process path" })}</button>
+        <button type="button" role="tab" aria-selected={tab === "graph"} className={tab === "graph" ? "on" : ""} onClick={() => go("graph")}>{L({ ar: "شبكة الوكلاء والمهارات", en: "Agent & skill network" })}</button>
+      </div>
+      {tab === "flow" ? <Flow /> : <NetworkGraph />}
     </div>
   );
 }

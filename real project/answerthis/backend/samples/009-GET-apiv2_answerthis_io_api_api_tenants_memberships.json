@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/api/tenants/memberships",
+ "response": {
+  "memberships": []
+ }
+}

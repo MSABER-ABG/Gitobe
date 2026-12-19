@@ -1,0 +1,104 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/is_logged_in",
+ "response": {
+  "logged_in": true,
+  "user": {
+   "abuse_flagged": false,
+   "access": {
+    "chatgpt_chat_enabled": true,
+    "chatgpt_default_effort": "medium",
+    "chatgpt_efforts": [
+     "low",
+     "medium",
+     "high"
+    ],
+    "chatgpt_model": "gpt-6.2-sol",
+    "chatgpt_model_aliases": {
+     "gpt-6-astra": "gpt-6.2-astra",
+     "gpt-6-luna": "gpt-6.2-sol",
+     "gpt-6-sol": "gpt-6.2-sol"
+    },
+    "chatgpt_models": [
+     "gpt-6.2-sol",
+     "gpt-6.2-astra"
+    ],
+    "chatgpt_questions_skip_free_limit": true,
+    "chatgpt_writer_enabled": true,
+    "claude_chat_enabled": true,
+    "claude_connect_enabled": true,
+    "claude_full_tools": true,
+    "claude_writer_enabled": true,
+    "features": {
+     "concierge_support": false,
+     "custom_templates": false,
+     "export": false,
+     "export_all_columns": false,
+     "fulltext_modes": false,
+     "hide_upgrade_prompts": false,
+     "large_file_upload": false,
+     "model_picker": false,
+     "pro_sidebar": false,
+     "pro_tabs": false,
+     "pro_timeline_steps": false,
+     "share_unlimited": false,
+     "slr": false,
+     "unlimited_papers": false
+    },
+    "instant_mode_available": false,
+    "max_mode_available": false,
+    "tier": "trial"
+   },
+   "can_change_email": false,
+   "can_edit_profile": true,
+   "citation_format": "ieee",
+   "credits": 5,
+   "default_source_mode": "abstract",
+   "email": "demo.user0@example.test",
+   "email_verified": true,
+   "firstName": "Demo",
+   "has_password": false,
+   "id": 255613,
+   "invite_pro_until": null,
+   "is_seat_holder": false,
+   "lastName": "User",
+   "level": "trial",
+   "madeAt": "2025-04-12T23:16:11.160186+00:00",
+   "name": "Demo",
+   "naturalize": true,
+   "offer_tests": {
+    "cancel_discount_offer": false,
+    "cancel_ladder": true,
+    "cancel_monthly_switch": false,
+    "cancel_price_offer": false,
+    "day5_offer": true,
+    "monthly_offer": false,
+    "yearly_pause_offer": false
+   },
+   "onboarding_data": {
+    "country": "US",
+    "doctor_confirmation_eligible": false,
+    "field_of_study": null,
+    "institution": "",
+    "occupation": "Postdoctoral Researcher",
+    "onboarding_completed_at": "2026-12-18T06:28:26.282133",
+    "research_needs": {
+     "research_field": "Computer science"
+    },
+    "team_created_during_onboarding": false
+   },
+   "pause_end_date": "",
+   "paywall_saved_work_allowed": false,
+   "paywalled": false,
+   "photo_url": null,
+   "segment": "academic",
+   "shows_workspace_tabs": false,
+   "signup_onboarding_complete": true,
+   "subscription_paused": false,
+   "variant": "old",
+   "variants": {},
+   "workplaceRequired": false
+  }
+ }
+}

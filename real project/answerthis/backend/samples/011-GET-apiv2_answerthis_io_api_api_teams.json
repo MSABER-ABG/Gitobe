@@ -1,0 +1,30 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/api/teams",
+ "response": {
+  "teams": [
+   {
+    "created_at": "2026-12-18T06:27:47.584952+00:00",
+    "creator_name": "Demo",
+    "description": "Your personal workspace",
+    "id": "d80bbd51cee82c70",
+    "is_default": true,
+    "is_owner": true,
+    "is_system_generated": true,
+    "member_count": 1,
+    "my_role": "owner",
+    "name": "code - Workspace",
+    "pending_count": 0,
+    "settings": {
+     "allow_member_invites": true,
+     "auto_accept_domain": null,
+     "visibility": "private"
+    },
+    "subdomain": null,
+    "updated_at": "2026-12-18T06:27:47.584952+00:00"
+   }
+  ],
+  "total_teams": 1
+ }
+}

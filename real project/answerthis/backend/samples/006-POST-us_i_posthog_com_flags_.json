@@ -1,0 +1,30 @@
+{
+ "method": "POST",
+ "host": "us.i.posthog.com",
+ "path": "/flags/",
+ "requestSample": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\nu�[o�0\u0014ǿ\n:�\u001bI\u001b�M\u0016���&@h�J�K�:�ɡ�m�u\u0017���h ��<����N�y\u0000v{�����\u0019���ۧw��\u0017k������x����.����6��m�Ӏ�\u00062h)2Y�\r��@�e%V�A\u0017��#���\f<��l��\u0018�p�pF����\u0004�a\b\u0018@�YK\u0001\rCv���֍�l�e�\u0010�r3�\u0001\u0014��>��R{��6\u001e0pOqAn�<ӻȠ�����5�V�\b\n��N<6�M� (;\rÑ4bKӘ��\u001e��ΦEg\u0019-'5�p�����\u0018Mc�_r�0C��`Np�6o�N�C\u001a�ɒ1�a��|H�\u0007jv�iƎ\u0014�b���dOh9�Y���\u0004�JVD�*��47�ۿ,Rg'ߴ��q��,�b�\u000by-WJTJ���\nQW/�B\u0015\u0005d���y��kI�\u0018_w3X\u00187B\u0006\u0003��,r =@\u0006�\rs�'\u0017�u�]�Ë/\u0018Q\u0007�c�\f��,�;P��:��@[Pp��Cs�!��\u0017L,�r�\u0010�\u0001ӈ���՗Ӽ��+\u0017�;̡\u0016o����\u0017B�\u001aE�˪.�sY��n�u.E���R\u0016[YA\u0006q^R�O�r!s��ZHU�Ԫ\\���\u0007<�\u0006�ߙ��\u0004\u0000\u0000",
+ "response": {
+  "errorsWhileComputingFlags": false,
+  "flags": {
+   "3vs5credits": {
+    "key": "3vs5credits",
+    "enabled": true,
+    "variant": "3credits",
+    "reason": {
+     "code": "condition_match",
+     "condition_index": 0,
+     "description": "Matched condition set 1"
+    },
+    "metadata": {
+     "id": 172227,
+     "version": 1,
+     "description": null,
+     "payload": null,
+     "has_experiment": true
+    }
+   }
+  },
+  "requestId": "73724dd8-1fde-48b8-ab7b-4a0c701bb6ad",
+  "evaluatedAt": 1797681816148
+ }
+}

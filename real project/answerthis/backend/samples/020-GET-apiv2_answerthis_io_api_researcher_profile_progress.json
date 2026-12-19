@@ -1,0 +1,19 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/researcher-profile/progress",
+ "response": {
+  "done": 0,
+  "handle": "code-ai",
+  "has_library_pdfs": false,
+  "home_banner_dismissed": false,
+  "published_papers": 0,
+  "steps": {
+   "about": false,
+   "headline": false,
+   "paper": false,
+   "photo": false
+  },
+  "total": 4
+ }
+}

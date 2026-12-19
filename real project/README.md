@@ -23,3 +23,7 @@ recorded responses (`capture/api.json`, readable samples in `backend/samples/`).
 - Personal data was replaced: every e-mail address (`demo.user<N>@example.test`), the account's name (`Demo User`) and account id.
   Names of other people inside free text may remain. Review before sharing.
 - The "match" figure is an estimate (pixel look + page structure + renders), per page in `checks/fidelity.json`.
+
+| `answerthis/` | app.answerthis.io | 32 | about 87% (look 81%, structure 85%, all pages render) |
+
+AnswerThis note: the sidebar is a collapsed icon rail (like the original at 1280px). The Library page was not captured, so it shows an error page.

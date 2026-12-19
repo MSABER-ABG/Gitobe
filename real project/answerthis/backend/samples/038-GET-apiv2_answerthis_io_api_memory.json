@@ -1,0 +1,11 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/memory",
+ "response": {
+  "content": "- Role: Postdoctoral Researcher (sign-up profile, 12 Apr 2025)\n- Research field: Computer science (sign-up profile, 12 Apr 2025)\n- Country: US (sign-up profile, 12 Apr 2025)",
+  "enabled": true,
+  "max_chars": 20000,
+  "projects": []
+ }
+}

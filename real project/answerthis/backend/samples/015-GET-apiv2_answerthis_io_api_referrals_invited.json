@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/referrals/invited",
+ "response": {
+  "invite": null
+ }
+}

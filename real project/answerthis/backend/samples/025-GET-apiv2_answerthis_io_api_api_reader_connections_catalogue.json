@@ -1,0 +1,43 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/api/reader-connections/catalogue",
+ "response": {
+  "toolkits": [
+   {
+    "id": "googledocs",
+    "name": "Google Docs",
+    "tools": [
+     "GOOGLEDOCS_SEARCH_DOCUMENTS",
+     "GOOGLEDOCS_GET_DOCUMENT_PLAINTEXT"
+    ]
+   },
+   {
+    "id": "linear",
+    "name": "Linear",
+    "tools": [
+     "LINEAR_LIST_LINEAR_ISSUES",
+     "LINEAR_GET_LINEAR_ISSUE"
+    ]
+   },
+   {
+    "id": "zotero",
+    "name": "Zotero",
+    "tools": [
+     "list_collections",
+     "list_items",
+     "get_item"
+    ]
+   },
+   {
+    "id": "mendeley",
+    "name": "Mendeley",
+    "tools": [
+     "search_references",
+     "get_reference",
+     "add_reference"
+    ]
+   }
+  ]
+ }
+}

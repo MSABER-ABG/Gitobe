@@ -1,0 +1,1 @@
+import{r as f}from"./utils.B3KshGJL.js";import{cJ as u}from"./index.B4KJdnIm.js";function c(r,t){const e=f.useRef(!1);f.useEffect(()=>{if(!r){e.current=!1;return}e.current||(e.current=!0,u("filter_opened",{active_filter_count:t}))},[r,t])}export{c as u};

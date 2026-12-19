@@ -1,0 +1,15 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/api/recents",
+ "response": {
+  "counts": {
+   "all": 0,
+   "chat": 0,
+   "search": 0
+  },
+  "has_more": false,
+  "items": [],
+  "total": 0
+ }
+}

@@ -1,0 +1,99 @@
+.editor-workspace-surface.workspace-citation-style-menu {
+  width: 314px;
+  max-width: calc(100vw - 16px);
+  padding: 11px;
+  border-color: var(--eui-border-subtle, var(--border-chrome));
+  border-radius: 8px;
+  box-shadow: 0 2.08px 8px 1px #004da71a;
+  font-family: Geist, sans-serif;
+}
+.editor-workspace-surface.workspace-citation-style-menu .workspace-citation-style-heading,
+.editor-workspace-surface.workspace-citation-style-menu small {
+  padding: 0;
+  color: var(--editor-b300);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -.12px;
+}
+.editor-workspace-surface.workspace-citation-style-menu .workspace-citation-style-heading {
+  margin-bottom: 4px;
+}
+.editor-workspace-surface.workspace-citation-style-menu [role=menuitemradio] {
+  justify-content: space-between;
+  padding: 6px 8px;
+  border-radius: 4px;
+  color: #141b34;
+}
+.editor-workspace-surface.workspace-citation-style-menu :is([aria-checked=true], [data-highlighted]) {
+  background: var(--eui-hover, var(--bg-sidebar-hover));
+}
+.editor-workspace-surface.workspace-citation-style-menu [aria-checked=false] > :last-child {
+  visibility: hidden;
+}
+.editor-workspace-surface.workspace-citation-style-menu [role=menuitemradio] > span:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--color-pure-black);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -.14px;
+}
+.editor-workspace-surface.workspace-citation-style-menu small {
+  font-weight: 400;
+}
+.editor-workspace-surface.workspace-citation-style-menu .workspace-citation-style-search {
+  height: 32px;
+  margin-bottom: 4px;
+  border-color: var(--eui-border-subtle, var(--border-chrome));
+  font-size: 13px;
+}
+.editor-workspace-surface.workspace-citation-style-menu .workspace-citation-style-list {
+  max-height: min(340px, 60vh);
+  overflow-y: auto;
+}
+.editor-workspace-surface.workspace-citation-style-menu [role=menuitemradio] > span:first-child {
+  min-width: 0;
+}
+.editor-workspace-surface.workspace-citation-style-menu .workspace-citation-style-note {
+  padding: 4px 8px;
+  color: var(--editor-b300);
+  font-size: 12px;
+}
+.editor-workspace-surface.workspace-citation-style-menu .workspace-citation-style-note button {
+  color: var(--accent-primary);
+  text-decoration: underline;
+}
+.citation-style-sheet .workspace-citation-style-search {
+  flex-shrink: 0;
+  font-size: 16px;
+}
+.citation-style-sheet .workspace-citation-style-list {
+  overflow-y: auto;
+  min-height: 0;
+}
+.citation-style-sheet [role=radio] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px;
+  text-align: left;
+  border-radius: 4px;
+}
+.citation-style-sheet [role=radio] > span:first-child {
+  display: flex;
+  flex-direction: column;
+}
+.citation-style-sheet small {
+  color: var(--editor-b300);
+}
+.citation-style-sheet [aria-checked=true] {
+  background: var(--bg-sidebar-hover);
+}
+.citation-style-sheet [aria-checked=false] > :last-child {
+  visibility: hidden;
+}

@@ -1,0 +1,61 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/seats/info",
+ "response": {
+  "allowed_tiers": [
+   "trial"
+  ],
+  "available_seats": 0,
+  "bill_cents": null,
+  "can_assign": false,
+  "can_buy": false,
+  "can_manage_seats": false,
+  "can_move_free": false,
+  "can_remove": false,
+  "currency": null,
+  "ends_at": null,
+  "has_discount": false,
+  "interval": null,
+  "is_owner": false,
+  "is_seat_holder": false,
+  "owner_tier": "trial",
+  "paused": false,
+  "pending_removal_count": 0,
+  "plan_bills": null,
+  "pools": [
+   {
+    "currency": null,
+    "occupied": 0,
+    "paid": 0,
+    "spare": 0,
+    "tier": "trial",
+    "unit_amount": null
+   }
+  ],
+  "renews_at": null,
+  "roster": [
+   {
+    "can_change_role": false,
+    "created_at": "2025-04-12T23:16:11.160186",
+    "email": "demo.user0@example.test",
+    "expires_at": null,
+    "firstName": "Demo",
+    "id": 255613,
+    "is_owner": true,
+    "is_self": true,
+    "lastName": "User",
+    "level": "trial",
+    "photo_url": null,
+    "role": "admin",
+    "seat_tier": "trial",
+    "seat_tier_next": null,
+    "seat_tier_next_at": null
+   }
+  ],
+  "seat_holders": [],
+  "seat_mode": "fixed",
+  "total_seats": 1,
+  "used_seats": 1
+ }
+}

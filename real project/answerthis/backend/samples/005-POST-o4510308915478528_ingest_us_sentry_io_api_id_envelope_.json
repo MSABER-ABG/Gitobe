@@ -1,0 +1,7 @@
+{
+ "method": "POST",
+ "host": "o4510308915478528.ingest.us.sentry.io",
+ "path": "/api/{id}/envelope/",
+ "requestSample": "{\"sent_at\":\"2026-12-19T12:03:30.225Z\",\"sdk\":{\"name\":\"sentry.javascript.react\",\"version\":\"11.1.0\"}}\n{\"type\":\"session\"}\n{\"sid\":\"b2db662b8d094cd4b9c518fb651cbc62\",\"init\":true,\"started\":\"2026-12-19T12:03:29.993Z\",\"timestamp\":\"2026-12-19T12:03:30.175Z\",\"status\":\"ok\",\"errors\":0,\"attrs\":{\"release\":\"10efc2fd6c71c7d1c07ca7c3c13813f940bc6d1f\",\"environment\":\"production\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\"}}",
+ "response": {}
+}

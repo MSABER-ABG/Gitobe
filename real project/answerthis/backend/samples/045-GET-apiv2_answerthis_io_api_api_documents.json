@@ -1,0 +1,16 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/api/documents",
+ "response": {
+  "pagination": {
+   "has_next": false,
+   "has_prev": false,
+   "page": 1,
+   "per_page": 5,
+   "total": 0,
+   "total_pages": 0
+  },
+  "papers": []
+ }
+}

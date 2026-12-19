@@ -1,0 +1,20 @@
+{
+ "method": "POST",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/{id}",
+ "requestSample": "{\"renewal_recovery\":true}",
+ "response": {
+  "billing_access": {
+   "payment_notice": {
+    "can_manage_billing": false,
+    "key": "37eee041f41746cd135d227969531cc2d30577656284a067fb0623a96fea8ede",
+    "kind": "none"
+   },
+   "reason": "not_applicable",
+   "state": "allowed"
+  },
+  "has_unpaid_invoices": false,
+  "unpaid_invoices": [],
+  "user_level": "trial"
+ }
+}

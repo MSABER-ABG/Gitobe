@@ -1,0 +1,19 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/scheduled-answers",
+ "response": {
+  "items": [],
+  "usage": {
+   "active_schedules": {
+    "limit": 1,
+    "used": 0
+   },
+   "monthly_runs": {
+    "limit": 5,
+    "reset_at": "2027-01-01T00:00:00Z",
+    "used": 0
+   }
+  }
+ }
+}

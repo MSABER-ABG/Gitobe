@@ -1,0 +1,20 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/{id}",
+ "response": {
+  "outside_project": false,
+  "paper_chat_private_default": true,
+  "project": {
+   "counts": {
+    "papers": 0,
+    "searches": 0
+   },
+   "created_at": "Sat, 19 Dec 2026 12:12:36 GMT",
+   "id": 917351,
+   "parent_project_id": null,
+   "project_name": "My papers",
+   "subject": "My papers"
+  }
+ }
+}

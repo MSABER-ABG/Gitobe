@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/api/libkey/user/library-preference",
+ "response": {
+  "library_id": "73"
+ }
+}

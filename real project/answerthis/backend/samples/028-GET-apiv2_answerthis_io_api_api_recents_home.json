@@ -1,0 +1,20 @@
+{
+ "method": "GET",
+ "host": "apiv2.answerthis.io",
+ "path": "/api/api/recents/home",
+ "response": {
+  "counts": {
+   "all": 0,
+   "documents": 0,
+   "papers": 0,
+   "searches": 0
+  },
+  "items": [],
+  "previews": {
+   "all": [],
+   "documents": [],
+   "papers": [],
+   "searches": []
+  }
+ }
+}
