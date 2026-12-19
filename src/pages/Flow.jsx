@@ -2,13 +2,14 @@ import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { L, t } from "../i18n.js";
 import { AGENTS, byId, TEAMS } from "../data.js";
 import { Avatar, Icon } from "../components/ui.jsx";
+import LiveNet from "./LiveNet.jsx";
 
 const api = (p) => fetch("/api" + p).then((r) => r.json());
 const T = (ar, en) => ({ ar, en });
 
 // The decision path, in order. `step` is the server step id (so live status can be matched), `agent` an id from data.js.
 // `tools` are the skills/tools the step uses, `decisions` the branches it can take, `out` what it hands to the next step.
-const STAGES = [
+export const STAGES = [
   { id: "input", kind: "input", lane: "in", icon: "link", title: T("إدخال العميل للرابط", "Client enters the link"),
     desc: T("يلصق العميل رابط موقع أو مستودع GitHub، ويحدد الوضع (سريع/عميق) ويؤكد التفويض، ويختار هل تُستخدم جلسة دخول محفوظة.", "The client pastes a website or GitHub link, picks the mode (quick/deep), confirms authorization and chooses whether a saved sign-in session is used."),
     tools: [T("صفحة التشغيل", "Run page"), T("جلسات الدخول المحفوظة", "Saved sign-in sessions")],
@@ -81,24 +82,25 @@ const STAGES = [
     tools: [], out: [] },
 ];
 
-const LANES = {
+export const LANES = {
   in: T("المدخل", "Input"), prep: T("التهيئة والامتثال", "Setup & compliance"), capture: T("الالتقاط", "Capture"),
   analysis: T("التحليل", "Analysis"), build: T("البناء", "Build"), quality: T("الفحص", "Quality"), deliver: T("التسليم", "Delivery"),
 };
 
-const stateOf = (stage, steps) => {
+export const stateOf = (stage, steps) => {
   if (stage.kind === "input") return steps.length ? "done" : "idle";
   if (stage.kind === "output") { const last = steps.find((s) => s.id === "documenter"); return last?.status === "done" ? "done" : "idle"; }
   const st = steps.find((s) => s.id === stage.step);
   return !st ? "idle" : st.status === "waiting" ? "idle" : st.status;
 };
 
-const STATE_LABEL = { idle: T("بانتظار الدور", "Waiting"), running: T("قيد التنفيذ", "Running"), done: T("اكتمل", "Done"), failed: T("فشل", "Failed"), skipped: T("تخطّاه", "Skipped") };
+export const STATE_LABEL = { idle: T("بانتظار الدور", "Waiting"), running: T("قيد التنفيذ", "Running"), done: T("اكتمل", "Done"), failed: T("فشل", "Failed"), skipped: T("تخطّاه", "Skipped") };
 
 export default function Flow() {
   const [list, setList] = useState([]);
   const [pick, setPick] = useState("");
   const [open, setOpen] = useState("capture");
+  const [logs, setLogs] = useState([]);
 
   const load = useCallback(() => { api("/projects").then((l) => setList(Array.isArray(l) ? l : [])).catch(() => {}); }, []);
   useEffect(() => { load(); const id = setInterval(load, 2000); return () => clearInterval(id); }, [load]);
@@ -109,6 +111,11 @@ export default function Flow() {
     return list.find((p) => p.status === "running") || list[0];
   }, [list, pick]);
   const steps = job?.steps || [];
+  useEffect(() => {
+    if (!job?.id) return undefined; let live = true;
+    const get = () => api("/run/" + job.id).then((j) => live && setLogs(j.logs || [])).catch(() => {});
+    get(); const id = setInterval(get, 2000); return () => { live = false; clearInterval(id); };
+  }, [job?.id]);
   const real = STAGES.filter((s) => s.step);
   const doneN = real.filter((s) => ["done", "skipped"].includes(stateOf(s, steps))).length;
   const pct = Math.round((100 * doneN) / real.length);
@@ -142,6 +149,9 @@ export default function Flow() {
         </div>
       )}
 
+      {job && <LiveNet steps={steps} logs={logs} job={job} />}
+
+      <h2 className="section-h" style={{ margin: "8px 0 0" }}>{L(T("مسار القرار خطوة بخطوة", "Decision path, step by step"))}</h2>
       <ol className="fl-path">
         {STAGES.map((s, i) => {
           const ag = s.agent ? byId(AGENTS, s.agent) : null; const st = stateOf(s, steps); const live = steps.find((x) => x.id === s.step);
