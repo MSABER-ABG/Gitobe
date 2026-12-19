@@ -12,7 +12,7 @@ export function makeHandler({ root, origin, host, api = {}, offline = false, onP
   root = path.resolve(root);
   const isFile = (p) => p.startsWith(root) && fs.existsSync(p) && fs.statSync(p).isFile();
   const send = (s, p) => {
-    const ext = path.extname(p).toLowerCase(); s.setHeader("content-type", T[ext] || "application/octet-stream"); s.setHeader("access-control-allow-origin", "*");
+    const ext = path.extname(p.replace(/_[0-9a-f]{6}$/, "")).toLowerCase(); s.setHeader("content-type", T[ext] || "application/octet-stream"); s.setHeader("access-control-allow-origin", "*");
     if (inject && ext === ".html") { let h = fs.readFileSync(p, "utf8"); h = /<head[^>]*>/i.test(h) ? h.replace(/<head[^>]*>/i, (m) => m + inject) : inject + h; return s.end(h); }
     fs.createReadStream(p).pipe(s);
   };
@@ -27,7 +27,10 @@ export function makeHandler({ root, origin, host, api = {}, offline = false, onP
     if (q.method === "OPTIONS") { s.statusCode = 204; s.setHeader("access-control-allow-origin", "*"); s.setHeader("access-control-allow-headers", "*"); s.setHeader("access-control-allow-methods", "*"); return s.end(); }
     // 2) saved file: same path, assets/<host>/<path>, or a saved page <path>/index.html
     if (u !== "/") {
-      for (const p of [path.join(root, u), path.join(root, "assets", host, u), path.join(root, u, "index.html")]) if (isFile(p)) return send(s, p);
+      // assets saved with a query string (e.g. font.woff2?v=7.4) are stored as <name>_<md5(query)[:6]>
+      const qs = q.url.includes("?") ? "?" + q.url.split("?").slice(1).join("?") : "";
+      const hashed = qs ? "_" + createHash("md5").update(qs).digest("hex").slice(0, 6) : "";
+      for (const p of [path.join(root, u), path.join(root, "assets", host, u), path.join(root, u, "index.html"), ...(hashed ? [path.join(root, "assets", host, u + hashed), path.join(root, u + hashed)] : [])]) if (isFile(p)) return send(s, p);
     }
     // 3) not saved and not a page navigation -> forward to the original site (unless offline)
     const proxyHost = u.startsWith("/__proxy/") ? u.split("/")[2] : null;

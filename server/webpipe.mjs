@@ -118,8 +118,7 @@ async function capturePage(br, url, { settleMs, recordApi, ctx, save, challengeW
     }
   }
   // signed-in copies are Arabic or English only: if the saved profile holds another UI language, switch the stored preference to English and reload
-  if (ctx.wantSnap && !ctx.langFixed) {
-    ctx.langFixed = true;
+  if (ctx.wantSnap) {
     const fixed = await page.evaluate(() => { let c = 0; for (const k of Object.keys(localStorage)) if (/^(app)?-?(lang|language|locale)$/i.test(k)) { const v = (localStorage.getItem(k) || "").toLowerCase().replace(/["']/g, ""); if (v && !/^(ar|en)([-_].*)?$/.test(v)) { localStorage.setItem(k, "en"); c++; } } return c; }).catch(() => 0);
     if (fixed) await page.goto(url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {});
   }
@@ -290,14 +289,21 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
     });
     await step("builder", async () => {
       const navScript = `<script>(function(){var M=${JSON.stringify(ctx.navMap || {}).replace(/</g, "\\u003c")};document.addEventListener("click",function(e){var t=e.target;while(t&&t!==document.body){var x=(t.innerText||t.getAttribute&&t.getAttribute("aria-label")||"").trim().replace(/\\s+/g," ");if(M[x]){e.preventDefault();location.href=M[x];return;}t=t.parentNode;}},true);})();</script>`;
+      // a page index on every saved page: real links to all captured pages (the original sidebar is not rendered in a static snapshot)
+      const homePath = ctx.final.pathname.replace(/\/+$/, "") || "/";
+      const menuPaths = [...new Set([homePath, ...Object.keys(ctx.snapPages || {}), ...Object.keys(ctx.pages || {})])].filter((x) => x && x !== "/" && !/\/(login|signin|sign-in|forgot-password|reset-password|register|signup)\b/i.test(x));
+      const pretty = (x) => x.split("/").filter(Boolean).slice(-1)[0].replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+      const menuItems = menuPaths.map((x) => ({ href: x === homePath ? "/" : x, label: x === homePath ? "Home · " + pretty(x) : pretty(x) }));
+      const pageMenu = menuItems.length > 1 ? `<div id="gitobe-pages" style="position:fixed;left:14px;bottom:14px;z-index:2147483647;font:13px/1.4 system-ui,sans-serif"><button type="button" onclick="var m=document.getElementById('gitobe-pages-list');m.style.display=m.style.display==='block'?'none':'block'" style="background:#1f2937;color:#fff;border:0;border-radius:999px;padding:9px 15px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.35)">☰ Pages (${menuItems.length})</button><div id="gitobe-pages-list" style="display:none;margin-bottom:8px;position:absolute;bottom:42px;left:0;min-width:210px;max-height:60vh;overflow:auto;background:#fff;color:#111;border:1px solid #d1d5db;border-radius:10px;box-shadow:0 8px 28px rgba(0,0,0,.25);padding:6px">${menuItems.map((m) => `<a href="${m.href}" style="display:block;padding:7px 11px;border-radius:7px;color:#111;text-decoration:none" onmouseover="this.style.background='#eef2ff'" onmouseout="this.style.background=''">${m.label.replace(/</g, "&lt;")}</a>`).join("")}</div></div><script>(function(){var c=location.pathname.replace(/\\/+$/,"")||"/";document.querySelectorAll("#gitobe-pages-list a").forEach(function(a){if((a.getAttribute("href").replace(/\\/+$/,"")||"/")===c){a.style.fontWeight="700";a.style.background="#e0e7ff"}})})();</script>` : "";
+      const withMenu = (r) => pageMenu ? r.replace(/<\/body>/i, pageMenu + "</body>") : r;
       const localLinks = (h) => { const r = h.split(`"${ctx.final.origin}/`).join('"/').split(`'${ctx.final.origin}/`).join("'/"); return Object.keys(ctx.navMap || {}).length ? r.replace(/<\/body>/i, navScript + "</body>") : r; };
       if (ctx.snap) {
         // signed-in session: the readable copy is the rendered, logged-in page (data baked in, no login or scripts needed)
-        writeFileSync(join(mir, "index.html"), localLinks(rewriteHtml(ctx.snap, ctx.assets, "/")));
+        writeFileSync(join(mir, "index.html"), withMenu(localLinks(rewriteHtml(ctx.snap, ctx.assets, "/"))));
         writeFileSync(join(mir, "live.html"), rewriteHtml(ctx.html, ctx.assets));
       } else writeFileSync(join(mir, "index.html"), rewriteHtml(ctx.html, ctx.assets));
-      for (const [p, h] of Object.entries(ctx.snapPages || {})) { const f = join(mir, p.replace(/^\/+/, ""), "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, localLinks(rewriteHtml(h, ctx.assets, "/"))); delete ctx.pages[p]; }
-      for (const [p, h] of Object.entries(ctx.pages)) { const f = join(mir, p.replace(/^\/+/, ""), "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, rewriteHtml(h, ctx.assets, "/")); }
+      for (const [p, h] of Object.entries(ctx.snapPages || {})) { const f = join(mir, p.replace(/^\/+/, ""), "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, withMenu(localLinks(rewriteHtml(h, ctx.assets, "/")))); delete ctx.pages[p]; }
+      for (const [p, h] of Object.entries(ctx.pages)) { const f = join(mir, p.replace(/^\/+/, ""), "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, ctx.snap ? withMenu(rewriteHtml(h, ctx.assets, "/")) : rewriteHtml(h, ctx.assets, "/")); }
       writeFileSync(join(out, "serve.config.json"), JSON.stringify({ origin: ctx.final.origin, host: ctx.final.hostname, offline: !!useSession }));
       { const hosts = [...(ctx.apiHosts || [])]; const inj = `<script>(function(){var H=${JSON.stringify(hosts)},L=${JSON.stringify(ctx.local || {}).replace(/</g, "\u003c")};try{for(var k in L)if(localStorage.getItem(k)==null)localStorage.setItem(k,L[k]);}catch(e){}function fx(u){try{var x=new URL(u,location.href);if(H.indexOf(x.host)>-1)return "/__proxy/"+x.host+x.pathname+x.search;}catch(e){}return u;}var f=window.fetch;window.fetch=function(i,o){if(typeof i==="string")i=fx(i);else if(i&&i.url){var n=fx(i.url);if(n!==i.url)i=new Request(n,i);}return f.call(this,i,o);};var oo=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){arguments[1]=fx(u);return oo.apply(this,arguments);};})();</script>`; writeFileSync(join(out, "capture", "inject.html"), inj); }
       writeFileSync(join(out, "capture", "api.json"), JSON.stringify(ctx.apiRec)); writeFileSync(join(out, "capture", "assets.json"), JSON.stringify(ctx.assets));
