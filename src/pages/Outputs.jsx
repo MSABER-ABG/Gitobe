@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { L, t } from "../i18n.js";
 import { Icon, Loader, copyText } from "../components/ui.jsx";
 import SignIn from "../components/SignIn.jsx";
@@ -62,6 +62,14 @@ export default function Outputs() {
   const [confirmDel, setConfirmDel] = useState(null);
   const [useSession, setUseSession] = useState(undefined);
   const [tab, setTab] = useState("demo");
+  const [listOpen, setListOpen] = useState(false); const ddRef = useRef(null);
+  useEffect(() => { // close the project list on outside click or Escape
+    if (!listOpen) return undefined;
+    const away = (e) => { if (ddRef.current && !ddRef.current.contains(e.target)) setListOpen(false); };
+    const esc = (e) => { if (e.key === "Escape") setListOpen(false); };
+    document.addEventListener("mousedown", away); document.addEventListener("keydown", esc);
+    return () => { document.removeEventListener("mousedown", away); document.removeEventListener("keydown", esc); };
+  }, [listOpen]);
   const [sel, setSel] = useState(queryId());
   const [detail, setDetail] = useState(null);
   const [files, setFiles] = useState([]);
@@ -127,10 +135,15 @@ export default function Outputs() {
         <div className="seg">
           {["demo", "real"].map((k) => <button key={k} type="button" className={tab === k ? "on" : ""} onClick={() => setTab(k)}>{t(`out.${k}`)} <b>{count(k)}</b></button>)}
         </div>
-        <div className="chips-scroll">
+        <div className="proj-dd" ref={ddRef}>
+        <button type="button" className={`proj-dd-btn ${listOpen ? "on" : ""}`} aria-haspopup="listbox" aria-expanded={listOpen} onClick={() => setListOpen((o) => !o)}>
+          {cur ? <><span className={`dot ${cur.status}`} /><b dir="ltr">{cur.name}</b>{avg(cur) !== null && <em>{avg(cur)}%</em>}</> : <span className="muted">{t("out.empty")}</span>}
+          <span className="proj-dd-n">{shown.length}</span><span className={`proj-dd-chev ${listOpen ? "up" : ""}`} aria-hidden="true">▾</span>
+        </button>
+        {listOpen && <div className="chips-scroll" role="listbox">
           {shown.length === 0 && <span className="muted">{t("out.empty")}</span>}
           {shown.map((p) => (
-            <button key={p.id} type="button" className={`pchip ${p.id === sel ? "on" : ""}`} onClick={() => setSel(p.id)}>
+            <button key={p.id} type="button" className={`pchip ${p.id === sel ? "on" : ""}`} onClick={() => { setSel(p.id); setListOpen(false); }} role="option" aria-selected={p.id === sel}>
               <span className={`dot ${p.status}`} /><b dir="ltr">{p.name}</b>
               <span className="pchip-t muted" dir="ltr">{String(p.target || "").replace(/^https?:\/\//, "").slice(0, 60)}</span>
               <span className="pchip-d muted">{new Date(p.createdAt).toLocaleString(document.documentElement.lang === "en" ? "en-GB" : "ar-EG", { dateStyle: "medium", timeStyle: "short" })}</span>
@@ -138,6 +151,7 @@ export default function Outputs() {
               {p.status !== "running" && <span role="button" tabIndex={0} className="chip-x" aria-label={t("del.btn")} onClick={(e) => { e.stopPropagation(); askDelete([p.id]); }}>×</span>}
             </button>
           ))}
+        </div>}
         </div>
         {shown.some((p) => p.status !== "running") && <button type="button" className="btn sm danger" onClick={() => askDelete(shown.filter((p) => p.status !== "running").map((p) => p.id))}><Icon name="trash" size={14} /> {t("del.all")}</button>}
         <a className="btn sm" href="#/"><Icon name="plus" size={14} /> {t("run.go")}</a>
