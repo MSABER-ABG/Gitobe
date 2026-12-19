@@ -2,7 +2,7 @@
 // executed by agents in sequence with a real headless browser, a live preview server and a visual check at three widths.
 import { spawn } from "node:child_process";
 import http from "node:http";
-import { mkdirSync, writeFileSync, readFileSync, existsSync, readdirSync, statSync, copyFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, readFileSync, existsSync, readdirSync, statSync, copyFileSync, cpSync, rmSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
@@ -36,6 +36,13 @@ function walk(dir, base = dir, out = []) {
 }
 const safeName = (u) => { const x = new URL(u); let n = (x.hostname + x.pathname).replace(/[^\w./-]+/g, "_").replace(/\/+$/, ""); if (x.search) n += "_" + createHash("md5").update(x.search).digest("hex").slice(0, 6); return n.replace(/^\/+/, "").slice(0, 160) || "index"; };
 
+// Sign-in state kept by the page itself (non-HttpOnly cookies / sessionStorage). Real tokens are never stored: JWTs keep their
+// readable header and payload (expiry pushed out) but get a dummy signature, so the offline copy can start while the real
+// server can never accept them.
+const CRED_NAME = /token|auth|session|jwt|identity|name|user|login|sid|role|tenant|portal/i;
+function fakeJwt(v) { const m = /^([\w-]+)\.([\w-]+)\.([\w-]*)$/.exec(v); if (!m) return null; try { const pl = JSON.parse(Buffer.from(m[2], "base64url").toString()); if (typeof pl !== "object") return null; pl.exp = 2000000000; return `${m[1]}.${Buffer.from(JSON.stringify(pl)).toString("base64url")}.offline`; } catch { return null; } }
+function sanitizeCookies(raw) { const out = {}; for (const kv of String(raw || "").split("; ")) { const i = kv.indexOf("="); if (i < 1) continue; const k = kv.slice(0, i), v = kv.slice(i + 1); if (!CRED_NAME.test(k) || v.length > 3000) continue; out[k] = fakeJwt(v) || v; } return out; }
+
 export function rewriteHtml(html, assets, pathPrefix = "") {
   let h = html.replace(/<base[^>]*>/gi, "");
   for (const [u, rel] of Object.entries(assets)) {
@@ -54,7 +61,7 @@ export async function startPreview(id) {
   const apiFile = join(job.outDir, "capture", "api.json");
   const api = existsSync(apiFile) ? JSON.parse(readFileSync(apiFile, "utf8")) : {};
   const proxied = new Set();
-  const server = http.createServer(makeHandler({ root: join(job.outDir, "mirror"), origin: cfg.origin, host: cfg.host, api, offline: cfg.offline, onProxy: (x) => proxied.add(x), inject: existsSync(join(job.outDir, "capture", "inject.html")) ? readFileSync(join(job.outDir, "capture", "inject.html"), "utf8") : "" }));
+  const server = http.createServer(makeHandler({ root: join(job.outDir, "mirror"), origin: cfg.origin, host: cfg.host, api, offline: cfg.offline, landing: cfg.landing, onProxy: (x) => proxied.add(x), inject: existsSync(join(job.outDir, "capture", "inject.html")) ? readFileSync(join(job.outDir, "capture", "inject.html"), "utf8") : "" }));
   await new Promise((r) => server.listen(0, "127.0.0.1", r));
   const pv = { server, port: server.address().port, proxied }; previews.set(id, pv); return pv;
 }
@@ -91,7 +98,7 @@ async function capturePage(br, url, { settleMs, recordApi, ctx, save, challengeW
   page.on("response", async (r) => {
     try {
       const req = r.request(), u = r.url(), rt = req.resourceType();
-      if (!/^https?:/.test(u) || r.status() >= 400) return;
+      if (!/^https?:/.test(u) || (r.status() >= 400 && !((rt === "fetch" || rt === "xhr") && r.status() < 500 && r.status() !== 401))) return;
       if (rt === "document" && req.frame() === page.mainFrame()) { try { const body = await r.text(); docs.push({ status: r.status(), body: body.slice(0, 4e6) }); } catch { /* redirect */ } return; }
       if (rt === "fetch" || rt === "xhr") {
         const x = new URL(u); const b = await r.body();
@@ -102,7 +109,7 @@ async function capturePage(br, url, { settleMs, recordApi, ctx, save, challengeW
         }
         return;
       }
-      if (["script", "stylesheet", "image", "font", "media", "manifest", "other"].includes(rt) && !ctx.assets[u] && ctx.bytes < 80e6) { const b = await r.body(); if (b.length < 15e6) { if (save(u, b)) ctx.bytes += b.length; } }
+      if (["script", "stylesheet", "image", "font", "media", "manifest", "other"].includes(rt) && !ctx.assets[u] && ctx.bytes < 300e6) { const b = await r.body(); if (b.length < 80e6) { if (save(u, b)) ctx.bytes += b.length; } }
     } catch { /* body unavailable */ }
   });
   await page.goto(url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {});
@@ -197,7 +204,10 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
         try {
           const st = await br.storageState(); const ls = (st.origins || []).find((o) => o.origin === ctx.final.origin)?.localStorage || [];
           ctx.local = Object.fromEntries(ls.filter((e) => !/token|auth|session|jwt|secret|password|cred/i.test(e.name)).map((e) => [e.name, e.value]));
-          log(job, `بيانات الواجهة المحفوظة: ${Object.keys(ctx.local).length} مفتاح (استُبعدت مفاتيح الدخول/الرموز)`);
+          for (const k of Object.keys(ctx.local)) { if (/^(app)?-?(lang|language|locale)$/i.test(k) && !/^(ar|en)([-_].*)?$/i.test(String(ctx.local[k]).replace(/["']/g, ""))) ctx.local[k] = "en"; if (/theme|dark/i.test(k)) delete ctx.local[k]; }
+          ctx.fakeCookies = sanitizeCookies(await page.evaluate(() => document.cookie).catch(() => ""));
+          ctx.sess = Object.fromEntries(Object.entries(await page.evaluate(() => Object.fromEntries(Object.entries(sessionStorage))).catch(() => ({}))).filter(([k, v]) => !/token|jwt|secret|password|cred/i.test(k) && String(v).length < 2000));
+          log(job, `بيانات الواجهة المحفوظة: ${Object.keys(ctx.local).length} مفتاح (استُبعدت مفاتيح الدخول/الرموز) · حالة دخول وهمية التوقيع: ${Object.keys(ctx.fakeCookies).length} كوكي`);
         } catch { /* optional */ }
       }
       ctx.features = {}; ctx.features[pathKey(ctx.final.href)] = await featureScan(page); ctx.exploredLinks = [...(first.found?.menuLinks || [])];
@@ -225,6 +235,19 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
         await p2.page.close();
       }
       if (queue.length) log(job, `بقيت ${queue.length} صفحة لم تُزحف (حد ${maxPages} صفحة أو 12 دقيقة)`);
+      // lazily loaded app chunks of pages that were never opened (e.g. Angular "chunk-XXXX.js"): fetch every chunk the saved code names, so the copy can open those pages too
+      if (useSession && !clean) {
+        try {
+          const rp = await br.newPage(); const have = new Set(Object.keys(ctx.assets).map((u) => { try { return new URL(u).pathname; } catch { return u; } })); let added = 0;
+          for (let round = 0; round < 4; round++) {
+            const want = new Set();
+            for (const [u, rel] of Object.entries(ctx.assets)) { if (!/\.m?js(\?|$)/.test(u) || new URL(u).origin !== ctx.final.origin) continue; let txt = ""; try { txt = readFileSync(join(mir, rel), "utf8"); } catch { continue; } for (const m of txt.matchAll(/["'`]\.?\/?((?:chunk|main|polyfills|vendor|runtime|scripts)-?[\w-]*\.m?js)["'`]/g)) if (!have.has("/" + m[1])) want.add(m[1]); }
+            if (!want.size) break;
+            for (const name of want) { have.add("/" + name); try { const r = await rp.request.get(`${ctx.final.origin}/${name}`, { timeout: 30000 }); if (r.ok()) { const body = await r.body(); if (body.length < 80e6 && save(`${ctx.final.origin}/${name}`, body)) { added++; ctx.bytes += body.length; } } } catch { /* optional */ } }
+          }
+          await rp.close(); if (added) log(job, `جُلبت ${added} ملف تطبيق إضافي (صفحات تُحمَّل عند الطلب)`);
+        } catch { /* optional */ }
+      }
       log(job, `اللقطات الأصلية: ${WIDTHS.map(([w]) => w).join(" / ")}px`);
       return `${Object.keys(ctx.assets).length} أصل · ${Object.keys(ctx.apiRec).length} رد API مسجّل · ${Object.keys(ctx.pages).length} صفحة إضافية · لقطات بـ3 عروض`;
     });
@@ -305,10 +328,44 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
       for (const [p, h] of Object.entries(ctx.snapPages || {})) { const f = join(mir, p.replace(/^\/+/, ""), "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, withMenu(localLinks(rewriteHtml(h, ctx.assets, "/")))); delete ctx.pages[p]; }
       for (const [p, h] of Object.entries(ctx.pages)) { const f = join(mir, p.replace(/^\/+/, ""), "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, ctx.snap ? withMenu(rewriteHtml(h, ctx.assets, "/")) : rewriteHtml(h, ctx.assets, "/")); }
       writeFileSync(join(out, "serve.config.json"), JSON.stringify({ origin: ctx.final.origin, host: ctx.final.hostname, offline: !!useSession }));
-      { const hosts = [...(ctx.apiHosts || [])]; const inj = `<script>(function(){var H=${JSON.stringify(hosts)},L=${JSON.stringify(ctx.local || {}).replace(/</g, "\u003c")};try{for(var k in L)if(localStorage.getItem(k)==null)localStorage.setItem(k,L[k]);}catch(e){}function fx(u){try{var x=new URL(u,location.href);if(H.indexOf(x.host)>-1)return "/__proxy/"+x.host+x.pathname+x.search;}catch(e){}return u;}var f=window.fetch;window.fetch=function(i,o){if(typeof i==="string")i=fx(i);else if(i&&i.url){var n=fx(i.url);if(n!==i.url)i=new Request(n,i);}return f.call(this,i,o);};var oo=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){arguments[1]=fx(u);return oo.apply(this,arguments);};})();</script>`; writeFileSync(join(out, "capture", "inject.html"), inj); }
+      // signed-in copies offer Arabic and English only: trim the recorded list of enabled languages
+      if (useSession) for (const [k, v] of Object.entries(ctx.apiRec)) {
+        if (!/languages/i.test(k) || !/json/i.test(v.ct || "")) continue;
+        try {
+          const j = JSON.parse(Buffer.from(v.body, "base64").toString("utf8")); let changed = false;
+          const trim = (arr) => { if (!Array.isArray(arr) || arr.length < 3) return arr; const iso = (o) => String(o?.isoCode ?? o?.code ?? o?.iso ?? o?.lang ?? "").toLowerCase(); const keep = arr.filter((o) => /^(ar|en)\b/.test(iso(o))); if (keep.length && keep.length < arr.length) { changed = true; return keep; } return arr; };
+          if (Array.isArray(j)) { const r = trim(j); if (changed) v.body = Buffer.from(JSON.stringify(r)).toString("base64"); }
+          else if (j && typeof j === "object") { for (const f of Object.keys(j)) if (Array.isArray(j[f])) j[f] = trim(j[f]); if (changed) v.body = Buffer.from(JSON.stringify(j)).toString("base64"); }
+        } catch { /* not JSON */ }
+      }
+      { const hosts = [...(ctx.apiHosts || [])]; const inj = `<script>(function(){var H=${JSON.stringify(hosts)},L=${JSON.stringify(ctx.local || {}).replace(/</g, "\u003c")},CK=${JSON.stringify(ctx.fakeCookies || {}).replace(/</g, "\u003c")},SS=${JSON.stringify(ctx.sess || {}).replace(/</g, "\u003c")};try{for(var c in CK)document.cookie=c+"="+CK[c]+";path=/;max-age=31536000";for(var j in SS)if(sessionStorage.getItem(j)==null)sessionStorage.setItem(j,SS[j]);}catch(e){}try{for(var k in L)if(localStorage.getItem(k)==null)localStorage.setItem(k,L[k]);}catch(e){}function fx(u){try{var x=new URL(u,location.href);if(H.indexOf(x.host)>-1)return "/__proxy/"+x.host+x.pathname+x.search;}catch(e){}return u;}var f=window.fetch;window.fetch=function(i,o){if(typeof i==="string")i=fx(i);else if(i&&i.url){var n=fx(i.url);if(n!==i.url)i=new Request(n,i);}return f.call(this,i,o);};var oo=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){arguments[1]=fx(u);return oo.apply(this,arguments);};})();</script>`; writeFileSync(join(out, "capture", "inject.html"), inj); }
       writeFileSync(join(out, "capture", "api.json"), JSON.stringify(ctx.apiRec)); writeFileSync(join(out, "capture", "assets.json"), JSON.stringify(ctx.assets));
       copyFileSync(join(HERE, "mirror-handler.mjs"), join(out, "mirror-handler.mjs"));
-      writeFileSync(join(out, "serve.mjs"), `import http from "node:http";import fs from "node:fs";import path from "node:path";import {fileURLToPath} from "node:url";import {makeHandler} from "./mirror-handler.mjs";\nconst d=path.dirname(fileURLToPath(import.meta.url));const cfg=JSON.parse(fs.readFileSync(path.join(d,"serve.config.json"),"utf8"));\nconst af=path.join(d,"capture","api.json");const api=fs.existsSync(af)?JSON.parse(fs.readFileSync(af,"utf8")):{};\nhttp.createServer(makeHandler({root:path.join(d,"mirror"),origin:cfg.origin,host:cfg.host,api,offline:cfg.offline,inject:fs.existsSync(path.join(d,"capture","inject.html"))?fs.readFileSync(path.join(d,"capture","inject.html"),"utf8"):""})).listen(process.env.PORT||8080,()=>console.log("running on port "+(process.env.PORT||8080)));\n`);
+      // Signed-in copy, best form: run the site's OWN app from the saved files, answering its API calls from the recordings.
+      // Menus, language/theme switches and navigation then behave like the original. It is kept only if a headless run proves it
+      // renders the signed-in page; otherwise the static snapshot stays (menus there cannot work).
+      ctx.liveMode = false;
+      if (useSession && ctx.html && !clean) {
+        const moved = []; let snapIdx = ""; let srv = null, b2 = null;
+        try {
+          snapIdx = readFileSync(join(mir, "index.html"), "utf8");
+          const liveHtml = rewriteHtml(ctx.html, ctx.assets).replace(/<base[^>]*>/gi, "").replace(/<head[^>]*>/i, (m) => m + '<base href="/">');
+          const tops = new Set([...Object.keys(ctx.snapPages || {}), ...Object.keys(ctx.pages || {})].filter((x) => x && x !== "/"));
+          for (const pth of tops) { const from = join(mir, pth.replace(/^\/+/, "")); if (existsSync(from)) { const to = join(mir, "_static", pth.replace(/^\/+/, "")); mkdirSync(dirname(to), { recursive: true }); cpSync(from, to, { recursive: true }); rmSync(from, { recursive: true, force: true }); moved.push([from, to]); } }
+          writeFileSync(join(mir, "snapshot.html"), snapIdx); writeFileSync(join(mir, "index.html"), liveHtml);
+          srv = http.createServer(makeHandler({ root: mir, origin: ctx.final.origin, host: ctx.final.hostname, api: ctx.apiRec, offline: true, landing: ctx.final.pathname, inject: readFileSync(join(out, "capture", "inject.html"), "utf8") }));
+          await new Promise((r) => srv.listen(0, "127.0.0.1", r));
+          b2 = await chromium.launch({ executablePath: findBrowser(), headless: true }); const pg = await b2.newPage({ viewport: { width: 1280, height: 800 } });
+          await pg.goto(`http://127.0.0.1:${srv.address().port}/`, { waitUntil: "networkidle", timeout: 40000 }).catch(() => {}); await pg.waitForTimeout(2500);
+          const txt = await pg.evaluate(() => document.body.innerText.trim()).catch(() => "");
+          ctx.liveMode = txt.length >= Math.max(200, 0.4 * (ctx.info?.text?.length || 0)) && !/\/(login|signin|sign-in)\b/i.test(new URL(pg.url()).pathname) && !/^loading/i.test(txt);
+          if (ctx.liveMode) writeFileSync(join(out, "serve.config.json"), JSON.stringify({ origin: ctx.final.origin, host: ctx.final.hostname, offline: true, landing: ctx.final.pathname }));
+          log(job, ctx.liveMode ? `التشغيل الحي نجح: تطبيق الموقع نفسه يعمل من الملفات المحفوظة (${txt.length} حرف ظاهر)` : `التشغيل الحي لم ينجح (${txt.length} حرف ظاهر): بقيت اللقطة الثابتة`);
+        } catch (e) { log(job, "تعذّر اختبار التشغيل الحي: " + String(e.message).slice(0, 80)); }
+        finally { try { await b2?.close(); } catch { /* ignore */ } try { srv?.close(); } catch { /* ignore */ } }
+        if (!ctx.liveMode) { for (const [from, to] of moved) { try { mkdirSync(dirname(from), { recursive: true }); cpSync(to, from, { recursive: true }); } catch { /* ignore */ } } if (snapIdx) writeFileSync(join(mir, "index.html"), snapIdx); rmSync(join(mir, "snapshot.html"), { force: true }); rmSync(join(mir, "_static"), { recursive: true, force: true }); }
+      }
+      writeFileSync(join(out, "serve.mjs"), `import http from "node:http";import fs from "node:fs";import path from "node:path";import {fileURLToPath} from "node:url";import {makeHandler} from "./mirror-handler.mjs";\nconst d=path.dirname(fileURLToPath(import.meta.url));const cfg=JSON.parse(fs.readFileSync(path.join(d,"serve.config.json"),"utf8"));\nconst af=path.join(d,"capture","api.json");const api=fs.existsSync(af)?JSON.parse(fs.readFileSync(af,"utf8")):{};\nhttp.createServer(makeHandler({root:path.join(d,"mirror"),origin:cfg.origin,host:cfg.host,api,offline:cfg.offline,landing:cfg.landing,inject:fs.existsSync(path.join(d,"capture","inject.html"))?fs.readFileSync(path.join(d,"capture","inject.html"),"utf8"):""})).listen(process.env.PORT||8080,()=>console.log("running on port "+(process.env.PORT||8080)));\n`);
       try {
         const F = ctx.features || {}; const md = [`# الميزات والأدوات المرصودة في ${base.hostname}`, "", `${Object.keys(F).length} صفحة. المصدر: ما ظهر فعلاً للمتصفح (عناوين، قوائم، أزرار، حقول، جداول، رسوم).`, ""];
         for (const [p, f] of Object.entries(F)) { if (!f) continue; md.push(`## ${p}  —  ${f.title || ""}`, f.headings.length ? "**العناوين:** " + f.headings.join(" · ") : "", f.nav.length ? "**القائمة:** " + f.nav.join(" · ") : "", f.buttons.length ? "**الأزرار:** " + f.buttons.join(" · ") : "", f.inputs.length ? "**الحقول:** " + f.inputs.join(" · ") : "", ...f.tables.map((t) => "**جدول:** " + t.join(" | ")), f.charts ? `**رسوم/كانفاس:** ${f.charts}` : "", f.cards.length ? "**بطاقات:** " + f.cards.join(" · ") : "", ""); }
