@@ -52,7 +52,7 @@ export async function featureScan(page) {
 // ---------- click-through discovery of JS-routed pages ----------
 // Only navigation-looking controls inside menus/sidebars are clicked; anything that creates, changes, sends or pays is skipped,
 // and every non-GET request (except GraphQL queries) is blocked while exploring, so nothing can be modified on the site.
-const MUTATING = /(log-?out|sign-?out|delete|remove|destroy|create|new\b|add\b|invite|upgrade|buy|pay|purchase|subscribe|save|publish|send|submit|generate|import|upload|duplicate|share|cancel|trash|archive|deactivate|disconnect|revoke|حذف|إنشاء|انشاء|جديد|إضافة|اضافة|دعوة|ترقية|شراء|دفع|حفظ|نشر|إرسال|ارسال|خروج|^(en|de|ar|fr|es|it|tr)$|deutsch|english|français|español|العربية|language|lang\b|theme|dark|light|appearance|mode\b|اللغة|المظهر)/i;
+const MUTATING = /(log-?out|sign-?out|delete|remove|destroy|create|new\b|add\b|invite|upgrade|buy|pay|purchase|subscribe|save|publish|send|submit|generate|import|upload|duplicate|share|cancel|trash|archive|deactivate|disconnect|revoke|حذف|إنشاء|انشاء|جديد|إضافة|اضافة|دعوة|ترقية|شراء|دفع|حفظ|نشر|إرسال|ارسال|خروج|abmelden|ausloggen|dunkel|helles|löschen|entfernen|speichern|senden|hinzufügen|erstellen|déconnexion|cerrar sesión|^(en|de|ar|fr|es|it|tr)$|deutsch|english|français|español|العربية|language|lang\b|theme|dark|light|appearance|mode\b|اللغة|المظهر)/i;
 export async function exploreNav(page, { startUrl, takeSnap, max = 30, log = () => {} }) {
   const origin = new URL(startUrl).origin; const startPath = pathKey(startUrl); const found = [];
   const guard = async (route) => {
@@ -82,7 +82,7 @@ export async function exploreNav(page, { startUrl, takeSnap, max = 30, log = () 
         if (el.closest("form,[class*=ag-chart i],[class*=chart i],[class*=legend i],canvas,svg") || el.matches("[type=submit]")) continue;
         seen.add(t); (el.closest("[id*=sidebar i],[class*=sidebar i],aside") ? side : out).push(t);
       }
-      return [...side, ...out];
+      return side.length ? side : out; // with a sidebar, only sidebar items are clicked (header/user menus hold log-out, language and theme)
     }, MUTATING.source).catch(() => []);
     const done = new Set();
     for (let pass = 0; pass < 3; pass++) {

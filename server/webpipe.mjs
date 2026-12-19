@@ -117,6 +117,12 @@ async function capturePage(br, url, { settleMs, recordApi, ctx, save, challengeW
       if (new URL(page.url()).pathname !== new URL(url).pathname) await page.goto(url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {});
     }
   }
+  // signed-in copies are Arabic or English only: if the saved profile holds another UI language, switch the stored preference to English and reload
+  if (ctx.wantSnap && !ctx.langFixed) {
+    ctx.langFixed = true;
+    const fixed = await page.evaluate(() => { let c = 0; for (const k of Object.keys(localStorage)) if (/^(app)?-?(lang|language|locale)$/i.test(k)) { const v = (localStorage.getItem(k) || "").toLowerCase().replace(/["']/g, ""); if (v && !/^(ar|en)([-_].*)?$/.test(v)) { localStorage.setItem(k, "en"); c++; } } return c; }).catch(() => 0);
+    if (fixed) await page.goto(url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {});
+  }
   // a challenge page resolves itself in a real browser (non-interactive checks); wait for the real site to replace it
   let blocked = null, told = false; const t0 = Date.now();
   while (Date.now() - t0 < challengeWaitMs) { const cur = await page.content().catch(() => ""); blocked = isChallenge(cur); if (!blocked) break; if (!told) { told = true; onWait?.(); } await page.waitForTimeout(1500); }
