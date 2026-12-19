@@ -1,0 +1,410 @@
+{
+ "overall": 91,
+ "visual": 92,
+ "structure": 84,
+ "rendered": 100,
+ "pages": [
+  {
+   "path": "/main/landing-page",
+   "visual": 85,
+   "structure": 43,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 71
+  },
+  {
+   "path": "/main/school-management/schools",
+   "visual": 90,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 93
+  },
+  {
+   "path": "/main/program-management/programs",
+   "visual": 92,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/main/class-management/classes",
+   "visual": 88,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 92
+  },
+  {
+   "path": "/main/course-management/courses",
+   "visual": 91,
+   "structure": 5,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 58
+  },
+  {
+   "path": "/main/instructor-management/instructors",
+   "visual": 86,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 92
+  },
+  {
+   "path": "/main/learner-management/learners",
+   "visual": 88,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 92
+  },
+  {
+   "path": "/main/program-management/game-content",
+   "visual": 91,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/main/out-of-scope",
+   "visual": 87,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 92
+  },
+  {
+   "path": "/main/noise-word-handling/library",
+   "visual": 93,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/main/avatar-configuration/personalization",
+   "visual": 89,
+   "structure": 56,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 78
+  },
+  {
+   "path": "/main/students-exams/list",
+   "visual": 86,
+   "structure": 92,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 91
+  },
+  {
+   "path": "/main/user-management/user-list",
+   "visual": 96,
+   "structure": 50,
+   "rendered": 1,
+   "missingApi": 1,
+   "score": 78
+  },
+  {
+   "path": "/main/academic-configuration/academic-years",
+   "visual": 92,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/main/master-management-v2/menus",
+   "visual": 88,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 92
+  },
+  {
+   "path": "/main/audit-trail",
+   "visual": 94,
+   "structure": 92,
+   "rendered": 1,
+   "missingApi": 2,
+   "score": 94
+  },
+  {
+   "path": "/main/noise-word-handling",
+   "visual": 99,
+   "structure": 0,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 60
+  },
+  {
+   "path": "/main/noise-word-handling/logs",
+   "visual": 91,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/",
+   "visual": 93,
+   "structure": null,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 96
+  },
+  {
+   "path": "/main/user-experience",
+   "visual": 93,
+   "structure": 95,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/main/avatar-configuration",
+   "visual": 97,
+   "structure": 83,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 92
+  },
+  {
+   "path": "/main/camera-settings",
+   "visual": 95,
+   "structure": 88,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 93
+  },
+  {
+   "path": "/main/avatar-configuration/language-definition",
+   "visual": 91,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/main/academic-configuration",
+   "visual": 99,
+   "structure": 67,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 86
+  },
+  {
+   "path": "/main/academic-configuration/terms",
+   "visual": 94,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 96
+  },
+  {
+   "path": "/main/system-configuration/platform-features",
+   "visual": 92,
+   "structure": 88,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 92
+  },
+  {
+   "path": "/main/faq",
+   "visual": 89,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/main/faq-categories",
+   "visual": 94,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 96
+  },
+  {
+   "path": "/main/program-management/program-stages",
+   "visual": 92,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/main/program-management/subjects",
+   "visual": 88,
+   "structure": 97,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/main/program-management/topics",
+   "visual": 87,
+   "structure": 97,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/main/program-management/lessons",
+   "visual": 86,
+   "structure": 97,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 93
+  },
+  {
+   "path": "/main/program-management/learning-objectives",
+   "visual": 86,
+   "structure": 97,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 93
+  },
+  {
+   "path": "/main/learner-management",
+   "visual": 97,
+   "structure": 83,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 92
+  },
+  {
+   "path": "/main/learner-management/program-enrollments",
+   "visual": 90,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/main/students-exams/discrepancies",
+   "visual": 91,
+   "structure": 92,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 93
+  },
+  {
+   "path": "/main/instructor-management",
+   "visual": 86,
+   "structure": 83,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 88
+  },
+  {
+   "path": "/main/instructor-management/guidance",
+   "visual": 92,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/main/class-management",
+   "visual": 99,
+   "structure": 67,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 86
+  },
+  {
+   "path": "/main/user-management/roles",
+   "visual": 90,
+   "structure": 97,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/main/user-management/user-role-mapping",
+   "visual": 95,
+   "structure": 94,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 96
+  },
+  {
+   "path": "/main/user-management/user-groups",
+   "visual": 96,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 97
+  },
+  {
+   "path": "/main/master-management-v2",
+   "visual": 99,
+   "structure": 67,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 86
+  },
+  {
+   "path": "/main/landing-list/MOD001",
+   "visual": 95,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/main/MOD001/form/create",
+   "visual": 98,
+   "structure": 67,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 86
+  },
+  {
+   "path": "/main/user-management/user-add",
+   "visual": 93,
+   "structure": 81,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 90
+  },
+  {
+   "path": "/main/user-management/role-add",
+   "visual": 96,
+   "structure": 89,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/main/user-management/user-groups/add",
+   "visual": 96,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 96
+  },
+  {
+   "path": "/main/smtp-configuration/add",
+   "visual": 95,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/main/smtp-configuration",
+   "visual": 91,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  }
+ ],
+ "pagesCount": 50,
+ "missingApi": 3
+}

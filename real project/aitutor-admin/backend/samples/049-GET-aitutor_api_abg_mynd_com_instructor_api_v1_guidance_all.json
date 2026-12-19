@@ -1,0 +1,90 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/instructor/api/v1/guidance/all",
+ "response": {
+  "data": [
+   {
+    "id": "019d5fda-7c87-7182-9c0b-2a871579311b",
+    "titleEn": "Maths 101 Exam Docs",
+    "titleNative": "وثائق امتحان الرياضيات 101",
+    "courseId": null,
+    "filePath": "guidance/a6735751-7fa8-46c7-81b8-d2d272675ce8.pdf",
+    "isActive": true,
+    "collectionName": "CLSS-MATHS-101",
+    "isIngested": false,
+    "ingestionStatus": null,
+    "resourceId": null,
+    "resource": null,
+    "createdAt": "2026-04-05T22:54:07.526888",
+    "updatedAt": "2026-04-05T22:54:07.526946",
+    "isDeleted": false
+   },
+   {
+    "id": "019dbe8f-cdd3-74d3-b355-1e8fc87597b6",
+    "titleEn": "English Teacher Guide",
+    "titleNative": "English Teacher Guide",
+    "courseId": "019dbbfa-f5fb-7571-821b-4be39bbafbf9",
+    "filePath": "guidance/ad7ebb43-6cfb-4827-be47-cb46f2c2b56d.pdf",
+    "isActive": true,
+    "collectionName": "English",
+    "isIngested": false,
+    "ingestionStatus": null,
+    "resourceId": null,
+    "resource": null,
+    "createdAt": "2026-04-24T08:16:28.627447",
+    "updatedAt": "2026-04-24T11:16:08.161732",
+    "isDeleted": false
+   },
+   {
+    "id": "019dcb0e-a900-71be-a334-0d0facaca30b",
+    "titleEn": "How To Teach Math",
+    "titleNative": "How To Teach Math",
+    "courseId": "019dbaa6-9d4b-793e-bab4-739fde1ebc23",
+    "filePath": "guidance/abf05052-a6c8-4558-a2cc-9e70f9851666.pdf",
+    "isActive": true,
+    "collectionName": "math_101",
+    "isIngested": false,
+    "ingestionStatus": null,
+    "resourceId": null,
+    "resource": null,
+    "createdAt": "2026-04-26T18:30:28.864589",
+    "updatedAt": "2026-04-26T18:30:28.864607",
+    "isDeleted": false
+   },
+   {
+    "id": "019f8d98-5c51-731b-a15b-6a0431ee17e7",
+    "titleEn": "Accounting Basics Guidance",
+    "titleNative": "Accounting Basics Guidance",
+    "courseId": "019f8aed-3169-7011-ba04-8ff78b9f4a12",
+    "filePath": "guidance/a6447d99-e09d-4da3-966c-690774698c3f.pdf",
+    "isActive": true,
+    "collectionName": "Accounting-Guidance",
+    "isIngested": true,
+    "ingestionStatus": "ingested",
+    "resourceId": "019f8d98-5c50-7069-a079-c4b90fc9bbdb",
+    "resource": {
+     "id": "019f8d98-5c50-7069-a079-c4b90fc9bbdb",
+     "titleEn": "Accounting Basics Guidance",
+     "titleNative": "Accounting Basics Guidance",
+     "description": "Course guidance material",
+     "resourceType": "pdf",
+     "mimeType": "application/pdf",
+     "fileUrl": "guidance/a6447d99-e09d-4da3-966c-690774698c3f.pdf",
+     "fileViewUrl": "https://aitutor-api.abg-mynd.com/media/guidance/a6447d99-e09d-4da3-966c-690774698c3f.pdf",
+     "fileSizeBytes": 222301,
+     "uploadedBy": "system",
+     "status": "ready",
+     "createdAt": "2026-07-23T06:10:00.40718",
+     "updatedAt": "2026-07-23T06:10:00.4072"
+    },
+    "createdAt": "2026-07-23T06:10:00.408830",
+    "updatedAt": "2026-07-23T06:10:00.408840",
+    "isDeleted": false
+   }
+  ],
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

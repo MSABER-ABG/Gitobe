@@ -1,0 +1,16 @@
+{
+ "method": "POST",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/{id}/api/in-app/count",
+ "requestSample": "{\"enityId\":null,\"toInAppId\":\"de0de0de0de0de0de0de0de0de0de0de\"}",
+ "response": {
+  "hasError": false,
+  "status": 200,
+  "data": {
+   "toInAppId": "de0de0de0de0de0de0de0de0de0de0de",
+   "count": 0
+  },
+  "message": "sucess",
+  "errorDetails": null
+ }
+}

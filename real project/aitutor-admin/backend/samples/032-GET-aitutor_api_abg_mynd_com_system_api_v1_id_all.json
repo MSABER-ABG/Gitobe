@@ -1,0 +1,52 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/system/api/v1/{id}/all",
+ "response": {
+  "data": [
+   {
+    "id": "019d31ce-4a0c-735d-883c-83aef8a8d26f",
+    "label": "2026 Academic Year",
+    "startDate": "2026-01-01",
+    "endDate": "2026-12-31",
+    "isCurrent": false,
+    "createdAt": "2026-03-28T00:18:16.206330",
+    "updatedAt": "2026-04-29T16:04:54.504486",
+    "isDeleted": false
+   },
+   {
+    "id": "01a0d7b9-07b0-7c2a-b811-c5f132902b94",
+    "label": "QA-AUTO AcademicYear 592977 EDITED",
+    "startDate": "2030-01-15",
+    "endDate": "2030-01-15",
+    "isCurrent": false,
+    "createdAt": "2026-09-25T08:40:22.707734",
+    "updatedAt": "2026-09-25T08:40:28.285936",
+    "isDeleted": false
+   },
+   {
+    "id": "01a0d7bb-05ed-7a09-8a19-8388e4a4cf53",
+    "label": "QA-AUTO invalid range",
+    "startDate": "2031-12-31",
+    "endDate": "2031-12-31",
+    "isCurrent": false,
+    "createdAt": "2026-09-25T08:42:33.325585",
+    "updatedAt": "2026-09-25T08:42:33.325585",
+    "isDeleted": false
+   },
+   {
+    "id": "019d31ce-a3d6-7eec-ba03-430701303ba2",
+    "label": "2027 Academic Year",
+    "startDate": "2027-01-01",
+    "endDate": "2027-12-31",
+    "isCurrent": true,
+    "createdAt": "2026-03-28T00:18:39.190099",
+    "updatedAt": "2026-09-25T11:51:20.897714",
+    "isDeleted": false
+   }
+  ],
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

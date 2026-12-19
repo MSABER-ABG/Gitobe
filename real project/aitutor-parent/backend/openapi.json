@@ -1,0 +1,2027 @@
+{
+ "openapi": "3.0.3",
+ "info": {
+  "title": "aitutor-parent.abg-mynd.com — observed backend contract",
+  "version": "observed",
+  "description": "Inferred by Gitobe from traffic seen in the browser. Not the server's own spec."
+ },
+ "paths": {
+  "/assets/i18n/translation_en.json": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "—": {
+           "type": "string"
+          },
+          "-- Select Learner --": {
+           "type": "string"
+          },
+          "8 AM": {
+           "type": "string"
+          },
+          "10 AM": {
+           "type": "string"
+          },
+          "12 PM": {
+           "type": "string"
+          },
+          "2 PM": {
+           "type": "string"
+          },
+          "4 PM": {
+           "type": "string"
+          },
+          "6 PM": {
+           "type": "string"
+          },
+          "Academic Year": {
+           "type": "string"
+          },
+          "Action": {
+           "type": "string"
+          },
+          "Active days this month": {
+           "type": "string"
+          },
+          "Active Days": {
+           "type": "string"
+          },
+          "Algebra basics": {
+           "type": "string"
+          },
+          "All Time": {
+           "type": "string"
+          },
+          "Areas for Improvement": {
+           "type": "string"
+          },
+          "Areas to Improve": {
+           "type": "string"
+          },
+          "Attention": {
+           "type": "string"
+          },
+          "Average Session Length": {
+           "type": "string"
+          },
+          "Average Performance Across Quizzes": {
+           "type": "string"
+          },
+          "Average Quiz Score": {
+           "type": "string"
+          },
+          "Back to Classes": {
+           "type": "string"
+          },
+          "Basic arithmetic": {
+           "type": "string"
+          },
+          "By Topic Performance": {
+           "type": "string"
+          },
+          "Break interval": {
+           "type": "string"
+          },
+          "Break Reminder": {
+           "type": "string"
+          },
+          "Cancel": {
+           "type": "string"
+          },
+          "Chats": {
+           "type": "string"
+          },
+          "Child Reports": {
+           "type": "string"
+          },
+          "Child Feedback": {
+           "type": "string"
+          },
+          "Child Feedbacks": {
+           "type": "string"
+          },
+          "Class Name": {
+           "type": "string"
+          },
+          "Classes": {
+           "type": "string"
+          },
+          "Contact details": {
+           "type": "string"
+          },
+          "Contacts": {
+           "type": "string"
+          },
+          "Course Enrollments": {
+           "type": "string"
+          },
+          "Course Name": {
+           "type": "string"
+          },
+          "Courses": {
+           "type": "string"
+          },
+          "Current Learner Safety Indicator": {
+           "type": "string"
+          },
+          "Current login streak": {
+           "type": "string"
+          },
+          "Dashboard": {
+           "type": "string"
+          },
+          "Date": {
+           "type": "string"
+          },
+          "Date Generated": {
+           "type": "string"
+          },
+          "days": {
+           "type": "string"
+          },
+          "Download PDF": {
+           "type": "string"
+          },
+          "Download": {
+           "type": "string"
+          },
+          "View Report": {
+           "type": "string"
+          },
+          "Disabled": {
+           "type": "string"
+          },
+          "Email": {
+           "type": "string"
+          },
+          "Enabled": {
+           "type": "string"
+          },
+          "Engagement": {
+           "type": "string"
+          },
+          "Engagement Heatmap": {
+           "type": "string"
+          },
+          "Engagement Overview": {
+           "type": "string"
+          },
+          "English": {
+           "type": "string"
+          },
+          "Enrolled Classes": {
+           "type": "string"
+          },
+          "Essay writing tips": {
+           "type": "string"
+          },
+          "Every": {
+           "type": "string"
+          },
+          "Every 1 hour": {
+           "type": "string"
+          },
+          "Every 30 minutes": {
+           "type": "string"
+          },
+          "Every 45 minutes": {
+           "type": "string"
+          },
+          "Failed": {
+           "type": "string"
+          },
+          "Failed to generate child report.": {
+           "type": "string"
+          },
+          "Failed to load child reports.": {
+           "type": "string"
+          },
+          "Failed to load learner feedback.": {
+           "type": "string"
+          },
+          "Failed to load classes.": {
+           "type": "string"
+          },
+          "Failed to load course enrollments.": {
+           "type": "string"
+          },
+          "Failed to load learners.": {
+           "type": "string"
+          },
+          "Failed to load time stats.": {
+           "type": "string"
+          },
+          "Filter": {
+           "type": "string"
+          },
+          "Full Academic": {
+           "type": "string"
+          },
+          "Generate": {
+           "type": "string"
+          },
+          "Generate Child Report": {
+           "type": "string"
+          },
+          "Generating...": {
+           "type": "string"
+          },
+          "Geography": {
+           "type": "string"
+          },
+          "Goals": {
+           "type": "string"
+          },
+          "Grammar usage": {
+           "type": "string"
+          },
+          "Hello": {
+           "type": "string"
+          },
+          "History": {
+           "type": "string"
+          },
+          "Hours on Portal": {
+           "type": "string"
+          },
+          "ID": {
+           "type": "string"
+          },
+          "Improving": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/ace-common/api/security/screen": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "data": {
+           "type": "object",
+           "properties": {
+            "sections": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "configId": {
+                "type": "integer"
+               },
+               "key": {
+                "type": "string"
+               },
+               "label": {
+                "type": "string"
+               },
+               "order": {
+                "type": "integer"
+               },
+               "fields": {
+                "type": "array",
+                "items": {
+                 "type": "object",
+                 "properties": {
+                  "key": {
+                   "type": "string"
+                  },
+                  "label": {
+                   "type": "string"
+                  },
+                  "inputType": {
+                   "type": "string"
+                  },
+                  "value": {
+                   "type": "string"
+                  },
+                  "helpText": {
+                   "type": "null"
+                  },
+                  "minValue": {
+                   "type": "null"
+                  },
+                  "maxValue": {
+                   "type": "null"
+                  },
+                  "options": {
+                   "type": "array",
+                   "items": {}
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          },
+          "code": {
+           "type": "integer"
+          },
+          "message": {
+           "type": "string"
+          },
+          "devMessage": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/ace-common/api/languages/enabled": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "data": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "id": {
+              "type": "integer"
+             },
+             "languageName": {
+              "type": "string"
+             },
+             "isoCode": {
+              "type": "string"
+             },
+             "rtl": {
+              "type": "boolean"
+             },
+             "enabled": {
+              "type": "boolean"
+             }
+            }
+           }
+          },
+          "code": {
+           "type": "integer"
+          },
+          "message": {
+           "type": "string"
+          },
+          "devMessage": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/auth/refreshToken": {
+   "get": {
+    "parameters": [
+     {
+      "name": "refreshToken",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "object",
+           "properties": {
+            "accessToken": {
+             "type": "string"
+            },
+            "apiDomain": {
+             "type": "null"
+            },
+            "expiresIn": {
+             "type": "integer"
+            },
+            "firstName": {
+             "type": "null"
+            },
+            "emailId": {
+             "type": "null"
+            },
+            "userName": {
+             "type": "null"
+            },
+            "institutionId": {
+             "type": "null"
+            },
+            "isTwoFA": {
+             "type": "null"
+            },
+            "lastName": {
+             "type": "null"
+            },
+            "logo": {
+             "type": "null"
+            },
+            "pwdForceUrl": {
+             "type": "boolean"
+            },
+            "refreshToken": {
+             "type": "null"
+            },
+            "logOutTime": {
+             "type": "null"
+            },
+            "tokenType": {
+             "type": "null"
+            },
+            "twoFaUrl": {
+             "type": "null"
+            },
+            "identity": {
+             "type": "null"
+            },
+            "isWarningUser": {
+             "type": "null"
+            },
+            "lastLoginDate": {
+             "type": "null"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/{id}/api/in-app/count": {
+   "post": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "hasError": {
+           "type": "boolean"
+          },
+          "status": {
+           "type": "integer"
+          },
+          "data": {
+           "type": "object",
+           "properties": {
+            "toInAppId": {
+             "type": "string"
+            },
+            "count": {
+             "type": "integer"
+            }
+           }
+          },
+          "message": {
+           "type": "string"
+          },
+          "errorDetails": {
+           "type": "null"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/user/get-user-profile": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "object",
+           "properties": {
+            "userName": {
+             "type": "string"
+            },
+            "emailId": {
+             "type": "string"
+            },
+            "firstName": {
+             "type": "string"
+            },
+            "lastName": {
+             "type": "string"
+            },
+            "status": {
+             "type": "boolean"
+            },
+            "roleList": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "roleName": {
+                "type": "string"
+               },
+               "roleIdentity": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/ace-common/api/portals/default-language/current": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "data": {
+           "type": "object",
+           "properties": {
+            "appVar": {
+             "type": "string"
+            },
+            "defaultLanguageCode": {
+             "type": "string"
+            }
+           }
+          },
+          "code": {
+           "type": "integer"
+          },
+          "message": {
+           "type": "string"
+          },
+          "devMessage": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/user/get-password-policy": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/ace-common/api/menus/portal-order/current-user": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "data": {
+           "type": "object",
+           "properties": {
+            "24": {
+             "type": "integer"
+            },
+            "182": {
+             "type": "integer"
+            },
+            "211": {
+             "type": "integer"
+            },
+            "416": {
+             "type": "integer"
+            }
+           }
+          },
+          "code": {
+           "type": "integer"
+          },
+          "message": {
+           "type": "string"
+          },
+          "devMessage": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/ace-common/api/menus": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "data": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "id": {
+              "type": "integer"
+             },
+             "pageName": {
+              "type": "string"
+             },
+             "hasChildren": {
+              "type": "boolean"
+             },
+             "isDefault": {
+              "type": "boolean"
+             },
+             "isActive": {
+              "type": "boolean"
+             },
+             "route": {
+              "type": "string"
+             },
+             "icon": {
+              "oneOf": [
+               {
+                "oneOf": [
+                 {
+                  "oneOf": [
+                   {
+                    "oneOf": [
+                     {
+                      "oneOf": [
+                       {
+                        "oneOf": [
+                         {
+                          "type": "string"
+                         },
+                         {
+                          "type": "null"
+                         }
+                        ]
+                       },
+                       {
+                        "type": "string"
+                       }
+                      ]
+                     },
+                     {
+                      "type": "string"
+                     }
+                    ]
+                   },
+                   {
+                    "type": "null"
+                   }
+                  ]
+                 },
+                 {
+                  "type": "string"
+                 }
+                ]
+               },
+               {
+                "type": "string"
+               }
+              ]
+             },
+             "ref": {
+              "oneOf": [
+               {
+                "oneOf": [
+                 {
+                  "oneOf": [
+                   {
+                    "type": "string"
+                   },
+                   {
+                    "type": "null"
+                   }
+                  ]
+                 },
+                 {
+                  "type": "null"
+                 }
+                ]
+               },
+               {
+                "type": "string"
+               }
+              ]
+             },
+             "menuGroup": {
+              "type": "string"
+             },
+             "parentMenuId": {
+              "type": "null"
+             },
+             "children": {
+              "type": "array",
+              "items": {
+               "oneOf": [
+                {},
+                {
+                 "type": "object",
+                 "properties": {
+                  "id": {
+                   "type": "integer"
+                  },
+                  "pageName": {
+                   "type": "string"
+                  },
+                  "hasChildren": {
+                   "type": "boolean"
+                  },
+                  "isDefault": {
+                   "type": "boolean"
+                  },
+                  "isActive": {
+                   "type": "boolean"
+                  },
+                  "route": {
+                   "type": "string"
+                  },
+                  "icon": {
+                   "type": "null"
+                  },
+                  "ref": {
+                   "type": "string"
+                  },
+                  "menuGroup": {
+                   "type": "string"
+                  },
+                  "parentMenuId": {
+                   "type": "integer"
+                  },
+                  "children": {
+                   "type": "array",
+                   "items": {}
+                  }
+                 }
+                }
+               ]
+              }
+             }
+            }
+           }
+          },
+          "code": {
+           "type": "integer"
+          },
+          "message": {
+           "type": "string"
+          },
+          "devMessage": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/learner/api/guardians/{id}/learners": {
+   "get": {
+    "parameters": [
+     {
+      "name": "page",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "size",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "sort",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "403": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "code": {
+           "type": "integer"
+          },
+          "status": {
+           "type": "string"
+          },
+          "message": {
+           "type": "string"
+          },
+          "data": {
+           "type": "null"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/learner/api/parent-reports": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "403": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "code": {
+           "type": "integer"
+          },
+          "status": {
+           "type": "string"
+          },
+          "message": {
+           "type": "string"
+          },
+          "data": {
+           "type": "null"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/event/api/v1/events/my": {
+   "get": {
+    "parameters": [
+     {
+      "name": "startDate",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "endDate",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "data": {
+           "type": "array",
+           "items": {}
+          },
+          "code": {
+           "type": "integer"
+          },
+          "message": {
+           "type": "string"
+          },
+          "devMessage": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/learner/api/guardians/{id}/{id}": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "403": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "code": {
+           "type": "integer"
+          },
+          "status": {
+           "type": "string"
+          },
+          "message": {
+           "type": "string"
+          },
+          "data": {
+           "type": "null"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/ace-common/api/portals": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "data": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "portalId": {
+              "type": "integer"
+             },
+             "projectId": {
+              "type": "integer"
+             },
+             "projectName": {
+              "type": "string"
+             },
+             "projectVar": {
+              "type": "string"
+             },
+             "appVar": {
+              "type": "string"
+             },
+             "portalName": {
+              "type": "string"
+             },
+             "portalUrl": {
+              "type": "string"
+             },
+             "defaultLanguageCode": {
+              "type": "null"
+             }
+            }
+           }
+          },
+          "code": {
+           "type": "integer"
+          },
+          "message": {
+           "type": "string"
+          },
+          "devMessage": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/case-rule-common/api/generic/module-config": {
+   "get": {
+    "parameters": [
+     {
+      "name": "moduleCode",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "404": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "timestamp": {
+           "type": "string"
+          },
+          "status": {
+           "type": "integer"
+          },
+          "error": {
+           "type": "string"
+          },
+          "path": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/new-case-mgmt/casemanagement//api/case/getModuleList": {
+   "get": {
+    "parameters": [
+     {
+      "name": "locale",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "moduleId",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "role",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "404": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "timestamp": {
+           "type": "string"
+          },
+          "status": {
+           "type": "integer"
+          },
+          "error": {
+           "type": "string"
+          },
+          "path": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/new-case-mgmt/casemanagement//api/generic/{id}": {
+   "get": {
+    "parameters": [
+     {
+      "name": "catgId",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "404": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "timestamp": {
+           "type": "string"
+          },
+          "status": {
+           "type": "integer"
+          },
+          "error": {
+           "type": "string"
+          },
+          "path": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/user/list": {
+   "post": {
+    "parameters": [
+     {
+      "name": "skip",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "emailId": {
+              "type": "string"
+             },
+             "firstName": {
+              "type": "string"
+             },
+             "lastName": {
+              "type": "string"
+             },
+             "status": {
+              "type": "boolean"
+             },
+             "roleList": {
+              "type": "array",
+              "items": {
+               "type": "object",
+               "properties": {
+                "roleName": {
+                 "type": "string"
+                },
+                "roleIdentity": {
+                 "type": "string"
+                }
+               }
+              }
+             },
+             "isTwoFactorAuthentication": {
+              "type": "boolean"
+             },
+             "userAccountStatus": {
+              "type": "boolean"
+             },
+             "identity": {
+              "type": "string"
+             },
+             "mobileNumber": {
+              "type": "string"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/user/get-unMappedCompany": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "object",
+           "properties": {
+            "mappedCompany": {
+             "type": "array",
+             "items": {}
+            },
+            "unMappedCompany": {
+             "type": "array",
+             "items": {}
+            },
+            "isTwoFactorAuthentication": {
+             "type": "boolean"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/authority/isAddUserAllowed": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "boolean"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/user/{id}": {
+   "post": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "array",
+           "items": {}
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/role/get-roles-list": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "roleName": {
+              "type": "string"
+             },
+             "roleIdentity": {
+              "type": "string"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/authority/isAddRoleAllowed": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "boolean"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/role/undefined/get-role/false": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "object",
+           "properties": {
+            "identity": {
+             "type": "null"
+            },
+            "userRoleName": {
+             "type": "null"
+            },
+            "active": {
+             "type": "boolean"
+            },
+            "isActive": {
+             "type": "null"
+            },
+            "roleDescription": {
+             "type": "null"
+            },
+            "mappedModules": {
+             "type": "array",
+             "items": {}
+            },
+            "unMappedModules": {
+             "type": "array",
+             "items": {
+              "type": "object",
+              "properties": {
+               "identity": {
+                "type": "string"
+               },
+               "name": {
+                "type": "string"
+               },
+               "active": {
+                "type": "boolean"
+               },
+               "submoduleList": {
+                "type": "array",
+                "items": {
+                 "type": "object",
+                 "properties": {
+                  "identity": {
+                   "type": "string"
+                  },
+                  "name": {
+                   "type": "string"
+                  },
+                  "active": {
+                   "type": "boolean"
+                  },
+                  "subListname": {
+                   "type": "null"
+                  },
+                  "submoduleinSubList": {
+                   "oneOf": [
+                    {
+                     "type": "null"
+                    },
+                    {
+                     "oneOf": [
+                      {
+                       "oneOf": [
+                        {
+                         "oneOf": [
+                          {
+                           "type": "array",
+                           "items": {
+                            "type": "object",
+                            "properties": {}
+                           }
+                          },
+                          {
+                           "type": "null"
+                          }
+                         ]
+                        },
+                        {
+                         "type": "array",
+                         "items": {
+                          "type": "object",
+                          "properties": {}
+                         }
+                        }
+                       ]
+                      },
+                      {
+                       "type": "null"
+                      }
+                     ]
+                    }
+                   ]
+                  },
+                  "operationsList": {
+                   "oneOf": [
+                    {
+                     "type": "array",
+                     "items": {
+                      "type": "object",
+                      "properties": {}
+                     }
+                    },
+                    {
+                     "oneOf": [
+                      {
+                       "oneOf": [
+                        {
+                         "oneOf": [
+                          {
+                           "type": "null"
+                          },
+                          {
+                           "type": "array",
+                           "items": {
+                            "type": "object",
+                            "properties": {}
+                           }
+                          }
+                         ]
+                        },
+                        {
+                         "type": "null"
+                        }
+                       ]
+                      },
+                      {
+                       "type": "array",
+                       "items": {
+                        "type": "object",
+                        "properties": {}
+                       }
+                      }
+                     ]
+                    }
+                   ]
+                  }
+                 }
+                }
+               },
+               "moduleId": {
+                "type": "integer"
+               }
+              }
+             }
+            },
+            "roleIdentity": {
+             "type": "null"
+            },
+            "createdDate": {
+             "type": "null"
+            },
+            "createdBy": {
+             "type": "null"
+            },
+            "modifiedDate": {
+             "type": "null"
+            },
+            "modifiedBy": {
+             "type": "null"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/user/total": {
+   "post": {
+    "parameters": [
+     {
+      "name": "skip",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "integer"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/role/get-count": {
+   "post": {
+    "parameters": [
+     {
+      "name": "skip",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "integer"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/role/get-access-filter": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "subMenu": {
+              "type": "string"
+             },
+             "subMenuId": {
+              "type": "integer"
+             },
+             "subMenuPageId": {
+              "type": "integer"
+             },
+             "subMenuPage": {
+              "type": "array",
+              "items": {
+               "type": "string"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/sc/api/role/get-roles": {
+   "post": {
+    "parameters": [
+     {
+      "name": "skip",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "content": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "identity": {
+              "type": "string"
+             },
+             "userRoleName": {
+              "type": "string"
+             },
+             "active": {
+              "type": "boolean"
+             },
+             "isActive": {
+              "type": "string"
+             },
+             "roleDescription": {
+              "type": "null"
+             },
+             "mappedModules": {
+              "type": "null"
+             },
+             "unMappedModules": {
+              "type": "null"
+             },
+             "roleIdentity": {
+              "type": "null"
+             },
+             "createdDate": {
+              "type": "null"
+             },
+             "createdBy": {
+              "type": "null"
+             },
+             "modifiedDate": {
+              "type": "null"
+             },
+             "modifiedBy": {
+              "type": "null"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/ace-common/api/user-groups": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "data": {
+           "type": "array",
+           "items": {}
+          },
+          "code": {
+           "type": "integer"
+          },
+          "message": {
+           "type": "string"
+          },
+          "devMessage": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/ace-common/api/smtp-configuration": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "data": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "id": {
+              "type": "integer"
+             },
+             "url": {
+              "type": "string"
+             },
+             "username": {
+              "type": "string"
+             },
+             "password": {
+              "type": "null"
+             },
+             "from": {
+              "type": "string"
+             },
+             "senderName": {
+              "type": "string"
+             },
+             "port": {
+              "type": "integer"
+             },
+             "smtpAuthEnabled": {
+              "type": "boolean"
+             },
+             "starttlsEnabled": {
+              "type": "boolean"
+             },
+             "isDefault": {
+              "type": "boolean"
+             },
+             "createdAt": {
+              "type": "string"
+             },
+             "updatedAt": {
+              "type": "string"
+             }
+            }
+           }
+          },
+          "code": {
+           "type": "integer"
+          },
+          "message": {
+           "type": "string"
+          },
+          "devMessage": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/ace-common/api/{id}/connections": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "data": {
+           "type": "array",
+           "items": {}
+          },
+          "code": {
+           "type": "integer"
+          },
+          "message": {
+           "type": "string"
+          },
+          "devMessage": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/ace-common/api/{id}/providers": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "data": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "value": {
+              "type": "string"
+             },
+             "label": {
+              "type": "string"
+             },
+             "defaultPort": {
+              "type": "integer"
+             }
+            }
+           }
+          },
+          "code": {
+           "type": "integer"
+          },
+          "message": {
+           "type": "string"
+          },
+          "devMessage": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/aitutor-api.abg-mynd.com/ace-common/api/etl/pipelines": {
+   "get": {
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "observed",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "data": {
+           "type": "array",
+           "items": {}
+          },
+          "code": {
+           "type": "integer"
+          },
+          "message": {
+           "type": "string"
+          },
+          "devMessage": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

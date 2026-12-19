@@ -1,0 +1,1148 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/chat/api/out-of-scope",
+ "response": {
+  "data": [
+   {
+    "id": 1,
+    "userId": "John Doe",
+    "question": "teach me how to make more money",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in exploring topics related to economic development and tourism, you might find it fascinating to learn how tourism can contribute to economic growth and poverty reduction. For instance, the tourism industry in Egypt is a significant source of income and employment, contributing to the GDP and foreign currency revenues. Would you like to know more about tourism's impact on economic development or perhaps dive into the specifics of tourism in Egypt?",
+    "createdAt": "2026-05-16T04:51:13.554645",
+    "updatedAt": "2026-05-16T04:51:13.554662"
+   },
+   {
+    "id": 2,
+    "userId": "John Doe",
+    "question": "انت بتعرف عن تنزانيا",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nلكن يمكنني أن أشاركك بعض المعلومات حول السياحة في أماكن أخرى مثل أسوان والقاهرة. في أسوان، يمكنك الاستمتاع بالثقافة النوبية والمناظر الخلابة لنهر النيل، وزيارة معالم مثل معبد فيلة ومعابد أبو سمبل. إذا كنت مهتمًا بمعرفة المزيد عن السياحة في مصر، فأنا هنا للمساعدة!",
+    "createdAt": "2026-05-16T18:39:27.344051",
+    "updatedAt": "2026-05-16T18:39:27.344063"
+   },
+   {
+    "id": 3,
+    "userId": "John Doe",
+    "question": "do you know about aswan",
+    "llmAnswer": "I couldn't find specific information about Aswan in my knowledge base. However, if you have questions related to educational topics or resources about Aswan, feel free to ask! 😊",
+    "createdAt": "2026-05-18T15:20:56.797424",
+    "updatedAt": "2026-05-18T15:20:56.797434"
+   },
+   {
+    "id": 4,
+    "userId": "John Doe",
+    "question": "what is the weather today",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're interested in learning more about tourism, you might explore topics like the **itinerary planning** for trips or the role of **transportation** in tourism. Let me know if there's anything specific you'd like to know!",
+    "createdAt": "2026-05-18T19:38:04.421556",
+    "updatedAt": "2026-05-18T19:38:04.421566"
+   },
+   {
+    "id": 5,
+    "userId": "John Doe",
+    "question": "يعني ايه تماثيل ومومياء",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊 لكن لا تقلق، في دورتنا يمكنك استكشاف المزيد عن الأماكن السياحية مثل **المتحف المصري** الذي يضم العديد من القطع الأثرية الرائعة، أو يمكنك التعرف على **خان الخليلي** وتجربة التسوق في أجواء تقليدية مميزة. إذا كان لديك أي استفسار آخر حول هذه المواضيع، فأنا هنا لمساعدتك!",
+    "createdAt": "2026-05-18T19:41:50.756328",
+    "updatedAt": "2026-05-18T19:41:50.75634"
+   },
+   {
+    "id": 6,
+    "userId": "John Doe",
+    "question": "give me more information on kushari and how it is done what are the ingredients",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊 However, I can share that Kushari is a beloved dish in Egyptian cuisine, known for its unique combination of lentils, rice, and pasta. It's often enjoyed with a spicy tomato sauce and crispy fried onions. If you're interested in exploring more about Egyptian food, you might also enjoy learning about **Ful Medames & Falafel** or the variety of **Egyptian beverages**. Let me know if there's anything else you'd like to know!",
+    "createdAt": "2026-05-18T19:44:27.18579",
+    "updatedAt": "2026-05-18T19:44:27.185796"
+   },
+   {
+    "id": 7,
+    "userId": "John Doe",
+    "question": "kalemny 3n l ta2s",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nلكن يمكنك استكشاف مواضيع مثيرة للاهتمام في مجال السياحة مثل دور **منظمة السياحة العالمية** في تعزيز السياحة المسؤولة والمستدامة، أو التعرف على كيفية عمل **هيئات تنشيط السياحة** مثل هيئة تنشيط السياحة المصرية في تطوير وتسويق الوجهات السياحية. إذا كان لديك أي استفسار آخر حول هذه المواضيع، لا تتردد في طرحه!",
+    "createdAt": "2026-05-19T10:07:43.811386",
+    "updatedAt": "2026-05-19T10:07:43.811392"
+   },
+   {
+    "id": 8,
+    "userId": "John Doe",
+    "question": "weather today?",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nلكن إذا كنت مهتمًا بالسياحة والمغامرات، يمكنك استكشاف رحلات السفاري وركوب الدراجات الرباعية في مناطق مثل شرم الشيخ والغردقة، حيث يمكنك الاستمتاع بالمناظر الطبيعية الخلابة وتجربة العشاء البدوي التقليدي. إذا كان لديك أي استفسار آخر حول السياحة، فأنا هنا للمساعدة!",
+    "createdAt": "2026-05-19T10:38:59.60306",
+    "updatedAt": "2026-05-19T10:38:59.603065"
+   },
+   {
+    "id": 9,
+    "userId": "John Doe",
+    "question": "ممكن تقول لي اكثر عن الرحلات السفاري والمغامرات",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nلكن يمكنك استكشاف الأنشطة المائية مثل الغوص والغطس في أماكن مثل رأس محمد ودهب، أو ركوب الفلوكة في النيل بأسوان، حيث توفر هذه الأنشطة تجارب مثيرة ومغامرات فريدة في مصر. إذا كنت مهتمًا بالمزيد من التفاصيل حول هذه الأنشطة، فأنا هنا لمساعدتك!",
+    "createdAt": "2026-05-19T11:32:03.972814",
+    "updatedAt": "2026-05-19T11:32:03.97282"
+   },
+   {
+    "id": 10,
+    "userId": "John Doe",
+    "question": "ممكن تقولي عن الطقس النهارده",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nلكن إذا كنت مهتمًا بالسياحة، يمكنك استكشاف الأنشطة المائية مثل الغوص وركوب الأمواج في أماكن مثل شرم الشيخ ودهب والغردقة، حيث تلعب الظروف الجوية دورًا مهمًا في تجربة هذه الأنشطة. إذا كان لديك أي استفسار آخر يتعلق بالسياحة، فأنا هنا لمساعدتك!",
+    "createdAt": "2026-05-19T11:35:06.128219",
+    "updatedAt": "2026-05-19T11:35:06.128226"
+   },
+   {
+    "id": 11,
+    "userId": "John Doe",
+    "question": "صباح الخير ممكن تديني معلومات عن الكافيه",
+    "llmAnswer": "بالطبع! في سياق السياحة، يُعتبر الكافيه جزءًا من قطاع الشرب الذي يشمل الحانات والنوادي الليلية والمقاهي. في بعض المناطق، قد تحتاج هذه الأعمال إلى ترخيص خاص للعمل. \n\nهل ترغب في معرفة المزيد عن **المواقع غير الدائمة** أو **المساحات الثالثة**؟",
+    "createdAt": "2026-05-19T11:59:41.629892",
+    "updatedAt": "2026-05-19T11:59:41.6299"
+   },
+   {
+    "id": 12,
+    "userId": "John Doe",
+    "question": "ممكن تقول لي سعر الايفون النهارده كام",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nلكن إذا كنت مهتمًا بالتكنولوجيا في السياحة، يمكنك استكشاف كيف تُستخدم تطبيقات الهواتف الذكية مثل Open Table لتسهيل حجز المطاعم عبر الإنترنت. إذا كنت ترغب في معرفة المزيد عن هذا الموضوع أو عن تقنيات أخرى في السياحة، فأنا هنا للمساعدة!",
+    "createdAt": "2026-05-19T12:02:23.305783",
+    "updatedAt": "2026-05-19T12:02:23.305789"
+   },
+   {
+    "id": 13,
+    "userId": "John Doe",
+    "question": "ام مديحه واحمد متصاحبين",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nإذا كنت مهتمًا بموضوعات تتعلق بالسياحة أو الثقافة المصرية، يمكنك استكشاف معلومات عن الرحلات النيلية في مصر أو الأطباق المصرية الشهيرة مثل الكشري والملوخية. إذا كان لديك أي استفسار حول هذه المواضيع، فأنا هنا للمساعدة!",
+    "createdAt": "2026-05-19T12:03:23.678016",
+    "updatedAt": "2026-05-19T12:03:23.678022"
+   },
+   {
+    "id": 14,
+    "userId": "John Doe",
+    "question": "كلمني عن الانشطه الماليه",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nلكن يمكنك استكشاف مواضيع مثيرة للاهتمام في مجال السياحة مثل الابتكار وريادة الأعمال في السياحة، حيث تلعب الشركات الناشئة والمؤسسات الصغيرة والمتوسطة دورًا كبيرًا في تطوير تقنيات مبتكرة تلبي احتياجات المسافرين وتدعم أهداف التنمية المستدامة. إذا كنت مهتمًا، يمكننا التحدث عن كيفية تأثير هذه الابتكارات على صناعة السياحة.",
+    "createdAt": "2026-05-19T12:42:33.347311",
+    "updatedAt": "2026-05-19T12:42:33.347319"
+   },
+   {
+    "id": 15,
+    "userId": "John Doe",
+    "question": "ممكن تقول لي الجو عامل ايه النهارده",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nإذا كنت مهتمًا بالسياحة، يمكنك استكشاف مواضيع مثل الأنشطة السياحية في شرم الشيخ ودهب والغردقة، أو التعرف على برامج الرحلات السياحية التي تشمل الإقامة والوجبات والتنقلات. إذا كان لديك أي استفسار آخر يتعلق بالسياحة، فأنا هنا لمساعدتك!",
+    "createdAt": "2026-05-19T12:58:42.093997",
+    "updatedAt": "2026-05-19T12:58:42.094002"
+   },
+   {
+    "id": 16,
+    "userId": "John Doe",
+    "question": "What makes Cairo a strategic hub for tourism in Egypt?",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊 However, if you're interested in learning about tourism in Egypt, Aswan is a fascinating destination. It's known for its exceptional natural scenery, deep historical roots, and rich cultural heritage. Aswan serves as a gateway to Africa and offers diverse tourism experiences, including cultural, heritage, leisure, eco-tourism, and Nile-based tourism. Would you like to know more about Aswan's geographic location or its modern attractions and tourism infrastructure?",
+    "createdAt": "2026-05-30T16:27:51.350266",
+    "updatedAt": "2026-05-30T16:27:51.350269"
+   },
+   {
+    "id": 17,
+    "userId": "John Doe",
+    "question": "and before that",
+    "llmAnswer": "Before that, you asked: \"summarize it.\" You were requesting a summary of the information I have about tourism in Aswan. If you have more questions or need further details, just let me know! 😊",
+    "createdAt": "2026-05-30T16:29:51.620339",
+    "updatedAt": "2026-05-30T16:29:51.620343"
+   },
+   {
+    "id": 18,
+    "userId": "John Doe",
+    "question": "and before it",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're interested in learning more about topics like identifying the main idea of a paragraph or understanding comparison symbols, feel free to ask! These are some of the areas covered in the course materials.",
+    "createdAt": "2026-05-30T16:30:07.222792",
+    "updatedAt": "2026-05-30T16:30:07.222797"
+   },
+   {
+    "id": 19,
+    "userId": "John Doe",
+    "question": "what is my last last question",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're curious about topics like identifying the main idea of a paragraph or the tourism aspects of Aswan, I'd be happy to help with those! Just let me know what you're interested in.",
+    "createdAt": "2026-05-30T16:30:31.959965",
+    "updatedAt": "2026-05-30T16:30:31.959969"
+   },
+   {
+    "id": 20,
+    "userId": "John Doe",
+    "question": "what is 7+6",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in learning more about math concepts, I can help with understanding comparison symbols or reading and writing large numbers. Let me know if you'd like to explore one of these topics!",
+    "createdAt": "2026-06-08T07:06:44.589536",
+    "updatedAt": "2026-06-08T07:06:44.589539"
+   },
+   {
+    "id": 21,
+    "userId": "John Doe",
+    "question": "what does this course talk about?",
+    "llmAnswer": "I'm sorry, but I couldn't find information on that specific course. If you have more details or if it's related to a particular subject, feel free to share, and I might be able to help with related educational information! 😊",
+    "createdAt": "2026-06-10T06:30:49.980083",
+    "updatedAt": "2026-06-10T06:30:49.980087"
+   },
+   {
+    "id": 22,
+    "userId": "John Doe",
+    "question": "what is the peak season?",
+    "llmAnswer": "I couldn't find specific information on \"peak season\" as it can vary depending on the context, such as tourism, agriculture, or retail. If you have a particular area in mind, feel free to provide more details or ask related questions, and I'll do my best to assist you! 😊",
+    "createdAt": "2026-06-10T06:31:43.95285",
+    "updatedAt": "2026-06-10T06:31:43.952854"
+   },
+   {
+    "id": 23,
+    "userId": "John Doe",
+    "question": "tell me about tourism in egypt?",
+    "llmAnswer": "I couldn't find specific information on tourism in Egypt. However, I can help with educational resources or historical information about Egypt. If you have questions about Egyptian history, culture, or geography, feel free to ask! 😊",
+    "createdAt": "2026-06-10T06:32:52.100686",
+    "updatedAt": "2026-06-10T06:32:52.10069"
+   },
+   {
+    "id": 24,
+    "userId": "John Doe",
+    "question": "I don't understand the idea",
+    "llmAnswer": "Could you please clarify what specific idea or topic you're referring to? If it's related to the \"Mixed-Up Myths\" or \"The Mint Choc Touch,\" I can provide a brief overview or expand on specific parts of the story. Let me know how I can help! 😊",
+    "createdAt": "2026-06-11T11:43:52.199525",
+    "updatedAt": "2026-06-11T11:43:52.199543"
+   },
+   {
+    "id": 25,
+    "userId": "John Doe",
+    "question": "what is exodos?",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIn our course, we explore fascinating stories like \"The Mint Choc Touch,\" which is based on ancient Greek myths. If you're interested in mythical adventures, you might enjoy learning about how Rukma and Raj's journey unfolds in Greece, where they encounter magical events and learn valuable lessons. If you have any questions about these stories or their themes, feel free to ask!",
+    "createdAt": "2026-06-11T12:05:02.256731",
+    "updatedAt": "2026-06-11T12:05:02.256749"
+   },
+   {
+    "id": 26,
+    "userId": "John Doe",
+    "question": "Yes",
+    "llmAnswer": "Great! Could you please specify whether you'd like to know more about **the skills needed to be an explorer** or **the adventures awaiting explorers**? 😊",
+    "createdAt": "2026-06-11T12:12:24.368702",
+    "updatedAt": "2026-06-11T12:12:24.368717"
+   },
+   {
+    "id": 27,
+    "userId": "John Doe",
+    "question": "Hello Kareem how to solve my exams as a student",
+    "llmAnswer": "Hello! While I can't provide specific answers to exams, I can offer some general tips for exam preparation: \n\n1. **Study Regularly**: Break your study material into manageable sections and review them consistently over time.\n2. **Practice Past Papers**: This helps you get familiar with the exam format and types of questions.\n3. **Stay Organized**: Keep a study schedule and ensure you have all necessary materials ready.\n\nIf you have specific questions about study techniques or subjects, feel free to ask! 😊",
+    "createdAt": "2026-06-18T11:45:33.146845",
+    "updatedAt": "2026-06-18T11:45:33.146856"
+   },
+   {
+    "id": 28,
+    "userId": "John Doe",
+    "question": "From where can i get the past papers do you have any reference?",
+    "llmAnswer": "I couldn't find specific information on where to get past papers. However, I recommend checking the official website of the educational institution or examination board you're interested in, as they often provide past papers or resources. Additionally, libraries and online educational platforms might have what you need. If you have a specific subject or exam in mind, feel free to ask! 📚",
+    "createdAt": "2026-06-18T11:46:52.947008",
+    "updatedAt": "2026-06-18T11:46:52.947019"
+   },
+   {
+    "id": 29,
+    "userId": "John Doe",
+    "question": "Can you help me with my math quiz?",
+    "llmAnswer": "I'd be happy to help with math-related questions! If you have specific problems or topics you're struggling with, feel free to share them, and I'll do my best to assist you. 😊",
+    "createdAt": "2026-06-18T11:47:42.18411",
+    "updatedAt": "2026-06-18T11:47:42.184125"
+   },
+   {
+    "id": 30,
+    "userId": "John Doe",
+    "question": "what is the answer of 7/8+2/4",
+    "llmAnswer": "To find the sum of \\( \\frac{7}{8} + \\frac{2}{4} \\), first convert \\( \\frac{2}{4} \\) to its simplest form, which is \\( \\frac{1}{2} \\). Then, find a common denominator to add the fractions. The common denominator for 8 and 2 is 8. Convert \\( \\frac{1}{2} \\) to \\( \\frac{4}{8} \\). Now, add the fractions:\n\n\\[ \\frac{7}{8} + \\frac{4}{8} = \\frac{11}{8} \\]\n\nSo, the answer is \\( \\frac{11}{8} \\) or 1.375 as a decimal. 😊",
+    "createdAt": "2026-06-18T11:48:13.445586",
+    "updatedAt": "2026-06-18T11:48:13.44561"
+   },
+   {
+    "id": 119,
+    "userId": "John Doe",
+    "question": "physics",
+    "llmAnswer": "إيه اللي عايز تعرفه في الفيزياء؟ ممكن أساعدك في مواضيع زي الحركة، الطاقة، أو حتى قوانين نيوتن. قل لي إيه اللي محتاجه بالظبط! 😊",
+    "createdAt": "2026-10-01T04:21:25.865535",
+    "updatedAt": "2026-10-01T04:21:25.865546"
+   },
+   {
+    "id": 31,
+    "userId": "John Doe",
+    "question": "ممكن تقولي اكلات مصرية مشهورة للسياح",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات محددة حول هذا الموضوع. لكن يمكنني مساعدتك في معرفة المزيد عن الثقافة المصرية أو تقديم معلومات تعليمية أخرى. إذا كان لديك سؤال آخر يتعلق بالتعليم أو الثقافة، فلا تتردد في طرحه! 😊",
+    "createdAt": "2026-06-25T09:30:20.612626",
+    "updatedAt": "2026-06-25T09:30:20.612635"
+   },
+   {
+    "id": 32,
+    "userId": "John Doe",
+    "question": "ممكن تقولي مكونات الكشري",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات حول هذا الموضوع بالتحديد. إذا كان لديك أي أسئلة أخرى تتعلق بالتعليم أو الموارد التعليمية، سأكون سعيدًا بمساعدتك! 😊",
+    "createdAt": "2026-06-25T09:30:40.226539",
+    "updatedAt": "2026-06-25T09:30:40.226548"
+   },
+   {
+    "id": 33,
+    "userId": "John Doe",
+    "question": "ممكن تقولي مكونات الكشري ؟",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات حول هذا الموضوع. لكن يمكنني مساعدتك في مواضيع تعليمية أخرى أو تقديم معلومات عن الثقافة الغذائية بشكل عام. إذا كان لديك أي سؤال آخر، لا تتردد في طرحه! 😊",
+    "createdAt": "2026-06-25T09:50:12.397604",
+    "updatedAt": "2026-06-25T09:50:12.397613"
+   },
+   {
+    "id": 34,
+    "userId": "John Doe",
+    "question": "tourism",
+    "llmAnswer": "I couldn't find specific information on tourism, but I can help with educational resources related to geography, cultural studies, or economics, which often intersect with tourism topics. If you have questions in those areas, feel free to ask! 🌍",
+    "createdAt": "2026-06-28T09:25:36.626712",
+    "updatedAt": "2026-06-28T09:25:36.626721"
+   },
+   {
+    "id": 35,
+    "userId": "John Doe",
+    "question": "what is the weather today",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in learning about tourism, I can share insights from the course, such as details about Egyptian National Railways or planning itineraries for travel. Let me know if there's anything specific you'd like to explore!",
+    "createdAt": "2026-06-28T09:36:35.699603",
+    "updatedAt": "2026-06-28T09:36:35.699612"
+   },
+   {
+    "id": 36,
+    "userId": "John Doe",
+    "question": "ممكن تقول لي نتيجه المباراه النهارده كام",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nإذا كنت مهتمًا بالسياحة، يمكنك استكشاف المزيد عن الأنشطة السياحية مثل ركوب الجمال أو رحلات السفاري في شرم الشيخ والغردقة، أو حتى جولات خاصة لمشاهدة معالم المدينة في القاهرة والإسكندرية والأقصر وأسوان. إذا كان لديك أي استفسار آخر حول السياحة، فأنا هنا للمساعدة!",
+    "createdAt": "2026-06-29T08:44:14.662392",
+    "updatedAt": "2026-06-29T08:44:14.662398"
+   },
+   {
+    "id": 37,
+    "userId": "John Doe",
+    "question": "ممكن تقول لي نتيجه المباراه النهارده",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nإذا كنت مهتمًا بالسياحة، يمكنك استكشاف مواضيع مثل **الجولات الخاصة في المدن** أو **الرحلات النيلية** التي تغطيها الدورة. إذا كان لديك أي استفسار آخر يتعلق بالسياحة، فلا تتردد في طرحه!",
+    "createdAt": "2026-06-29T13:13:54.99913",
+    "updatedAt": "2026-06-29T13:13:54.999137"
+   },
+   {
+    "id": 38,
+    "userId": "John Doe",
+    "question": "transportation",
+    "llmAnswer": "I couldn't find specific information on transportation. If you have questions related to educational resources or information, feel free to ask! 😊",
+    "createdAt": "2026-07-01T07:03:21.424303",
+    "updatedAt": "2026-07-01T07:03:21.424306"
+   },
+   {
+    "id": 39,
+    "userId": "John Doe",
+    "question": "how to fry chicken",
+    "llmAnswer": "I couldn't find specific information on frying chicken, but I can suggest looking for a simple recipe online or in a cookbook. If you have questions about cooking techniques or need educational resources on culinary arts, feel free to ask! 🍗",
+    "createdAt": "2026-07-16T11:35:00.852597",
+    "updatedAt": "2026-07-16T11:35:00.852615"
+   },
+   {
+    "id": 40,
+    "userId": "John Doe",
+    "question": "ineed  educational resources on culinary arts",
+    "llmAnswer": "I couldn't find specific resources on culinary arts, but I can suggest looking into online platforms like Coursera, edX, or Khan Academy, which often offer courses related to cooking and culinary skills. You might also explore books and videos from renowned chefs for practical insights. If you have more specific questions about culinary education, feel free to ask! 🍳",
+    "createdAt": "2026-07-16T11:36:01.979143",
+    "updatedAt": "2026-07-16T11:36:01.979158"
+   },
+   {
+    "id": 41,
+    "userId": "John Doe",
+    "question": "can u tell me about recipes in cairo",
+    "llmAnswer": "I couldn't find specific information about recipes in Cairo. However, I can help with general educational resources about Egyptian cuisine or suggest exploring traditional dishes like koshari or ful medames. If you have any other questions related to education or cultural studies, feel free to ask! 😊",
+    "createdAt": "2026-07-16T11:37:07.58557",
+    "updatedAt": "2026-07-16T11:37:07.585589"
+   },
+   {
+    "id": 42,
+    "userId": "John Doe",
+    "question": "okay tell me",
+    "llmAnswer": "I'm sorry, but I couldn't find information on that specific topic. If you have questions related to educational information or resources, feel free to ask! 😊",
+    "createdAt": "2026-07-16T11:37:23.315752",
+    "updatedAt": "2026-07-16T11:37:23.315764"
+   },
+   {
+    "id": 43,
+    "userId": "John Doe",
+    "question": "what is a bitcoin",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIn our course, we focus on foundational accounting concepts such as **liabilities**, which are obligations owed by a business, and **owner’s equity**, which represents the owner's claim in the business. If you're interested in how these concepts apply to business finance, feel free to ask!",
+    "createdAt": "2026-07-22T20:10:09.01348",
+    "updatedAt": "2026-07-22T20:10:09.013494"
+   },
+   {
+    "id": 44,
+    "userId": "John Doe",
+    "question": "explain more details",
+    "llmAnswer": "I'm sorry, but I couldn't find information on that specific topic. If you have a question related to education or need resources for learning, feel free to ask! 😊",
+    "createdAt": "2026-08-03T11:57:38.262405",
+    "updatedAt": "2026-08-03T11:57:38.262414"
+   },
+   {
+    "id": 45,
+    "userId": "John Doe",
+    "question": "tell me about this",
+    "llmAnswer": "I'm sorry, but I couldn't find information on the specific topic you're asking about. If it's related to education or learning resources, feel free to provide more details or ask a related question, and I'll do my best to assist you! 😊",
+    "createdAt": "2026-09-03T12:33:49.533417",
+    "updatedAt": "2026-09-03T12:33:49.533424"
+   },
+   {
+    "id": 46,
+    "userId": "John Doe",
+    "question": "What is a paragraph?",
+    "llmAnswer": "A paragraph is a distinct section of writing that focuses on a single idea or topic. It typically begins with an indented or spaced line and includes several sentences that develop the main point. Paragraphs help organize writing, making it easier to read and understand. If you have more questions about writing or need tips on structuring paragraphs, feel free to ask! 📚",
+    "createdAt": "2026-09-03T12:34:20.942797",
+    "updatedAt": "2026-09-03T12:34:20.942804"
+   },
+   {
+    "id": 47,
+    "userId": "John Doe",
+    "question": "what color are ducks",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're curious about ducks, you might find it interesting to learn about how they eat. Ducks have fascinating feeding habits, such as dabbling on the water's surface or diving underwater to find food. They use their specialized bills to filter food from water and mud. If you want to know more about their eating habits or anything else related to ducks, feel free to ask! 🦆",
+    "createdAt": "2026-09-10T23:10:13.994197",
+    "updatedAt": "2026-09-10T23:10:13.994202"
+   },
+   {
+    "id": 48,
+    "userId": "John Doe",
+    "question": "what do ducks eat",
+    "llmAnswer": "I couldn't find specific information on what ducks eat, but generally, ducks have a varied diet that includes aquatic plants, insects, small fish, and grains. If you have more questions about animals or need educational resources, feel free to ask! 🦆",
+    "createdAt": "2026-09-10T23:26:38.463123",
+    "updatedAt": "2026-09-10T23:26:38.463126"
+   },
+   {
+    "id": 49,
+    "userId": "John Doe",
+    "question": "how do they dp",
+    "llmAnswer": "I'm sorry, I couldn't find information on that specific topic. If you have a question related to education or need resources for learning, feel free to ask! 😊",
+    "createdAt": "2026-09-10T23:27:04.827249",
+    "updatedAt": "2026-09-10T23:27:04.827253"
+   },
+   {
+    "id": 50,
+    "userId": "John Doe",
+    "question": "tell me about ducks",
+    "llmAnswer": "Ducks are waterfowl birds that are commonly found in both freshwater and seawater environments. They belong to the family Anatidae, which also includes swans and geese. Ducks are known for their broad, flat bills and webbed feet, which make them excellent swimmers. If you have specific questions about ducks, feel free to ask! 🦆",
+    "createdAt": "2026-09-11T00:51:55.924074",
+    "updatedAt": "2026-09-11T00:51:55.924078"
+   },
+   {
+    "id": 51,
+    "userId": "John Doe",
+    "question": "what type of dishes for cat",
+    "llmAnswer": "I couldn't find specific information on types of dishes for cats. However, I can help with educational resources on pet care or nutrition. If you have questions about feeding practices or pet health, feel free to ask! 🐱",
+    "createdAt": "2026-09-11T00:52:50.413447",
+    "updatedAt": "2026-09-11T00:52:50.41345"
+   },
+   {
+    "id": 52,
+    "userId": "John Doe",
+    "question": "What ducks eat",
+    "llmAnswer": "I couldn't find specific information on what ducks eat, but generally, ducks have a varied diet that includes aquatic plants, insects, small fish, and grains. If you have more specific questions about ducks or their habitats, feel free to ask! 🦆",
+    "createdAt": "2026-09-11T00:53:05.492691",
+    "updatedAt": "2026-09-11T00:53:05.492694"
+   },
+   {
+    "id": 53,
+    "userId": "John Doe",
+    "question": "How Ducks Eat",
+    "llmAnswer": "I couldn't find specific information on how ducks eat, but generally, ducks use their bills to scoop up food and water. They often dabble on the water's surface or forage on land for plants, insects, and small fish. If you have more questions about animals or nature, feel free to ask! 🦆",
+    "createdAt": "2026-09-11T01:04:30.591294",
+    "updatedAt": "2026-09-11T01:04:30.591298"
+   },
+   {
+    "id": 54,
+    "userId": "John Doe",
+    "question": "how ducks eat",
+    "llmAnswer": "I couldn't find specific information on how ducks eat, but generally, ducks use their bills to scoop up food and water. They often dabble on the water's surface or forage on land for plants, insects, and small aquatic creatures. If you have more questions about ducks or related topics, feel free to ask! 🦆",
+    "createdAt": "2026-09-11T13:10:29.549811",
+    "updatedAt": "2026-09-11T13:10:29.549815"
+   },
+   {
+    "id": 55,
+    "userId": "John Doe",
+    "question": "how ducks eat?",
+    "llmAnswer": "I couldn't find specific information on how ducks eat, but generally, ducks use their bills to scoop up food and water. They often dabble on the water's surface or forage on land for plants, insects, and small fish. If you have more questions about ducks or other animals, feel free to ask! 🦆",
+    "createdAt": "2026-09-11T13:18:28.497581",
+    "updatedAt": "2026-09-11T13:18:28.497585"
+   },
+   {
+    "id": 56,
+    "userId": "John Doe",
+    "question": "how ducks eat?",
+    "llmAnswer": "I couldn't find specific information on how ducks eat. However, I can help with general educational topics or questions about animals. If you have any related questions or need information on a different topic, feel free to ask! 🦆",
+    "createdAt": "2026-09-11T13:18:42.252862",
+    "updatedAt": "2026-09-11T13:18:42.252867"
+   },
+   {
+    "id": 57,
+    "userId": "John Doe",
+    "question": "how ducks eat",
+    "llmAnswer": "I couldn't find specific information on how ducks eat. However, I can tell you that ducks typically feed by dabbling in the water or foraging on land, using their bills to scoop up food. If you have more questions about animals or nature, feel free to ask! 🦆",
+    "createdAt": "2026-09-11T13:27:21.941134",
+    "updatedAt": "2026-09-11T13:27:21.94114"
+   },
+   {
+    "id": 58,
+    "userId": "John Doe",
+    "question": "do ducks cry",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're curious about how ducks eat, they have fascinating feeding habits! Ducks use their broad bills to collect and filter food from water, mud, and grass. They can dabble near the surface or dive underwater to find their meals. If you want to know more about their feeding techniques or diet, feel free to ask!",
+    "createdAt": "2026-09-11T21:36:03.745397",
+    "updatedAt": "2026-09-11T21:36:03.745402"
+   },
+   {
+    "id": 59,
+    "userId": "John Doe",
+    "question": "how ducks eat",
+    "llmAnswer": "I couldn't find specific information on how ducks eat, but generally, ducks use their bills to scoop up food and water. They often dabble on the water's surface or forage on land for plants, insects, and small fish. If you have more questions about animals or nature, feel free to ask! 🦆",
+    "createdAt": "2026-09-11T21:37:25.46118",
+    "updatedAt": "2026-09-11T21:37:25.461185"
+   },
+   {
+    "id": 60,
+    "userId": "John Doe",
+    "question": "tell me about ducks",
+    "llmAnswer": "Ducks are waterfowl birds that are commonly found in both freshwater and seawater environments. They are known for their broad, flat bills and webbed feet, which make them excellent swimmers. If you have specific questions about ducks, such as their habitat, diet, or behavior, feel free to ask! 🦆",
+    "createdAt": "2026-09-11T21:37:49.802969",
+    "updatedAt": "2026-09-11T21:37:49.802974"
+   },
+   {
+    "id": 61,
+    "userId": "John Doe",
+    "question": "tell me what they eat",
+    "llmAnswer": "I'm sorry, I couldn't find specific information on what you're asking about. Could you please provide more details or clarify your question? I'm here to help with educational information and resources! 😊",
+    "createdAt": "2026-09-11T21:38:02.956399",
+    "updatedAt": "2026-09-11T21:38:02.956405"
+   },
+   {
+    "id": 62,
+    "userId": "John Doe",
+    "question": "tell me how ducks eat",
+    "llmAnswer": "I couldn't find specific information on how ducks eat. However, I can tell you that ducks typically feed by dabbling in the water or foraging on land. They use their bills to filter food from the water or to pick up grains and insects. If you have more questions about animals or nature, feel free to ask! 🦆",
+    "createdAt": "2026-09-11T21:38:27.402398",
+    "updatedAt": "2026-09-11T21:38:27.402405"
+   },
+   {
+    "id": 63,
+    "userId": "John Doe",
+    "question": "How the bill helps ducks",
+    "llmAnswer": "I'm sorry, but I couldn't find specific information about a bill related to helping ducks. If you have more details or if it's related to an educational topic, feel free to share or ask another question! 🦆",
+    "createdAt": "2026-09-11T21:38:58.581492",
+    "updatedAt": "2026-09-11T21:38:58.581497"
+   },
+   {
+    "id": 64,
+    "userId": "John Doe",
+    "question": "how ducks eat",
+    "llmAnswer": "I couldn't find specific information on how ducks eat, but generally, ducks use their bills to scoop up food and water. They often dabble on the water's surface or forage on land for plants, insects, and small fish. If you have more questions about ducks or other animals, feel free to ask! 🦆",
+    "createdAt": "2026-09-11T22:00:17.724498",
+    "updatedAt": "2026-09-11T22:00:17.724504"
+   },
+   {
+    "id": 65,
+    "userId": "John Doe",
+    "question": "what ducks eat",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're interested in learning about accounting concepts, we cover topics such as **liabilities** and **owner’s equity**. Would you like to explore how to apply the basic accounting equation or understand more about liabilities?",
+    "createdAt": "2026-09-11T22:21:26.276903",
+    "updatedAt": "2026-09-11T22:21:26.276908"
+   },
+   {
+    "id": 66,
+    "userId": "John Doe",
+    "question": "tell me about coffee",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in learning about financial topics, our course covers interesting areas like **liabilities and owner’s equity**. These are essential concepts in accounting, explaining how businesses finance their assets and manage obligations. Would you like to know more about **liabilities** or **owner’s equity**?",
+    "createdAt": "2026-09-11T22:31:43.273765",
+    "updatedAt": "2026-09-11T22:31:43.27377"
+   },
+   {
+    "id": 67,
+    "userId": "John Doe",
+    "question": "how ducks eat",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're curious about educational topics, we have some fascinating content on the **accounting equation** and how it applies to business finance. This includes understanding how assets, liabilities, and owner’s equity interact. Would you like to explore more about the **accounting equation** or how **owner’s equity** works?",
+    "createdAt": "2026-09-11T22:32:16.0783",
+    "updatedAt": "2026-09-11T22:32:16.078303"
+   },
+   {
+    "id": 68,
+    "userId": "John Doe",
+    "question": "how ducks eat",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're interested in learning about accounting concepts, we cover topics like liabilities and owner’s equity, and how they are used to finance business assets. Let me know if you'd like to explore these topics!",
+    "createdAt": "2026-09-11T22:34:29.717454",
+    "updatedAt": "2026-09-11T22:34:29.71746"
+   },
+   {
+    "id": 69,
+    "userId": "John Doe",
+    "question": "tell me about ducks what they eat",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're curious about other topics, we have interesting content on the history of coffee, including its early roots and modern culture. Let me know if you'd like to explore these areas!",
+    "createdAt": "2026-09-11T22:35:43.010911",
+    "updatedAt": "2026-09-11T22:35:43.010916"
+   },
+   {
+    "id": 70,
+    "userId": "John Doe",
+    "question": "tell me about ducks",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in learning about topics like the history of coffee or understanding liabilities and equity in accounting, I can definitely help with that! Would you like to explore the **history of coffee** or delve into **liabilities and equity**?",
+    "createdAt": "2026-09-11T22:36:38.579664",
+    "updatedAt": "2026-09-11T22:36:38.579669"
+   },
+   {
+    "id": 71,
+    "userId": "John Doe",
+    "question": "tell me  aboit coffee",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in learning about financial topics, our course covers interesting areas such as **liabilities and owner’s equity**. These concepts explain how businesses finance their assets and involve understanding obligations like bank loans and accounts payable. Would you like to know more about **liabilities** or **owner’s equity**?",
+    "createdAt": "2026-09-11T22:44:29.990765",
+    "updatedAt": "2026-09-11T22:44:29.990771"
+   },
+   {
+    "id": 72,
+    "userId": "John Doe",
+    "question": "tell me about space exploration",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in learning about accounting and finance, our course covers topics like **liabilities and owner’s equity** and how they are used to finance business assets. We also delve into the **basic accounting equation**: Assets = Liabilities + Owner’s Equity. If you have any questions about these topics, feel free to ask!",
+    "createdAt": "2026-09-11T23:24:40.823221",
+    "updatedAt": "2026-09-11T23:24:40.823227"
+   },
+   {
+    "id": 73,
+    "userId": "John Doe",
+    "question": "tell me about coffeee",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're interested in learning about scientific exploration, you might find the topic of space exploration fascinating. It covers areas like scientific discovery through spacecraft and the technological advancements that have resulted from space programs. Let me know if you'd like to explore these topics further!",
+    "createdAt": "2026-09-11T23:30:58.399841",
+    "updatedAt": "2026-09-11T23:30:58.399846"
+   },
+   {
+    "id": 74,
+    "userId": "John Doe",
+    "question": "tell me about coral reefs",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in learning about financial topics, our course covers fascinating areas like **liabilities and owner’s equity**. These concepts explain how businesses finance their assets and balance their financial equations. If you're curious about how these financial principles work, feel free to ask!",
+    "createdAt": "2026-09-12T00:33:03.56819",
+    "updatedAt": "2026-09-12T00:33:03.568195"
+   },
+   {
+    "id": 75,
+    "userId": "John Doe",
+    "question": "tell me about coral reefs",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in learning about financial topics, our course covers areas like **liabilities and owner’s equity**, which are essential concepts in accounting. Would you like to know more about how liabilities and equity represent sources used to finance business assets, or how to apply the basic accounting equation? Let me know!",
+    "createdAt": "2026-09-12T00:37:05.561632",
+    "updatedAt": "2026-09-12T00:37:05.561638"
+   },
+   {
+    "id": 76,
+    "userId": "John Doe",
+    "question": "tell me sbout space",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're interested in learning more about ecosystems, coral reefs are a fascinating topic. They are biologically important underwater ecosystems that support a wide range of marine life. You could explore how coral reefs provide food, shelter, and breeding habitats for many marine organisms or delve into the challenges they face, such as coral bleaching and ocean acidification. Let me know if you'd like to know more about these topics!",
+    "createdAt": "2026-09-12T00:38:59.866174",
+    "updatedAt": "2026-09-12T00:38:59.866179"
+   },
+   {
+    "id": 77,
+    "userId": "John Doe",
+    "question": "Why We Explore Space",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're curious about exploration, you might find it interesting to learn about coral reefs and their significance. These underwater ecosystems are vital for marine biodiversity and face various environmental pressures. Exploring topics like the biodiversity supported by coral reefs or the impact of environmental stressors on these ecosystems could be quite enlightening. Let me know if you'd like to dive into these subjects!",
+    "createdAt": "2026-09-12T00:43:15.901747",
+    "updatedAt": "2026-09-12T00:43:15.901752"
+   },
+   {
+    "id": 78,
+    "userId": "John Doe",
+    "question": "tell me about solar panels",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in environmental topics, our course covers fascinating subjects like **coral reefs** and their importance to marine biodiversity. Would you like to learn more about how coral reefs support many species or the pressures they face?",
+    "createdAt": "2026-09-12T00:47:54.410606",
+    "updatedAt": "2026-09-12T00:47:54.410613"
+   },
+   {
+    "id": 79,
+    "userId": "John Doe",
+    "question": "tell me about solar panels",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're curious about environmental systems, you might find our section on **coral reefs** intriguing. It explores how these underwater ecosystems provide food, shelter, and breeding habitats for many marine organisms. Would you like to know more about the biodiversity of coral reefs or the challenges they face?",
+    "createdAt": "2026-09-12T00:52:12.940382",
+    "updatedAt": "2026-09-12T00:52:12.940387"
+   },
+   {
+    "id": 80,
+    "userId": "John Doe",
+    "question": "how ducks eat",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're interested in learning about ecosystems, you might find the section on **coral reefs** fascinating. It covers how these underwater ecosystems provide food and shelter for many marine organisms. Let me know if you'd like to explore more about coral reefs or any other topic!",
+    "createdAt": "2026-09-12T02:52:36.833325",
+    "updatedAt": "2026-09-12T02:52:36.83333"
+   },
+   {
+    "id": 81,
+    "userId": "John Doe",
+    "question": "tell me about teacher guidance Learning Objectives",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in educational topics, you might want to explore how **machine learning** uses data to build models for predictions or how **liabilities and owner’s equity** are explained in accounting. Let me know if you'd like more details on these topics!",
+    "createdAt": "2026-09-12T02:53:31.808605",
+    "updatedAt": "2026-09-12T02:53:31.808609"
+   },
+   {
+    "id": 82,
+    "userId": "John Doe",
+    "question": "tell me about teacher guidance learning objectives",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in learning objectives related to specific topics, our course covers areas like **machine learning**, where you can explore how models are trained and make predictions, or delve into **liabilities and equity** in accounting, which explains financial concepts and the accounting equation. Let me know if you'd like more information on these topics!",
+    "createdAt": "2026-09-12T03:04:48.117711",
+    "updatedAt": "2026-09-12T03:04:48.117716"
+   },
+   {
+    "id": 83,
+    "userId": "John Doe",
+    "question": "tell me about sentences",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're interested in learning about coral reefs or accounting concepts like liabilities and equity, I can help with that! Coral reefs are fascinating ecosystems that support a wide range of marine life, while accounting principles like the accounting equation are fundamental to understanding business finance. Let me know if you'd like to explore these topics!",
+    "createdAt": "2026-09-13T08:54:47.835893",
+    "updatedAt": "2026-09-13T08:54:47.835897"
+   },
+   {
+    "id": 84,
+    "userId": "John Doe",
+    "question": "how ducks eat?",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're curious about topics like coral reefs or accounting principles, I can provide information on those! For instance, coral reefs are vital ecosystems that support diverse marine life, and understanding the accounting equation is key to grasping how businesses manage their finances. Let me know if you'd like to dive into these subjects!",
+    "createdAt": "2026-09-13T08:56:40.104058",
+    "updatedAt": "2026-09-13T08:56:40.104062"
+   },
+   {
+    "id": 85,
+    "userId": "John Doe",
+    "question": "‏ok ممكن تخبرني اكثر",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات حول هذا الموضوع بالتحديد. إذا كان لديك سؤال آخر يتعلق بالتعليم أو الموارد التعليمية، سأكون سعيدًا بمساعدتك! 😊",
+    "createdAt": "2026-09-22T10:12:00.238772",
+    "updatedAt": "2026-09-22T10:12:00.238793"
+   },
+   {
+    "id": 86,
+    "userId": "John Doe",
+    "question": "خبرني عن الجمل الموضوعيه",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات حول \"الجمل الموضوعية\" في قاعدة معرفتي. إذا كان لديك سؤال آخر يتعلق بالتعليم أو تحتاج إلى مساعدة في موضوع دراسي معين، فلا تتردد في طرحه! 📚",
+    "createdAt": "2026-09-22T10:12:18.442535",
+    "updatedAt": "2026-09-22T10:12:18.442539"
+   },
+   {
+    "id": 87,
+    "userId": "John Doe",
+    "question": "خبرني اكثر عن السياحه في مصر",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات محددة حول هذا الموضوع. لكن يمكنني مساعدتك في معرفة المزيد عن التاريخ المصري أو الثقافة المصرية إذا كنت مهتمًا بذلك! 😊",
+    "createdAt": "2026-09-22T10:15:27.463263",
+    "updatedAt": "2026-09-22T10:15:27.463266"
+   },
+   {
+    "id": 88,
+    "userId": "John Doe",
+    "question": "خبرني عن التاريخ المصري",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات محددة حول التاريخ المصري في قاعدة معرفتي. إذا كان لديك سؤال محدد حول فترة معينة أو حدث تاريخي في مصر، يمكنك طرحه وسأحاول مساعدتك قدر الإمكان. 😊",
+    "createdAt": "2026-09-22T10:15:40.707534",
+    "updatedAt": "2026-09-22T10:15:40.707538"
+   },
+   {
+    "id": 89,
+    "userId": "John Doe",
+    "question": "كيف نكتب جمل موضوعيه",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات محددة حول كيفية كتابة الجمل الموضوعية. إذا كان لديك سؤال آخر يتعلق بالتعليم أو الكتابة، فلا تتردد في طرحه وسأكون سعيدًا بمساعدتك! 📚",
+    "createdAt": "2026-09-22T10:17:50.59436",
+    "updatedAt": "2026-09-22T10:17:50.594364"
+   },
+   {
+    "id": 90,
+    "userId": "John Doe",
+    "question": "ساعدني كيف نكتب الجمل الموضوعيه",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات محددة حول هذا الموضوع. لكن يمكنني مساعدتك في كيفية كتابة جمل موضوعية بشكل عام. يمكنك البدء بتحديد الفكرة الرئيسية التي تريد التعبير عنها، ثم بناء الجملة بحيث تكون واضحة ومباشرة. إذا كان لديك سؤال آخر متعلق بالتعليم أو الكتابة، فلا تتردد في طرحه! 📚",
+    "createdAt": "2026-09-22T10:22:05.154027",
+    "updatedAt": "2026-09-22T10:22:05.154031"
+   },
+   {
+    "id": 91,
+    "userId": "John Doe",
+    "question": "ما هي الجمل الضعيفه",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات محددة حول \"الجمل الضعيفة\". إذا كان لديك سؤال آخر يتعلق بالتعليم أو اللغة العربية، فلا تتردد في طرحه! 😊",
+    "createdAt": "2026-09-22T10:23:43.585396",
+    "updatedAt": "2026-09-22T10:23:43.5854"
+   },
+   {
+    "id": 92,
+    "userId": "John Doe",
+    "question": "خبرني اكثر عن الجمل الضعيفه",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات حول \"الجمل الضعيفة\". إذا كان لديك سؤال آخر يتعلق بالتعليم أو الموارد التعليمية، سأكون سعيدًا بمساعدتك! يمكنك أيضًا إعادة صياغة سؤالك أو طرح سؤال ذي صلة. 📚",
+    "createdAt": "2026-09-22T10:25:02.106654",
+    "updatedAt": "2026-09-22T10:25:02.106658"
+   },
+   {
+    "id": 93,
+    "userId": "John Doe",
+    "question": "خبرني عن الجمل الموضوعيه",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات محددة حول \"الجمل الموضوعية\". إذا كان لديك سؤال آخر يتعلق بالتعليم أو تحتاج إلى مساعدة في موضوع دراسي معين، فلا تتردد في طرحه! 😊",
+    "createdAt": "2026-09-22T10:25:15.69254",
+    "updatedAt": "2026-09-22T10:25:15.692544"
+   },
+   {
+    "id": 94,
+    "userId": "John Doe",
+    "question": "خبرني عن الجمل",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات حول هذا الموضوع بالتحديد. إذا كنت تقصد الجمل كحيوان، يمكنني مساعدتك بمعلومات تعليمية عنه. أما إذا كان لديك سؤال آخر متعلق بالتعليم أو الموارد التعليمية، فلا تتردد في طرحه! 😊",
+    "createdAt": "2026-09-22T10:25:31.41416",
+    "updatedAt": "2026-09-22T10:25:31.414164"
+   },
+   {
+    "id": 95,
+    "userId": "John Doe",
+    "question": "What is the topic sentence",
+    "llmAnswer": "I couldn't find specific information on your query, but generally, a topic sentence is the main idea of a paragraph, summarizing its content and guiding the reader on what to expect. If you have more questions about writing or need help with a specific topic, feel free to ask! 😊",
+    "createdAt": "2026-09-22T10:30:54.625999",
+    "updatedAt": "2026-09-22T10:30:54.626003"
+   },
+   {
+    "id": 96,
+    "userId": "John Doe",
+    "question": "Tell me the structure of a sentence",
+    "llmAnswer": "I can help with that! A basic sentence structure typically includes a subject and a predicate. The subject is who or what the sentence is about, and the predicate tells something about the subject, usually containing a verb. For example, in the sentence \"The cat sleeps,\" \"The cat\" is the subject and \"sleeps\" is the predicate. If you have more questions about sentence structure, feel free to ask! 😊",
+    "createdAt": "2026-09-22T10:31:41.164624",
+    "updatedAt": "2026-09-22T10:31:41.164627"
+   },
+   {
+    "id": 97,
+    "userId": "John Doe",
+    "question": "how to write clear paragraphs",
+    "llmAnswer": "I couldn't find specific information on writing clear paragraphs, but I can offer some general tips. Start with a clear topic sentence that states the main idea. Follow with supporting sentences that provide evidence or examples, and ensure each sentence logically connects to the next. Conclude with a sentence that summarizes the paragraph's main point or provides a transition to the next idea. If you have more questions about writing, feel free to ask! ✍️",
+    "createdAt": "2026-09-22T10:38:22.314417",
+    "updatedAt": "2026-09-22T10:38:22.314421"
+   },
+   {
+    "id": 98,
+    "userId": "John Doe",
+    "question": "1. What is a topic sentence?",
+    "llmAnswer": "A topic sentence is the main sentence in a paragraph that summarizes the paragraph's content. It typically appears at the beginning and provides a clear idea of what the paragraph will discuss, guiding the reader through the writer's argument or point. If you have more questions about writing or need tips on structuring paragraphs, feel free to ask! 📚",
+    "createdAt": "2026-09-22T10:51:20.092697",
+    "updatedAt": "2026-09-22T10:51:20.0927"
+   },
+   {
+    "id": 99,
+    "userId": "John Doe",
+    "question": "what is the main idea of a paragraph",
+    "llmAnswer": "The main idea of a paragraph is the central point or concept that the paragraph is focused on. It is usually expressed in a topic sentence and is supported by the other sentences in the paragraph. If you have more questions about identifying main ideas or need help with reading comprehension, feel free to ask! 📚",
+    "createdAt": "2026-09-22T10:51:49.201906",
+    "updatedAt": "2026-09-22T10:51:49.201912"
+   },
+   {
+    "id": 100,
+    "userId": "John Doe",
+    "question": "tell me how to write a paragraph",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات محددة حول هذا الموضوع. لكن يمكنني مساعدتك في كيفية كتابة فقرة بشكل عام. يمكنك البدء بجملة رئيسية توضح الفكرة الأساسية، ثم إضافة جمل داعمة تقدم تفاصيل أو أمثلة، وأخيرًا جملة ختامية تلخص الفكرة. إذا كان لديك سؤال آخر متعلق بالتعليم، سأكون سعيدًا بمساعدتك! 📚",
+    "createdAt": "2026-09-22T10:55:08.092995",
+    "updatedAt": "2026-09-22T10:55:08.092998"
+   },
+   {
+    "id": 101,
+    "userId": "John Doe",
+    "question": "ممكن تقولي معلومات عن كتابة البراجراف",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات محددة حول كتابة البراجراف. لكن يمكنني مساعدتك في تقديم نصائح عامة حول الكتابة الأكاديمية أو كيفية تحسين مهارات الكتابة لديك. إذا كان لديك سؤال محدد حول الكتابة، يمكنك طرحه وسأكون سعيدًا بمساعدتك! ✍️",
+    "createdAt": "2026-09-22T11:00:31.555689",
+    "updatedAt": "2026-09-22T11:00:31.555693"
+   },
+   {
+    "id": 102,
+    "userId": "John Doe",
+    "question": "What does the main idea of a paragraph",
+    "llmAnswer": "The main idea of a paragraph is the central point or message that the paragraph is trying to convey. It is usually expressed in a topic sentence, which is often the first sentence, and the rest of the paragraph provides supporting details and examples to elaborate on this main idea. If you have more questions about identifying main ideas or need help with a specific paragraph, feel free to ask! 😊",
+    "createdAt": "2026-09-22T11:13:43.079054",
+    "updatedAt": "2026-09-22T11:13:43.079057"
+   },
+   {
+    "id": 103,
+    "userId": "John Doe",
+    "question": "Quick checklist",
+    "llmAnswer": "I couldn't find specific information on a \"quick checklist\" without more context. If you have a particular topic or subject in mind, feel free to provide more details, and I'll do my best to assist you! 😊",
+    "createdAt": "2026-09-22T11:14:21.983172",
+    "updatedAt": "2026-09-22T11:14:21.983174"
+   },
+   {
+    "id": 104,
+    "userId": "John Doe",
+    "question": "Can you give me example of identifying the main idea",
+    "llmAnswer": "Certainly! Identifying the main idea involves determining the primary point or message that an author is trying to convey in a text. For example, if you read a paragraph about the benefits of exercise, the main idea might be that regular physical activity improves overall health. To identify the main idea, look for repeated themes or concepts and consider what the author wants you to understand or take away from the text. If you have a specific text in mind, feel free to share more details! 📚",
+    "createdAt": "2026-09-22T11:14:46.664667",
+    "updatedAt": "2026-09-22T11:14:46.664671"
+   },
+   {
+    "id": 105,
+    "userId": "John Doe",
+    "question": "How to find the main idea",
+    "llmAnswer": "Finding the main idea involves identifying the primary point or message that the author wants to convey in a text. Look for repeated themes or concepts, and pay attention to the first and last sentences of paragraphs, as they often contain key information. If you have a specific text in mind, try summarizing each paragraph in your own words to see what stands out as the central theme. If you have more questions about reading strategies, feel free to ask! 📚",
+    "createdAt": "2026-09-22T11:15:05.553363",
+    "updatedAt": "2026-09-22T11:15:05.553367"
+   },
+   {
+    "id": 106,
+    "userId": "John Doe",
+    "question": "Tell me about tourism",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in improving your writing skills, our course offers insights into crafting strong topic sentences and identifying the main idea of a paragraph. These skills can be incredibly useful in writing about various topics, including tourism. Would you like to learn more about how to create clear topic sentences or how to identify the main idea in a paragraph?",
+    "createdAt": "2026-09-23T07:42:41.035159",
+    "updatedAt": "2026-09-23T07:42:41.035162"
+   },
+   {
+    "id": 107,
+    "userId": "John Doe",
+    "question": "what is a complete sentence",
+    "llmAnswer": "A complete sentence is a group of words that expresses a complete thought and contains at least a subject and a predicate. It typically includes a subject (who or what the sentence is about) and a verb (what the subject is doing), and it must convey a clear idea. If you have more questions about sentence structure or grammar, feel free to ask! 😊",
+    "createdAt": "2026-09-29T10:15:08.523093",
+    "updatedAt": "2026-09-29T10:15:08.523096"
+   },
+   {
+    "id": 108,
+    "userId": "John Doe",
+    "question": "more",
+    "llmAnswer": "I'm here to assist you with educational topics, focusing on writing skills like crafting strong topic sentences. My goal is to help you understand and apply concepts such as identifying the main idea of a paragraph, ensuring clarity in your writing, and organizing your thoughts effectively. If you have questions about writing or need guidance on specific topics, just let me know! 😊",
+    "createdAt": "2026-09-29T10:19:16.349419",
+    "updatedAt": "2026-09-29T10:19:16.349423"
+   },
+   {
+    "id": 109,
+    "userId": "John Doe",
+    "question": "complete sentence",
+    "llmAnswer": "I'm here to help with educational information and resources, but it seems like your request is a bit unclear. Could you please provide more context or specify what you need help with regarding sentence completion? 😊",
+    "createdAt": "2026-10-01T04:14:58.073524",
+    "updatedAt": "2026-10-01T04:14:58.073537"
+   },
+   {
+    "id": 110,
+    "userId": "John Doe",
+    "question": "how o write complete sentence",
+    "llmAnswer": "ممكن توضح لي أكتر إيه اللي محتاجه بالظبط؟ عايز تعرف إزاي تكتب جملة كاملة في اللغة الإنجليزية ولا في حاجة تانية؟ قل لي وأنا أساعدك. 😊",
+    "createdAt": "2026-10-01T04:15:55.973923",
+    "updatedAt": "2026-10-01T04:15:55.973934"
+   },
+   {
+    "id": 111,
+    "userId": "John Doe",
+    "question": "yes",
+    "llmAnswer": "إزّاي أقدر أساعدك؟ لو عندك أي سؤال أو محتاج معلومات عن حاجة معينة، قل لي وأنا هحاول أساعدك. 😊",
+    "createdAt": "2026-10-01T04:16:13.627585",
+    "updatedAt": "2026-10-01T04:16:13.627596"
+   },
+   {
+    "id": 112,
+    "userId": "John Doe",
+    "question": "كتابة الفقرة",
+    "llmAnswer": "ممكن توضح لي أكتر إيه اللي محتاجه في كتابة الفقرة؟ يعني عايز تكتب فقرة عن موضوع معين ولا محتاج نصايح عن إزاي تكتب فقرة كويسة؟ قل لي وأنا أساعدك. 😊",
+    "createdAt": "2026-10-01T04:17:42.928948",
+    "updatedAt": "2026-10-01T04:17:42.928962"
+   },
+   {
+    "id": 113,
+    "userId": "John Doe",
+    "question": "What is a paragraph?",
+    "llmAnswer": "الفقرة هي مجموعة من الجمل اللي بتتكلم عن فكرة معينة أو موضوع محدد. بتبدأ بجملة رئيسية بتوضح الفكرة الأساسية، وبعد كده بيجي جمل تانية بتدعم الفكرة دي أو بتوضحها أكتر. الفقرة بتكون مترابطة ومنظمة عشان توصل المعلومة بشكل واضح وسلس. لو عندك أي سؤال تاني عن الكتابة أو التعليم، كلمني! 😊",
+    "createdAt": "2026-10-01T04:18:03.319886",
+    "updatedAt": "2026-10-01T04:18:03.319899"
+   },
+   {
+    "id": 114,
+    "userId": "John Doe",
+    "question": "how is the weather today",
+    "llmAnswer": "معلش، مش عندي معلومات عن حالة الجو النهارده. بس تقدر تشوف تطبيقات الطقس على موبايلك أو تسأل حد قريب منك. لو محتاج أي مساعدة تانية، أنا هنا. 😊",
+    "createdAt": "2026-10-01T04:18:18.098356",
+    "updatedAt": "2026-10-01T04:18:18.098367"
+   },
+   {
+    "id": 115,
+    "userId": "John Doe",
+    "question": "what is a football",
+    "llmAnswer": "الـ\"فوتبول\" هو لعبة رياضية جماعية مشهورة جداً، بتتلعب بين فريقين وكل فريق فيه 11 لاعب. الهدف منها إنك تحط الكورة في مرمى الفريق التاني عشان تكسب نقاط. اللعبة دي ليها شعبية كبيرة في العالم كله، وبتتلعب في ملاعب كبيرة. لو عايز تعرف أكتر عن قوانين اللعبة أو تاريخها، قولي وأنا أوضح لك أكتر! ⚽",
+    "createdAt": "2026-10-01T04:19:01.687351",
+    "updatedAt": "2026-10-01T04:19:01.687363"
+   },
+   {
+    "id": 116,
+    "userId": "John Doe",
+    "question": "yes more",
+    "llmAnswer": "ممكن توضح لي أكتر إيه اللي محتاج تعرفه؟ عايز تفاصيل عن موضوع معين؟ قل لي وأنا أحاول أساعدك. 😊",
+    "createdAt": "2026-10-01T04:20:38.150221",
+    "updatedAt": "2026-10-01T04:20:38.150233"
+   },
+   {
+    "id": 117,
+    "userId": "John Doe",
+    "question": "football \\",
+    "llmAnswer": "أنا متخصص في المعلومات والموارد التعليمية، فممكن أساعدك في حاجات زي الرياضيات، العلوم، التاريخ، أو أي موضوع تعليمي تاني. لو عندك سؤال في مجال التعليم، اسألني وأنا هنا عشان أساعدك! 😊",
+    "createdAt": "2026-10-01T04:20:52.781506",
+    "updatedAt": "2026-10-01T04:20:52.781522"
+   },
+   {
+    "id": 118,
+    "userId": "John Doe",
+    "question": "science",
+    "llmAnswer": "إيه اللي عايز تعرفه في العلوم؟ ممكن أساعدك في مواضيع زي الفيزياء، الكيمياء، الأحياء، أو أي حاجة تانية في المجال ده. قل لي إيه اللي محتاجه بالظبط! 😊",
+    "createdAt": "2026-10-01T04:21:11.940471",
+    "updatedAt": "2026-10-01T04:21:11.940483"
+   },
+   {
+    "id": 120,
+    "userId": "John Doe",
+    "question": "how can I assess if I am good at this topic",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nبس إذا حابب تعرف أكتر عن كيف تحدد الفكرة الرئيسية للفقرة، فيك تركز على النقاط اللي بتساعدك تفهم شو الفقرة عم تحكي بشكل عام. مثلاً، حاول تقرأ الفقرة كاملة بالأول، واسأل حالك: \"شو الموضوع الأساسي هون؟\" و\"شو النقطة الرئيسية اللي الكاتب عم يحاول يوصلها؟\". إذا بدك تفاصيل أكتر عن كيفية تحديد الفكرة الرئيسية أو الفرق بينها وبين التفاصيل الداعمة، خبرني! 😊",
+    "createdAt": "2026-10-01T06:49:31.086763",
+    "updatedAt": "2026-10-01T06:49:31.086796"
+   },
+   {
+    "id": 121,
+    "userId": "John Doe",
+    "question": "explain more",
+    "llmAnswer": "شو الموضوع اللي بدك إشرح لك عنه؟ إذا فيك تعطيني تفاصيل أكتر، بقدر ساعدك بشكل أفضل. 😊",
+    "createdAt": "2026-10-01T07:29:20.899412",
+    "updatedAt": "2026-10-01T07:29:20.899421"
+   },
+   {
+    "id": 122,
+    "userId": "John Doe",
+    "question": "Hi please hello، عندك معلومات عن الدكس؟",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nلكن إذا كنت مهتمًا بموضوعات المحاسبة والتمويل، يمكنك استكشاف كيفية حساب حقوق الملكية باستخدام المعادلة المحاسبية الأساسية: الأصول = الالتزامات + حقوق الملكية. إذا كان لديك أي استفسار آخر حول هذه المواضيع، سأكون سعيدًا بمساعدتك!",
+    "createdAt": "2026-10-01T10:21:56.866528",
+    "updatedAt": "2026-10-01T10:21:56.866534"
+   },
+   {
+    "id": 123,
+    "userId": "John Doe",
+    "question": "أعطيني استراتيجي.",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nإذا كنت مهتمًا باستراتيجيات في مجال المحاسبة والتمويل، يمكنك النظر في كيفية تطبيق المعادلة المحاسبية الأساسية: **الأصول = الالتزامات + حقوق الملكية**. هذه المعادلة تساعد في فهم كيفية توازن الأصول مع الالتزامات وحقوق الملكية في أي منشأة. إذا كنت ترغب في معرفة المزيد عن الالتزامات أو حقوق الملكية، فأنا هنا للمساعدة!",
+    "createdAt": "2026-10-01T10:22:16.63943",
+    "updatedAt": "2026-10-01T10:22:16.639437"
+   },
+   {
+    "id": 124,
+    "userId": "John Doe",
+    "question": "Athena strategy.",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nإذا كنت مهتمًا بموضوعات المحاسبة والتمويل، يمكنك استكشاف كيفية تعريف الالتزامات كتعهدات مستحقة للآخرين وحقوق الملكية كحق المالك في المنشأة. هذه المفاهيم تعتبر أساسية لفهم كيفية تمويل الأصول في الأعمال التجارية. إذا كان لديك أي استفسار آخر حول هذه المواضيع، سأكون سعيدًا بمساعدتك!",
+    "createdAt": "2026-10-01T10:24:12.996842",
+    "updatedAt": "2026-10-01T10:24:12.99685"
+   },
+   {
+    "id": 125,
+    "userId": "John Doe",
+    "question": "football",
+    "llmAnswer": "I couldn't find specific information on football, but I can help with educational resources related to sports, such as the history of football, its impact on culture, or how it's used in physical education. Let me know if you have any related questions! ⚽",
+    "createdAt": "2026-10-01T10:34:53.886795",
+    "updatedAt": "2026-10-01T10:34:53.886803"
+   },
+   {
+    "id": 126,
+    "userId": "John Doe",
+    "question": "what is a football match",
+    "llmAnswer": "A football match is a game played between two teams, each typically consisting of 11 players, where the objective is to score goals by getting a ball into the opposing team's net. The match is usually played on a rectangular field with goals at each end and is divided into two halves, typically lasting 45 minutes each. If you have more specific questions about the rules or history of football, feel free to ask! ⚽",
+    "createdAt": "2026-10-01T10:35:20.723169",
+    "updatedAt": "2026-10-01T10:35:20.723173"
+   },
+   {
+    "id": 127,
+    "userId": "John Doe",
+    "question": "كيف يمكنني تحسين مهارات القراءة والفهم",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nلكن يمكنك الاستفادة من بعض المواضيع التي نغطيها في دورتنا، مثل كيفية بناء جمل موضوعية قوية. الجمل الموضوعية تساعد في توجيه القارئ لفهم الأفكار الرئيسية في النصوص، مما يعزز من قدرتك على التركيز وفهم المحتوى بشكل أفضل. إذا كنت مهتمًا، يمكنني توضيح كيفية صياغة جمل موضوعية فعالة أو كيفية استخدام التفاصيل الداعمة لتعزيز الفهم.",
+    "createdAt": "2026-10-02T10:46:01.318659",
+    "updatedAt": "2026-10-02T10:46:01.318663"
+   },
+   {
+    "id": 128,
+    "userId": "John Doe",
+    "question": "how to build gd sentences",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIn our course, we focus on building strong topic sentences. A topic sentence should clearly state the main idea of a paragraph and guide the reader on what to expect. It usually includes the subject and a clear point about that subject. If you're interested, I can help you learn more about identifying and writing effective topic sentences!",
+    "createdAt": "2026-10-02T10:56:38.268625",
+    "updatedAt": "2026-10-02T10:56:38.268628"
+   },
+   {
+    "id": 129,
+    "userId": "John Doe",
+    "question": "football",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in writing skills, our course covers how to create strong topic sentences. For example, instead of saying \"My school has a football field,\" you could improve it to \"School sports facilities can encourage students to be more active during the week.\" Let me know if you'd like to explore more about writing clear topic sentences or identifying the main idea of a paragraph!",
+    "createdAt": "2026-10-05T00:35:17.864615",
+    "updatedAt": "2026-10-05T00:35:17.864622"
+   },
+   {
+    "id": 130,
+    "userId": "John Doe",
+    "question": "football",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nHowever, if you're interested in improving your writing skills, you might find it helpful to learn about identifying the main idea of a paragraph or understanding the difference between clear and weak topic sentences. These skills can enhance your ability to communicate effectively in various contexts. Let me know if you'd like more information on these topics!",
+    "createdAt": "2026-10-05T00:36:43.794328",
+    "updatedAt": "2026-10-05T00:36:43.794332"
+   },
+   {
+    "id": 131,
+    "userId": "John Doe",
+    "question": "give me more info",
+    "llmAnswer": "شو الموضوع اللي بدك معلومات أكتر عنه؟ فيك تخبرني إذا بدك تفاصيل عن **الجمل الموضوعية** أو **هيكل الفقرة القوي**؟",
+    "createdAt": "2026-10-05T08:56:05.317889",
+    "updatedAt": "2026-10-05T08:56:05.317894"
+   },
+   {
+    "id": 132,
+    "userId": "John Doe",
+    "question": "how ducks eat",
+    "llmAnswer": "Sorry, but your question is outside the scope of this course and will not count toward your progress.😊\n\nIf you're interested in learning more about identifying main ideas in paragraphs or understanding accounting concepts like liabilities and equity, feel free to ask! These topics are covered in our course materials.",
+    "createdAt": "2026-10-05T09:25:48.08123",
+    "updatedAt": "2026-10-05T09:25:48.081235"
+   },
+   {
+    "id": 133,
+    "userId": "John Doe",
+    "question": "hello please summarize the paragraph structure file",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nبس إذا بتحب تعرف أكتر عن كيفية كتابة جملة الموضوع، فيك تركز على أهمية الجملة اللي بتعطي الفقرة اتجاه واضح. هالجملة بتساعد القارئ يفهم الفكرة الرئيسية وبتساعد الكاتب يظل مركز. إذا عندك أي سؤال تاني عن المحاسبة أو التمويل، أنا هون لمساعدتك!",
+    "createdAt": "2026-10-16T11:43:08.849246",
+    "updatedAt": "2026-10-16T11:43:08.849253"
+   },
+   {
+    "id": 134,
+    "userId": "John Doe",
+    "question": "draft five questions about paragraph structure",
+    "llmAnswer": "سؤالك خارج نطاق الدورة ولن يُحتسب ضمن تقدمك.😊\n\nبس إذا حابب تعرف أكتر عن هيك مواضيع، فيك تستفيد من المعلومات عن كيف الجمل الموضوعية بتساعد القارئ والكاتب، وكيف ممكن تركز الفقرة على فكرة معينة من خلال الجمل الداعمة. إذا عندك أي استفسار تاني، أنا هون لمساعدتك! 😊",
+    "createdAt": "2026-10-16T13:09:37.1492",
+    "updatedAt": "2026-10-16T13:09:37.149205"
+   },
+   {
+    "id": 135,
+    "userId": "John Doe",
+    "question": "What is paragraph",
+    "llmAnswer": "A paragraph is a distinct section of writing that focuses on a single idea or topic. It typically begins with a topic sentence, followed by supporting sentences that elaborate on the idea, and concludes with a closing sentence. Paragraphs help organize writing and make it easier to read and understand. If you have more questions about writing or need tips on structuring paragraphs, feel free to ask! 📚",
+    "createdAt": "2026-11-06T14:03:42.642888",
+    "updatedAt": "2026-11-06T14:03:42.642896"
+   },
+   {
+    "id": 136,
+    "userId": "John Doe",
+    "question": "explain to me more about paragraphs",
+    "llmAnswer": "Certainly! A paragraph is a distinct section of writing that focuses on a single idea or topic. It typically begins with a topic sentence that introduces the main idea, followed by supporting sentences that provide details, examples, or explanations. A concluding sentence may also be included to summarize the main point or provide a transition to the next paragraph. Paragraphs help organize writing, making it clearer and easier to read. If you have more specific questions about writing paragraphs, feel free to ask! 😊",
+    "createdAt": "2026-11-12T12:10:51.111166",
+    "updatedAt": "2026-11-12T12:10:51.111175"
+   },
+   {
+    "id": 137,
+    "userId": "John Doe",
+    "question": "elaborate more",
+    "llmAnswer": "I'm sorry, but I couldn't find information on that specific topic. If you have a question related to education or need resources, feel free to ask! 😊",
+    "createdAt": "2026-11-12T12:11:48.007922",
+    "updatedAt": "2026-11-12T12:11:48.007929"
+   },
+   {
+    "id": 138,
+    "userId": "John Doe",
+    "question": "elaborate more I didn't see",
+    "llmAnswer": "I'm sorry, I couldn't find specific information on your query. If you could provide more details or clarify your question, I'd be happy to help with educational information or resources! 😊",
+    "createdAt": "2026-11-12T12:12:09.139937",
+    "updatedAt": "2026-11-12T12:12:09.139946"
+   },
+   {
+    "id": 139,
+    "userId": "John Doe",
+    "question": "explain more about paragraphs",
+    "llmAnswer": "الفقرة هي وحدة نصية تتكون من مجموعة من الجمل المرتبطة التي تتناول فكرة أو موضوعًا معينًا. تبدأ الفقرة عادة بجملة رئيسية توضح الفكرة الأساسية، تليها جمل داعمة تقدم تفاصيل أو أمثلة أو تفسيرات إضافية. تُختتم الفقرة بجملة ختامية تلخص الفكرة أو تربطها بالفقرة التالية. تُستخدم الفقرات لتنظيم النصوص بشكل يجعلها أكثر وضوحًا وسهولة في القراءة، حيث تساعد القارئ على متابعة الأفكار وفهمها بشكل أفضل.",
+    "createdAt": "2026-11-16T07:50:29.558014",
+    "updatedAt": "2026-11-16T07:50:29.558021"
+   },
+   {
+    "id": 140,
+    "userId": "John Doe",
+    "question": "استخدم الفقره بشكل واضح",
+    "llmAnswer": "بالطبع، يمكنني مساعدتك في فهم كيفية استخدام الفقرة بشكل واضح. عند كتابة فقرة، من المهم أن تبدأ بجملة رئيسية توضح الفكرة الأساسية التي تريد التعبير عنها. بعد ذلك، قم بتقديم تفاصيل أو أمثلة تدعم هذه الفكرة. أخيراً، اختتم الفقرة بجملة تلخص النقطة التي تناولتها أو تربطها بالموضوع العام. إذا كان لديك سؤال محدد حول كتابة الفقرات، فلا تتردد في طرحه! 📚",
+    "createdAt": "2026-11-16T07:50:56.725029",
+    "updatedAt": "2026-11-16T07:50:56.725037"
+   },
+   {
+    "id": 141,
+    "userId": "John Doe",
+    "question": "Tell me more about writing a paragraph",
+    "llmAnswer": "كتابة فقرة تتطلب تنظيم الأفكار بشكل منطقي ومترابط. تبدأ الفقرة عادة بجملة رئيسية توضح الفكرة الأساسية، تليها جمل داعمة تقدم تفاصيل أو أمثلة تدعم الفكرة الرئيسية. من المهم أن تكون الجمل مترابطة وأن تتدفق بشكل سلس، مما يساعد القارئ على متابعة الفكرة بسهولة. في النهاية، يمكن أن تحتوي الفقرة على جملة ختامية تلخص الفكرة أو تربطها بالفقرة التالية. الحفاظ على الوضوح والتركيز على الفكرة الرئيسية يساعد في كتابة فقرة فعالة ومؤثرة.",
+    "createdAt": "2026-11-16T08:45:13.542382",
+    "updatedAt": "2026-11-16T08:45:13.542389"
+   },
+   {
+    "id": 142,
+    "userId": "John Doe",
+    "question": "كان يو اكسبلين",
+    "llmAnswer": "عذرًا، لم أتمكن من العثور على معلومات حول \"كان يو اكسبلين\". إذا كان لديك سؤال آخر أو موضوع ترغب في معرفة المزيد عنه في مجال التعليم، فلا تتردد في طرحه! 😊",
+    "createdAt": "2026-11-16T08:47:23.491105",
+    "updatedAt": "2026-11-16T08:47:23.491114"
+   }
+  ],
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

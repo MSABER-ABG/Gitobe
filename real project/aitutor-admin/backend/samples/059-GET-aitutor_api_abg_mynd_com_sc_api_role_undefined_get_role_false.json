@@ -1,0 +1,357 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/sc/api/role/undefined/get-role/false",
+ "response": {
+  "content": {
+   "identity": null,
+   "userRoleName": null,
+   "active": false,
+   "isActive": null,
+   "roleDescription": null,
+   "mappedModules": [],
+   "unMappedModules": [
+    {
+     "identity": "2815cfd2-6c3c-11ee-84a8-28f10e11862b",
+     "name": "MDM Configuration",
+     "active": false,
+     "submoduleList": [
+      {
+       "identity": "wqeqwrewf23dsf",
+       "name": "Master Configuration",
+       "active": false,
+       "subListname": null,
+       "submoduleinSubList": null,
+       "operationsList": [
+        {
+         "identity": "b6f2809e-fa69-47ce-bd6e-d65cd4d98ab10",
+         "name": "Get_Field_Meta",
+         "active": false
+        },
+        {
+         "identity": "b6f2809e-fa69-47ce-bd6e-d65cd4d98ab11",
+         "name": "Get_Fields",
+         "active": false
+        },
+        {
+         "identity": "asda32",
+         "name": "Master Operations",
+         "active": false
+        },
+        {
+         "identity": "b6f2809e-fa69-47ce-bd6e-d65cd4d98ab9",
+         "name": "Save_File_Meta",
+         "active": false
+        },
+        {
+         "identity": "8bcc7fab-caab-11ec-902e-c85b76df1867",
+         "name": "business",
+         "active": false
+        },
+        {
+         "identity": "605d3e9a-caab-11ec-902e-c85b76df1867",
+         "name": "field customization",
+         "active": false
+        },
+        {
+         "identity": "cbf3a08f-caaa-11ec-902e-c85b76df1867",
+         "name": "menu",
+         "active": false
+        },
+        {
+         "identity": "e26ba20a-caab-11ec-902e-c85b76df1867",
+         "name": "meta data",
+         "active": false
+        },
+        {
+         "identity": "2400d614-caac-11ec-902e-c85b76df1867",
+         "name": "new sublist",
+         "active": false
+        },
+        {
+         "identity": "108a3333-caac-11ec-902e-c85b76df1867",
+         "name": "sub data",
+         "active": false
+        }
+       ]
+      },
+      {
+       "identity": "asdad32",
+       "name": "Upload History",
+       "active": false,
+       "subListname": null,
+       "submoduleinSubList": null,
+       "operationsList": [
+        {
+         "identity": "b6f2809e-fa69-47ce-bd6e-d65cd4d98a10",
+         "name": "MDM Error Record Download",
+         "active": false
+        },
+        {
+         "identity": "d50eb8fe-9f69-11ec-9774-c85b762b49",
+         "name": "MDM Upload",
+         "active": false
+        },
+        {
+         "identity": "esfwe",
+         "name": "Upload History",
+         "active": false
+        }
+       ]
+      }
+     ],
+     "moduleId": 107
+    },
+    {
+     "identity": "24be6280-9f25-11ec-9774-c85b762b4884",
+     "name": "User Management",
+     "active": false,
+     "submoduleList": [
+      {
+       "identity": "55bf4f3a-9f26-11ec-9774-c85b762b4884",
+       "name": "Role Configuration",
+       "active": false,
+       "subListname": null,
+       "submoduleinSubList": [
+        {
+         "subModuleInsubId": 22,
+         "subModuleId": 145,
+         "identity": "5e2b28eb-79d2-4f33-8182-be4da87200",
+         "isActive": false,
+         "name": "View Live Role Configuration",
+         "operationsList": [
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b4888",
+           "name": "Access Filter",
+           "active": false
+          },
+          {
+           "identity": "21c00ba9-66ce-11ef-93f9-d21f64f25067",
+           "name": "Add as Draft Role",
+           "active": false
+          },
+          {
+           "identity": "d502b272-9f69-11ec-9774-c85b762b4884",
+           "name": "Add as Live Role",
+           "active": false
+          },
+          {
+           "identity": "21c0fccc-66ce-11ef-93f9-d21f64f25067",
+           "name": "Delete as Draft Role",
+           "active": false
+          },
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b4884",
+           "name": "Delete as Live Role",
+           "active": false
+          },
+          {
+           "identity": "21c08ccf-66ce-11ef-93f9-d21f64f25067",
+           "name": "Update as Draft Role",
+           "active": false
+          },
+          {
+           "identity": "d5043a45-9f69-11ec-9774-c85b762b4884",
+           "name": "Update as Live Role",
+           "active": false
+          },
+          {
+           "identity": "d500cc83-9f69-11ec-9774-c85b762b4884",
+           "name": "User Privilege List",
+           "active": false
+          }
+         ],
+         "submoduleinSubList": null
+        },
+        {
+         "subModuleInsubId": 22,
+         "subModuleId": 146,
+         "identity": "5e2b28eb-79d2-4f33-8182-be4da87201",
+         "isActive": false,
+         "name": "View Draft Role Configuration",
+         "operationsList": [
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b4821",
+           "name": "Get Button Access",
+           "active": false
+          },
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b49",
+           "name": "Get Maker header",
+           "active": false
+          },
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b4820",
+           "name": "Get MakerData BasedOn Id",
+           "active": false
+          },
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b4889",
+           "name": "Get MakerDatas",
+           "active": false
+          },
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b48dvdfdf",
+           "name": "View Draft Role Configuration_Approve",
+           "active": false
+          },
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b4887ewrwerwe",
+           "name": "View Draft Role Configuration_Cancel",
+           "active": false
+          },
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b4886sdfsdfsdf",
+           "name": "View Draft Role Configuration_Reject",
+           "active": false
+          }
+         ],
+         "submoduleinSubList": null
+        }
+       ],
+       "operationsList": null
+      },
+      {
+       "identity": "55c26039-9f26-11ec-9774-c85b762b4884",
+       "name": "User Bulk Upload",
+       "active": false,
+       "subListname": null,
+       "submoduleinSubList": null,
+       "operationsList": [
+        {
+         "identity": "d51053df-9f69-11ec-9774-c85b762b4884",
+         "name": "Get Upload Status",
+         "active": false
+        },
+        {
+         "identity": "d50eb8fe-9f69-11ec-9774-c85b762b4884",
+         "name": "User Upload",
+         "active": false
+        }
+       ]
+      },
+      {
+       "identity": "55c0ef34-9f26-11ec-9774-c85b762b4884",
+       "name": "User Configuration",
+       "active": false,
+       "subListname": null,
+       "submoduleinSubList": [
+        {
+         "subModuleInsubId": 23,
+         "subModuleId": 147,
+         "identity": "5e2b28eb-79d2-4f33-8182-be4da87200",
+         "isActive": false,
+         "name": "View Live User Configuration",
+         "operationsList": [
+          {
+           "identity": "21cd44f4-66ce-11ef-93f9-d21f64f25067",
+           "name": "Add as Draft User",
+           "active": false
+          },
+          {
+           "identity": "d50a560b-9f69-11ec-9774-c85b762b4884",
+           "name": "Add as Live User",
+           "active": false
+          },
+          {
+           "identity": "d51341f5-9f69-11ec-9774-c85b762b4884",
+           "name": "Block/ Un-Block User",
+           "active": false
+          },
+          {
+           "identity": "21ce3bcc-66ce-11ef-93f9-d21f64f25067",
+           "name": "Delete as Draft User",
+           "active": false
+          },
+          {
+           "identity": "d50d4c17-9f69-11ec-9774-c85b762b4884",
+           "name": "Delete as Live User",
+           "active": false
+          },
+          {
+           "identity": "b6f2809e-fa69-47ce-bd6e-d65cd4d98a11",
+           "name": "Get Un_MappedCompany",
+           "active": false
+          },
+          {
+           "identity": "21cdc286-66ce-11ef-93f9-d21f64f25067",
+           "name": "Update as Draft User",
+           "active": false
+          },
+          {
+           "identity": "d50bcdcb-9f69-11ec-9774-c85b762b4884",
+           "name": "Update as Live User",
+           "active": false
+          },
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b4822",
+           "name": "User Config Download",
+           "active": false
+          },
+          {
+           "identity": "d508ea03-9f69-11ec-9774-c85b762b4884",
+           "name": "User List",
+           "active": false
+          }
+         ],
+         "submoduleinSubList": null
+        },
+        {
+         "subModuleInsubId": 23,
+         "subModuleId": 148,
+         "identity": "5e2b28eb-79d2-4f33-8182-be4da87201",
+         "isActive": false,
+         "name": "View Draft User Configuration",
+         "operationsList": [
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b4899",
+           "name": "Get Makerata Based On User Id",
+           "active": false
+          },
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b4885",
+           "name": "View Draft User Configuration_Approve",
+           "active": false
+          },
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b4887",
+           "name": "View Draft User Configuration_Cancel",
+           "active": false
+          },
+          {
+           "identity": "d5071a35-9f69-11ec-9774-c85b762b4886",
+           "name": "View Draft User Configuration_Reject",
+           "active": false
+          }
+         ],
+         "submoduleinSubList": null
+        }
+       ],
+       "operationsList": null
+      },
+      {
+       "identity": "ae690e90-d604-11ee-80af-ace2d39ebdbd",
+       "name": "User Role Mapping",
+       "active": false,
+       "subListname": null,
+       "submoduleinSubList": null,
+       "operationsList": [
+        {
+         "identity": "ae6b329e-d604-11ee-80af-ace2d39ebdbd",
+         "name": "User Role Mapping",
+         "active": false
+        }
+       ]
+      }
+     ],
+     "moduleId": 2
+    }
+   ],
+   "roleIdentity": null,
+   "createdDate": null,
+   "createdBy": null,
+   "modifiedDate": null,
+   "modifiedBy": null
+  }
+ }
+}

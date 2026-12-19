@@ -1,0 +1,11 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/ace-common/api/etl/pipelines",
+ "response": {
+  "data": [],
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

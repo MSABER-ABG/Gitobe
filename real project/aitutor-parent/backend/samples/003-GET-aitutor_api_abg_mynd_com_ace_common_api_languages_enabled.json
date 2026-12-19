@@ -1,0 +1,26 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/ace-common/api/languages/enabled",
+ "response": {
+  "data": [
+   {
+    "id": 8,
+    "languageName": "Arabic",
+    "isoCode": "ar",
+    "rtl": true,
+    "enabled": true
+   },
+   {
+    "id": 38,
+    "languageName": "English",
+    "isoCode": "en",
+    "rtl": false,
+    "enabled": true
+   }
+  ],
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

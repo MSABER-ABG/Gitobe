@@ -1,0 +1,285 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/instructor/api/instructors",
+ "response": {
+  "data": {
+   "content": [
+    {
+     "id": "33333333-3333-3333-3333-333333333333",
+     "userId": "cccccccc-0003-0000-0000-000000000000",
+     "userName": "khalid",
+     "firstName": null,
+     "lastName": null,
+     "displayNameEn": "Khalid Hassan",
+     "displayNameNative": "خالد حسن",
+     "email": "demo.user5@example.test",
+     "phone": "+966509876543",
+     "status": "INACTIVE",
+     "createdAt": "2026-03-05T23:40:20.770352",
+     "updatedAt": "2026-03-05T23:40:20.770352",
+     "schoolIds": [
+      "1820e987-f66a-4030-89fd-21f501fe1881"
+     ],
+     "programIds": [
+      "f4ce065d-35c2-4323-9120-e787406a498e"
+     ],
+     "descriptionEn": null,
+     "descriptionNative": null,
+     "profilePictureUrl": null
+    },
+    {
+     "id": "019ce044-c1ef-7ea4-bb77-77469e17b495",
+     "userId": "da0cadf1be3b4d19b1aa37e4c4e4cbbc",
+     "userName": "sayed",
+     "firstName": null,
+     "lastName": null,
+     "displayNameEn": "Sayed Hanafy",
+     "displayNameNative": "سيد حنفي",
+     "email": "demo.user6@example.test",
+     "phone": "+1234567890",
+     "status": "ACTIVE",
+     "createdAt": "2026-03-12T04:18:48.459916",
+     "updatedAt": "2026-03-12T04:25:51.383193",
+     "schoolIds": [
+      "1820e987-f66a-4030-89fd-21f501fe1881"
+     ],
+     "programIds": [
+      "a4a1403e-bab7-4a3d-b27d-549dde446104",
+      "f4ce065d-35c2-4323-9120-e787406a498e"
+     ],
+     "descriptionEn": null,
+     "descriptionNative": null,
+     "profilePictureUrl": null
+    },
+    {
+     "id": "019dde75-0d1c-7c89-8288-7336ec9161af",
+     "userId": "c6b822c2c81d4d84b277bba44147c0a8",
+     "userName": "sophia.martinez",
+     "firstName": "Demo",
+     "lastName": "User",
+     "displayNameEn": "Ahmed Hassan",
+     "displayNameNative": "أحمد حسن",
+     "email": "demo.user7@example.test",
+     "phone": "81 364 829",
+     "status": "ACTIVE",
+     "createdAt": "2026-04-30T12:55:06.272761",
+     "updatedAt": "2026-05-16T18:29:37.765941",
+     "schoolIds": [
+      "80f9b40c-4378-449b-b0dc-8e100d7f9eb0"
+     ],
+     "programIds": [
+      "f4ce065d-35c2-4323-9120-e787406a498e"
+     ],
+     "descriptionEn": null,
+     "descriptionNative": null,
+     "profilePictureUrl": null
+    },
+    {
+     "id": "019cac6a-1968-71e7-b11c-4f10f245536a",
+     "userId": "cccccccc-0003-0000-0000-00000000",
+     "userName": "cambridge",
+     "firstName": null,
+     "lastName": null,
+     "displayNameEn": "Mostafa Ibrahim",
+     "displayNameNative": "مصطفى إبراهيم",
+     "email": "demo.user8@example.test",
+     "phone": "+966509876544",
+     "status": "INACTIVE",
+     "createdAt": "2026-03-05T23:40:20.770352",
+     "updatedAt": "2026-05-16T18:31:17.906448",
+     "schoolIds": [
+      "14a3dd9c-0e8b-41ee-af8d-fbe96cd21207"
+     ],
+     "programIds": [
+      "93656edc-1aa6-4cce-b863-7b8dcfc1ff0b"
+     ],
+     "descriptionEn": null,
+     "descriptionNative": null,
+     "profilePictureUrl": null
+    },
+    {
+     "id": "22222222-2222-2222-2222-222222222222",
+     "userId": "cccccccc-0002-0000-0000-000000000000",
+     "userName": "sara",
+     "firstName": null,
+     "lastName": null,
+     "displayNameEn": "Youssef Adel",
+     "displayNameNative": "يوسف عادل",
+     "email": "demo.user9@example.test",
+     "phone": "+966507654321",
+     "status": "ACTIVE",
+     "createdAt": "2026-03-05T23:40:20.770352",
+     "updatedAt": "2026-05-16T18:31:46.227563",
+     "schoolIds": [
+      "678b54d4-9d41-4786-828f-8e6260151e35",
+      "1820e987-f66a-4030-89fd-21f501fe1881"
+     ],
+     "programIds": [
+      "1d8d6fee-2894-4feb-9af8-6f1c8c979583",
+      "f4ce065d-35c2-4323-9120-e787406a498e"
+     ],
+     "descriptionEn": null,
+     "descriptionNative": null,
+     "profilePictureUrl": null
+    },
+    {
+     "id": "019d67a5-7b97-77a3-99b2-87a2f4189a2e",
+     "userId": "e551598ae4014d4cafee7b2dcdfb04b7",
+     "userName": "abdelhamid",
+     "firstName": null,
+     "lastName": null,
+     "displayNameEn": "Abed Al Hamid",
+     "displayNameNative": "عابد الحميد",
+     "email": "demo.user10@example.test",
+     "phone": "03333333",
+     "status": "ACTIVE",
+     "createdAt": "2026-04-07T11:13:11.580675",
+     "updatedAt": "2026-05-16T18:32:12.659648",
+     "schoolIds": [
+      "678b54d4-9d41-4786-828f-8e6260151e35",
+      "1820e987-f66a-4030-89fd-21f501fe1881"
+     ],
+     "programIds": [
+      "f4ce065d-35c2-4323-9120-e787406a498e"
+     ],
+     "descriptionEn": null,
+     "descriptionNative": null,
+     "profilePictureUrl": null
+    },
+    {
+     "id": "11111111-1111-1111-1111-111111111111",
+     "userId": "cd4484d96e1346af8e289e8a8c2bf8ed",
+     "userName": "user",
+     "firstName": null,
+     "lastName": null,
+     "displayNameEn": "Mahmoud Ali",
+     "displayNameNative": "محمود علي",
+     "email": "demo.user11@example.test",
+     "phone": "+961501234567",
+     "status": "ACTIVE",
+     "createdAt": "2026-03-05T23:40:20.770352",
+     "updatedAt": "2026-10-07T20:39:10.75439",
+     "schoolIds": [
+      "1820e987-f66a-4030-89fd-21f501fe1881",
+      "1820e987-f66a-4030-89fd-21f501fe1881",
+      "1820e987-f66a-4030-89fd-21f501fe1881",
+      "1820e987-f66a-4030-89fd-21f501fe1881",
+      "1820e987-f66a-4030-89fd-21f501fe1881",
+      "1820e987-f66a-4030-89fd-21f501fe1881",
+      "336b0d22-a637-4255-9f61-76ac81c0b96f",
+      "80f9b40c-4378-449b-b0dc-8e100d7f9eb0",
+      "01217ce1-65e0-4a94-acee-5ea0c9ff2113"
+     ],
+     "programIds": [
+      "f4ce065d-35c2-4323-9120-e787406a498e",
+      "adfaad91-0b66-4633-8277-bb2383c48508"
+     ],
+     "descriptionEn": null,
+     "descriptionNative": null,
+     "profilePictureUrl": null
+    },
+    {
+     "id": "9d8f7a491fea40b0a34723c9a5666742",
+     "userId": "def161f2d8a34599bb2e64d4b95fadff",
+     "userName": "mohaded.ahmed",
+     "firstName": "Demo",
+     "lastName": "User",
+     "displayNameEn": "Mohamad Said",
+     "displayNameNative": "محمد سعيد",
+     "email": "demo.user12@example.test",
+     "phone": "+96112349087",
+     "status": "ACTIVE",
+     "createdAt": "2026-03-05T23:40:20.77",
+     "updatedAt": "2026-10-05T08:04:20.617463",
+     "schoolIds": [
+      "1820e987-f66a-4030-89fd-21f501fe1881",
+      "336b0d22-a637-4255-9f61-76ac81c0b96f",
+      "01217ce1-65e0-4a94-acee-5ea0c9ff2113",
+      "80f9b40c-4378-449b-b0dc-8e100d7f9eb0"
+     ],
+     "programIds": [
+      "f4ce065d-35c2-4323-9120-e787406a498e",
+      "4562b0e7-e1c4-49f4-85ca-c54f1c361a71",
+      "adfaad91-0b66-4633-8277-bb2383c48508"
+     ],
+     "descriptionEn": "Demo Said is an Egyptian teacher with a strong passion for education and student development. He is dedicated to creating an engaging and supportive classroom environment where learners feel encouraged to ask questions, think critically, and build confidence. With a patient teaching style and a commitment to academic excellence, Demo helps students understand complex topics in a simple and practical way.",
+     "descriptionNative": "محمد سعيد هو معلم مصري يتمتع بشغف كبير بالتعليم وتطوير الطلاب. يحرص على خلق بيئة صفية تفاعلية وداعمة يشعر فيها المتعلمون بالتشجيع على طرح الأسئلة، والتفكير النقدي، وبناء الثقة بالنفس. وبأسلوبه التعليمي الصبور والتزامه بالتميز الأكاديمي، يساعد محمد الطلاب على فهم الموضوعات المعقدة بطريقة بسيطة وعملية.",
+     "profilePictureUrl": "https://aitutor-api.abg-mynd.com/media/instructor-profiles/476cff22-c48f-4649-86fd-18aa50cc6ca0.jpg"
+    },
+    {
+     "id": "01a10b4a-5648-7e30-b247-c5cb5919d175",
+     "userId": "4a5bdd327bb543369239624212ce7a24",
+     "userName": "bayan.instructor",
+     "firstName": null,
+     "lastName": null,
+     "displayNameEn": "Bayan Instructor",
+     "displayNameNative": "Bayan Instructor",
+     "email": "demo.user13@example.test",
+     "phone": null,
+     "status": "ACTIVE",
+     "createdAt": "2026-10-05T08:59:43.563206",
+     "updatedAt": "2026-10-05T09:41:42.534266",
+     "schoolIds": [
+      "80f9b40c-4378-449b-b0dc-8e100d7f9eb0"
+     ],
+     "programIds": [],
+     "descriptionEn": null,
+     "descriptionNative": null,
+     "profilePictureUrl": "https://aitutor-api.abg-mynd.com/media/instructor-profiles/d047a1cb-c675-4cc6-9dad-4e9ed5d70253.png"
+    },
+    {
+     "id": "01a18caa-1aa6-76c9-8800-007fd9cc7fc2",
+     "userId": "272d2ca666d241c396410d4950b3eccd",
+     "userName": "demo.user14@example.test",
+     "firstName": null,
+     "lastName": null,
+     "displayNameEn": "Gulf Teacher",
+     "displayNameNative": "أستاذ",
+     "email": "demo.user14@example.test",
+     "phone": null,
+     "status": "ACTIVE",
+     "createdAt": "2026-10-30T13:55:20.849533",
+     "updatedAt": "2026-10-30T14:25:58.247279",
+     "schoolIds": [
+      "00770cf7-69c5-4e85-9900-96446b0875dd"
+     ],
+     "programIds": [
+      "f4ce065d-35c2-4323-9120-e787406a498e"
+     ],
+     "descriptionEn": null,
+     "descriptionNative": null,
+     "profilePictureUrl": null
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "sort": {
+     "unsorted": true,
+     "sorted": false,
+     "empty": true
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalPages": 1,
+   "totalElements": 10,
+   "last": true,
+   "numberOfElements": 10,
+   "size": 100,
+   "number": 0,
+   "sort": {
+    "unsorted": true,
+    "sorted": false,
+    "empty": true
+   },
+   "first": true,
+   "empty": false
+  },
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

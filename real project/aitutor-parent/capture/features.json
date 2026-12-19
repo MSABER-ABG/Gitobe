@@ -1,0 +1,892 @@
+{
+ "/main/landing-page": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/landing-page",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Hours on Portal 24h 15m Total Time Spent On The Platform",
+   "Quizzes Taken 38 Completed Quizzes So Far",
+   "Questions Asked 126 Questions Asked Across Sessions",
+   "Safety Status Attention Current Learner Safety Indicator",
+   "Average Quiz Score 87% Average Performance Across Quizzes"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 4,
+  "cards": []
+ },
+ "/main/learner-management/learners": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/learner-management/learners",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Enable horizontal scroll",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Learner (En)",
+    "Learner (Native Name)",
+    "Email",
+    "Mobile",
+    "Learner Number",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/child-reports": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/child-reports",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Learner Name",
+    "Date Generated",
+    "Status / Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/child-feedbacks": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/child-feedbacks",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "Child Feedbacks Overview"
+  ]
+ },
+ "/main/events": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/events",
+  "headings": [
+   "Sat, Dec 19"
+  ],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Today",
+   "Refresh",
+   "Month",
+   "Week"
+  ],
+  "inputs": [
+   "input:text Search events..."
+  ],
+  "tables": [
+   [
+    "SUN\n\t\nMON\n\t\nTUE\n\t\nWED\n\t\nTHU\n\t\nFRI\n\t\nSAT",
+    "SUN",
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT"
+   ],
+   [
+    "SUN",
+    "MON",
+    "TUE",
+    "WED",
+    "THU",
+    "FRI",
+    "SAT"
+   ],
+   []
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/messaging": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/messaging",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Chats",
+   "Contacts"
+  ],
+  "inputs": [
+   "input:text Search..."
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/master-management-v2/menu-reorder": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/master-management-v2/menu-reorder",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator"
+  ],
+  "inputs": [
+   "select:select-one Select Portal"
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/landing-list/MOD001": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/landing-list/MOD001",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Filters",
+   "Select Options",
+   "Add",
+   "Enable horizontal scroll",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   []
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/MOD001/form/create": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/MOD001/form/create",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/assignment/rules/edit": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/assignment/rules/new": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/assignment/rules": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/availability/vacation/create": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/audit-trail": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/audit-trail",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Filters",
+   "Export",
+   "Refresh",
+   "Enable horizontal scroll",
+   "View",
+   "«",
+   "‹",
+   "1",
+   "2",
+   "3",
+   "1156",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "Log ID",
+    "User",
+    "Operation",
+    "Status",
+    "Menu",
+    "Date & Time",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/data-integration/designer": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/data-integration/designer",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Reload"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/system-reports/report-list": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/system-reports/generate": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-management/user-add": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/user-management/user-add",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Back to List",
+   "Cancel",
+   "Create User",
+   "Open options",
+   "Lebanon +961"
+  ],
+  "inputs": [
+   "input:text Username",
+   "input:text First Name",
+   "input:text Middle Name",
+   "input:text Last Name",
+   "select:select-one Gender",
+   "input:date Date of Birth",
+   "select:select-one Status",
+   "input:text Email",
+   "input:tel",
+   "input:text Street",
+   "input:text City",
+   "input:text State/Province",
+   "input:text ZIP/Postal Code",
+   "input:text Country",
+   "input:text Emergency Contact Name",
+   "select:select-one Nationality",
+   "input:text Country of Residence",
+   "select:select-one Time Zone",
+   "input:text Languages Spoken"
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-management/role-add": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/user-management/role-add",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Back to List",
+   "Cancel",
+   "Save"
+  ],
+  "inputs": [
+   "input:text Role Name",
+   "select:select-one Status",
+   "textarea:textarea Description"
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-management/role-edit": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-management/user-list": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/user-management/user-list",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "Deactivate",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "2",
+   "3",
+   "6",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "First Name",
+    "Last Name",
+    "Email",
+    "Role",
+    "Status",
+    "Activate",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-management/roles": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/user-management/roles",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "User Role",
+    "Description",
+    "Role Status",
+    "Created By",
+    "Creation Date and Time",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-management/user-groups/add": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/user-management/user-groups/add",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Back to List",
+   "Cancel",
+   "Create User Group",
+   "Open options"
+  ],
+  "inputs": [
+   "input:text Group Name *",
+   "textarea:textarea Description"
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "User Group Details",
+   "Group Members"
+  ]
+ },
+ "/main/user-management/user-groups": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/user-management/user-groups",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "ID",
+    "Name",
+    "Description",
+    "Users Count",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/smtp-configuration/add": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/smtp-configuration/add",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Back to List",
+   "Cancel",
+   "Create SMTP Configuration"
+  ],
+  "inputs": [
+   "input:text URL *",
+   "input:text Username *",
+   "input:text From Email *",
+   "input:text From Name *",
+   "input:password Password *",
+   "input:number Port *",
+   "input:checkbox SMTP Auth",
+   "input:checkbox StartTLS",
+   "input:checkbox Default"
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "SMTP Configuration Details"
+  ]
+ },
+ "/main/smtp-configuration": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/smtp-configuration",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "URL",
+    "Username",
+    "From",
+    "From Name",
+    "Port",
+    "Default",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/landing-page-layout": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/landing-page-layout",
+  "headings": [
+   "Engagement Overview",
+   "Session Breakdown",
+   "Search History Summary",
+   "Progress Over Time",
+   "By Topic Performance",
+   "Quiz Summary",
+   "Engagement Heatmap"
+  ],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Hours on Portal 24h 15m Total Time Spent On The Platform",
+   "Quizzes Taken 38 Completed Quizzes So Far",
+   "Questions Asked 126 Questions Asked Across Sessions",
+   "Safety Status Attention Current Learner Safety Indicator",
+   "Average Quiz Score 87% Average Performance Across Quizzes"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 4,
+  "cards": [
+   "Engagement Overview",
+   "Session Breakdown",
+   "Search History Summary",
+   "Progress Over Time",
+   "By Topic Performance",
+   "Quiz Summary",
+   "Engagement Heatmap"
+  ]
+ },
+ "/main/child-feedbacks/report": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/child-feedbacks/report",
+  "headings": [],
+  "nav": [
+   "Child Feedbacks"
+  ],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Back to Feedbacks"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/data-integration/overview": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/data-integration/connections",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Cancel",
+   "Save Connection",
+   "Export",
+   "Refresh",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text",
+   "select:select-one",
+   "input:number",
+   "input:password",
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "Name",
+    "Provider",
+    "Endpoint",
+    "Database",
+    "Status",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/data-integration/pipelines": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/data-integration/data-pipeline",
+  "headings": [
+   "Saved Pipelines"
+  ],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Show History",
+   "Create New Pipeline"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "Saved Pipelines"
+  ]
+ },
+ "/main/data-integration/pipeline-editor": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/data-integration/data-pipeline",
+  "headings": [
+   "Saved Pipelines"
+  ],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Show History",
+   "Create New Pipeline"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "Saved Pipelines"
+  ]
+ },
+ "/main/data-integration/connections": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/data-integration/connections",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Cancel",
+   "Save Connection",
+   "Export",
+   "Refresh",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text",
+   "select:select-one",
+   "input:number",
+   "input:password",
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "Name",
+    "Provider",
+    "Endpoint",
+    "Database",
+    "Status",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/data-integration/etl-ui": {
+  "title": "ABG - AI Tutor Guardian Portal",
+  "path": "/main/data-integration/data-pipeline",
+  "headings": [
+   "Saved Pipelines"
+  ],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Show History",
+   "Create New Pipeline"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "Saved Pipelines"
+  ]
+ }
+}

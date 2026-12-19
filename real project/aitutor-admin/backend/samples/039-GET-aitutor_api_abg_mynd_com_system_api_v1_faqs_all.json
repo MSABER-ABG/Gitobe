@@ -1,0 +1,168 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/system/api/v1/faqs/all",
+ "response": {
+  "data": [
+   {
+    "id": "019ed15c-f613-7786-902e-6b2965bc3a78",
+    "questionEn": "How do I upload a lesson?",
+    "questionNative": "كيف أقوم بتحميل درس؟",
+    "answerEn": "<p>To&nbsp;upload&nbsp;a&nbsp;lesson&nbsp;resource,&nbsp;follow&nbsp;these&nbsp;steps:</p>\n<ol>\n <li>Go&nbsp;to&nbsp;the&nbsp;<strong><a href=\"https://aitutor-admin.abg-mynd.com/main/program-management/lessons\" rel=\"noopener noreferrer\" target=\"_blank\">Lessons</a></strong>&nbsp;page.</li>\n <li>Click&nbsp;the&nbsp;<strong>(+)&nbsp;Add</strong>&nbsp;icon&nbsp;to&nbsp;create&nbsp;a&nbsp;new&nbsp;lesson.</li>\n <li>Fill&nbsp;in&nbsp;all&nbsp;the&nbsp;required&nbsp;lesson&nbsp;information,&nbsp;such&nbsp;as&nbsp;the&nbsp;lesson&nbsp;name,&nbsp;description,&nbsp;and&nbsp;any&nbsp;other&nbsp;mandatory&nbsp;fields.</li>\n <li>Click&nbsp;<strong>Save</strong>&nbsp;or&nbsp;<strong>Create</strong>&nbsp;to&nbsp;successfully&nbsp;create&nbsp;the&nbsp;lesson.</li>\n <li>Once&nbsp;the&nbsp;lesson&nbsp;is&nbsp;created,&nbsp;locate&nbsp;it&nbsp;in&nbsp;the&nbsp;lessons&nbsp;list.</li>\n <li>Click&nbsp;the&nbsp;<strong>Edit</strong>&nbsp;icon&nbsp;to&nbsp;open&nbsp;the&nbsp;lesson&nbsp;in&nbsp;edit&nbsp;mode.</li>\n <li>In&nbsp;the&nbsp;lesson&nbsp;edit&nbsp;page,&nbsp;go&nbsp;to&nbsp;the&nbsp;<strong>Lesson&nbsp;Resources</strong>&nbsp;section.</li>\n <li>Click&nbsp;the&nbsp;<strong>Upload</strong>&nbsp;icon&nbsp;or&nbsp;button.</li>\n <li>Select&nbsp;the&nbsp;lesson&nbsp;resource&nbsp;file&nbsp;you&nbsp;want&nbsp;to&nbsp;upload.</li>\n <li>Click&nbsp;<strong>Save</strong>&nbsp;or&nbsp;<strong>Upload</strong>&nbsp;to&nbsp;attach&nbsp;the&nbsp;resource&nbsp;to&nbsp;the&nbsp;lesson.</li>\n</ol>\n<p>After&nbsp;completing&nbsp;these&nbsp;steps,&nbsp;the&nbsp;lesson&nbsp;resource&nbsp;will&nbsp;be&nbsp;uploaded&nbsp;and&nbsp;linked&nbsp;to&nbsp;the&nbsp;selected&nbsp;lesson.</p>",
+    "answerNative": "<p>لرفع&nbsp;مورد&nbsp;للدرس،&nbsp;اتبع&nbsp;الخطوات&nbsp;التالية:</p>\n<ol>\n <li>انتقل&nbsp;إلى&nbsp;صفحة&nbsp;<strong><a href=\"https://aitutor-admin.abg-mynd.com/main/program-management/lessons\" rel=\"noopener noreferrer\" target=\"_blank\">الدروس</a></strong>.</li>\n <li>اضغط&nbsp;على&nbsp;أيقونة&nbsp;<strong>(+)&nbsp;إضافة</strong>&nbsp;لإنشاء&nbsp;درس&nbsp;جديد.</li>\n <li>قم&nbsp;بتعبئة&nbsp;جميع&nbsp;معلومات&nbsp;الدرس&nbsp;المطلوبة،&nbsp;مثل&nbsp;اسم&nbsp;الدرس،&nbsp;الوصف،&nbsp;وأي&nbsp;حقول&nbsp;إلزامية&nbsp;أخرى.</li>\n <li>اضغط&nbsp;على&nbsp;<strong>حفظ</strong>&nbsp;أو&nbsp;<strong>إنشاء</strong>&nbsp;لإضافة&nbsp;الدرس&nbsp;بنجاح.</li>\n <li>بعد&nbsp;إنشاء&nbsp;الدرس،&nbsp;ابحث&nbsp;عنه&nbsp;في&nbsp;قائمة&nbsp;الدروس.</li>\n <li>اضغط&nbsp;على&nbsp;أيقونة&nbsp;<strong>تعديل</strong>&nbsp;لفتح&nbsp;الدرس&nbsp;في&nbsp;وضع&nbsp;التعديل.</li>\n <li>داخل&nbsp;صفحة&nbsp;تعديل&nbsp;الدرس،&nbsp;انتقل&nbsp;إلى&nbsp;قسم&nbsp;<strong>موارد&nbsp;الدرس</strong>.</li>\n <li>اضغط&nbsp;على&nbsp;أيقونة&nbsp;أو&nbsp;زر&nbsp;<strong>رفع</strong>.</li>\n <li>اختر&nbsp;ملف&nbsp;المورد&nbsp;الذي&nbsp;تريد&nbsp;رفعه&nbsp;للدرس.</li>\n <li>اضغط&nbsp;على&nbsp;<strong>حفظ</strong>&nbsp;أو&nbsp;<strong>رفع</strong>&nbsp;لإرفاق&nbsp;المورد&nbsp;بالدرس.</li>\n</ol>\n<p>بعد&nbsp;إكمال&nbsp;هذه&nbsp;الخطوات،&nbsp;سيتم&nbsp;رفع&nbsp;المورد&nbsp;وربطه&nbsp;بالدرس&nbsp;المحدد.</p>",
+    "isActive": true,
+    "sortOrder": 0,
+    "categories": [
+     {
+      "id": "3",
+      "slug": "admin",
+      "nameEn": "Admin",
+      "nameNative": "Admin",
+      "sortOrder": 3
+     }
+    ],
+    "subject": null,
+    "createdAt": "2026-06-16T16:56:30.997252",
+    "updatedAt": "2026-06-16T16:56:30.997252",
+    "isDeleted": false
+   },
+   {
+    "id": "019e7002-17fd-77d8-a54c-18882033796c",
+    "questionEn": "What is AI Tutor?",
+    "questionNative": "ما هو المعلّم الذكي؟",
+    "answerEn": "AI Tutor is a digital learning assistant that helps learners understand lessons, ask questions, review materials, and receive guided explanations based on their course content.",
+    "answerNative": "المعلّم الذكي هو مساعد تعليمي رقمي يساعد المتعلمين على فهم الدروس، طرح الأسئلة، مراجعة المواد، والحصول على شروحات موجهة بناءً على محتوى المقرر.",
+    "isActive": true,
+    "sortOrder": 1,
+    "categories": [],
+    "subject": null,
+    "createdAt": "2026-05-28T19:14:05.951067",
+    "updatedAt": "2026-05-28T19:14:05.951067",
+    "isDeleted": false
+   },
+   {
+    "id": "019e7002-9488-7b13-ba5a-2268890144a3",
+    "questionEn": "How do I ask AI Tutor a question?",
+    "questionNative": "كيف أطرح سؤالاً على المعلّم الذكي؟",
+    "answerEn": "Open the AI Tutor chat, type your question clearly, and submit it. For better answers, mention the lesson, topic, or document you are asking about.",
+    "answerNative": "افتح محادثة المعلّم الذكي، اكتب سؤالك بوضوح، ثم أرسله. للحصول على إجابات أفضل، اذكر الدرس أو الموضوع أو المستند الذي تسأل عنه.",
+    "isActive": true,
+    "sortOrder": 2,
+    "categories": [],
+    "subject": null,
+    "createdAt": "2026-05-28T19:14:37.832621",
+    "updatedAt": "2026-05-28T19:14:37.832621",
+    "isDeleted": false
+   },
+   {
+    "id": "019e7003-6141-7b57-ba63-702ab19b652d",
+    "questionEn": "Can AI Tutor give me the final answer directly?",
+    "questionNative": "هل يستطيع المعلّم الذكي إعطائي الإجابة النهائية مباشرة؟",
+    "answerEn": "AI Tutor is designed to help you learn, so it may guide you step by step instead of only giving the final answer. This helps you understand the concept better.",
+    "answerNative": "تم تصميم المعلّم الذكي لمساعدتك على التعلم، لذلك قد يرشدك خطوة بخطوة بدلاً من إعطائك الإجابة النهائية فقط. هذا يساعدك على فهم المفهوم بشكل أفضل.",
+    "isActive": true,
+    "sortOrder": 3,
+    "categories": [],
+    "subject": null,
+    "createdAt": "2026-05-28T19:15:30.241536",
+    "updatedAt": "2026-05-28T19:15:30.241536",
+    "isDeleted": false
+   },
+   {
+    "id": "019ed1b0-f9ab-73d7-8e0a-a69119af6df6",
+    "questionEn": "How can I edit a lesson and add a lesson resource?",
+    "questionNative": "كيف يمكنني تعديل درس وإضافة مورد للدرس؟",
+    "answerEn": "<p>To&nbsp;edit&nbsp;a&nbsp;lesson&nbsp;and&nbsp;add&nbsp;a&nbsp;lesson&nbsp;resource,&nbsp;follow&nbsp;these&nbsp;steps:</p>\n<ol>\n <li>Go&nbsp;to&nbsp;the&nbsp;<strong><a href=\"https://aitutor-admin.abg-mynd.com/main/program-management/lessons\" rel=\"noopener noreferrer\" target=\"_blank\">Lessons</a></strong>&nbsp;page.</li>\n <li>Find&nbsp;the&nbsp;lesson&nbsp;you&nbsp;want&nbsp;to&nbsp;update.</li>\n <li>Click&nbsp;the&nbsp;<strong>Edit</strong>&nbsp;icon&nbsp;🖊️&nbsp;next&nbsp;to&nbsp;the&nbsp;selected&nbsp;lesson.</li>\n <li>Once&nbsp;the&nbsp;lesson&nbsp;opens&nbsp;in&nbsp;edit&nbsp;mode,&nbsp;go&nbsp;to&nbsp;the&nbsp;<strong>Lesson&nbsp;Resources</strong>&nbsp;section.</li>\n <li>Click&nbsp;the&nbsp;<strong>(+)&nbsp;Add&nbsp;Resource</strong>&nbsp;icon.</li>\n <li>Fill&nbsp;in&nbsp;the&nbsp;required&nbsp;resource&nbsp;information,&nbsp;such&nbsp;as:\n  <ul>\n   <li>Resource&nbsp;name</li>\n   <li>Resource&nbsp;type</li>\n   <li>File&nbsp;or&nbsp;link</li>\n  </ul></li>\n <li>Click&nbsp;<strong>Upload</strong>&nbsp;or&nbsp;<strong>Save</strong>&nbsp;to&nbsp;add&nbsp;the&nbsp;resource&nbsp;to&nbsp;the&nbsp;lesson.</li>\n <li>If&nbsp;you&nbsp;want&nbsp;to&nbsp;edit&nbsp;an&nbsp;existing&nbsp;resource,&nbsp;click&nbsp;the&nbsp;<strong>Edit</strong>&nbsp;icon&nbsp;🖊️&nbsp;next&nbsp;to&nbsp;that&nbsp;resource.</li>\n <li>Update&nbsp;the&nbsp;required&nbsp;information,&nbsp;then&nbsp;click&nbsp;<strong>Save</strong>.</li>\n</ol>\n<p>Once&nbsp;completed,&nbsp;the&nbsp;lesson&nbsp;resource&nbsp;will&nbsp;be&nbsp;saved&nbsp;and&nbsp;linked&nbsp;to&nbsp;the&nbsp;selected&nbsp;lesson.</p>",
+    "answerNative": "<p>لتعديل&nbsp;درس&nbsp;وإضافة&nbsp;مورد&nbsp;للدرس،&nbsp;اتبع&nbsp;الخطوات&nbsp;التالية:</p>\n<ol>\n <li>انتقل&nbsp;إلى&nbsp;صفحة&nbsp;<strong><a href=\"https://aitutor-admin.abg-mynd.com/main/program-management/lessons\" rel=\"noopener noreferrer\" target=\"_blank\">الدروس</a></strong>.</li>\n <li>ابحث&nbsp;عن&nbsp;الدرس&nbsp;الذي&nbsp;تريد&nbsp;تعديله.</li>\n <li>اضغط&nbsp;على&nbsp;أيقونة&nbsp;<strong>تعديل</strong>&nbsp;🖊️&nbsp;بجانب&nbsp;الدرس&nbsp;المحدد.</li>\n <li>بعد&nbsp;فتح&nbsp;الدرس&nbsp;في&nbsp;وضع&nbsp;التعديل،&nbsp;انتقل&nbsp;إلى&nbsp;قسم&nbsp;<strong>موارد&nbsp;الدرس</strong>.</li>\n <li>اضغط&nbsp;على&nbsp;أيقونة&nbsp;<strong>(+)&nbsp;إضافة&nbsp;مورد</strong>.</li>\n <li>قم&nbsp;بتعبئة&nbsp;معلومات&nbsp;المورد&nbsp;المطلوبة،&nbsp;مثل:\n  <ul>\n   <li>اسم&nbsp;المورد</li>\n   <li>نوع&nbsp;المورد</li>\n   <li>الملف&nbsp;أو&nbsp;الرابط</li>\n  </ul></li>\n <li>اضغط&nbsp;على&nbsp;<strong>رفع</strong>&nbsp;أو&nbsp;<strong>حفظ</strong>&nbsp;لإضافة&nbsp;المورد&nbsp;إلى&nbsp;الدرس.</li>\n <li>إذا&nbsp;كنت&nbsp;تريد&nbsp;تعديل&nbsp;مورد&nbsp;موجود،&nbsp;اضغط&nbsp;على&nbsp;أيقونة&nbsp;<strong>تعديل</strong>&nbsp;🖊️&nbsp;بجانب&nbsp;المورد.</li>\n <li>قم&nbsp;بتحديث&nbsp;المعلومات&nbsp;المطلوبة،&nbsp;ثم&nbsp;اضغط&nbsp;على&nbsp;<strong>حفظ</strong>.</li>\n</ol>\n<p>بعد&nbsp;إكمال&nbsp;هذه&nbsp;الخطوات،&nbsp;سيتم&nbsp;حفظ&nbsp;مورد&nbsp;الدرس&nbsp;وربطه&nbsp;بالدرس&nbsp;المحدد.</p>\n<p></p>",
+    "isActive": true,
+    "sortOrder": 6,
+    "categories": [
+     {
+      "id": "3",
+      "slug": "admin",
+      "nameEn": "Admin",
+      "nameNative": "Admin",
+      "sortOrder": 3
+     }
+    ],
+    "subject": null,
+    "createdAt": "2026-06-16T18:28:16.939232",
+    "updatedAt": "2026-06-16T18:28:16.939232",
+    "isDeleted": false
+   },
+   {
+    "id": "019ed1b5-da86-7109-a23a-29b3dd7f127a",
+    "questionEn": "How can I add a learner to a course?",
+    "questionNative": "كيف يمكنني إضافة متعلّم إلى دورة؟",
+    "answerEn": "<p>Courses&nbsp;are&nbsp;linked&nbsp;to&nbsp;learners&nbsp;automatically&nbsp;based&nbsp;on&nbsp;the&nbsp;learner’s&nbsp;<strong>program&nbsp;enrollment</strong>&nbsp;and&nbsp;<strong>class&nbsp;assignment</strong>.&nbsp;To&nbsp;make&nbsp;sure&nbsp;the&nbsp;learner&nbsp;gets&nbsp;access&nbsp;to&nbsp;the&nbsp;correct&nbsp;courses,&nbsp;follow&nbsp;these&nbsp;steps:</p>\n<ol>\n <li>Go&nbsp;to&nbsp;the&nbsp;<strong>Learners</strong>&nbsp;page.</li>\n <li>Search&nbsp;for&nbsp;the&nbsp;learner&nbsp;using&nbsp;their&nbsp;name,&nbsp;email,&nbsp;username,&nbsp;or&nbsp;ID.</li>\n <li>Make&nbsp;sure&nbsp;the&nbsp;learner&nbsp;already&nbsp;exists&nbsp;in&nbsp;the&nbsp;system.</li>\n <li>If&nbsp;the&nbsp;learner&nbsp;does&nbsp;not&nbsp;exist,&nbsp;click&nbsp;the&nbsp;<strong>(+)&nbsp;Add&nbsp;Learner</strong>&nbsp;icon&nbsp;and&nbsp;create&nbsp;the&nbsp;learner&nbsp;profile&nbsp;first.</li>\n <li>Go&nbsp;to&nbsp;the&nbsp;<strong>Program&nbsp;Enrollments</strong>&nbsp;page.</li>\n <li>Search&nbsp;for&nbsp;the&nbsp;learner’s&nbsp;program&nbsp;enrollment.</li>\n <li>Confirm&nbsp;that&nbsp;the&nbsp;learner&nbsp;is&nbsp;enrolled&nbsp;in&nbsp;the&nbsp;same&nbsp;<strong>program</strong>&nbsp;that&nbsp;contains&nbsp;the&nbsp;required&nbsp;course.</li>\n <li>If&nbsp;the&nbsp;learner&nbsp;is&nbsp;not&nbsp;enrolled&nbsp;in&nbsp;the&nbsp;correct&nbsp;program,&nbsp;create&nbsp;or&nbsp;update&nbsp;the&nbsp;program&nbsp;enrollment.</li>\n <li>Go&nbsp;to&nbsp;the&nbsp;<strong>Classes</strong>&nbsp;page.</li>\n <li>Open&nbsp;the&nbsp;class&nbsp;that&nbsp;should&nbsp;contain&nbsp;the&nbsp;learner.</li>\n <li>Assign&nbsp;the&nbsp;learner&nbsp;to&nbsp;the&nbsp;correct&nbsp;class.</li>\n <li>Make&nbsp;sure&nbsp;the&nbsp;class&nbsp;is&nbsp;linked&nbsp;to&nbsp;the&nbsp;same&nbsp;program/course&nbsp;structure.</li>\n <li>Once&nbsp;the&nbsp;learner&nbsp;is&nbsp;assigned&nbsp;to&nbsp;the&nbsp;class,&nbsp;the&nbsp;related&nbsp;courses&nbsp;will&nbsp;be&nbsp;linked&nbsp;automatically.</li>\n <li>To&nbsp;verify&nbsp;the&nbsp;result,&nbsp;open&nbsp;the&nbsp;learner&nbsp;profile&nbsp;or&nbsp;course&nbsp;access&nbsp;view&nbsp;and&nbsp;confirm&nbsp;that&nbsp;the&nbsp;expected&nbsp;courses&nbsp;are&nbsp;visible.</li>\n</ol>\n<p><strong>Important&nbsp;notes:</strong></p>\n<ul>\n <li>You&nbsp;do&nbsp;not&nbsp;need&nbsp;to&nbsp;manually&nbsp;assign&nbsp;each&nbsp;course&nbsp;to&nbsp;the&nbsp;learner.</li>\n <li>Courses&nbsp;are&nbsp;linked&nbsp;automatically&nbsp;through&nbsp;the&nbsp;learner’s&nbsp;program&nbsp;enrollment&nbsp;and&nbsp;class.</li>\n <li>If&nbsp;the&nbsp;course&nbsp;does&nbsp;not&nbsp;appear,&nbsp;check&nbsp;that&nbsp;the&nbsp;learner&nbsp;is&nbsp;enrolled&nbsp;in&nbsp;the&nbsp;correct&nbsp;program&nbsp;and&nbsp;assigned&nbsp;to&nbsp;the&nbsp;correct&nbsp;class.</li>\n</ul>\n<p>After&nbsp;completing&nbsp;these&nbsp;steps,&nbsp;the&nbsp;learner&nbsp;will&nbsp;have&nbsp;access&nbsp;to&nbsp;the&nbsp;courses&nbsp;connected&nbsp;to&nbsp;their&nbsp;program&nbsp;and&nbsp;class.</p>",
+    "answerNative": "<p>يتم&nbsp;ربط&nbsp;الدورات&nbsp;بالمتعلّمين&nbsp;تلقائيًا&nbsp;بناءً&nbsp;على&nbsp;<strong>تسجيل&nbsp;المتعلّم&nbsp;في&nbsp;البرنامج</strong>&nbsp;و<strong>تعيينه&nbsp;إلى&nbsp;الصف</strong>.&nbsp;للتأكد&nbsp;من&nbsp;أن&nbsp;المتعلّم&nbsp;سيتمكن&nbsp;من&nbsp;الوصول&nbsp;إلى&nbsp;الدورات&nbsp;الصحيحة،&nbsp;اتبع&nbsp;الخطوات&nbsp;التالية:</p>\n<ol>\n <li>انتقل&nbsp;إلى&nbsp;صفحة&nbsp;<strong>المتعلّمين</strong>.</li>\n <li>ابحث&nbsp;عن&nbsp;المتعلّم&nbsp;باستخدام&nbsp;الاسم،&nbsp;البريد&nbsp;الإلكتروني،&nbsp;اسم&nbsp;المستخدم،&nbsp;أو&nbsp;الرقم&nbsp;التعريفي.</li>\n <li>تأكد&nbsp;من&nbsp;أن&nbsp;المتعلّم&nbsp;موجود&nbsp;مسبقًا&nbsp;في&nbsp;النظام.</li>\n <li>إذا&nbsp;لم&nbsp;يكن&nbsp;المتعلّم&nbsp;موجودًا،&nbsp;اضغط&nbsp;على&nbsp;أيقونة&nbsp;<strong>(+)&nbsp;إضافة&nbsp;متعلّم</strong>&nbsp;وقم&nbsp;بإنشاء&nbsp;ملف&nbsp;المتعلّم&nbsp;أولًا.</li>\n <li>انتقل&nbsp;إلى&nbsp;صفحة&nbsp;<strong>تسجيلات&nbsp;البرامج</strong>.</li>\n <li>ابحث&nbsp;عن&nbsp;تسجيل&nbsp;البرنامج&nbsp;الخاص&nbsp;بالمتعلّم.</li>\n <li>تأكد&nbsp;من&nbsp;أن&nbsp;المتعلّم&nbsp;مسجّل&nbsp;في&nbsp;نفس&nbsp;<strong>البرنامج</strong>&nbsp;الذي&nbsp;يحتوي&nbsp;على&nbsp;الدورة&nbsp;المطلوبة.</li>\n <li>إذا&nbsp;لم&nbsp;يكن&nbsp;المتعلّم&nbsp;مسجّلًا&nbsp;في&nbsp;البرنامج&nbsp;الصحيح،&nbsp;قم&nbsp;بإنشاء&nbsp;أو&nbsp;تعديل&nbsp;تسجيل&nbsp;البرنامج.</li>\n <li>انتقل&nbsp;إلى&nbsp;صفحة&nbsp;<strong>الصفوف</strong>.</li>\n <li>افتح&nbsp;الصف&nbsp;الذي&nbsp;يجب&nbsp;أن&nbsp;يكون&nbsp;المتعلّم&nbsp;ضمنه.</li>\n <li>قم&nbsp;بتعيين&nbsp;المتعلّم&nbsp;إلى&nbsp;الصف&nbsp;الصحيح.</li>\n <li>تأكد&nbsp;من&nbsp;أن&nbsp;الصف&nbsp;مرتبط&nbsp;بنفس&nbsp;هيكل&nbsp;البرنامج/الدورة.</li>\n <li>بعد&nbsp;تعيين&nbsp;المتعلّم&nbsp;إلى&nbsp;الصف،&nbsp;سيتم&nbsp;ربط&nbsp;الدورات&nbsp;المتعلقة&nbsp;به&nbsp;تلقائيًا.</li>\n <li>للتحقق&nbsp;من&nbsp;النتيجة،&nbsp;افتح&nbsp;ملف&nbsp;المتعلّم&nbsp;أو&nbsp;صفحة&nbsp;صلاحيات&nbsp;الوصول&nbsp;للدورات&nbsp;وتأكد&nbsp;من&nbsp;ظهور&nbsp;الدورات&nbsp;المطلوبة.</li>\n</ol>\n<p><strong>ملاحظات&nbsp;مهمة:</strong></p>\n<ul>\n <li>لا&nbsp;تحتاج&nbsp;إلى&nbsp;تعيين&nbsp;كل&nbsp;دورة&nbsp;للمتعلّم&nbsp;يدويًا.</li>\n <li>يتم&nbsp;ربط&nbsp;الدورات&nbsp;تلقائيًا&nbsp;من&nbsp;خلال&nbsp;تسجيل&nbsp;المتعلّم&nbsp;في&nbsp;البرنامج&nbsp;والصف.</li>\n <li>إذا&nbsp;لم&nbsp;تظهر&nbsp;الدورة،&nbsp;تأكد&nbsp;من&nbsp;أن&nbsp;المتعلّم&nbsp;مسجّل&nbsp;في&nbsp;البرنامج&nbsp;الصحيح&nbsp;ومُعيّن&nbsp;إلى&nbsp;الصف&nbsp;الصحيح.</li>\n</ul>\n<p>بعد&nbsp;إكمال&nbsp;هذه&nbsp;الخطوات،&nbsp;سيتمكن&nbsp;المتعلّم&nbsp;من&nbsp;الوصول&nbsp;إلى&nbsp;الدورات&nbsp;المرتبطة&nbsp;بالبرنامج&nbsp;والصف&nbsp;الخاص&nbsp;به.</p>\n<p></p>",
+    "isActive": true,
+    "sortOrder": 7,
+    "categories": [
+     {
+      "id": "3",
+      "slug": "admin",
+      "nameEn": "Admin",
+      "nameNative": "Admin",
+      "sortOrder": 3
+     }
+    ],
+    "subject": null,
+    "createdAt": "2026-06-16T18:33:36.646972",
+    "updatedAt": "2026-06-16T18:33:36.646972",
+    "isDeleted": false
+   },
+   {
+    "id": "019ed832-4eba-786b-937e-23bea993886c",
+    "questionEn": "How can I create a student/learner?",
+    "questionNative": "كيف يمكنني إنشاء طالب / متعلّم؟",
+    "answerEn": "<p>To create a new student in the system, follow these steps:</p>\n<ol>\n <li><span class=\"ql-ui\"></span>Go to the <strong><a href=\"https://aitutor-admin.abg-mynd.com/main/learner-management/learners\" rel=\"noopener noreferrer\" target=\"_blank\">Learners</a></strong> page under Learner Management.</li>\n <li><span class=\"ql-ui\"></span>Click the <strong>(+) Add Learner</strong> icon.</li>\n</ol>\n<p><img src=\"https://aitutor-api.abg-mynd.com/media/faq/89f5f411-b78e-42fe-843f-fb2676a5736b.png\"></p>\n<ol>\n <li><span class=\"ql-ui\"></span>Fill in the required student information, such as:</li>\n <li class=\"ql-indent-1\"><span class=\"ql-ui\"></span>First name</li>\n <li class=\"ql-indent-1\"><span class=\"ql-ui\"></span>Last name</li>\n <li class=\"ql-indent-1\"><span class=\"ql-ui\"></span>Email address or username</li>\n <li class=\"ql-indent-1\"><span class=\"ql-ui\"></span>Mobile number, if required</li>\n <li class=\"ql-indent-1\"><span class=\"ql-ui\"></span>Gender, if required</li>\n <li class=\"ql-indent-1\"><span class=\"ql-ui\"></span>Date of birth, if required</li>\n <li class=\"ql-indent-1\"><span class=\"ql-ui\"></span>Nationality or ID number, if required</li>\n</ol>\n<p><img src=\"https://aitutor-api.abg-mynd.com/media/faq/a816d74d-432e-4e41-aeea-e78ccb99007c.png\"></p>\n<p><br></p>\n<ol>\n <li><span class=\"ql-ui\"></span>Make sure all required fields are completed correctly.</li>\n <li><span class=\"ql-ui\"></span>Review the student information before saving.</li>\n <li><span class=\"ql-ui\"></span>Click <strong>Save</strong> or <strong>Create</strong>.</li>\n <li><span class=\"ql-ui\"></span>After the student is created successfully, you should be able to view them in the <strong>Learners/Students</strong> list.</li>\n <li><span class=\"ql-ui\"></span>If the student needs access to courses, continue by enrolling them in the correct <strong>Program Enrollment</strong> and assigning them to the correct <strong>Class</strong>.</li>\n</ol>\n<p><strong>Important notes:</strong></p>\n<ol>\n <li><span class=\"ql-ui\"></span>Creating a student does not always mean they automatically have course access.</li>\n <li><span class=\"ql-ui\"></span>Course access depends on the student’s <strong>program enrollment</strong> and <strong>class assignment</strong>.</li>\n <li><span class=\"ql-ui\"></span>If the student already exists, do not create a duplicate profile. Search for the student first using their name, email, username, or ID.</li>\n</ol>",
+    "answerNative": "<p>لإنشاء&nbsp;طالب&nbsp;جديد&nbsp;في&nbsp;النظام،&nbsp;اتبع&nbsp;الخطوات&nbsp;التالية:</p>\n<ol>\n <li>انتقل&nbsp;إلى&nbsp;صفحة&nbsp;<strong>المتعلّمين</strong>&nbsp;أو&nbsp;<strong>الطلاب</strong>.</li>\n <li>اضغط&nbsp;على&nbsp;أيقونة&nbsp;<strong>(+)&nbsp;إضافة&nbsp;متعلّم</strong>.</li>\n <li>قم&nbsp;بتعبئة&nbsp;معلومات&nbsp;الطالب&nbsp;المطلوبة،&nbsp;مثل: \n  <ul>\n   <li>الاسم&nbsp;الأول</li>\n   <li>اسم&nbsp;العائلة</li>\n   <li>البريد&nbsp;الإلكتروني&nbsp;أو&nbsp;اسم&nbsp;المستخدم</li>\n   <li>رقم&nbsp;الهاتف،&nbsp;إذا&nbsp;كان&nbsp;مطلوبًا</li>\n   <li>الجنس،&nbsp;إذا&nbsp;كان&nbsp;مطلوبًا</li>\n   <li>تاريخ&nbsp;الميلاد،&nbsp;إذا&nbsp;كان&nbsp;مطلوبًا</li>\n   <li>الجنسية&nbsp;أو&nbsp;رقم&nbsp;الهوية،&nbsp;إذا&nbsp;كان&nbsp;مطلوبًا</li>\n  </ul></li>\n <li>تأكد&nbsp;من&nbsp;تعبئة&nbsp;جميع&nbsp;الحقول&nbsp;المطلوبة&nbsp;بشكل&nbsp;صحيح.</li>\n <li>إذا&nbsp;كان&nbsp;الطالب&nbsp;يحتاج&nbsp;إلى&nbsp;صلاحية&nbsp;تسجيل&nbsp;الدخول،&nbsp;تأكد&nbsp;من&nbsp;إدخال&nbsp;بيانات&nbsp;الحساب&nbsp;بشكل&nbsp;صحيح،&nbsp;مثل: \n  <ul>\n   <li>اسم&nbsp;المستخدم</li>\n   <li>البريد&nbsp;الإلكتروني</li>\n   <li>كلمة&nbsp;مرور&nbsp;مؤقتة،&nbsp;إذا&nbsp;كانت&nbsp;مطلوبة</li>\n  </ul></li>\n <li>راجع&nbsp;معلومات&nbsp;الطالب&nbsp;قبل&nbsp;الحفظ.</li>\n <li>اضغط&nbsp;على&nbsp;<strong>حفظ</strong>&nbsp;أو&nbsp;<strong>إنشاء</strong>.</li>\n <li>بعد&nbsp;إنشاء&nbsp;الطالب&nbsp;بنجاح،&nbsp;سيظهر&nbsp;في&nbsp;قائمة&nbsp;<strong>المتعلّمين&nbsp;/&nbsp;الطلاب</strong>.</li>\n <li>إذا&nbsp;كان&nbsp;الطالب&nbsp;يحتاج&nbsp;إلى&nbsp;الوصول&nbsp;إلى&nbsp;الدورات،&nbsp;قم&nbsp;بعد&nbsp;ذلك&nbsp;بتسجيله&nbsp;في&nbsp;<strong>تسجيل&nbsp;البرنامج</strong>&nbsp;الصحيح&nbsp;وتعيينه&nbsp;إلى&nbsp;<strong>الصف</strong>&nbsp;المناسب.</li>\n</ol>\n<p><strong>ملاحظات&nbsp;مهمة:</strong></p>\n<ul>\n <li>إنشاء&nbsp;الطالب&nbsp;لا&nbsp;يعني&nbsp;دائمًا&nbsp;أنه&nbsp;سيحصل&nbsp;تلقائيًا&nbsp;على&nbsp;صلاحية&nbsp;الوصول&nbsp;إلى&nbsp;الدورات.</li>\n <li>الوصول&nbsp;إلى&nbsp;الدورات&nbsp;يعتمد&nbsp;على&nbsp;<strong>تسجيل&nbsp;الطالب&nbsp;في&nbsp;البرنامج</strong>&nbsp;و<strong>تعيينه&nbsp;إلى&nbsp;الصف</strong>.</li>\n <li>إذا&nbsp;كان&nbsp;الطالب&nbsp;موجودًا&nbsp;مسبقًا،&nbsp;لا&nbsp;تقم&nbsp;بإنشاء&nbsp;ملف&nbsp;مكرر.&nbsp;ابحث&nbsp;عنه&nbsp;أولًا&nbsp;باستخدام&nbsp;الاسم،&nbsp;البريد&nbsp;الإلكتروني،&nbsp;اسم&nbsp;المستخدم،&nbsp;أو&nbsp;رقم&nbsp;الهوية.</li>\n</ul>",
+    "isActive": true,
+    "sortOrder": 9,
+    "categories": [
+     {
+      "id": "3",
+      "slug": "admin",
+      "nameEn": "Admin",
+      "nameNative": "Admin",
+      "sortOrder": 3
+     }
+    ],
+    "subject": {
+     "id": "1",
+     "slug": "students",
+     "nameEn": "Students",
+     "nameNative": "طلاب",
+     "sortOrder": 1
+    },
+    "createdAt": "2026-06-18T00:47:16.156435",
+    "updatedAt": "2026-06-18T01:07:03.455570",
+    "isDeleted": false
+   },
+   {
+    "id": "01a0d7e4-5a23-7f7d-9041-ba004dafda6f",
+    "questionEn": "QA-AUTO Faq 444644?",
+    "questionNative": "سؤال اختبار؟",
+    "answerEn": "<p>QA-AUTO&nbsp;answer</p>",
+    "answerNative": "<p>جواب&nbsp;اختبار</p>",
+    "isActive": true,
+    "sortOrder": 99,
+    "categories": [],
+    "subject": {
+     "id": "1",
+     "slug": "students",
+     "nameEn": "Students",
+     "nameNative": "طلاب",
+     "sortOrder": 1
+    },
+    "createdAt": "2026-09-25T09:27:41.859710",
+    "updatedAt": "2026-09-25T09:27:41.859710",
+    "isDeleted": false
+   }
+  ],
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

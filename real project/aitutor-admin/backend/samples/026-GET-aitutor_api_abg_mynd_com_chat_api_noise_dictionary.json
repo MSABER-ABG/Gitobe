@@ -1,0 +1,42 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/chat/api/noise-dictionary",
+ "response": {
+  "data": [
+   {
+    "id": 1,
+    "name": "test",
+    "enabled": true,
+    "language": "en",
+    "severity": 1,
+    "word": "test",
+    "category": "Sexual",
+    "createdAt": "2026-03-02T02:59:42.352211",
+    "updatedAt": "2026-03-02T02:59:42.352255",
+    "categoryId": 1,
+    "action": "BLOCK",
+    "normalizedWord": "test",
+    "variants": []
+   },
+   {
+    "id": 3,
+    "name": "QA-AUTO Noise 550449",
+    "enabled": false,
+    "language": "en",
+    "severity": 1,
+    "word": "qaautonoise550449",
+    "category": "Sexual",
+    "createdAt": "2026-09-25T09:29:20.316996",
+    "updatedAt": "2026-09-25T09:29:20.317003",
+    "categoryId": 1,
+    "action": "BLOCK",
+    "normalizedWord": "qaautonoise550449",
+    "variants": []
+   }
+  ],
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

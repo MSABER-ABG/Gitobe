@@ -1,0 +1,27 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/sc/api/role/get-access-filter",
+ "response": {
+  "content": [
+   {
+    "subMenu": "Role Configuration",
+    "subMenuId": 22,
+    "subMenuPageId": 22,
+    "subMenuPage": [
+     "View Live Role Configuration",
+     "View Draft Role Configuration"
+    ]
+   },
+   {
+    "subMenu": "User Configuration",
+    "subMenuId": 23,
+    "subMenuPageId": 23,
+    "subMenuPage": [
+     "View Live User Configuration",
+     "View Draft User Configuration"
+    ]
+   }
+  ]
+ }
+}

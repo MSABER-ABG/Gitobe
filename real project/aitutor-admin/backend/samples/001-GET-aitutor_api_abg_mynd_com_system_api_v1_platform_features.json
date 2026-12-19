@@ -1,0 +1,24 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/system/api/v1/platform-features",
+ "response": {
+  "data": {
+   "id": 1,
+   "corporateMode": true,
+   "companyPortal": false,
+   "parentPortal": false,
+   "gamification": true,
+   "assessment": true,
+   "liveClasses": true,
+   "scorm": true,
+   "advancedAnalytics": true,
+   "aiAuthoring": true,
+   "createdAt": "2026-09-07T13:11:04.979394",
+   "updatedAt": "2026-11-16T09:41:43.848881"
+  },
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

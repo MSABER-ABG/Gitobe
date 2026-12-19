@@ -1,0 +1,14 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/course/api/v1/reports/admin/counts",
+ "response": {
+  "data": {
+   "totalCourses": 20,
+   "totalClasses": 9
+  },
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

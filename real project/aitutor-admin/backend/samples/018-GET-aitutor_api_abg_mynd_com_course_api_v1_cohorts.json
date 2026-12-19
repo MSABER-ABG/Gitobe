@@ -1,0 +1,306 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/course/api/v1/cohorts",
+ "response": {
+  "data": {
+   "content": [
+    {
+     "id": "019dbaaa-c4e7-7faa-b5a9-eef155a33e09",
+     "nameEn": "Class 4B",
+     "nameNative": "الفئة 4ب",
+     "titleEn": "Class 4B",
+     "titleNative": "الفئة 4ب",
+     "schoolId": "1820e987-f66a-4030-89fd-21f501fe1881",
+     "schoolNameEn": "International Education",
+     "schoolNameNative": "للتعليم الدولي",
+     "programId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "programNameEn": "Education Program",
+     "programNameNative": "البرنامج التعليمي",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageNameEn": "Stage 4",
+     "programStageNameNative": "المرحلة الرابعة",
+     "academicYearId": "019d31ce-4a0c-735d-883c-83aef8a8d26f",
+     "academicYearLabel": "2026 Academic Year",
+     "status": true,
+     "createdAt": "2026-04-23T14:07:26.951173",
+     "updatedAt": "2026-05-16T18:10:39.063080",
+     "courses": [
+      {
+       "courseId": "019f6396-a50b-7f83-bc08-eefc13123c92",
+       "courseNameEn": "Tourism 2",
+       "courseNameNative": "Tourism 2"
+      },
+      {
+       "courseId": "019f66e7-80ab-7e7a-aebe-629d2d583caf",
+       "courseNameEn": "English 2",
+       "courseNameNative": "English 2"
+      },
+      {
+       "courseId": "019dbaac-d15b-76db-870c-7c8d9cf55f23",
+       "courseNameEn": "Mathematics-4B",
+       "courseNameNative": "الرياضيات - 4B"
+      }
+     ],
+     "isDeleted": false
+    },
+    {
+     "id": "019dbac9-1815-78d2-8ad7-517dae5cd691",
+     "nameEn": "Class 4A",
+     "nameNative": "الفئة 4أ",
+     "titleEn": "Class 4A",
+     "titleNative": "الفئة 4أ",
+     "schoolId": "1820e987-f66a-4030-89fd-21f501fe1881",
+     "schoolNameEn": "International Education",
+     "schoolNameNative": "للتعليم الدولي",
+     "programId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "programNameEn": "Education Program",
+     "programNameNative": "البرنامج التعليمي",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageNameEn": "Stage 4",
+     "programStageNameNative": "المرحلة الرابعة",
+     "academicYearId": "019d31ce-4a0c-735d-883c-83aef8a8d26f",
+     "academicYearLabel": "2026 Academic Year",
+     "status": true,
+     "createdAt": "2026-04-23T14:40:34.325653",
+     "updatedAt": "2026-05-21T08:13:32.610822",
+     "courses": [
+      {
+       "courseId": "019ddd7e-2da3-7908-86b9-b0b35850cee1",
+       "courseNameEn": "Tourism ",
+       "courseNameNative": "السياحة"
+      },
+      {
+       "courseId": "019dbaa6-fa09-7bd2-be1d-199c4e51061d",
+       "courseNameEn": "Science",
+       "courseNameNative": "العلوم"
+      },
+      {
+       "courseId": "019dbbf6-4df8-730d-b018-5c049669aaa5",
+       "courseNameEn": "Arabic",
+       "courseNameNative": "اللغة العربية"
+      },
+      {
+       "courseId": "019dbbfa-f5fb-7571-821b-4be39bbafbf9",
+       "courseNameEn": "English",
+       "courseNameNative": "اللغة الإنجليزية"
+      },
+      {
+       "courseId": "019e1d83-21b3-7a88-8ef3-3309ab506175",
+       "courseNameEn": "Marine Vertebrate",
+       "courseNameNative": "الفقاريات البحرية"
+      },
+      {
+       "courseId": "019dbaa6-9d4b-793e-bab4-739fde1ebc23",
+       "courseNameEn": "Mathematics",
+       "courseNameNative": "الرياضيات"
+      },
+      {
+       "courseId": "019dbbf3-1915-747d-84f7-138bf96a37d3",
+       "courseNameEn": "Computer",
+       "courseNameNative": "الحاسوب"
+      }
+     ],
+     "isDeleted": false
+    },
+    {
+     "id": "019e6b00-79c6-71de-ba5a-2119022b4f68",
+     "nameEn": "Class 5A",
+     "nameNative": "الفئة 5أ",
+     "titleEn": "Class 5A",
+     "titleNative": "الفئة 5أ",
+     "schoolId": "336b0d22-a637-4255-9f61-76ac81c0b96f",
+     "schoolNameEn": "International School",
+     "schoolNameNative": "مدرسة الدولية",
+     "programId": "4562b0e7-e1c4-49f4-85ca-c54f1c361a71",
+     "programNameEn": "Westcliff Academic Program",
+     "programNameNative": "البرنامج الأكاديمي لمدرسة ويستكليف",
+     "programStageId": "c98e31ea-9329-4456-a36c-ecab0b9cd915",
+     "programStageNameEn": "Stage 5",
+     "programStageNameNative": "الصف الخامس",
+     "academicYearId": "019d31ce-4a0c-735d-883c-83aef8a8d26f",
+     "academicYearLabel": "2026 Academic Year",
+     "status": true,
+     "createdAt": "2026-05-27T19:54:13.830579",
+     "updatedAt": "2026-10-07T20:15:31.519260",
+     "courses": [
+      {
+       "courseId": "019eb15f-0f01-79e0-93f7-38d1fe90de88",
+       "courseNameEn": "English Story",
+       "courseNameNative": "English Story"
+      },
+      {
+       "courseId": "019e6b07-329f-7393-b62f-9c7b7f457913",
+       "courseNameEn": "Science Biology",
+       "courseNameNative": "علم الأحياء"
+      },
+      {
+       "courseId": "019e8c83-9c7f-770a-86af-14e880a89468",
+       "courseNameEn": "English",
+       "courseNameNative": "English"
+      }
+     ],
+     "isDeleted": false
+    },
+    {
+     "id": "019df324-6d10-7d5c-a958-83a3b99c5e5d",
+     "nameEn": "Class 4B",
+     "nameNative": "Class 4B",
+     "titleEn": "Class 4B",
+     "titleNative": "Class 4B",
+     "schoolId": "00770cf7-69c5-4e85-9900-96446b0875dd",
+     "schoolNameEn": "Gulf",
+     "schoolNameNative": "",
+     "programId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "programNameEn": "Education Program",
+     "programNameNative": "البرنامج التعليمي",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageNameEn": "Stage 4",
+     "programStageNameNative": "المرحلة الرابعة",
+     "academicYearId": "019d31ce-a3d6-7eec-ba03-430701303ba2",
+     "academicYearLabel": "2027 Academic Year",
+     "status": true,
+     "createdAt": "2026-05-04T16:19:03.959864",
+     "updatedAt": "2026-10-30T12:09:41.494224",
+     "courses": [
+      {
+       "courseId": "019df1ba-28f7-7c91-a1ee-9014048c2d53",
+       "courseNameEn": "Introduction to Mathematics",
+       "courseNameNative": "مقدمة في الرياضيات"
+      },
+      {
+       "courseId": "01a1108a-402a-7ed8-8fa4-b534b65c7bc0",
+       "courseNameEn": "Arabic",
+       "courseNameNative": "اللغة العربية"
+      },
+      {
+       "courseId": "01a11131-f35e-707e-b70e-75a5019b97e0",
+       "courseNameEn": "English",
+       "courseNameNative": "اللغة الإنجليزية"
+      }
+     ],
+     "isDeleted": false
+    },
+    {
+     "id": "019dbaa8-8851-7443-aae6-2f5b03d98ee6",
+     "nameEn": "Class 5A",
+     "nameNative": "Class 5A",
+     "titleEn": "Class 5A",
+     "titleNative": "Class 5A",
+     "schoolId": "1820e987-f66a-4030-89fd-21f501fe1881",
+     "schoolNameEn": "International Education",
+     "schoolNameNative": "للتعليم الدولي",
+     "programId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "programNameEn": "Education Program",
+     "programNameNative": "البرنامج التعليمي",
+     "programStageId": "7c2d53df-22ee-4c19-a82e-54a64fe830f6",
+     "programStageNameEn": "Stage 5",
+     "programStageNameNative": "المرحلة الخامسة",
+     "academicYearId": "019d31ce-4a0c-735d-883c-83aef8a8d26f",
+     "academicYearLabel": "2026 Academic Year",
+     "status": true,
+     "createdAt": "2026-04-23T14:05:00.369713",
+     "updatedAt": "2026-07-20T11:41:56.790403",
+     "courses": [],
+     "isDeleted": false
+    },
+    {
+     "id": "019f8adc-3680-7512-8b19-0ff58ec39908",
+     "nameEn": "ACC101 – Section B",
+     "nameNative": "ACC101 – الشعبة ب",
+     "titleEn": "ACC101 – Section B",
+     "titleNative": "ACC101 – الشعبة ب",
+     "schoolId": "01217ce1-65e0-4a94-acee-5ea0c9ff2113",
+     "schoolNameEn": "Bahrain Institute Of Banking And Finance",
+     "schoolNameNative": "عهد البحرين للدراسات المصرفية والمالية",
+     "programId": "adfaad91-0b66-4633-8277-bb2383c48508",
+     "programNameEn": "BSc Of Accounting And Finance",
+     "programNameNative": "بكالوريوس العلوم في المحاسبة والتمويل",
+     "programStageId": "701a849b-2244-490f-8edf-f21a476a09a6",
+     "programStageNameEn": "Stage 1",
+     "programStageNameNative": "مقدمة في المحاسبة",
+     "academicYearId": "019d31ce-a3d6-7eec-ba03-430701303ba2",
+     "academicYearLabel": "2027 Academic Year",
+     "status": true,
+     "createdAt": "2026-07-22T17:25:15.520941",
+     "updatedAt": "2026-07-22T17:46:48.222209",
+     "courses": [
+      {
+       "courseId": "019f8aef-1be9-79e4-ba3b-69e5c7141dae",
+       "courseNameEn": "Introduction To Accounting - Section B",
+       "courseNameNative": "مقدمة في المحاسبة  - الشعبة ب"
+      }
+     ],
+     "isDeleted": false
+    },
+    {
+     "id": "019f8adb-aa57-7cac-9dea-01050a360f87",
+     "nameEn": "ACC101 – Section A",
+     "nameNative": "ACC101 –  الشعبة أ",
+     "titleEn": "ACC101 – Section A",
+     "titleNative": "ACC101 –  الشعبة أ",
+     "schoolId": "01217ce1-65e0-4a94-acee-5ea0c9ff2113",
+     "schoolNameEn": "Bahrain Institute Of Banking And Finance",
+     "schoolNameNative": "عهد البحرين للدراسات المصرفية والمالية",
+     "programId": "adfaad91-0b66-4633-8277-bb2383c48508",
+     "programNameEn": "BSc Of Accounting And Finance",
+     "programNameNative": "بكالوريوس العلوم في المحاسبة والتمويل",
+     "programStageId": "701a849b-2244-490f-8edf-f21a476a09a6",
+     "programStageNameEn": "Stage 1",
+     "programStageNameNative": "مقدمة في المحاسبة",
+     "academicYearId": "019d31ce-a3d6-7eec-ba03-430701303ba2",
+     "academicYearLabel": "2027 Academic Year",
+     "status": true,
+     "createdAt": "2026-07-22T17:24:39.639168",
+     "updatedAt": "2026-09-29T17:27:28.365868",
+     "courses": [
+      {
+       "courseId": "019f8b18-dda6-758c-873e-bf698de6994f",
+       "courseNameEn": "English",
+       "courseNameNative": "الإنجليزية"
+      },
+      {
+       "courseId": "019f8aed-3169-7011-ba04-8ff78b9f4a12",
+       "courseNameEn": "Introduction To Accounting - Section A",
+       "courseNameNative": "مقدمة في المحاسبة  - الشعبة أ"
+      },
+      {
+       "courseId": "019f8b15-cec9-7b4f-8fb6-878f45b2ab15",
+       "courseNameEn": "Private Equity And Venture Capital",
+       "courseNameNative": "الأسهم الخاصة ورأس المال المغامر"
+      }
+     ],
+     "isDeleted": false
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 2000,
+    "sort": {
+     "unsorted": true,
+     "sorted": false,
+     "empty": true
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalPages": 1,
+   "totalElements": 7,
+   "last": true,
+   "numberOfElements": 7,
+   "size": 2000,
+   "number": 0,
+   "sort": {
+    "unsorted": true,
+    "sorted": false,
+    "empty": true
+   },
+   "first": true,
+   "empty": false
+  },
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

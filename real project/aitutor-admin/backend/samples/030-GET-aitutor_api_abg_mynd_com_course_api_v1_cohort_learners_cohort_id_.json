@@ -1,0 +1,11 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/course/api/v1/cohort-learners/cohort/{id}",
+ "response": {
+  "data": [],
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

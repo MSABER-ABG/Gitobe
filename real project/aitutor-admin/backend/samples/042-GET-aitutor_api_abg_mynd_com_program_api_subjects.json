@@ -1,0 +1,291 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/program/api/subjects",
+ "response": {
+  "data": {
+   "content": [
+    {
+     "id": "daa42c3c-217e-4ff4-8288-4ef18d356c48",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageNameEn": "Stage 4",
+     "programStageNameNative": "المرحلة الرابعة",
+     "nameEn": "Tourism",
+     "nameNative": "السياحة",
+     "code": "T01",
+     "isActive": true,
+     "createdAt": "2026-04-30T08:11:05.409781",
+     "updatedAt": "2026-05-16T06:01:46.04134"
+    },
+    {
+     "id": "e184e644-122c-4e06-8e9c-fb8b7debec3c",
+     "programStageId": "c98e31ea-9329-4456-a36c-ecab0b9cd915",
+     "programStageNameEn": "Stage 5",
+     "programStageNameNative": "الصف الخامس",
+     "nameEn": "Science-Biology",
+     "nameNative": "العلوم",
+     "code": "SC-G5",
+     "isActive": true,
+     "createdAt": "2026-05-25T10:38:22.082599",
+     "updatedAt": "2026-05-25T13:03:39.628992"
+    },
+    {
+     "id": "4bda264a-1244-4488-93e2-756ef47aecef",
+     "programStageId": "7c2d53df-22ee-4c19-a82e-54a64fe830f6",
+     "programStageNameEn": "Stage 5",
+     "programStageNameNative": "المرحلة الخامسة",
+     "nameEn": "Science",
+     "nameNative": "العلوم",
+     "code": "SC120",
+     "isActive": true,
+     "createdAt": "2026-04-23T13:25:37.963889",
+     "updatedAt": "2026-05-16T06:31:30.146325"
+    },
+    {
+     "id": "d0d065d4-fdfa-49c0-80f3-107e8bca6f19",
+     "programStageId": "7c2d53df-22ee-4c19-a82e-54a64fe830f6",
+     "programStageNameEn": "Stage 5",
+     "programStageNameNative": "المرحلة الخامسة",
+     "nameEn": "Mathematics",
+     "nameNative": "الرياضيات",
+     "code": "501",
+     "isActive": true,
+     "createdAt": "2026-04-23T13:00:47.274674",
+     "updatedAt": "2026-05-16T06:31:38.352859"
+    },
+    {
+     "id": "5997984c-35fc-4c32-840f-421240159de8",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageNameEn": "Stage 4",
+     "programStageNameNative": "المرحلة الرابعة",
+     "nameEn": "Science",
+     "nameNative": "العلوم",
+     "code": "402",
+     "isActive": true,
+     "createdAt": "2026-04-23T11:40:48.407784",
+     "updatedAt": "2026-05-16T06:31:46.544889"
+    },
+    {
+     "id": "a5dcec23-fb1a-4496-9dbe-ecfb9dd268bf",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageNameEn": "Stage 4",
+     "programStageNameNative": "المرحلة الرابعة",
+     "nameEn": "Marine",
+     "nameNative": "البحرية",
+     "code": "M101",
+     "isActive": true,
+     "createdAt": "2026-05-12T18:36:24.682163",
+     "updatedAt": "2026-05-16T06:30:50.169153"
+    },
+    {
+     "id": "3ffe4fc9-24f7-47df-a32a-ae697d7206b1",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageNameEn": "Stage 4",
+     "programStageNameNative": "المرحلة الرابعة",
+     "nameEn": "Mathematics-2",
+     "nameNative": "الرياضيات",
+     "code": "MATH-6",
+     "isActive": true,
+     "createdAt": "2026-05-25T13:18:35.844175",
+     "updatedAt": "2026-10-06T12:49:43.605887"
+    },
+    {
+     "id": "64d6c65c-e07a-44b1-857f-97609f1d6ec0",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageNameEn": "Stage 4",
+     "programStageNameNative": "المرحلة الرابعة",
+     "nameEn": "Arabic",
+     "nameNative": "اللغة العربية",
+     "code": "A10",
+     "isActive": true,
+     "createdAt": "2026-04-23T20:05:13.398358",
+     "updatedAt": "2026-05-16T06:31:07.058977"
+    },
+    {
+     "id": "1a0dde7b-3a04-4b2d-8f75-d62e7d8c257f",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageNameEn": "Stage 4",
+     "programStageNameNative": "المرحلة الرابعة",
+     "nameEn": "Computer",
+     "nameNative": "الحاسوب",
+     "code": "CS1",
+     "isActive": true,
+     "createdAt": "2026-04-23T20:05:00.403268",
+     "updatedAt": "2026-05-16T06:31:14.108067"
+    },
+    {
+     "id": "d69cd064-17b8-4033-a214-84c70c9142eb",
+     "programStageId": "7c2d53df-22ee-4c19-a82e-54a64fe830f6",
+     "programStageNameEn": "Stage 5",
+     "programStageNameNative": "المرحلة الخامسة",
+     "nameEn": "Computing",
+     "nameNative": "الحوسبة",
+     "code": "CSC325",
+     "isActive": true,
+     "createdAt": "2026-04-23T13:36:03.453976",
+     "updatedAt": "2026-05-16T06:31:21.692515"
+    },
+    {
+     "id": "61a18ed1-2bbb-4a83-9f3c-7d0088f4f7b1",
+     "programStageId": "c98e31ea-9329-4456-a36c-ecab0b9cd915",
+     "programStageNameEn": "Stage 5",
+     "programStageNameNative": "الصف الخامس",
+     "nameEn": "English",
+     "nameNative": "اللغة الإنجليزية",
+     "code": "ENG-G5",
+     "isActive": true,
+     "createdAt": "2026-05-25T10:36:04.968064",
+     "updatedAt": "2026-05-25T10:36:04.968076"
+    },
+    {
+     "id": "d63c06af-9ddf-4c09-9caf-505d6d7b5b21",
+     "programStageId": "c98e31ea-9329-4456-a36c-ecab0b9cd915",
+     "programStageNameEn": "Stage 5",
+     "programStageNameNative": "الصف الخامس",
+     "nameEn": "Mathematics",
+     "nameNative": "الرياضيات",
+     "code": "MAT-G5",
+     "isActive": true,
+     "createdAt": "2026-05-25T10:37:14.559159",
+     "updatedAt": "2026-05-25T10:37:14.55917"
+    },
+    {
+     "id": "c15cb20f-9b01-42e4-bf5f-0f865f02d102",
+     "programStageId": "b9f9ba7e-0b62-400b-a44d-dd200ed2013c",
+     "programStageNameEn": "Stage 6",
+     "programStageNameNative": "المرحلة السادسة",
+     "nameEn": "English",
+     "nameNative": "اللغة الإنجليزية",
+     "code": "ENG-6",
+     "isActive": true,
+     "createdAt": "2026-05-25T13:17:48.014529",
+     "updatedAt": "2026-05-25T13:17:48.014544"
+    },
+    {
+     "id": "028a3b02-3d93-424f-a298-7a39e870fd36",
+     "programStageId": "b9f9ba7e-0b62-400b-a44d-dd200ed2013c",
+     "programStageNameEn": "Stage 6",
+     "programStageNameNative": "المرحلة السادسة",
+     "nameEn": "Science",
+     "nameNative": "العلوم",
+     "code": "SCI-6",
+     "isActive": true,
+     "createdAt": "2026-05-25T13:19:12.206385",
+     "updatedAt": "2026-05-25T13:19:12.2064"
+    },
+    {
+     "id": "a8ebc0c5-0e5f-45ba-b3e3-ea5c3c9ab8c3",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageNameEn": "Stage 4",
+     "programStageNameNative": "المرحلة الرابعة",
+     "nameEn": "Mathematics",
+     "nameNative": "الرياضيات",
+     "code": "401",
+     "isActive": true,
+     "createdAt": "2026-04-23T11:22:37.731148",
+     "updatedAt": "2026-10-06T12:49:49.011473"
+    },
+    {
+     "id": "ea23daa2-218d-4cdb-a42d-193b499ce7ed",
+     "programStageId": "701a849b-2244-490f-8edf-f21a476a09a6",
+     "programStageNameEn": "Stage 1",
+     "programStageNameNative": "مقدمة في المحاسبة",
+     "nameEn": "English",
+     "nameNative": "اللغة الإنجليزية",
+     "code": "E10",
+     "isActive": true,
+     "createdAt": "2026-04-23T20:05:23.810669",
+     "updatedAt": "2026-10-06T11:02:37.989848"
+    },
+    {
+     "id": "e5d6546e-7bf9-4043-9d6d-77a0821b1cc0",
+     "programStageId": "c98e31ea-9329-4456-a36c-ecab0b9cd915",
+     "programStageNameEn": "Stage 5",
+     "programStageNameNative": "الصف الخامس",
+     "nameEn": "English-Story",
+     "nameNative": "English-Story",
+     "code": "ENG-S01",
+     "isActive": true,
+     "createdAt": "2026-06-10T10:02:23.191221",
+     "updatedAt": "2026-06-24T11:00:16.107642"
+    },
+    {
+     "id": "e0c61aaa-660f-4a10-b0e2-bdc9260d5901",
+     "programStageId": "701a849b-2244-490f-8edf-f21a476a09a6",
+     "programStageNameEn": "Stage 1",
+     "programStageNameNative": "مقدمة في المحاسبة",
+     "nameEn": "Accounting",
+     "nameNative": "المحاسبة",
+     "code": "110",
+     "isActive": true,
+     "createdAt": "2026-07-22T16:53:23.310799",
+     "updatedAt": "2026-08-03T18:38:16.238297"
+    },
+    {
+     "id": "bb201cd0-9e21-4af5-ae00-df48868b70d5",
+     "programStageId": "5587bc8d-cf87-46df-bfda-b5dd84318510",
+     "programStageNameEn": "Stage 2",
+     "programStageNameNative": "الصف التاني",
+     "nameEn": "Private Equity And Venture Capital",
+     "nameNative": "الملكية الخاصة ورأس المال الجريء",
+     "code": "101",
+     "isActive": true,
+     "createdAt": "2026-07-22T12:34:00.588364",
+     "updatedAt": "2026-10-29T12:59:21.011515"
+    },
+    {
+     "id": "29082926-f8cd-42ac-bad6-c36a2aa421f4",
+     "programStageId": "5587bc8d-cf87-46df-bfda-b5dd84318510",
+     "programStageNameEn": "Stage 2",
+     "programStageNameNative": "الصف التاني",
+     "nameEn": "Asset Valuation",
+     "nameNative": "تقييم الأصول",
+     "code": "101",
+     "isActive": true,
+     "createdAt": "2026-07-22T12:38:04.540347",
+     "updatedAt": "2026-10-29T12:59:37.529572"
+    },
+    {
+     "id": "ee458d35-0f05-4718-9a71-389464b6a02e",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageNameEn": "Stage 4",
+     "programStageNameNative": "المرحلة الرابعة",
+     "nameEn": "English",
+     "nameNative": "اللغة الإنجليزية",
+     "code": "LE1",
+     "isActive": true,
+     "createdAt": "2026-10-06T11:14:11.274516",
+     "updatedAt": "2026-10-06T11:14:11.274519"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 2000,
+    "sort": {
+     "unsorted": true,
+     "sorted": false,
+     "empty": true
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalPages": 1,
+   "totalElements": 21,
+   "last": true,
+   "numberOfElements": 21,
+   "size": 2000,
+   "number": 0,
+   "sort": {
+    "unsorted": true,
+    "sorted": false,
+    "empty": true
+   },
+   "first": true,
+   "empty": false
+  },
+  "code": 200,
+  "message": "Subjects retrieved successfully",
+  "devMessage": ""
+ }
+}

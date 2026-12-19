@@ -1,0 +1,8 @@
+{
+ "method": "POST",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/sc/api/role/get-count",
+ "response": {
+  "content": 44
+ }
+}

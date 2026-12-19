@@ -1,0 +1,204 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/avatar/api/v1/language/all",
+ "response": {
+  "data": [
+   {
+    "id": 1,
+    "name": "Arabic Formal",
+    "code": "AR",
+    "direction": "rtl",
+    "isActive": true,
+    "voices": [
+     {
+      "id": 111,
+      "voiceId": "pCKbQ4EPGE06zpEPGNvS",
+      "name": "MSA - Male",
+      "accent": "Formal",
+      "gender": 0,
+      "isDefault": true
+     },
+     {
+      "id": 112,
+      "voiceId": "StZekI2nMhZhBGxE0hQq",
+      "name": "MSA - Female",
+      "accent": null,
+      "gender": 1,
+      "isDefault": false
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "name": "Arabic Egypt",
+    "code": "AR-EG",
+    "direction": "rtl",
+    "isActive": true,
+    "voices": [
+     {
+      "id": 2,
+      "voiceId": "rKuowpwNDpCrYrsVYPTF",
+      "name": "Egyptian - Male",
+      "accent": "egyptian",
+      "gender": 0,
+      "isDefault": true
+     },
+     {
+      "id": 3,
+      "voiceId": "0Tew2USaVWFSXVZUxizY",
+      "name": "Egyptian - Female",
+      "accent": "egyptian",
+      "gender": 1,
+      "isDefault": false
+     }
+    ]
+   },
+   {
+    "id": 52,
+    "name": "Arabic - KSA",
+    "code": "ar-SA",
+    "direction": "rtl",
+    "isActive": true,
+    "voices": [
+     {
+      "id": 53,
+      "voiceId": "RdcMyPEYg49zw1x3Dx6D",
+      "name": "Saudi Accent - Female",
+      "accent": null,
+      "gender": 1,
+      "isDefault": false
+     },
+     {
+      "id": 110,
+      "voiceId": "G8sB0zSQ7bSSrjeXwDSv",
+      "name": "KSA - Male",
+      "accent": "KSA",
+      "gender": 0,
+      "isDefault": true
+     }
+    ]
+   },
+   {
+    "id": 53,
+    "name": "Arabic - UAE",
+    "code": "ar-AE",
+    "direction": "rtl",
+    "isActive": true,
+    "voices": [
+     {
+      "id": 55,
+      "voiceId": "1R2klHIkILWQo86HMsI4",
+      "name": "UAE - Female",
+      "accent": "uae",
+      "gender": 1,
+      "isDefault": false
+     },
+     {
+      "id": 109,
+      "voiceId": "1wYZcxGNsqWhhcmHfmVW",
+      "name": "UAE - Male",
+      "accent": "uae",
+      "gender": 0,
+      "isDefault": true
+     }
+    ]
+   },
+   {
+    "id": 54,
+    "name": "English - UK",
+    "code": "en-GB",
+    "direction": "ltr",
+    "isActive": true,
+    "voices": [
+     {
+      "id": 56,
+      "voiceId": "2Ol9QB0YjYdtsVsydmaM",
+      "name": "UK - Female",
+      "accent": null,
+      "gender": 1,
+      "isDefault": false
+     },
+     {
+      "id": 57,
+      "voiceId": "Z2fsAwk7IblvPhYzfslC",
+      "name": "UK - Male",
+      "accent": "british",
+      "gender": 0,
+      "isDefault": true
+     }
+    ]
+   },
+   {
+    "id": 55,
+    "name": "English - USA",
+    "code": "en",
+    "direction": "ltr",
+    "isActive": true,
+    "voices": [
+     {
+      "id": 58,
+      "voiceId": "Z2fsAwk7IblvPhYzfslC",
+      "name": "English - USA",
+      "accent": "american",
+      "gender": 0,
+      "isDefault": true
+     }
+    ]
+   },
+   {
+    "id": 56,
+    "name": "Arabic - Lebanon",
+    "code": "ar-LB",
+    "direction": "ltr",
+    "isActive": true,
+    "voices": [
+     {
+      "id": 59,
+      "voiceId": "b1O4XQ0NbvpLX0h5VYuf",
+      "name": "Lebanese - Woman",
+      "accent": null,
+      "gender": 1,
+      "isDefault": false
+     },
+     {
+      "id": 60,
+      "voiceId": "qcWpB3M1mY2X4HGkev1X",
+      "name": "Lebanese - Man",
+      "accent": "lebanese",
+      "gender": 0,
+      "isDefault": true
+     }
+    ]
+   },
+   {
+    "id": 57,
+    "name": "French",
+    "code": "fr",
+    "direction": "ltr",
+    "isActive": true,
+    "voices": [
+     {
+      "id": 61,
+      "voiceId": "BUJMBsQ3Oq4cEeWSb48y",
+      "name": "French - Male",
+      "accent": "french",
+      "gender": 0,
+      "isDefault": true
+     },
+     {
+      "id": 62,
+      "voiceId": "FpvROcY4IGWevepmBWO2",
+      "name": "French - Woman",
+      "accent": null,
+      "gender": 1,
+      "isDefault": false
+     }
+    ]
+   }
+  ],
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

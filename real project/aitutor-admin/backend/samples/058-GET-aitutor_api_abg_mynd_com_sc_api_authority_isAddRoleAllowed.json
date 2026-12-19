@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/sc/api/authority/isAddRoleAllowed",
+ "response": {
+  "content": true
+ }
+}

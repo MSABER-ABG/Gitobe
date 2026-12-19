@@ -1,0 +1,36 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/system/api/v1/terms",
+ "response": {
+  "data": [
+   {
+    "termId": "019e7f72-1e29-7b3b-98b6-957c66475ecb",
+    "termName": "Term 1",
+    "termNameNative": "الفصل الدراسي الأول",
+    "status": "ACTIVE"
+   },
+   {
+    "termId": "019e7f72-4185-77fc-b0b1-436de6172dc3",
+    "termName": "Term 2",
+    "termNameNative": "الفصل الدراسي الثاني",
+    "status": "ACTIVE"
+   },
+   {
+    "termId": "019e7f72-6970-737e-b895-33004bff447c",
+    "termName": "Term 3",
+    "termNameNative": "الفصل الدراسي الثالث",
+    "status": "ACTIVE"
+   },
+   {
+    "termId": "01a0d7b9-c08c-7b84-9b3c-d2fb477fb3cc",
+    "termName": "Term 4",
+    "termNameNative": "الفصل الدراسي الرابع",
+    "status": "ACTIVE"
+   }
+  ],
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

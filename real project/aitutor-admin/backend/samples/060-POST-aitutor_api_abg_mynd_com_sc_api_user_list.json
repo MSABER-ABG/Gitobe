@@ -1,0 +1,1920 @@
+{
+ "method": "POST",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/sc/api/user/list",
+ "requestSample": "[]",
+ "response": {
+  "content": [
+   {
+    "emailId": "test@test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Compliance PS",
+      "roleIdentity": "182064e9-fb19-4c99-a257-cd26ee06c1f2"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "e027fd5edd0645a59a0ef55054870ce8"
+   },
+   {
+    "emailId": "demo.user23@example.test",
+    "mobileNumber": "+9618392323",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "ef72ca829e8f4084b843be7c74df70db"
+   },
+   {
+    "emailId": "demo.user24@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "02957671aa7241968f422a90c641377e"
+   },
+   {
+    "emailId": "demo.user25@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     },
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "4cbf87d8270041eebd88af974b34b78c"
+   },
+   {
+    "emailId": "demo.user26@example.test",
+    "mobileNumber": "+96170339201",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "f2344fa8d8d7408bb6f7474d10702664"
+   },
+   {
+    "emailId": "demo.user27@example.test",
+    "mobileNumber": "+9611231231",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Verdis User",
+      "roleIdentity": "7568c3eb-7369-4cce-bf74-b597927fbd58"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "662dc04663d645a1a2e503cd392dfd09"
+   },
+   {
+    "emailId": "demo.user28@example.test",
+    "mobileNumber": "+96170413086",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "1b45f35343f543c5ad39689959aedd5f"
+   },
+   {
+    "emailId": "demo.user29@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "51559776637c49bd9e2a0ea5400d6192"
+   },
+   {
+    "emailId": "demo.user30@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "7b4208effbcd44dda133755723752e78"
+   },
+   {
+    "emailId": "demo.user31@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "f218bef40299478497c5fc1752cb4dcb"
+   },
+   {
+    "emailId": "demo.user32@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "6994f8c5fa71499bbcb4afbba9c6135c"
+   },
+   {
+    "emailId": "demo.user33@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "f2693ab8950b4b87b3a04d834c320b3c"
+   },
+   {
+    "emailId": "demo.user34@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "48baf23d5a52416ca3bdc09bc01c4438"
+   },
+   {
+    "emailId": "demo.user35@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "e0900063a54a460e8c5000c0a47b2995"
+   },
+   {
+    "emailId": "demo.user36@example.test",
+    "mobileNumber": "813658192",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     },
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     },
+     {
+      "roleName": "Adminstrator Reports",
+      "roleIdentity": "c4842593-33c7-47a0-95c2-c41dcf97273c"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "732ebc8e1fb24374b536f411502bc90b"
+   },
+   {
+    "emailId": "demo.user37@example.test",
+    "mobileNumber": "+9611223123",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator Fraud",
+      "roleIdentity": "9c73db62-b047-494a-988f-d0cf3e4aa913"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "279e81cc387148d699094f8d6b0d18b4"
+   },
+   {
+    "emailId": "demo.user38@example.test",
+    "mobileNumber": "+96133939393",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator Compliance",
+      "roleIdentity": "b7810801-8729-45a0-8694-a9e1d3b362bc"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "d00191aa7eac430d850e6af913a02db4"
+   },
+   {
+    "emailId": "demo.user39@example.test",
+    "mobileNumber": "+9611231231",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Admninstrator Mac",
+      "roleIdentity": "f0ae5f66-bec5-4bd5-a1eb-054b2e770990"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "b9e192b71ae24492983ca209f7036ee9"
+   },
+   {
+    "emailId": "demo.user40@example.test",
+    "mobileNumber": "11111111111",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator",
+      "roleIdentity": "feb60287-bacc-4b12-9da0-00c32461da32"
+     },
+     {
+      "roleName": "Avatar",
+      "roleIdentity": "615bbbe6-3fc4-4924-920e-cac4c946289b"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "6f9dedec9aca4233a9e8593ffe33a9a5"
+   },
+   {
+    "emailId": "demo.user15@example.test",
+    "mobileNumber": "+9611232131",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator",
+      "roleIdentity": "feb60287-bacc-4b12-9da0-00c32461da32"
+     },
+     {
+      "roleName": "User2",
+      "roleIdentity": "d5113cfb-b9ed-40a5-9bf7-6592b0d1eb47"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "ee0aaf64360d414b9184b77901837fca"
+   },
+   {
+    "emailId": "demo.user41@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator",
+      "roleIdentity": "feb60287-bacc-4b12-9da0-00c32461da32"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "ff9970b6d7a74399bae87b6392db0e95"
+   },
+   {
+    "emailId": "demo.parent@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "de0de0de0de0de0de0de0de0de0de0de"
+   },
+   {
+    "emailId": "demo.user42@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "dcb9a8b59f304e288f7a1970743d3ef7"
+   },
+   {
+    "emailId": "demo.user43@example.test",
+    "mobileNumber": "11111",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "685e468c6ee343d3933acb58346a2f0b"
+   },
+   {
+    "emailId": "demo.user44@example.test",
+    "mobileNumber": "+961000000",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "6be21ceeb90942aca967fd93313d274b"
+   },
+   {
+    "emailId": "demo.user45@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "d640d40d11894ff28109ac1e0d23e76f"
+   },
+   {
+    "emailId": "ee",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "ee554f3c0afc4a7e8fe5a9b4d5c38c3c"
+   },
+   {
+    "emailId": "demo.user46@example.test",
+    "mobileNumber": "+96180943843",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Parent",
+      "roleIdentity": "69dcf6c7-2758-44af-8aa1-4375cb3824f3"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "e0f486e61b174bfc9a971db9ac3726aa"
+   },
+   {
+    "emailId": "demo.user47@example.test",
+    "mobileNumber": "+96170743863",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Company",
+      "roleIdentity": "cce22398-2aaf-41b3-ad65-6b852a5a1a81"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "0badaee68599448dbe54df27590d2815"
+   },
+   {
+    "emailId": "demo.user48@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "80afe68f2ec04c42900ddbbed3260e39"
+   },
+   {
+    "emailId": "demo.user49@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "6252dd9370394e649eaaef7475f85304"
+   },
+   {
+    "emailId": "demo.user50@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "d024905aa18d44499d6009e7d9e32cf0"
+   },
+   {
+    "emailId": "demo.user51@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "e7c25cb729c5471c9f927e1ffa90bb11"
+   },
+   {
+    "emailId": "demo.user52@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "d7d41a7e3e0e4035b42c85f2f3efebc4"
+   },
+   {
+    "emailId": "demo.user53@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "3fea38e222c047a0883700ad125b216a"
+   },
+   {
+    "emailId": "demo.user54@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "a19ff2aab2ab4916b4ed323c5963436d"
+   },
+   {
+    "emailId": "demo.user44@example.test",
+    "mobileNumber": "+961000000",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "a092d854ab574268b195badbfee34930"
+   },
+   {
+    "emailId": "demo.user44@example.test",
+    "mobileNumber": "+961000000",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "0c9d9a985e844503a89255d203610784"
+   },
+   {
+    "emailId": "demo.user44@example.test",
+    "mobileNumber": "+961000000",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "c168889477984c21bde0c6ef267287f5"
+   },
+   {
+    "emailId": "demo.user55@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "679ef0d3f76e470b88e81f7443d7042a"
+   },
+   {
+    "emailId": "demo.user55@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "cb13718d61df4dd08e862b780d846652"
+   },
+   {
+    "emailId": "demo.user10@example.test",
+    "mobileNumber": "03333333",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "e551598ae4014d4cafee7b2dcdfb04b7"
+   },
+   {
+    "emailId": "demo.user56@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "334d9c758ef0472abf5dad71f070b949"
+   },
+   {
+    "emailId": "demo.user57@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "640fd65147d4435f8c0ae5b99291f0b5"
+   },
+   {
+    "emailId": "demo.user58@example.test",
+    "mobileNumber": "81 364 829",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "c6b822c2c81d4d84b277bba44147c0a8"
+   },
+   {
+    "emailId": "demo.user59@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "cc086c08f3614f2a8c5ab2c545d20018"
+   },
+   {
+    "emailId": "demo.user60@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "5d44240afac84b28ba57fc9ac50cb496"
+   },
+   {
+    "emailId": "demo.user61@example.test",
+    "mobileNumber": "",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "43d17af45cf24484aee9c58120f2a735"
+   },
+   {
+    "emailId": "demo.user62@example.test",
+    "mobileNumber": "+96170743863",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "d046098866f44c808c410351c794cdd1"
+   },
+   {
+    "emailId": "demo.user63@example.test",
+    "mobileNumber": "+96182392323",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Parent",
+      "roleIdentity": "69dcf6c7-2758-44af-8aa1-4375cb3824f3"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "0b0631cfb6a249b7933257f5ea9d5394"
+   },
+   {
+    "emailId": "demo.user64@example.test",
+    "mobileNumber": "+96181323322",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "3c3381d662d2416ab63c48ab2143969a"
+   },
+   {
+    "emailId": "demo.user65@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Translation Administrator",
+      "roleIdentity": "34915371-5425-49ae-9bcb-0e57dc4a6357"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "38f774baf8c24e80b4cb1ddccce182f0"
+   },
+   {
+    "emailId": "demo.user66@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "f3143583beae45d19377a8ce1e41fc2f"
+   },
+   {
+    "emailId": "demo.user67@example.test",
+    "mobileNumber": "+9611231321",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator ERM",
+      "roleIdentity": "50e48989-cc42-428b-831c-c74af4049c52"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "fa4b80d142d24439aca49781d982b2b7"
+   },
+   {
+    "emailId": "demo.user68@example.test",
+    "mobileNumber": "+9611231231",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Compliance PS",
+      "roleIdentity": "182064e9-fb19-4c99-a257-cd26ee06c1f2"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "ab2f1e0d64b74462a82e4565f6e82fdf"
+   },
+   {
+    "emailId": "demo.user69@example.test",
+    "mobileNumber": "+96193234343",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "e047ff86bc3e4ee186f9cf84c5ff8fb7"
+   },
+   {
+    "emailId": "demo.user70@example.test",
+    "mobileNumber": "+96194757775",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "3c482129a0eb4b829504c84440b3b82a"
+   },
+   {
+    "emailId": "demo.user71@example.test",
+    "mobileNumber": "+9610329293232",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "886ec756093149cf979cda5815e66cc4"
+   },
+   {
+    "emailId": "demo.user72@example.test",
+    "mobileNumber": "+9610329293232",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "141057d7d16343ccb08cd8e7b0dc1644"
+   },
+   {
+    "emailId": "demo.user73@example.test",
+    "mobileNumber": "+96194434343",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "e640017464554d77a8a43f4e8dd497a5"
+   },
+   {
+    "emailId": "demo.user74@example.test",
+    "mobileNumber": "+96193293023",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "82983067bb5248fc9e089ea3283f9158"
+   },
+   {
+    "emailId": "demo.user75@example.test",
+    "mobileNumber": "+9614853839",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "622e24b4bc884246aa70f3b0d65617c7"
+   },
+   {
+    "emailId": "demo.user76@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "940cbad159054ec8a1e4de2fdf9a1f0d"
+   },
+   {
+    "emailId": "ewewew@example",
+    "mobileNumber": "+96183223323",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "e2615ee67c1e4123838d5f49e064304f"
+   },
+   {
+    "emailId": "demo.user77@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "852331418bbb4806896cab2365196984"
+   },
+   {
+    "emailId": "demo.user78@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "50681ee666ec488885b4bb6b1edf4a9a"
+   },
+   {
+    "emailId": "demo.user79@example.test",
+    "mobileNumber": "+9617392392323",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "42790de6fcfd4c2dadf716039c3928cc"
+   },
+   {
+    "emailId": "demo.user80@example.test",
+    "mobileNumber": "+96199392032032",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "de968ce850184429b537d13279521365"
+   },
+   {
+    "emailId": "demo.user81@example.test",
+    "mobileNumber": "+96112323233",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Parent",
+      "roleIdentity": "69dcf6c7-2758-44af-8aa1-4375cb3824f3"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "83fe549d7daa4278ae3afb4cc4aa1d81"
+   },
+   {
+    "emailId": "demo.user82@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "67fbdd07ec5846108d05559aef707b27"
+   },
+   {
+    "emailId": "demo.user83@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "4156093761094716ade5c6b943f94fda"
+   },
+   {
+    "emailId": "demo.user18@example.test",
+    "mobileNumber": "+9611231231",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "User",
+      "roleIdentity": "5f93e998-04e0-4306-8cf5-bf231ad8d94b"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "5eb61d06b76c42f6b58a0f333e27aa08"
+   },
+   {
+    "emailId": "demo.user13@example.test",
+    "mobileNumber": "+2012349087",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "4a5bdd327bb543369239624212ce7a24"
+   },
+   {
+    "emailId": "demo.user84@example.test",
+    "mobileNumber": "+96170743865",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Company",
+      "roleIdentity": "cce22398-2aaf-41b3-ad65-6b852a5a1a81"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "0e2c709277fe4a6f91c2a92a8d64ad4e"
+   },
+   {
+    "emailId": "demo.user85@example.test",
+    "mobileNumber": "+96112312312",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Parent",
+      "roleIdentity": "69dcf6c7-2758-44af-8aa1-4375cb3824f3"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "73246a55c447486884bcc67916a3361d"
+   },
+   {
+    "emailId": "demo.user86@example.test",
+    "mobileNumber": "+9611231231",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator AI Tutor",
+      "roleIdentity": "8782000e-6278-4eef-8677-6e7eb4754f1c"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "5e702845cabe42e09c69d46b5916bee9"
+   },
+   {
+    "emailId": "demo.user87@example.test",
+    "mobileNumber": "+96170743862",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Parent",
+      "roleIdentity": "69dcf6c7-2758-44af-8aa1-4375cb3824f3"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "77cd19f575634e86b74bd92ca854fbac"
+   },
+   {
+    "emailId": "demo.user88@example.test",
+    "mobileNumber": "+96112321312",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Company",
+      "roleIdentity": "cce22398-2aaf-41b3-ad65-6b852a5a1a81"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "572e5a6082ba457185bdc7815d428204"
+   },
+   {
+    "emailId": "demo.user89@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "cd4484d96e1346af8e289e8a8c2bf8ed"
+   },
+   {
+    "emailId": "demo.user90@example.test",
+    "mobileNumber": "+96112321312",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Company",
+      "roleIdentity": "cce22398-2aaf-41b3-ad65-6b852a5a1a81"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "c2b10d879d7e43cea1b053f567cdab05"
+   },
+   {
+    "emailId": "demo.user21@example.test",
+    "mobileNumber": "+96181365819",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     },
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     },
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "c8f9e33e4db442dfa49882abf5411eb3"
+   },
+   {
+    "emailId": "demo.user91@example.test",
+    "mobileNumber": "+9611231231",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "User",
+      "roleIdentity": "5f93e998-04e0-4306-8cf5-bf231ad8d94b"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "709beb72158d41629bc702c04bc9b563"
+   },
+   {
+    "emailId": "demo.user92@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "76c6f73e42ee4450a8e721228cf62569"
+   },
+   {
+    "emailId": "demo.user93@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "041a66b6c3bf40779b77ccd88da32327"
+   },
+   {
+    "emailId": "demo.user94@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Administrator Call Center",
+      "roleIdentity": "fb1175e2-1f81-4c2a-a74f-53210eff9fc5"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "ebeea42c563741ef89fdb63c1b036458"
+   },
+   {
+    "emailId": "demo.user95@example.test",
+    "mobileNumber": "+9611231231",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Avatar",
+      "roleIdentity": "615bbbe6-3fc4-4924-920e-cac4c946289b"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "e344d415af424b3497f4528ed9995b22"
+   },
+   {
+    "emailId": "demo.user96@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator AI Tutor",
+      "roleIdentity": "8782000e-6278-4eef-8677-6e7eb4754f1c"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "4f027ca9c21b4411a5b0259d1700ec30"
+   },
+   {
+    "emailId": "demo.user97@example.test",
+    "mobileNumber": "+9731234567891",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "81b66bb25bfb477cb4bd69cecbd7ba65"
+   },
+   {
+    "emailId": "demo.user98@example.test",
+    "mobileNumber": "+9731234567891",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "9140576d0198405d8e02d5064aebd1b3"
+   },
+   {
+    "emailId": "demo.user99@example.test",
+    "mobileNumber": "+9731234567891",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "994f13c7d33b40ce8db9634313ab400b"
+   },
+   {
+    "emailId": "demo.user100@example.test",
+    "mobileNumber": "+9611231231",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator Reports",
+      "roleIdentity": "c4842593-33c7-47a0-95c2-c41dcf97273c"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "1677ef0c71a442bfb32b394a5a7157f7"
+   },
+   {
+    "emailId": "demo.user101@example.test",
+    "mobileNumber": "93411234512234",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator",
+      "roleIdentity": "feb60287-bacc-4b12-9da0-00c32461da32"
+     },
+     {
+      "roleName": "DataVeil SDM Checker",
+      "roleIdentity": "cd8d1c9e-3538-4008-8478-9079e3a7b531"
+     },
+     {
+      "roleName": "Checker DataVeil",
+      "roleIdentity": "4e1aa02ad5c54146872a3abfa900a21b"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "e5bfa62c6d39441c8d2672f041abf5bc"
+   },
+   {
+    "emailId": "demo.user102@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "406dfc8eec0e4767ace4cec6fa91ed7a"
+   },
+   {
+    "emailId": "demo.user20@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     },
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "99ef718c204c4ee6b647f8e78858b5e7"
+   },
+   {
+    "emailId": "demo.user103@example.test",
+    "mobileNumber": "+96112312312",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Parent",
+      "roleIdentity": "69dcf6c7-2758-44af-8aa1-4375cb3824f3"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "c73fcb5910804d138ec12e1d473dc30f"
+   },
+   {
+    "emailId": "demo.user104@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "51725275a7bb493dbe1b8b989f4c57d5"
+   },
+   {
+    "emailId": "demo.user105@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "1613df0dc9c340518e659b5b818cc893"
+   },
+   {
+    "emailId": "demo.user12@example.test",
+    "mobileNumber": "+2012349087",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "identity": "def161f2d8a34599bb2e64d4b95fadff"
+   },
+   {
+    "emailId": "demo.user106@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Compliance NS",
+      "roleIdentity": "887cf5a3-3b45-456f-8887-7e6ada2083db"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "995cde3fc1d3428fbe162293408a7eb2"
+   },
+   {
+    "emailId": "demo.user107@example.test",
+    "mobileNumber": "+96170562675",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator Verdis",
+      "roleIdentity": "cb9e6eed-332c-4044-b95d-5a176044acfb"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "8f9e7f3c02da4e41bbee87137c229e2c"
+   },
+   {
+    "emailId": "demo.user14@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "272d2ca666d241c396410d4950b3eccd"
+   },
+   {
+    "emailId": "demo.user17@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Learner",
+      "roleIdentity": "3f5dd701-bb1a-4e50-9810-1d4aba889114"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "7464d6fb77da45c2acde627b5c996936"
+   },
+   {
+    "emailId": "k@gmail",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "93e21f7b5b1141aeae862cbb002dea27"
+   },
+   {
+    "emailId": "k@gmail",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Subscriber",
+      "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "59732bf8f8674c92a2f18c214c0ac5d9"
+   },
+   {
+    "emailId": "demo.user108@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Learner",
+      "roleIdentity": "3f5dd701-bb1a-4e50-9810-1d4aba889114"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "3779c66c0c123ba6899be7ba8ff3801c"
+   },
+   {
+    "emailId": "demo.user109@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Teacher",
+      "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "2b6542baee948f40622824251a2e7839"
+   },
+   {
+    "emailId": "demo.user110@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Parent",
+      "roleIdentity": "69dcf6c7-2758-44af-8aa1-4375cb3824f3"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "497b33765d636df73819a06fc21d1380"
+   },
+   {
+    "emailId": "demo.user111@example.test",
+    "mobileNumber": "+9611231231",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Chatbot",
+      "roleIdentity": "e47b8485-3758-4154-bfc6-d42e29bbcea0"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "76edc67f1f054cd2a4c295f137009b6c"
+   },
+   {
+    "emailId": "demo.user112@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "dataveil admin",
+      "roleIdentity": "4a4a60a2-c8d8-458c-be88-cd1a1733e67b"
+     },
+     {
+      "roleName": "Maker DataVeil",
+      "roleIdentity": "331c605cfce76a5c214a8ea0fc4cc360"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "21a2f258-26ea-4184-abb2-45216bf205fa"
+   },
+   {
+    "emailId": "demo.user113@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator AI Tutor",
+      "roleIdentity": "8782000e-6278-4eef-8677-6e7eb4754f1c"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "c3d9856d4fab4fc59bfa6f7023e5c48c"
+   },
+   {
+    "emailId": "demo.user114@example.test",
+    "mobileNumber": "03971628",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Admin- Education",
+      "roleIdentity": "f366ad23-4d14-4895-a354-8c3b7f18136a"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "8b1d25b794db406fb9a43a8b297eecd0"
+   },
+   {
+    "emailId": "demo.user115@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator Reports",
+      "roleIdentity": "c4842593-33c7-47a0-95c2-c41dcf97273c"
+     },
+     {
+      "roleName": "Reporting SSO User",
+      "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "2ff72c39c1b8485a915bcb19eac6d690"
+   },
+   {
+    "emailId": "demo.user116@example.test",
+    "mobileNumber": "+9613971628",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Administrator Call Center",
+      "roleIdentity": "fb1175e2-1f81-4c2a-a74f-53210eff9fc5"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "8b76332fb6eb4edfa84e78fb7aa741cd"
+   },
+   {
+    "emailId": "demo.user117@example.test",
+    "mobileNumber": "+9611231233",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Company",
+      "roleIdentity": "cce22398-2aaf-41b3-ad65-6b852a5a1a81"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "8cc2b5b865624b14a115454703405c25"
+   },
+   {
+    "emailId": "demo.user118@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "callcenter-v2 admin",
+      "roleIdentity": "63c5f495-bcd9-367e-b570-842a9f4a1612"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "d319da78-99fa-3114-a5fc-599255d4410e"
+   },
+   {
+    "emailId": "demo.user22@example.test",
+    "mobileNumber": "+9611231231",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Adminstrator AI Tutor",
+      "roleIdentity": "8782000e-6278-4eef-8677-6e7eb4754f1c"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": true,
+    "identity": "b66491c19289424d8f70783e0051b4d3"
+   },
+   {
+    "emailId": "demo.user119@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Business",
+      "roleIdentity": "4810368f-cb08-437f-861c-35c47574a44c"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "25eb2d12307349c6b793320eb19e9966"
+   },
+   {
+    "emailId": "demo.user120@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Contracter",
+      "roleIdentity": "a3088950-2972-4494-b4f9-628304d0f300"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "c30a70ca022c4ba6bd2ed872add2362d"
+   },
+   {
+    "emailId": "demo.user121@example.test",
+    "firstName": "Demo",
+    "lastName": "User",
+    "status": true,
+    "roleList": [
+     {
+      "roleName": "Data Engineer",
+      "roleIdentity": "5f9070c8-d528-475b-b482-04bb258db0a5"
+     }
+    ],
+    "isTwoFactorAuthentication": false,
+    "userAccountStatus": false,
+    "identity": "e77f3c220eb34a078b9a22fb5f6fe438"
+   }
+  ]
+ }
+}

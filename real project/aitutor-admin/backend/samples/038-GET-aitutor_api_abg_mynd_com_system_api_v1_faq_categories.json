@@ -1,0 +1,33 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/system/api/v1/faq-categories",
+ "response": {
+  "data": [
+   {
+    "id": "2",
+    "slug": "teacher",
+    "nameEn": "Teacher",
+    "nameNative": "Teacher",
+    "sortOrder": 2
+   },
+   {
+    "id": "3",
+    "slug": "admin",
+    "nameEn": "Admin",
+    "nameNative": "Admin",
+    "sortOrder": 3
+   },
+   {
+    "id": "01a0d7e4-328e-7cc2-a380-5f3de6fd2066",
+    "slug": "qa-auto-cat-444644",
+    "nameEn": "QA-AUTO FaqCategory 444644",
+    "nameNative": "فئة اختبار",
+    "sortOrder": 99
+   }
+  ],
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

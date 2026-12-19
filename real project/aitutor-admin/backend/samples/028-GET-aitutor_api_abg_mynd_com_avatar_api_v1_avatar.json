@@ -1,0 +1,92 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/avatar/api/v1/avatar",
+ "response": {
+  "data": [
+   {
+    "id": 3,
+    "name": "Kareem",
+    "description": "Kareem",
+    "platform": "CUSTOM",
+    "externalId": null,
+    "glbPath": "https://aitutor-api.abg-mynd.com/avatar/glb/kareem.glb",
+    "thumbnail": "https://aitutor-api.abg-mynd.com/avatar/imgs/3b57fe50-0b10-4146-b8b5-7e6df1cd16f9.png",
+    "voiceSettingId": 2,
+    "isActive": true,
+    "isSelected": true,
+    "mediaAsset": {
+     "id": 16,
+     "name": "Teaching",
+     "assetType": "IMAGE",
+     "filePath": "https://aitutor-api.abg-mynd.com/avatar/imgs/d12c6e02-ec1b-4af5-810d-3b37bfbd0691.jpg",
+     "mimeType": "image/jpeg"
+    },
+    "avatarSetting": {
+     "id": 3,
+     "cameraSettings": "0",
+     "cameraFov": 31,
+     "positionSettings": "0,-2.8,1",
+     "avatarCommands": null,
+     "createdAt": "2026-01-14T13:49:34.448",
+     "updatedAt": "2026-04-13T13:17:36.586414"
+    },
+    "createdAt": "2026-02-28T20:06:39.932",
+    "updatedAt": "2026-10-05T07:48:07.458675",
+    "gender": 0,
+    "personalityTags": "confident",
+    "bgColor": "#FFFFFF",
+    "avatarVoiceId": 6,
+    "elevenLabsVoiceId": "rKuowpwNDpCrYrsVYPTF",
+    "voiceName": "Egyptian - Male",
+    "voiceAccent": "egyptian",
+    "voiceGender": 0,
+    "audioDemoPath": null,
+    "languageId": 2
+   },
+   {
+    "id": 2,
+    "name": "Sam",
+    "description": "Sam",
+    "platform": "CUSTOM",
+    "externalId": null,
+    "glbPath": "https://aitutor-api.abg-mynd.com/avatar/glb/sam.glb",
+    "thumbnail": "https://aitutor-api.abg-mynd.com/avatar/imgs/b6602e43-2694-455e-81ce-e9366351ea54.png",
+    "voiceSettingId": 2,
+    "isActive": true,
+    "isSelected": false,
+    "mediaAsset": {
+     "id": 15,
+     "name": "AI Tutor",
+     "assetType": "IMAGE",
+     "filePath": "https://aitutor-api.abg-mynd.com/avatar/imgs/1ebdff7a-61d8-4622-ac78-4c0c82f64553.png",
+     "mimeType": "image/png"
+    },
+    "avatarSetting": {
+     "id": 2,
+     "cameraSettings": "0",
+     "cameraFov": 17,
+     "positionSettings": "0,-2.6,2",
+     "avatarCommands": null,
+     "createdAt": "2026-01-14T13:49:34.448",
+     "updatedAt": "2026-04-09T11:59:28.889232"
+    },
+    "createdAt": "2026-02-28T20:06:39.932",
+    "updatedAt": "2026-10-05T07:48:07.459606",
+    "gender": 0,
+    "personalityTags": "smart",
+    "bgColor": "#FFFFFF",
+    "avatarVoiceId": 6,
+    "elevenLabsVoiceId": "rKuowpwNDpCrYrsVYPTF",
+    "voiceName": "Egyptian - Male",
+    "voiceAccent": "egyptian",
+    "voiceGender": 0,
+    "audioDemoPath": null,
+    "languageId": 2
+   }
+  ],
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

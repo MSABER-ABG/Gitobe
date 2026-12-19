@@ -1,0 +1,37 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/ace-common/api/{id}/providers",
+ "response": {
+  "data": [
+   {
+    "value": "postgresql",
+    "label": "PostgreSQL",
+    "defaultPort": 5432
+   },
+   {
+    "value": "mysql",
+    "label": "MySQL",
+    "defaultPort": 3306
+   },
+   {
+    "value": "oracle",
+    "label": "Oracle",
+    "defaultPort": 1521
+   },
+   {
+    "value": "sqlserver",
+    "label": "SQL Server",
+    "defaultPort": 1433
+   },
+   {
+    "value": "mongodb",
+    "label": "MongoDB",
+    "defaultPort": 27017
+   }
+  ],
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

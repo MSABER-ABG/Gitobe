@@ -1,0 +1,202 @@
+{
+ "overall": 91,
+ "visual": 92,
+ "structure": 84,
+ "rendered": 100,
+ "pages": [
+  {
+   "path": "/main/landing-page",
+   "visual": 79,
+   "structure": 24,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 61
+  },
+  {
+   "path": "/main/learner-management/learners",
+   "visual": 94,
+   "structure": 91,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/main/child-reports",
+   "visual": 94,
+   "structure": 92,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/main/child-feedbacks",
+   "visual": 88,
+   "structure": 71,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 84
+  },
+  {
+   "path": "/main/events",
+   "visual": 92,
+   "structure": 91,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 93
+  },
+  {
+   "path": "/main/messaging",
+   "visual": 93,
+   "structure": 78,
+   "rendered": 1,
+   "missingApi": 1,
+   "score": 88
+  },
+  {
+   "path": "/main/master-management-v2/menu-reorder",
+   "visual": 97,
+   "structure": 71,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 87
+  },
+  {
+   "path": "/main/landing-list/MOD001",
+   "visual": 95,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 1,
+   "score": 95
+  },
+  {
+   "path": "/main/MOD001/form/create",
+   "visual": 98,
+   "structure": 67,
+   "rendered": 1,
+   "missingApi": 3,
+   "score": 86
+  },
+  {
+   "path": "/",
+   "visual": 92,
+   "structure": null,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/main/audit-trail",
+   "visual": 92,
+   "structure": 89,
+   "rendered": 1,
+   "missingApi": 1,
+   "score": 92
+  },
+  {
+   "path": "/main/data-integration/designer",
+   "visual": 96,
+   "structure": 71,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 87
+  },
+  {
+   "path": "/main/user-management/user-add",
+   "visual": 93,
+   "structure": 81,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 90
+  },
+  {
+   "path": "/main/user-management/role-add",
+   "visual": 96,
+   "structure": 89,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/main/user-management/user-list",
+   "visual": 84,
+   "structure": 82,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 86
+  },
+  {
+   "path": "/main/user-management/roles",
+   "visual": 90,
+   "structure": 97,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/main/user-management/user-groups/add",
+   "visual": 96,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 96
+  },
+  {
+   "path": "/main/user-management/user-groups",
+   "visual": 96,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 97
+  },
+  {
+   "path": "/main/smtp-configuration/add",
+   "visual": 95,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/main/smtp-configuration",
+   "visual": 92,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/main/landing-page-layout",
+   "visual": 79,
+   "structure": 94,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 89
+  },
+  {
+   "path": "/main/child-feedbacks/report",
+   "visual": 91,
+   "structure": 86,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 91
+  },
+  {
+   "path": "/main/data-integration/connections",
+   "visual": 92,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/main/data-integration/data-pipeline",
+   "visual": 95,
+   "structure": null,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 97
+  }
+ ],
+ "pagesCount": 24,
+ "missingApi": 6
+}

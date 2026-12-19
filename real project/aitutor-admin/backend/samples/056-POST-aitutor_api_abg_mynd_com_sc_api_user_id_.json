@@ -1,0 +1,9 @@
+{
+ "method": "POST",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/sc/api/user/{id}",
+ "requestSample": "[]",
+ "response": {
+  "content": []
+ }
+}

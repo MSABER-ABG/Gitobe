@@ -1,0 +1,11 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/new-case-mgmt/casemanagement//api/case/getModuleList",
+ "response": {
+  "timestamp": "2026-12-19T10:31:23.784Z",
+  "status": 404,
+  "error": "Not Found",
+  "path": "/new-case-mgmt/casemanagement//api/case/getModuleList"
+ }
+}

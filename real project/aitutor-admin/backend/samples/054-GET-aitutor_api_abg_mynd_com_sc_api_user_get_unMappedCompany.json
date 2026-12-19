@@ -1,0 +1,12 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/sc/api/user/get-unMappedCompany",
+ "response": {
+  "content": {
+   "mappedCompany": [],
+   "unMappedCompany": [],
+   "isTwoFactorAuthentication": false
+  }
+ }
+}

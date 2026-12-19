@@ -1,0 +1,14 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/ace-common/api/portals/default-language/current",
+ "response": {
+  "data": {
+   "appVar": "aitadmin",
+   "defaultLanguageCode": "en"
+  },
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

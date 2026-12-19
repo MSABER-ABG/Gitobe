@@ -1,0 +1,11 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/case-rule-common/api/generic/module-config",
+ "response": {
+  "timestamp": "2026-12-19T10:31:19.919Z",
+  "status": 404,
+  "error": "Not Found",
+  "path": "/case-rule-common/api/generic/module-config"
+ }
+}

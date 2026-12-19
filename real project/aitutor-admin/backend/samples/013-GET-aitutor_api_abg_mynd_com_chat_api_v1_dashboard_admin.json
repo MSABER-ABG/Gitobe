@@ -1,0 +1,418 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/chat/api/v1/dashboard/admin",
+ "response": {
+  "data": {
+   "metrics": {
+    "averageResponseTime": 4.38,
+    "totalUpVotes": 2,
+    "totalDownVotes": 1,
+    "usersAtDailyLimit": 0,
+    "aiMessagesToday": 0,
+    "avgMessagesPerUser": 0
+   },
+   "charts": {
+    "feedbackTrend": [
+     {
+      "date": "2026-11-20",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-11-21",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-11-22",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-11-23",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-11-24",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-11-25",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-11-26",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-11-27",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-11-28",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-11-29",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-11-30",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-01",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-02",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-03",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-04",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-05",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-06",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-07",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-08",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-09",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-10",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-11",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-12",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-13",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-14",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-15",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-16",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-17",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-18",
+      "upVotes": 0,
+      "downVotes": 0
+     },
+     {
+      "date": "2026-12-19",
+      "upVotes": 0,
+      "downVotes": 0
+     }
+    ],
+    "dailyAiMessages": [
+     {
+      "date": "2026-11-20",
+      "value": 0
+     },
+     {
+      "date": "2026-11-21",
+      "value": 0
+     },
+     {
+      "date": "2026-11-22",
+      "value": 0
+     },
+     {
+      "date": "2026-11-23",
+      "value": 0
+     },
+     {
+      "date": "2026-11-24",
+      "value": 0
+     },
+     {
+      "date": "2026-11-25",
+      "value": 0
+     },
+     {
+      "date": "2026-11-26",
+      "value": 0
+     },
+     {
+      "date": "2026-11-27",
+      "value": 0
+     },
+     {
+      "date": "2026-11-28",
+      "value": 0
+     },
+     {
+      "date": "2026-11-29",
+      "value": 0
+     },
+     {
+      "date": "2026-11-30",
+      "value": 0
+     },
+     {
+      "date": "2026-12-01",
+      "value": 0
+     },
+     {
+      "date": "2026-12-02",
+      "value": 0
+     },
+     {
+      "date": "2026-12-03",
+      "value": 0
+     },
+     {
+      "date": "2026-12-04",
+      "value": 0
+     },
+     {
+      "date": "2026-12-05",
+      "value": 0
+     },
+     {
+      "date": "2026-12-06",
+      "value": 0
+     },
+     {
+      "date": "2026-12-07",
+      "value": 0
+     },
+     {
+      "date": "2026-12-08",
+      "value": 0
+     },
+     {
+      "date": "2026-12-09",
+      "value": 0
+     },
+     {
+      "date": "2026-12-10",
+      "value": 0
+     },
+     {
+      "date": "2026-12-11",
+      "value": 0
+     },
+     {
+      "date": "2026-12-12",
+      "value": 0
+     },
+     {
+      "date": "2026-12-13",
+      "value": 0
+     },
+     {
+      "date": "2026-12-14",
+      "value": 0
+     },
+     {
+      "date": "2026-12-15",
+      "value": 0
+     },
+     {
+      "date": "2026-12-16",
+      "value": 0
+     },
+     {
+      "date": "2026-12-17",
+      "value": 0
+     },
+     {
+      "date": "2026-12-18",
+      "value": 0
+     },
+     {
+      "date": "2026-12-19",
+      "value": 0
+     }
+    ],
+    "hourlyByDayOfWeek": [
+     {
+      "timeSlot": "12 AM",
+      "sunday": 0,
+      "monday": 8,
+      "tuesday": 0,
+      "wednesday": 5,
+      "thursday": 0,
+      "friday": 12,
+      "saturday": 22
+     },
+     {
+      "timeSlot": "2 AM",
+      "sunday": 0,
+      "monday": 0,
+      "tuesday": 0,
+      "wednesday": 10,
+      "thursday": 0,
+      "friday": 0,
+      "saturday": 39
+     },
+     {
+      "timeSlot": "4 AM",
+      "sunday": 0,
+      "monday": 0,
+      "tuesday": 0,
+      "wednesday": 0,
+      "thursday": 23,
+      "friday": 0,
+      "saturday": 4
+     },
+     {
+      "timeSlot": "6 AM",
+      "sunday": 2,
+      "monday": 17,
+      "tuesday": 3,
+      "wednesday": 14,
+      "thursday": 24,
+      "friday": 0,
+      "saturday": 5
+     },
+     {
+      "timeSlot": "8 AM",
+      "sunday": 25,
+      "monday": 69,
+      "tuesday": 3,
+      "wednesday": 18,
+      "thursday": 42,
+      "friday": 26,
+      "saturday": 0
+     },
+     {
+      "timeSlot": "10 AM",
+      "sunday": 2,
+      "monday": 25,
+      "tuesday": 138,
+      "wednesday": 40,
+      "thursday": 68,
+      "friday": 26,
+      "saturday": 0
+     },
+     {
+      "timeSlot": "12 PM",
+      "sunday": 0,
+      "monday": 31,
+      "tuesday": 47,
+      "wednesday": 22,
+      "thursday": 32,
+      "friday": 61,
+      "saturday": 0
+     },
+     {
+      "timeSlot": "2 PM",
+      "sunday": 2,
+      "monday": 19,
+      "tuesday": 7,
+      "wednesday": 2,
+      "thursday": 1,
+      "friday": 12,
+      "saturday": 0
+     },
+     {
+      "timeSlot": "4 PM",
+      "sunday": 3,
+      "monday": 1,
+      "tuesday": 0,
+      "wednesday": 0,
+      "thursday": 1,
+      "friday": 6,
+      "saturday": 10
+     },
+     {
+      "timeSlot": "6 PM",
+      "sunday": 5,
+      "monday": 29,
+      "tuesday": 0,
+      "wednesday": 1,
+      "thursday": 3,
+      "friday": 0,
+      "saturday": 4
+     },
+     {
+      "timeSlot": "8 PM",
+      "sunday": 4,
+      "monday": 2,
+      "tuesday": 8,
+      "wednesday": 7,
+      "thursday": 0,
+      "friday": 10,
+      "saturday": 1
+     },
+     {
+      "timeSlot": "10 PM",
+      "sunday": 6,
+      "monday": 1,
+      "tuesday": 0,
+      "wednesday": 10,
+      "thursday": 17,
+      "friday": 31,
+      "saturday": 0
+     }
+    ]
+   }
+  },
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

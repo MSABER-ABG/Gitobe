@@ -1,0 +1,184 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/program/api/schools",
+ "response": {
+  "data": {
+   "content": [
+    {
+     "id": "1820e987-f66a-4030-89fd-21f501fe1881",
+     "nameEn": "International Education",
+     "nameNative": "للتعليم الدولي",
+     "code": "CIE",
+     "address": "Beirut",
+     "phone": "+96170743863",
+     "email": "demo.user1@example.test",
+     "programId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "program": {
+      "id": "f4ce065d-35c2-4323-9120-e787406a498e",
+      "educationStageId": null,
+      "nameEn": "Education Program",
+      "nameNative": "البرنامج التعليمي",
+      "curriculumProvider": "N\\A",
+      "description": "A primary-level program designed for all learners",
+      "isActive": true,
+      "experienceModes": [
+       "VIDEOS",
+       "AI_INTERACTIVE",
+       "GAMING"
+      ],
+      "createdAt": "2026-04-23T11:21:53.147217",
+      "updatedAt": "2026-05-16T06:00:40.016555"
+     },
+     "status": "ACTIVE",
+     "createdAt": "2026-04-23T13:36:38.280365",
+     "updatedAt": "2026-07-22T20:00:39.485743"
+    },
+    {
+     "id": "336b0d22-a637-4255-9f61-76ac81c0b96f",
+     "nameEn": "International School",
+     "nameNative": "مدرسة الدولية",
+     "code": "157",
+     "address": "Saqarra Rd - El, Mariotia Rd, Giza Governorate 12511, Egypt",
+     "phone": "",
+     "email": "demo.user2@example.test",
+     "programId": "4562b0e7-e1c4-49f4-85ca-c54f1c361a71",
+     "program": {
+      "id": "4562b0e7-e1c4-49f4-85ca-c54f1c361a71",
+      "educationStageId": null,
+      "nameEn": "Westcliff Academic Program",
+      "nameNative": "البرنامج الأكاديمي لمدرسة ويستكليف",
+      "curriculumProvider": "Westcliff",
+      "description": "Academic program for Westcliff School covering the defined curriculum structure, learning stages, subjects, topics, lessons, and related educational content for enrolled learners.",
+      "isActive": true,
+      "experienceModes": [
+       "VIDEOS",
+       "AI_INTERACTIVE",
+       "GAMING"
+      ],
+      "createdAt": "2026-05-25T10:29:30.28198",
+      "updatedAt": "2026-05-25T10:29:30.282003"
+     },
+     "status": "ACTIVE",
+     "createdAt": "2026-05-27T19:53:06.135011",
+     "updatedAt": "2026-07-22T20:00:46.896457"
+    },
+    {
+     "id": "01217ce1-65e0-4a94-acee-5ea0c9ff2113",
+     "nameEn": "Bahrain Institute Of Banking And Finance",
+     "nameNative": "عهد البحرين للدراسات المصرفية والمالية",
+     "code": "101",
+     "address": "Building 1306, Road 4625,  Manama Sea Front, 346  Kingdom of Bahrain  P.O. Box 20525",
+     "phone": "+97317729928",
+     "email": "demo.user3@example.test",
+     "programId": "adfaad91-0b66-4633-8277-bb2383c48508",
+     "program": {
+      "id": "adfaad91-0b66-4633-8277-bb2383c48508",
+      "educationStageId": null,
+      "nameEn": "BSc Of Accounting And Finance",
+      "nameNative": "بكالوريوس العلوم في المحاسبة والتمويل",
+      "curriculumProvider": "BAF",
+      "description": "The BSc In Accounting And Finance Equips Students With The Knowledge And Practical Skills Needed To Understand Accounting Systems, Financial Markets, And Effective Financial Management. The Program Covers Financial And Managerial Accounting, Auditing, Tax",
+      "isActive": true,
+      "experienceModes": [
+       "VIDEOS",
+       "AI_INTERACTIVE",
+       "GAMING"
+      ],
+      "createdAt": "2026-07-22T16:48:44.892451",
+      "updatedAt": "2026-08-03T18:33:21.651156"
+     },
+     "status": "ACTIVE",
+     "createdAt": "2026-07-22T17:23:41.959571",
+     "updatedAt": "2026-07-22T17:23:41.959582"
+    },
+    {
+     "id": "80f9b40c-4378-449b-b0dc-8e100d7f9eb0",
+     "nameEn": "Bayan",
+     "nameNative": "بيان",
+     "code": "CU",
+     "address": "123 Main Street, City",
+     "phone": "+961501234567",
+     "email": "demo.user4@example.test",
+     "programId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "program": {
+      "id": "f4ce065d-35c2-4323-9120-e787406a498e",
+      "educationStageId": null,
+      "nameEn": "Education Program",
+      "nameNative": "البرنامج التعليمي",
+      "curriculumProvider": "N\\A",
+      "description": "A primary-level program designed for all learners",
+      "isActive": true,
+      "experienceModes": [
+       "VIDEOS",
+       "AI_INTERACTIVE",
+       "GAMING"
+      ],
+      "createdAt": "2026-04-23T11:21:53.147217",
+      "updatedAt": "2026-05-16T06:00:40.016555"
+     },
+     "status": "ACTIVE",
+     "createdAt": "2026-04-30T14:20:36.510125",
+     "updatedAt": "2026-10-05T10:33:04.042351"
+    },
+    {
+     "id": "00770cf7-69c5-4e85-9900-96446b0875dd",
+     "nameEn": "Gulf",
+     "nameNative": "",
+     "code": null,
+     "address": null,
+     "phone": null,
+     "email": null,
+     "programId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "program": {
+      "id": "f4ce065d-35c2-4323-9120-e787406a498e",
+      "educationStageId": null,
+      "nameEn": "Education Program",
+      "nameNative": "البرنامج التعليمي",
+      "curriculumProvider": "N\\A",
+      "description": "A primary-level program designed for all learners",
+      "isActive": true,
+      "experienceModes": [
+       "VIDEOS",
+       "AI_INTERACTIVE",
+       "GAMING"
+      ],
+      "createdAt": "2026-04-23T11:21:53.147217",
+      "updatedAt": "2026-05-16T06:00:40.016555"
+     },
+     "status": "ACTIVE",
+     "createdAt": "2026-10-30T11:49:14.268197",
+     "updatedAt": "2026-10-30T12:08:19.25704"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "sort": {
+     "unsorted": true,
+     "sorted": false,
+     "empty": true
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalPages": 1,
+   "totalElements": 5,
+   "last": true,
+   "numberOfElements": 5,
+   "size": 100,
+   "number": 0,
+   "sort": {
+    "unsorted": true,
+    "sorted": false,
+    "empty": true
+   },
+   "first": true,
+   "empty": false
+  },
+  "code": 200,
+  "message": "Schools retrieved successfully",
+  "devMessage": ""
+ }
+}

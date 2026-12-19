@@ -1,0 +1,117 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/ace-common/api/menus",
+ "response": {
+  "data": [
+   {
+    "id": 14,
+    "pageName": "Dashboard",
+    "hasChildren": false,
+    "isDefault": true,
+    "isActive": true,
+    "route": "/main/landing-page",
+    "icon": "landing-page",
+    "ref": "landing-page",
+    "menuGroup": "menu",
+    "parentMenuId": null,
+    "children": []
+   },
+   {
+    "id": 24,
+    "pageName": "Multi Tenant",
+    "hasChildren": true,
+    "isDefault": false,
+    "isActive": true,
+    "route": "/main/master-management-v2",
+    "icon": null,
+    "ref": "master-management-v2",
+    "menuGroup": "general",
+    "parentMenuId": null,
+    "children": [
+     {
+      "id": 211,
+      "pageName": "Menu Reorder",
+      "hasChildren": false,
+      "isDefault": false,
+      "isActive": true,
+      "route": "/main/master-management-v2/menu-reorder",
+      "icon": null,
+      "ref": "menu-reorder",
+      "menuGroup": "pages",
+      "parentMenuId": 24,
+      "children": []
+     }
+    ]
+   },
+   {
+    "id": 108,
+    "pageName": "Messaging",
+    "hasChildren": false,
+    "isDefault": false,
+    "isActive": true,
+    "route": "/main/messaging",
+    "icon": "inquiries",
+    "ref": "messaging",
+    "menuGroup": "apps",
+    "parentMenuId": null,
+    "children": []
+   },
+   {
+    "id": 182,
+    "pageName": "Events Management",
+    "hasChildren": false,
+    "isDefault": false,
+    "isActive": true,
+    "route": "/main/events",
+    "icon": "case-management",
+    "ref": "events",
+    "menuGroup": "apps",
+    "parentMenuId": null,
+    "children": []
+   },
+   {
+    "id": 186,
+    "pageName": "My Children",
+    "hasChildren": false,
+    "isDefault": false,
+    "isActive": true,
+    "route": "/main/learner-management/learners",
+    "icon": null,
+    "ref": null,
+    "menuGroup": "pages",
+    "parentMenuId": null,
+    "children": []
+   },
+   {
+    "id": 195,
+    "pageName": "Child Reports",
+    "hasChildren": false,
+    "isDefault": false,
+    "isActive": true,
+    "route": "/main/child-reports",
+    "icon": "fatca-reporting-icon",
+    "ref": null,
+    "menuGroup": "pages",
+    "parentMenuId": null,
+    "children": []
+   },
+   {
+    "id": 288,
+    "pageName": "Child Feedbacks",
+    "hasChildren": false,
+    "isDefault": false,
+    "isActive": true,
+    "route": "/main/child-feedbacks",
+    "icon": "task",
+    "ref": "child-feedbacks",
+    "menuGroup": "pages",
+    "parentMenuId": null,
+    "children": []
+   }
+  ],
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

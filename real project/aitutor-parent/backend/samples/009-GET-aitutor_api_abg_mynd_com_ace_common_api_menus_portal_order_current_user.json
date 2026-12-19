@@ -1,0 +1,16 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/ace-common/api/menus/portal-order/current-user",
+ "response": {
+  "data": {
+   "24": 3,
+   "182": 1,
+   "211": 1,
+   "416": 2
+  },
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

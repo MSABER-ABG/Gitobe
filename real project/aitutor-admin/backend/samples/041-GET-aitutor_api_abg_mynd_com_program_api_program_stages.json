@@ -1,0 +1,130 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/program/api/program-stages",
+ "response": {
+  "data": {
+   "content": [
+    {
+     "id": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "stageCode": "4",
+     "nameEn": "Stage 4",
+     "nameNative": "المرحلة الرابعة",
+     "orderIndex": 1,
+     "isActive": true,
+     "isMandatoryInternship": true,
+     "internshipDomains": [
+      {
+       "id": "97d2cf79-66d7-4c3f-a52d-f863d0aa12fa",
+       "domainCode": "SOFTWARE_ENGINEERING",
+       "createdAt": "2026-05-06T19:41:38.885513",
+       "updatedAt": "2026-05-06T19:41:38.885513"
+      },
+      {
+       "id": "06df8c6f-8847-410c-aa1f-c7a501364034",
+       "domainCode": "UI_UX_DESIGN",
+       "createdAt": "2026-05-06T19:41:39.045738",
+       "updatedAt": "2026-05-06T19:41:39.045738"
+      }
+     ],
+     "createdAt": "2026-04-23T11:22:18.555596",
+     "updatedAt": "2026-05-16T06:01:02.648069"
+    },
+    {
+     "id": "7c2d53df-22ee-4c19-a82e-54a64fe830f6",
+     "programId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "stageCode": "5",
+     "nameEn": "Stage 5",
+     "nameNative": "المرحلة الخامسة",
+     "orderIndex": 2,
+     "isActive": true,
+     "isMandatoryInternship": false,
+     "internshipDomains": [],
+     "createdAt": "2026-04-23T12:59:47.014443",
+     "updatedAt": "2026-05-16T06:01:17.916998"
+    },
+    {
+     "id": "c98e31ea-9329-4456-a36c-ecab0b9cd915",
+     "programId": "4562b0e7-e1c4-49f4-85ca-c54f1c361a71",
+     "stageCode": "5",
+     "nameEn": "Stage 5",
+     "nameNative": "الصف الخامس",
+     "orderIndex": 1,
+     "isActive": true,
+     "isMandatoryInternship": false,
+     "internshipDomains": [],
+     "createdAt": "2026-05-25T10:33:11.13465",
+     "updatedAt": "2026-05-25T10:33:11.134666"
+    },
+    {
+     "id": "b9f9ba7e-0b62-400b-a44d-dd200ed2013c",
+     "programId": "4562b0e7-e1c4-49f4-85ca-c54f1c361a71",
+     "stageCode": "6",
+     "nameEn": "Stage 6",
+     "nameNative": "المرحلة السادسة",
+     "orderIndex": 2,
+     "isActive": true,
+     "isMandatoryInternship": false,
+     "internshipDomains": [],
+     "createdAt": "2026-05-25T13:16:35.513654",
+     "updatedAt": "2026-05-25T13:16:47.41463"
+    },
+    {
+     "id": "701a849b-2244-490f-8edf-f21a476a09a6",
+     "programId": "adfaad91-0b66-4633-8277-bb2383c48508",
+     "stageCode": "101",
+     "nameEn": "Stage 1",
+     "nameNative": "مقدمة في المحاسبة",
+     "orderIndex": 1,
+     "isActive": true,
+     "isMandatoryInternship": false,
+     "internshipDomains": [],
+     "createdAt": "2026-07-22T16:50:03.513202",
+     "updatedAt": "2026-08-03T18:33:48.376372"
+    },
+    {
+     "id": "5587bc8d-cf87-46df-bfda-b5dd84318510",
+     "programId": "adfaad91-0b66-4633-8277-bb2383c48508",
+     "stageCode": "BAF-2",
+     "nameEn": "Stage 2",
+     "nameNative": "الصف التاني",
+     "orderIndex": 2,
+     "isActive": true,
+     "isMandatoryInternship": false,
+     "internshipDomains": [],
+     "createdAt": "2026-10-29T12:59:01.402417",
+     "updatedAt": "2026-10-29T12:59:01.402513"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 2000,
+    "sort": {
+     "unsorted": true,
+     "sorted": false,
+     "empty": true
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalPages": 1,
+   "totalElements": 6,
+   "last": true,
+   "numberOfElements": 6,
+   "size": 2000,
+   "number": 0,
+   "sort": {
+    "unsorted": true,
+    "sorted": false,
+    "empty": true
+   },
+   "first": true,
+   "empty": false
+  },
+  "code": 200,
+  "message": "Program stages retrieved successfully",
+  "devMessage": ""
+ }
+}

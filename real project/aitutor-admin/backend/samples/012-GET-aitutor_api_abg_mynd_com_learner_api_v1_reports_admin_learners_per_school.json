@@ -1,0 +1,28 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/learner/api/v1/reports/admin/learners-per-school",
+ "response": {
+  "data": [
+   {
+    "schoolName": "Bahrain Institute Of Banking And Finance",
+    "learnerCount": 3
+   },
+   {
+    "schoolName": "International Education",
+    "learnerCount": 2
+   },
+   {
+    "schoolName": "Gulf",
+    "learnerCount": 1
+   },
+   {
+    "schoolName": "Bayan",
+    "learnerCount": 1
+   }
+  ],
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

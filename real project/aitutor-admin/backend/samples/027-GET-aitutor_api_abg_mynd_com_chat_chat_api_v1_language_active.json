@@ -1,0 +1,318 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/chat/chat/api/v1/language/active",
+ "response": {
+  "data": [
+   {
+    "id": 46,
+    "name": "Afrikaans",
+    "code": "af",
+    "direction": "ltr"
+   },
+   {
+    "id": 1,
+    "name": "Arabic",
+    "code": "ar",
+    "direction": "rtl"
+   },
+   {
+    "id": 38,
+    "name": "Bengali",
+    "code": "bn",
+    "direction": "ltr"
+   },
+   {
+    "id": 33,
+    "name": "Bulgarian",
+    "code": "bg",
+    "direction": "ltr"
+   },
+   {
+    "id": 32,
+    "name": "Catalan",
+    "code": "ca",
+    "direction": "ltr"
+   },
+   {
+    "id": 10,
+    "name": "Chinese",
+    "code": "zh",
+    "direction": "ltr"
+   },
+   {
+    "id": 34,
+    "name": "Croatian",
+    "code": "hr",
+    "direction": "ltr"
+   },
+   {
+    "id": 28,
+    "name": "Czech",
+    "code": "cs",
+    "direction": "ltr"
+   },
+   {
+    "id": 25,
+    "name": "Danish",
+    "code": "da",
+    "direction": "ltr"
+   },
+   {
+    "id": 8,
+    "name": "Dutch",
+    "code": "nl",
+    "direction": "ltr"
+   },
+   {
+    "id": 2,
+    "name": "English",
+    "code": "en",
+    "direction": "ltr"
+   },
+   {
+    "id": 51,
+    "name": "Estonian",
+    "code": "et",
+    "direction": "ltr"
+   },
+   {
+    "id": 26,
+    "name": "Finnish",
+    "code": "fi",
+    "direction": "ltr"
+   },
+   {
+    "id": 3,
+    "name": "French",
+    "code": "fr",
+    "direction": "ltr"
+   },
+   {
+    "id": 4,
+    "name": "German",
+    "code": "de",
+    "direction": "ltr"
+   },
+   {
+    "id": 27,
+    "name": "Greek",
+    "code": "el",
+    "direction": "ltr"
+   },
+   {
+    "id": 39,
+    "name": "Gujarati",
+    "code": "gu",
+    "direction": "ltr"
+   },
+   {
+    "id": 18,
+    "name": "Hebrew",
+    "code": "he",
+    "direction": "rtl"
+   },
+   {
+    "id": 15,
+    "name": "Hindi",
+    "code": "hi",
+    "direction": "ltr"
+   },
+   {
+    "id": 30,
+    "name": "Hungarian",
+    "code": "hu",
+    "direction": "ltr"
+   },
+   {
+    "id": 19,
+    "name": "Indonesian",
+    "code": "id",
+    "direction": "ltr"
+   },
+   {
+    "id": 7,
+    "name": "Italian",
+    "code": "it",
+    "direction": "ltr"
+   },
+   {
+    "id": 11,
+    "name": "Japanese",
+    "code": "ja",
+    "direction": "ltr"
+   },
+   {
+    "id": 40,
+    "name": "Kannada",
+    "code": "kn",
+    "direction": "ltr"
+   },
+   {
+    "id": 12,
+    "name": "Korean",
+    "code": "ko",
+    "direction": "ltr"
+   },
+   {
+    "id": 48,
+    "name": "Latvian",
+    "code": "lv",
+    "direction": "ltr"
+   },
+   {
+    "id": 49,
+    "name": "Lithuanian",
+    "code": "lt",
+    "direction": "ltr"
+   },
+   {
+    "id": 20,
+    "name": "Malay",
+    "code": "ms",
+    "direction": "ltr"
+   },
+   {
+    "id": 41,
+    "name": "Malayalam",
+    "code": "ml",
+    "direction": "ltr"
+   },
+   {
+    "id": 42,
+    "name": "Marathi",
+    "code": "mr",
+    "direction": "ltr"
+   },
+   {
+    "id": 24,
+    "name": "Norwegian",
+    "code": "no",
+    "direction": "ltr"
+   },
+   {
+    "id": 17,
+    "name": "Persian",
+    "code": "fa",
+    "direction": "rtl"
+   },
+   {
+    "id": 14,
+    "name": "Polish",
+    "code": "pl",
+    "direction": "ltr"
+   },
+   {
+    "id": 6,
+    "name": "Portuguese",
+    "code": "pt",
+    "direction": "ltr"
+   },
+   {
+    "id": 43,
+    "name": "Punjabi",
+    "code": "pa",
+    "direction": "ltr"
+   },
+   {
+    "id": 29,
+    "name": "Romanian",
+    "code": "ro",
+    "direction": "ltr"
+   },
+   {
+    "id": 9,
+    "name": "Russian",
+    "code": "ru",
+    "direction": "ltr"
+   },
+   {
+    "id": 35,
+    "name": "Slovak",
+    "code": "sk",
+    "direction": "ltr"
+   },
+   {
+    "id": 50,
+    "name": "Slovenian",
+    "code": "sl",
+    "direction": "ltr"
+   },
+   {
+    "id": 5,
+    "name": "Spanish",
+    "code": "es",
+    "direction": "ltr"
+   },
+   {
+    "id": 44,
+    "name": "Swahili",
+    "code": "sw",
+    "direction": "ltr"
+   },
+   {
+    "id": 23,
+    "name": "Swedish",
+    "code": "sv",
+    "direction": "ltr"
+   },
+   {
+    "id": 45,
+    "name": "Tagalog",
+    "code": "tl",
+    "direction": "ltr"
+   },
+   {
+    "id": 36,
+    "name": "Tamil",
+    "code": "ta",
+    "direction": "ltr"
+   },
+   {
+    "id": 37,
+    "name": "Telugu",
+    "code": "te",
+    "direction": "ltr"
+   },
+   {
+    "id": 21,
+    "name": "Thai",
+    "code": "th",
+    "direction": "ltr"
+   },
+   {
+    "id": 13,
+    "name": "Turkish",
+    "code": "tr",
+    "direction": "ltr"
+   },
+   {
+    "id": 31,
+    "name": "Ukrainian",
+    "code": "uk",
+    "direction": "ltr"
+   },
+   {
+    "id": 16,
+    "name": "Urdu",
+    "code": "ur",
+    "direction": "rtl"
+   },
+   {
+    "id": 22,
+    "name": "Vietnamese",
+    "code": "vi",
+    "direction": "ltr"
+   },
+   {
+    "id": 47,
+    "name": "Welsh",
+    "code": "cy",
+    "direction": "ltr"
+   }
+  ],
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

@@ -5,13 +5,13 @@ import http from "node:http";
 import { mkdirSync, writeFileSync, readFileSync, existsSync, readdirSync, statSync, copyFileSync, cpSync, rmSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { createHash } from "node:crypto";
+import { createHash, randomBytes } from "node:crypto";
 import { transformSync } from "esbuild";
 import { chromium } from "playwright-core";
 import { PNG } from "pngjs";
 import { RUNS, saveJob, loadJob, learning, recordRun } from "./store.mjs";
 import { makeHandler, apiKey } from "./mirror-handler.mjs";
-import { UNSAFE_LINK, pathKey, motionProbe, buildBackend, tileReport, exploreNav, featureScan } from "./extras.mjs";
+import { UNSAFE_LINK, anonymizeOut, DEMO_EMAIL, FAKE_ID, fidelityReport, pathKey, motionProbe, buildBackend, tileReport, exploreNav, featureScan } from "./extras.mjs";
 import { craftBin, craftSession, collect } from "./craft.mjs";
 import { profileDir, hasSession, isLoginOpen, openRealChrome } from "./sessions.mjs";
 
@@ -40,8 +40,9 @@ const safeName = (u) => { const x = new URL(u); let n = (x.hostname + x.pathname
 // readable header and payload (expiry pushed out) but get a dummy signature, so the offline copy can start while the real
 // server can never accept them.
 const CRED_NAME = /token|auth|session|jwt|identity|name|user|login|sid|role|tenant|portal/i;
-function fakeJwt(v) { const m = /^([\w-]+)\.([\w-]+)\.([\w-]*)$/.exec(v); if (!m) return null; try { const pl = JSON.parse(Buffer.from(m[2], "base64url").toString()); if (typeof pl !== "object") return null; pl.exp = 2000000000; return `${m[1]}.${Buffer.from(JSON.stringify(pl)).toString("base64url")}.offline`; } catch { return null; } }
-function sanitizeCookies(raw) { const out = {}; for (const kv of String(raw || "").split("; ")) { const i = kv.indexOf("="); if (i < 1) continue; const k = kv.slice(0, i), v = kv.slice(i + 1); if (!CRED_NAME.test(k) || v.length > 3000) continue; out[k] = fakeJwt(v) || v; } return out; }
+const EMAIL_ONLY = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+function fakeJwt(v, pii) { const m = /^([\w-]+)\.([\w-]+)\.([\w-]*)$/.exec(v); if (!m) return null; try { const pl = JSON.parse(Buffer.from(m[2], "base64url").toString()); if (typeof pl !== "object") return null; pl.exp = 2000000000; for (const k of Object.keys(pl)) { const x = pl[k]; if (typeof x !== "string") continue; if (EMAIL_ONLY.test(x)) { pii?.emails.add(x); pl[k] = DEMO_EMAIL; } else if (/user.?id|identity/i.test(k) && /^[0-9a-f]{32}$/i.test(x)) { pii?.ids.add(x); pl[k] = FAKE_ID; } } return `${m[1]}.${Buffer.from(JSON.stringify(pl)).toString("base64url")}.offline`; } catch { return null; } }
+function sanitizeCookies(raw, pii) { const out = {}; for (const kv of String(raw || "").split("; ")) { const i = kv.indexOf("="); if (i < 1) continue; const k = kv.slice(0, i); let v = kv.slice(i + 1); if (!CRED_NAME.test(k) || v.length > 3000) continue; let dv = v; try { dv = decodeURIComponent(v); } catch { /* keep */ } if (/first.?name/i.test(k)) { if (pii) pii.first = dv; v = "Demo"; } else if (/last.?name/i.test(k)) { if (pii) pii.last = dv; v = "User"; } else if (/^[0-9a-f]{32}$/i.test(dv) && /identity|user.?id/i.test(k)) { pii?.ids.add(dv); v = FAKE_ID; } else if (EMAIL_ONLY.test(dv)) { pii?.emails.add(dv); v = DEMO_EMAIL; } out[k] = fakeJwt(v, pii) || v; } return out; }
 
 export function rewriteHtml(html, assets, pathPrefix = "") {
   let h = html.replace(/<base[^>]*>/gi, "");
@@ -61,7 +62,7 @@ export async function startPreview(id) {
   const apiFile = join(job.outDir, "capture", "api.json");
   const api = existsSync(apiFile) ? JSON.parse(readFileSync(apiFile, "utf8")) : {};
   const proxied = new Set();
-  const server = http.createServer(makeHandler({ root: join(job.outDir, "mirror"), origin: cfg.origin, host: cfg.host, api, offline: cfg.offline, landing: cfg.landing, onProxy: (x) => proxied.add(x), inject: existsSync(join(job.outDir, "capture", "inject.html")) ? readFileSync(join(job.outDir, "capture", "inject.html"), "utf8") : "" }));
+  const server = http.createServer(makeHandler({ root: join(job.outDir, "mirror"), origin: cfg.origin, host: cfg.host, api, offline: cfg.offline, landing: cfg.landing, gate: cfg.gate || null, onProxy: (x) => proxied.add(x), inject: existsSync(join(job.outDir, "capture", "inject.html")) ? readFileSync(join(job.outDir, "capture", "inject.html"), "utf8") : "" }));
   await new Promise((r) => server.listen(0, "127.0.0.1", r));
   const pv = { server, port: server.address().port, proxied }; previews.set(id, pv); return pv;
 }
@@ -82,7 +83,13 @@ function compare(aBuf, bBuf) {
 }
 
 // Capture one page in a real browser: every script/css/image/font it loads, the API calls it makes, its look and its links.
+const SHOTS = new Map(); // path -> viewport screenshot of the ORIGINAL (signed-in) page, for the fidelity report
 async function takeSnap(page) {
+  const html = await takeSnapHtml(page);
+  try { const k = pathKey(page.url()); if (html && !SHOTS.has(k)) SHOTS.set(k, await page.screenshot({ type: "png" })); } catch { /* optional */ }
+  return html;
+}
+async function takeSnapHtml(page) {
   return page.evaluate(() => {
     for (const sh of document.styleSheets) { const n = sh.ownerNode; if (n && n.tagName === "STYLE" && !n.textContent.trim()) { try { n.textContent = [...sh.cssRules].map((r) => r.cssText).join(" "); } catch { /* cross-origin */ } } }
     const c = document.documentElement.cloneNode(true);
@@ -99,7 +106,7 @@ async function capturePage(br, url, { settleMs, recordApi, ctx, save, challengeW
     try {
       const req = r.request(), u = r.url(), rt = req.resourceType();
       if (!/^https?:/.test(u) || (r.status() >= 400 && !((rt === "fetch" || rt === "xhr") && r.status() < 500 && r.status() !== 401))) return;
-      if (rt === "document" && req.frame() === page.mainFrame()) { try { const body = await r.text(); docs.push({ status: r.status(), body: body.slice(0, 4e6) }); } catch { /* redirect */ } return; }
+      if (rt === "document" && req.frame() === page.mainFrame()) { try { const body = await r.text(); docs.push({ status: r.status(), body: body.slice(0, 4e6), url: r.url() }); } catch { /* redirect */ } return; }
       if (rt === "fetch" || rt === "xhr") {
         const x = new URL(u); const b = await r.body();
         if (recordApi && b.length < 2e6) {
@@ -133,7 +140,8 @@ async function capturePage(br, url, { settleMs, recordApi, ctx, save, challengeW
   let blocked = null, told = false; const t0 = Date.now();
   while (Date.now() - t0 < challengeWaitMs) { const cur = await page.content().catch(() => ""); blocked = isChallenge(cur); if (!blocked) break; if (!told) { told = true; onWait?.(); } await page.waitForTimeout(1500); }
   if (blocked) return { page, docHtml: null, info: { title: "", text: "", tokens: {}, links: [], headings: [] }, blocked };
-  docHtml = [...docs].reverse().find((d) => d.status < 300 && !isChallenge(d.body))?.body ?? null;
+  const okDoc = (d) => d.status < 300 && !isChallenge(d.body) && (() => { try { return new URL(d.url).origin === origin; } catch { return true; } })();
+  docHtml = [...docs].reverse().find(okDoc)?.body ?? null; const docCands = [...new Set([...docs].reverse().filter(okDoc).map((d) => d.body))].slice(0, 4);
   if (!docHtml) { const live = await page.content().catch(() => ""); if (live && !isChallenge(live)) docHtml = live; }
   await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); } window.scrollTo(0, 0); }).catch(() => {});
   await page.waitForTimeout(settleMs);
@@ -144,7 +152,7 @@ async function capturePage(br, url, { settleMs, recordApi, ctx, save, challengeW
   }).catch(() => ({ title: "", text: "", tokens: {}, links: [], headings: [] }));
   let snap = null; if (ctx.wantSnap) snap = await takeSnap(page);
   let found = []; if (explore) found = await exploreNav(page, { startUrl: url, takeSnap, max: explore, log: (m) => onFound?.(m) });
-  return { page, docHtml, snap, found, info, blocked: null };
+  return { page, docHtml, docCands, snap, found, info, blocked: null };
 }
 
 export async function runWeb(job, target, { mode = "deep", projKind = "demo", headed = false, useSession = false } = {}) {
@@ -192,10 +200,10 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
       if (!ctx.browser) { if (!ctx.html) { job.blocked = { vendor: ctx.preChallenge || "unknown", headed }; throw new Error("لا متصفح، والجلب المباشر لم يعطِ الموقع."); } return "لا متصفح — الاعتماد على الجلب المباشر"; }
       if (useSession && isLoginOpen(base.hostname)) throw new Error("أغلق نافذة تسجيل الدخول المفتوحة (اضغط «تم») قبل التشغيل.");
       br = useSession ? (log(job, "نفتح Chrome الحقيقي بملف جلستك (نافذة مرئية) لاستخراج الموقع من الداخل…"), await openRealChrome(base.hostname, ctx.browser)) : headed ? await chromium.launchPersistentContext(join(root, "profile"), { executablePath: ctx.browser, headless: false, viewport: { width: 1280, height: 800 } }) : await chromium.launch({ executablePath: ctx.browser, headless: true });
-      ctx.wantSnap = useSession; const first = await capturePage(br, ctx.final.href, { explore: clean ? 0 : 30, onFound: (m) => log(job, m), settleMs: cfg.settleMs, recordApi: cfg.apiReplay || useSession, ctx, save, challengeWaitMs: headed ? 240000 : 25000, onWait: () => log(job, headed ? "أكمل التحقق في نافذة المتصفح المفتوحة (حتى 4 دقائق)…" : "صفحة تحقق من الروبوتات: ننتظر حلّها التلقائي…") });
+      SHOTS.clear(); ctx.wantSnap = useSession; const first = await capturePage(br, ctx.final.href, { explore: clean ? 0 : 30, onFound: (m) => log(job, m), settleMs: cfg.settleMs, recordApi: cfg.apiReplay || useSession, ctx, save, challengeWaitMs: headed ? 240000 : 25000, onWait: () => log(job, headed ? "أكمل التحقق في نافذة المتصفح المفتوحة (حتى 4 دقائق)…" : "صفحة تحقق من الروبوتات: ننتظر حلّها التلقائي…") });
       if (first.blocked) { job.blocked = { vendor: first.blocked, headed }; await first.page.close().catch(() => {}); throw new Error(`الموقع محمي بتحقق روبوتات (${first.blocked}) ولم يُجتز. لا يمكن التقاط الموقع الحقيقي، وسيُمنع نسخ صفحة التحقق على أنها الموقع.${headed ? "" : " جرّب «إعادة المحاولة بنافذة مرئية» لتحلّ التحقق بنفسك."}`); }
       const { page, docHtml, info } = first; ctx.snap = first.snap;
-      ctx.info = info; ctx.html = docHtml || ctx.html || ""; ctx.title ||= info.title;
+      ctx.info = info; ctx.htmlCands = first.docCands || []; ctx.html = docHtml || ctx.html || ""; ctx.title ||= info.title;
       if (!ctx.html || isChallenge(ctx.html)) { job.blocked = { vendor: isChallenge(ctx.html) || ctx.preChallenge || "bot-protection", headed }; throw new Error("لم يُلتقط HTML حقيقي للموقع (صفحة تحقق فقط)."); }
       if (info.hasLogin && !useSession) { job.needsLogin = true; log(job, "الصفحة تحتوي حقل كلمة مرور: غالباً تتطلب تسجيل دخول"); }
       for (const [w, h] of WIDTHS) { await page.setViewportSize({ width: w, height: h }); await page.waitForTimeout(500); writeFileSync(join(out, "checks", `original-${w}.png`), await page.screenshot({ fullPage: true }).catch(() => page.screenshot())); }
@@ -205,7 +213,7 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
           const st = await br.storageState(); const ls = (st.origins || []).find((o) => o.origin === ctx.final.origin)?.localStorage || [];
           ctx.local = Object.fromEntries(ls.filter((e) => !/token|auth|session|jwt|secret|password|cred/i.test(e.name)).map((e) => [e.name, e.value]));
           for (const k of Object.keys(ctx.local)) { if (/^(app)?-?(lang|language|locale)$/i.test(k) && !/^(ar|en)([-_].*)?$/i.test(String(ctx.local[k]).replace(/["']/g, ""))) ctx.local[k] = "en"; if (/theme|dark/i.test(k)) delete ctx.local[k]; }
-          ctx.fakeCookies = sanitizeCookies(await page.evaluate(() => document.cookie).catch(() => ""));
+          ctx.pii ||= { emails: new Set(), ids: new Set() }; ctx.fakeCookies = sanitizeCookies(await page.evaluate(() => document.cookie).catch(() => ""), ctx.pii);
           ctx.sess = Object.fromEntries(Object.entries(await page.evaluate(() => Object.fromEntries(Object.entries(sessionStorage))).catch(() => ({}))).filter(([k, v]) => !/token|jwt|secret|password|cred/i.test(k) && String(v).length < 2000));
           log(job, `بيانات الواجهة المحفوظة: ${Object.keys(ctx.local).length} مفتاح (استُبعدت مفاتيح الدخول/الرموز) · حالة دخول وهمية التوقيع: ${Object.keys(ctx.fakeCookies).length} كوكي`);
         } catch { /* optional */ }
@@ -349,23 +357,33 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
         const moved = []; let snapIdx = ""; let srv = null, b2 = null;
         try {
           snapIdx = readFileSync(join(mir, "index.html"), "utf8");
-          const liveHtml = rewriteHtml(ctx.html, ctx.assets).replace(/<base[^>]*>/gi, "").replace(/<head[^>]*>/i, (m) => m + '<base href="/">');
+          const mkLive = (h) => rewriteHtml(h, ctx.assets).replace(/<base[^>]*>/gi, "").replace(/<head[^>]*>/i, (m) => m + '<base href="/">'); const liveHtml = mkLive(ctx.html);
           const tops = new Set([...Object.keys(ctx.snapPages || {}), ...Object.keys(ctx.pages || {})].filter((x) => x && x !== "/"));
           for (const pth of tops) { const from = join(mir, pth.replace(/^\/+/, "")); if (existsSync(from)) { const to = join(mir, "_static", pth.replace(/^\/+/, "")); mkdirSync(dirname(to), { recursive: true }); cpSync(from, to, { recursive: true }); rmSync(from, { recursive: true, force: true }); moved.push([from, to]); } }
           writeFileSync(join(mir, "snapshot.html"), snapIdx); writeFileSync(join(mir, "index.html"), liveHtml);
           srv = http.createServer(makeHandler({ root: mir, origin: ctx.final.origin, host: ctx.final.hostname, api: ctx.apiRec, offline: true, landing: ctx.final.pathname, inject: readFileSync(join(out, "capture", "inject.html"), "utf8") }));
           await new Promise((r) => srv.listen(0, "127.0.0.1", r));
-          b2 = await chromium.launch({ executablePath: findBrowser(), headless: true }); const pg = await b2.newPage({ viewport: { width: 1280, height: 800 } });
-          await pg.goto(`http://127.0.0.1:${srv.address().port}/`, { waitUntil: "networkidle", timeout: 40000 }).catch(() => {}); await pg.waitForTimeout(2500);
-          const txt = await pg.evaluate(() => document.body.innerText.trim()).catch(() => "");
-          ctx.liveMode = txt.length >= Math.max(200, 0.4 * (ctx.info?.text?.length || 0)) && !/\/(login|signin|sign-in)\b/i.test(new URL(pg.url()).pathname) && !/^loading/i.test(txt);
+          b2 = await chromium.launch({ executablePath: findBrowser(), headless: true });
+          // try the document HTML we captured, then any other same-origin document the browser received
+          const cands = [ctx.html, ...(ctx.htmlCands || [])].filter((h, k, arr) => h && arr.indexOf(h) === k).slice(0, 4); let txt = "", why = "";
+          for (let ci = 0; ci < cands.length && !ctx.liveMode; ci++) {
+            if (ci) writeFileSync(join(mir, "index.html"), mkLive(cands[ci]));
+            const pg = await b2.newPage({ viewport: { width: 1280, height: 800 } }); const errs = [];
+            pg.on("pageerror", (e) => errs.push(String(e).slice(0, 90)));
+            await pg.goto(`http://127.0.0.1:${srv.address().port}/`, { waitUntil: "networkidle", timeout: 40000 }).catch(() => {}); await pg.waitForTimeout(2500);
+            txt = await pg.evaluate(() => document.body.innerText.trim()).catch(() => "");
+            ctx.liveMode = txt.length >= Math.max(200, 0.4 * (ctx.info?.text?.length || 0)) && !/\/(login|signin|sign-in)\b/i.test(new URL(pg.url()).pathname) && !/^loading/i.test(txt);
+            if (!ctx.liveMode) why = `محاولة ${ci + 1}: ${txt.length} حرف · ${new URL(pg.url()).pathname} · «${txt.slice(0, 70).replace(/\s+/g, " ")}»${errs.length ? " · خطأ: " + errs[0] : ""} · المطلوب ${Math.round(0.4 * (ctx.info?.text?.length || 0))}`;
+            await pg.close().catch(() => {});
+            if (!ctx.liveMode) log(job, why);
+          }
           if (ctx.liveMode) writeFileSync(join(out, "serve.config.json"), JSON.stringify({ origin: ctx.final.origin, host: ctx.final.hostname, offline: true, landing: ctx.final.pathname }));
           log(job, ctx.liveMode ? `التشغيل الحي نجح: تطبيق الموقع نفسه يعمل من الملفات المحفوظة (${txt.length} حرف ظاهر)` : `التشغيل الحي لم ينجح (${txt.length} حرف ظاهر): بقيت اللقطة الثابتة`);
         } catch (e) { log(job, "تعذّر اختبار التشغيل الحي: " + String(e.message).slice(0, 80)); }
         finally { try { await b2?.close(); } catch { /* ignore */ } try { srv?.close(); } catch { /* ignore */ } }
         if (!ctx.liveMode) { for (const [from, to] of moved) { try { mkdirSync(dirname(from), { recursive: true }); cpSync(to, from, { recursive: true }); } catch { /* ignore */ } } if (snapIdx) writeFileSync(join(mir, "index.html"), snapIdx); rmSync(join(mir, "snapshot.html"), { force: true }); rmSync(join(mir, "_static"), { recursive: true, force: true }); }
       }
-      writeFileSync(join(out, "serve.mjs"), `import http from "node:http";import fs from "node:fs";import path from "node:path";import {fileURLToPath} from "node:url";import {makeHandler} from "./mirror-handler.mjs";\nconst d=path.dirname(fileURLToPath(import.meta.url));const cfg=JSON.parse(fs.readFileSync(path.join(d,"serve.config.json"),"utf8"));\nconst af=path.join(d,"capture","api.json");const api=fs.existsSync(af)?JSON.parse(fs.readFileSync(af,"utf8")):{};\nhttp.createServer(makeHandler({root:path.join(d,"mirror"),origin:cfg.origin,host:cfg.host,api,offline:cfg.offline,landing:cfg.landing,inject:fs.existsSync(path.join(d,"capture","inject.html"))?fs.readFileSync(path.join(d,"capture","inject.html"),"utf8"):""})).listen(process.env.PORT||8080,()=>console.log("running on port "+(process.env.PORT||8080)));\n`);
+      writeFileSync(join(out, "serve.mjs"), `import http from "node:http";import fs from "node:fs";import path from "node:path";import {fileURLToPath} from "node:url";import {makeHandler} from "./mirror-handler.mjs";\nconst d=path.dirname(fileURLToPath(import.meta.url));const cfg=JSON.parse(fs.readFileSync(path.join(d,"serve.config.json"),"utf8"));\nconst af=path.join(d,"capture","api.json");const api=fs.existsSync(af)?JSON.parse(fs.readFileSync(af,"utf8")):{};\nhttp.createServer(makeHandler({root:path.join(d,"mirror"),origin:cfg.origin,host:cfg.host,api,offline:cfg.offline,landing:cfg.landing,gate:cfg.gate||null,inject:fs.existsSync(path.join(d,"capture","inject.html"))?fs.readFileSync(path.join(d,"capture","inject.html"),"utf8"):""})).listen(process.env.PORT||8080,()=>console.log("running on port "+(process.env.PORT||8080)));\n`);
       try {
         const F = ctx.features || {}; const md = [`# الميزات والأدوات المرصودة في ${base.hostname}`, "", `${Object.keys(F).length} صفحة. المصدر: ما ظهر فعلاً للمتصفح (عناوين، قوائم، أزرار، حقول، جداول، رسوم).`, ""];
         for (const [p, f] of Object.entries(F)) { if (!f) continue; md.push(`## ${p}  —  ${f.title || ""}`, f.headings.length ? "**العناوين:** " + f.headings.join(" · ") : "", f.nav.length ? "**القائمة:** " + f.nav.join(" · ") : "", f.buttons.length ? "**الأزرار:** " + f.buttons.join(" · ") : "", f.inputs.length ? "**الحقول:** " + f.inputs.join(" · ") : "", ...f.tables.map((t) => "**جدول:** " + t.join(" | ")), f.charts ? `**رسوم/كانفاس:** ${f.charts}` : "", f.cards.length ? "**بطاقات:** " + f.cards.join(" · ") : "", ""); }
@@ -373,10 +391,34 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
       } catch { /* optional */ }
       try { ctx.backend = buildBackend(ctx, out, { host: base.hostname }); log(job, `الواجهة الخلفية المرصودة: ${ctx.backend.endpoints} نقطة · ${ctx.backend.hosts} مضيف · ${ctx.backend.graphqlOps} عملية GraphQL`); } catch (e) { log(job, "backend: " + String(e.message).slice(0, 100)); }
       writeFileSync(join(out, "README.md"), `# نسخة محلية من ${base.hostname}\n\n\`\`\`\nnode serve.mjs\n\`\`\`\nثم افتح http://localhost:8080\n\nردود الـ API المسجّلة تُعاد من capture/api.json؛ أي طلب غير مسجّل يمرَّر للموقع الأصلي. الخادم الأصلي لا يُنسخ.\n`);
+      if (useSession) {
+        // a signed-in copy holds account data: hide real personal data, and put a made-up username/password in front of it
+        try {
+          const r = anonymizeOut(out, ctx.pii, (m) => log(job, m));
+          // the original -> replacement table is private: it sits NEXT TO the project, never inside out/ or the ZIP
+          const csv = r.map.map((row) => row.map((c) => `"${String(c).replace(/"/g, '""')}"`).join(",")).join("\n");
+          writeFileSync(join(RUNS, job.id, "PRIVATE-anonymization-map.csv"), "\ufeff" + csv);
+          log(job, `جدول الاستبدال (الأصل ← البديل) محفوظ خارج النسخة والـZIP: ${job.id}/PRIVATE-anonymization-map.csv`);
+        } catch (e) { log(job, "anonymize: " + String(e.message).slice(0, 100)); }
+        // no sign-in gate: the copy opens straight away (gate support stays in mirror-handler for anyone who wants it)
+      }
       return `mirror/ + serve.mjs · ${Object.keys(ctx.pages).length + 1} صفحة` + (ctx.backend ? ` · backend/: ${ctx.backend.endpoints} نقطة` : "");
     }, clean ? "الغرفة النظيفة: لا نسخة من الأصل" : null);
     await step("checker", async () => {
       const pv = await startPreview(job.id); if (!pv) throw new Error("تعذر تشغيل المعاينة");
+      if (ctx.liveMode && SHOTS.size && ctx.features) {
+        // signed-in copy: compare each page with the screenshot taken from the REAL signed-in page (not a logged-out one)
+        const b3 = await chromium.launch({ executablePath: findBrowser(), headless: true });
+        try {
+          log(job, `نقارن ${SHOTS.size} صفحة من الأصل المسجَّل الدخول بنسختها المحلية…`);
+          const fr = await fidelityReport({ browser: b3, base: `http://127.0.0.1:${pv.port}`, shots: SHOTS, features: ctx.features, compare, max: 120, log: (m) => log(job, m) });
+          writeFileSync(join(out, "checks", "fidelity.json"), JSON.stringify(fr, null, 1));
+          job.metrics.fidelity = { overall: fr.overall, visual: fr.visual, structure: fr.structure, rendered: fr.rendered, pages: fr.pagesCount, missingApi: fr.missingApi };
+          job.checks.push({ w: 1280, score: fr.overall ?? 0 }); job.metrics.proxied = pv.proxied.size;
+          log(job, `نسبة التطابق التقريبية الكلية: ${fr.overall}% (مظهر ${fr.visual}% · بنية ${fr.structure}% · صفحات تُعرض ${fr.rendered}%) على ${fr.pagesCount} صفحة`);
+          return `تطابق ${fr.overall}% على ${fr.pagesCount} صفحة (مظهر ${fr.visual}% · بنية ${fr.structure}% · تُعرض ${fr.rendered}%)`;
+        } finally { await b3.close().catch(() => {}); }
+      }
       if (!br || !cfg.visualCheck) return "لا متصفح للفحص البصري";
       const page = await br.newPage({ viewport: { width: 1280, height: 800 } });
       await page.goto(`http://127.0.0.1:${pv.port}/`, { waitUntil: "networkidle", timeout: 45000 }).catch(() => {}); await page.waitForTimeout(cfg.settleMs);
@@ -390,10 +432,11 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
       return job.checks.map((c) => `${c.w}px ${c.score}%`).join(" · ") + ` · ${pv.proxied.size} طلب مُمرَّر للأصل`;
     }, clean ? "لا نسخة للمقارنة" : null);
     await step("verifier", async () => {
+      if (useSession) { try { anonymizeOut(out, ctx.pii); } catch { /* optional */ } }
       const files = walk(mir); const manifest = {}; for (const f of files) manifest[f] = sha(join(mir, f));
       writeFileSync(join(out, "MANIFEST.sha256.json"), JSON.stringify(manifest, null, 1));
       const pv = await startPreview(job.id); const refs = [...readFileSync(join(mir, "index.html"), "utf8").matchAll(/(?:src|href)=["'](assets\/[^"']+)["']/g)].map((m) => m[1]); let ok = 0, bad = 0;
-      for (const p of ["/", ...refs.map((r) => "/" + r)]) { const r = await fetch(`http://127.0.0.1:${pv.port}${p}`); const ct = r.headers.get("content-type") || ""; (r.ok && (p === "/" || !ct.includes("text/html")) ? ok++ : bad++); }
+      for (const p of ["/", ...refs.map((r) => "/" + r)]) { const r = await fetch(`http://127.0.0.1:${pv.port}${p}`, { headers: { cookie: "gitobe_gate=ok" } }); const ct = r.headers.get("content-type") || ""; (r.ok && (p === "/" || !ct.includes("text/html")) ? ok++ : bad++); }
       ctx.verified = `${files.length} ملف بـ SHA-256 · تشغيل فعلي: ${ok} ناجح، ${bad} فاشل`; return ctx.verified;
     }, clean ? "لا ملفات للتحقق" : null);
     await step("documenter", async () => {
@@ -405,6 +448,8 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
       if (!clean && !m.recovered) S.push({ id: "agent-modules", kind: "manual", status: "pending", title: { ar: "إعادة تسمية وتقسيم الشيفرة المقروءة إلى وحدات", en: "Rename and split the readable code into modules" }, why: { ar: "لا source maps: الأسماء مصغّرة. وكيل برمجة يستطيع اقتراح أسماء ووحدات بموافقتك.", en: "No source maps: names are minified. A coding agent can propose names and modules with your approval." } });
       if (!clean && craftBin() && !useSession && !job.needsLogin) S.push({ id: "craft-rebuild", kind: "auto", status: "pending", title: { ar: "إعادة بناء نظيفة بمحرك Craft Anything ووكيل Claude Code", en: "Clean rebuild with Craft Anything and the Claude Code agent" }, why: { ar: "ينتج مشروعاً جديداً في craft-rebuild/ ويقارنه بالأصل. يستهلك حصة حساب Claude الخاص بك ويستغرق عدة دقائق.", en: "Builds a new project in craft-rebuild/ and checks it against the original. Uses your own Claude account quota and takes several minutes." } });
       writeFileSync(join(out, "REPORT.md"), `# تقرير Gitobe\n\n- الموقع: ${ctx.final.href}\n- الوضع: ${mode}\n- التحقق: ${ctx.verified || "—"}\n- المطابقة البصرية: ${job.checks.map((c) => `${c.w}px ${c.score}%`).join(" · ") || "—"}\n\n${job.logs.join("\n")}\n`);
+      if (m.fidelity) { const f = m.fidelity, rp = join(out, "REPORT.md"); writeFileSync(rp, readFileSync(rp, "utf8") + `\n\n## التطابق مع الأصل المسجَّل الدخول\n\n- النسبة التقريبية الكلية: **${f.overall}%** على ${f.pages} صفحة\n- المظهر (بكسل): ${f.visual}% · البنية: ${f.structure}% · الصفحات التي تُعرض: ${f.rendered}%\n- نداءات API غير مسجّلة: ${f.missingApi}\n- التفاصيل لكل صفحة: checks/fidelity.json\n- تقدير: استبدال الاسم والبريد ببيانات وهمية، والبيانات الحية، والتوقيت، تخفّض النسبة قليلاً.\n`); }
+      if (useSession) { try { anonymizeOut(out, ctx.pii); } catch { /* optional */ } }
       await zipOut(job); return `${job.zip.split(/[\\/]/).pop()} (${(statSync(job.zip).size / 1024).toFixed(0)} KB) · ${S.length} اقتراح بانتظار الموافقة`;
     });
     job.status = "done";

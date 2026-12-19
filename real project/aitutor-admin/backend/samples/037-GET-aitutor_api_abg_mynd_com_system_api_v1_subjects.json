@@ -1,0 +1,40 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/system/api/v1/subjects",
+ "response": {
+  "data": [
+   {
+    "id": "1",
+    "slug": "students",
+    "nameEn": "Students",
+    "nameNative": "طلاب",
+    "sortOrder": 1
+   },
+   {
+    "id": "2",
+    "slug": "teachers",
+    "nameEn": "Teachers",
+    "nameNative": "المعلمون",
+    "sortOrder": 2
+   },
+   {
+    "id": "3",
+    "slug": "program-management",
+    "nameEn": "Program Management",
+    "nameNative": "إدارة البرامج",
+    "sortOrder": 3
+   },
+   {
+    "id": "4",
+    "slug": "schools",
+    "nameEn": "Schools",
+    "nameNative": "المدارس",
+    "sortOrder": 4
+   }
+  ],
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

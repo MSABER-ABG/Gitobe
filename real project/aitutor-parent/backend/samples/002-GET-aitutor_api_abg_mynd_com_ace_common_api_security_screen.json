@@ -1,0 +1,434 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/ace-common/api/security/screen",
+ "response": {
+  "data": {
+   "sections": [
+    {
+     "configId": 354,
+     "key": "password-policy",
+     "label": "Password Policy",
+     "order": 0,
+     "fields": [
+      {
+       "key": "Minimal Length",
+       "label": "Minimal Length",
+       "inputType": "number",
+       "value": "3",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Maximal Length",
+       "label": "Maximal Length",
+       "inputType": "number",
+       "value": "15",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Password Expires in (days)",
+       "label": "Password Expires In (days)",
+       "inputType": "number",
+       "value": "800",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Previous Password to check",
+       "label": "Previous Password To Check",
+       "inputType": "number",
+       "value": "3",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Password must follow pattern (RegEx)",
+       "label": "Password Must Follow Pattern (Reg Ex)",
+       "inputType": "text",
+       "value": "",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Enable/Disable Captcha",
+       "label": "Enable/Disable Captcha",
+       "inputType": "toggle",
+       "value": "false",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Password Expiry Warning (days)",
+       "label": "Password Expiry Warning (days)",
+       "inputType": "number",
+       "value": "320",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Password Reset Cooldown (minutes)",
+       "label": "Password Reset Cooldown (minutes)",
+       "inputType": "number",
+       "value": "5",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Required uppercase characters",
+       "label": "Required Uppercase Characters",
+       "inputType": "number",
+       "value": "0",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Required alphabetic characters",
+       "label": "Required Alphabetic Characters",
+       "inputType": "number",
+       "value": "0",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Required lowercase characters",
+       "label": "Required Lowercase Characters",
+       "inputType": "number",
+       "value": "0",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Required numeric characters",
+       "label": "Required Numeric Characters",
+       "inputType": "number",
+       "value": "0",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Required special characters",
+       "label": "Required Special Characters",
+       "inputType": "number",
+       "value": "1",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Maximum repeated consecutive characters",
+       "label": "Maximum Repeated Consecutive Characters",
+       "inputType": "number",
+       "value": "1",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Maximum embedded username characters",
+       "label": "Maximum Embedded Username Characters",
+       "inputType": "number",
+       "value": "3",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Minimum active password rules to satisfy",
+       "label": "Minimum Active Password Rules To Satisfy",
+       "inputType": "number",
+       "value": "5",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Minimum Length",
+       "label": "Minimum Length",
+       "inputType": "number",
+       "value": "3",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Maximum Length",
+       "label": "Maximum Length",
+       "inputType": "number",
+       "value": "15",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Previous passwords to check",
+       "label": "Previous Passwords To Check",
+       "inputType": "number",
+       "value": "3",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "loginIdentifierMode",
+       "label": "Login Identifier Mode",
+       "inputType": "dropdown",
+       "value": "BOTH",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "passwordMustNotEqualUserId",
+       "label": "Check that the password is not the user ID.",
+       "inputType": "toggle",
+       "value": "true",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "allowMultipleActiveSessions",
+       "label": "Allow Multiple Active Sessions",
+       "inputType": "toggle",
+       "value": "true",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Allow Active Directory LogIn",
+       "label": "Allow Active Directory Log In",
+       "inputType": "toggle",
+       "value": "false",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      }
+     ]
+    },
+    {
+     "configId": 355,
+     "key": "lock-account",
+     "label": "Lock Account",
+     "order": 1,
+     "fields": [
+      {
+       "key": "Number of Invalid Login Attempts",
+       "label": "Number Of Invalid Login Attempts",
+       "inputType": "number",
+       "value": "6",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Enable Lock Account",
+       "label": "Enable Lock Account",
+       "inputType": "toggle",
+       "value": "true",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Release Mode",
+       "label": "Release Mode",
+       "inputType": "dropdown",
+       "value": "AUTOMATIC",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Auto Release After (minutes)",
+       "label": "Auto Release After (minutes)",
+       "inputType": "number",
+       "value": "5",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Dormant User After (days)",
+       "label": "Dormant User After (days)",
+       "inputType": "number",
+       "value": "365",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      }
+     ]
+    },
+    {
+     "configId": 356,
+     "key": "2fa",
+     "label": "2FA",
+     "order": 2,
+     "fields": [
+      {
+       "key": "Enable/Disable 2FA",
+       "label": "Enable/Disable 2 FA",
+       "inputType": "toggle",
+       "value": "false",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Type",
+       "label": "Type",
+       "inputType": "dropdown",
+       "value": "EMAIL",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Maximum OTP Attempts",
+       "label": "Maximum OTP Attempts",
+       "inputType": "number",
+       "value": "5",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "OTP Length",
+       "label": "OTP Length",
+       "inputType": "number",
+       "value": "6",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "OTP Expiry (minutes)",
+       "label": "OTP Expiry (minutes)",
+       "inputType": "number",
+       "value": "1",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "OTP Resend Interval (seconds)",
+       "label": "OTP Resend Interval (seconds)",
+       "inputType": "number",
+       "value": "30",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      }
+     ]
+    },
+    {
+     "configId": 357,
+     "key": "business-hours",
+     "label": "Business Hours",
+     "order": 3,
+     "fields": [
+      {
+       "key": "Enable Business Hours",
+       "label": "Enable Business Hours",
+       "inputType": "toggle",
+       "value": "false",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Working Hours",
+       "label": "Working Hours",
+       "inputType": "time-range",
+       "value": "{\"from\":\"08:00\",\"to\":\"12:00\"}",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      },
+      {
+       "key": "Business Hours Timezone",
+       "label": "Business Hours Timezone",
+       "inputType": "text",
+       "value": "Asia/Beirut",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      }
+     ]
+    },
+    {
+     "configId": 358,
+     "key": "authentication",
+     "label": "Authentication",
+     "order": 4,
+     "fields": [
+      {
+       "key": "ssoEnabled",
+       "label": "SSO Enabled",
+       "inputType": "toggle",
+       "value": "true",
+       "helpText": null,
+       "minValue": null,
+       "maxValue": null,
+       "options": []
+      }
+     ]
+    }
+   ]
+  },
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

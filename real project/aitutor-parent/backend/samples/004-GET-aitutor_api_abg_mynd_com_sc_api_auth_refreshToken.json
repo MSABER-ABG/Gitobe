@@ -1,0 +1,27 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/sc/api/auth/refreshToken",
+ "response": {
+  "content": {
+   "accessToken": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJtb2hhbWVkLnNhYmVyQGFjY29yZGJncm91cC5jb20iLCJhdXRoIjpbIjFmZGQ5MjNjLWZkMWMtNDM4OS1iNmQxLTNmNTc5ZGUwOTI2OSJdLCJ1c2VySWQiOiI3ZjE4ZmM5MDAzNjc0YWZjOTYyNTIyZDNlYjZmZjRkZiIsImlhdCI6MTc5NzY3NjE5MCwiZXhwIjoxNzk3Njc5MTkwfQ.CIHJKAdAqKQT1lDrFAshj5N1Hy7OumoeCN2qRxhL1GXX0XNpwGVOyBRV3xfZ9vqIi6I3MUaqlJzK5GILqadYvA",
+   "apiDomain": null,
+   "expiresIn": 86400000,
+   "firstName": null,
+   "emailId": null,
+   "userName": null,
+   "institutionId": null,
+   "isTwoFA": null,
+   "lastName": null,
+   "logo": null,
+   "pwdForceUrl": false,
+   "refreshToken": null,
+   "logOutTime": null,
+   "tokenType": null,
+   "twoFaUrl": null,
+   "identity": null,
+   "isWarningUser": null,
+   "lastLoginDate": null
+  }
+ }
+}

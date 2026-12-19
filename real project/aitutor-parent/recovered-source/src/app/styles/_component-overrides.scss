@@ -1,0 +1,79 @@
+/**
+ * Component Overrides
+ * Global SCSS for common component styling overrides
+ * Extracted from individual component files to reduce duplication
+ */
+
+// Brand Color Button Overrides
+.btn-outline-secondary {
+  color: #3333ff;
+  border-color: #3333ff;
+
+  &:hover,
+  &:focus,
+  &:active {
+    color: #fff;
+    background-color: #3333ff;
+    border-color: #3333ff;
+  }
+}
+
+.btn-outline-primary {
+  color: #3333ff;
+  border-color: #3333ff;
+}
+
+// Card Styling
+.card {
+  box-shadow: 0 8px 24px rgba(17, 38, 146, 0.08);
+  border: 1px solid var(--bs-border-color);
+}
+
+// Header Card Styling
+.header-card,
+.header-card .card-body {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.header-card .btn-outline-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  padding-inline: 16px;
+}
+
+.ace-header-back-button {
+  margin-inline-end: 16px;
+  transform: translateY(-2px);
+}
+
+.ace-header-back-button .normal-btn-border,
+app-button.ace-header-back-button .normal-btn-border,
+app-button.ace-header-back-button button.normal-btn-border {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px !important;
+  min-height: 30px !important;
+  min-width: auto;
+  max-width: none;
+  padding: 0 13px !important;
+  border: 1px solid #333fff;
+  border-radius: 3px;
+  background-color: transparent;
+  color: #333fff;
+  font-size: 12px !important;
+  font-weight: 400;
+  line-height: 28px !important;
+  box-shadow: none;
+}
+
+.ace-header-back-button .normal-btn-border:hover,
+.ace-header-back-button .normal-btn-border:focus {
+  background-color: #f7f8ff;
+  color: #333fff;
+  border-color: #333fff;
+}

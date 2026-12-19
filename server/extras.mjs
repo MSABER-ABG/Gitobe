@@ -3,9 +3,10 @@
 // - motionProbe: what animates / which widgets exist (idea and approach from REA-Web by Atharv Jadav, MIT)
 // - buildBackend: the backend contract observable from the client (endpoints, schemas, samples, GraphQL operations)
 // - tileReport: tile-by-tile visual comparison with a heatmap of the worst tile (idea from REA-Web compare.mjs, MIT)
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { PNG } from "pngjs";
+import { apiKey } from "./mirror-handler.mjs";
 
 // ---------- crawl ----------
 // Links that change state or end the session must never be opened by an automated visit.
@@ -52,7 +53,7 @@ export async function featureScan(page) {
 // ---------- click-through discovery of JS-routed pages ----------
 // Only navigation-looking controls inside menus/sidebars are clicked; anything that creates, changes, sends or pays is skipped,
 // and every non-GET request (except GraphQL queries) is blocked while exploring, so nothing can be modified on the site.
-const MUTATING = /(log-?out|sign-?out|delete|remove|destroy|create|new\b|add\b|invite|upgrade|buy|pay|purchase|subscribe|save|publish|send|submit|generate|import|upload|duplicate|share|cancel|trash|archive|deactivate|disconnect|revoke|حذف|إنشاء|انشاء|جديد|إضافة|اضافة|دعوة|ترقية|شراء|دفع|حفظ|نشر|إرسال|ارسال|خروج|abmelden|ausloggen|dunkel|helles|löschen|entfernen|speichern|senden|hinzufügen|erstellen|déconnexion|cerrar sesión|user ?guide|guide|help|hilfe|support|notification|benachrichtigung|^(en|de|ar|fr|es|it|tr)$|deutsch|english|français|español|العربية|language|lang\b|theme|dark|light|appearance|mode\b|اللغة|المظهر)/i;
+const MUTATING = /(log-?out|sign-?out|delete|remove|destroy|create|new\b|add\b|invite|upgrade|buy|pay|purchase|subscribe|save|publish|send|submit|generate|import|upload|duplicate|share|cancel|trash|archive|deactivate|disconnect|revoke|حذف|إنشاء|انشاء|جديد|إضافة|اضافة|دعوة|ترقية|شراء|دفع|حفظ|نشر|إرسال|ارسال|خروج|arabic|english|french|german|spanish|italian|turkish|العربية|الإنجليزية|الفرنسية|الألمانية|mark all|clear all|unread|^read$|^all$|close sidebar|open sidebar|administrator|abmelden|ausloggen|dunkel|helles|löschen|entfernen|speichern|senden|hinzufügen|erstellen|déconnexion|cerrar sesión|user ?guide|guide|help|hilfe|support|notification|benachrichtigung|^(en|de|ar|fr|es|it|tr)$|deutsch|english|français|español|العربية|language|lang\b|theme|dark|light|appearance|mode\b|اللغة|المظهر)/i;
 export async function exploreNav(page, { startUrl, takeSnap, max = 30, log = () => {} }) {
   const origin = new URL(startUrl).origin; const startPath = pathKey(startUrl); const found = [];
   const guard = async (route) => {
@@ -63,49 +64,92 @@ export async function exploreNav(page, { startUrl, takeSnap, max = 30, log = () 
     return route.abort("blockedbyclient");
   };
   await page.route("**/*", guard);
-  const openMenus = () => page.evaluate(() => {
+  const openMenusRaw = () => page.evaluate(() => {
     let n = 0; const re = /(open|toggle|expand|show)[^a-z]*(side ?bar|menu|navigation|nav|drawer)|hamburger|menu-?toggle|sidebar-?toggle/i;
     for (const el of document.querySelectorAll("button,[role=button],a:not([href])")) { const t = `${el.getAttribute("aria-label") || ""} ${el.title || ""} ${el.innerText || ""} ${el.className || ""}`; if (re.test(t) && el.getBoundingClientRect().width > 0 && !/close/i.test(t)) { el.click(); n++; if (n >= 2) break; } }
     for (const g of document.querySelectorAll("nav [aria-expanded=false],aside [aria-expanded=false],[class*=sidebar i] [aria-expanded=false],[id*=sidebar i] [aria-expanded=false]")) { if (g.getBoundingClientRect().width > 0 && !/(log-?out|sign-?out|خروج)/i.test(g.innerText || "")) { g.click(); n++; } }
     return n;
   }).catch(() => 0);
+  // Toggle buttons flip a state the app remembers between loads, so click one only when the sidebar is really closed right now.
+  const sideVisible = () => page.evaluate(() => Math.max(0, ...[...document.querySelectorAll("aside,#sidebar-menu,[class*=sidebar-menu i],[class*=sidenav i]")].map((e) => { const r = e.getBoundingClientRect(); const n = (e.innerText || "").trim().length; return r.right > 0 && r.width > 0 && n > 20 ? n : 0; }))).catch(() => 0);
+  const openMenus = async () => {
+    for (let i = 0; i < 3; i++) {
+      if ((await sideVisible()) > 0) return i ? 1 : 0;
+      // a real click on the "open sidebar" button (its label flips to "close" once open, so this never closes an open one)
+      const btn = page.getByRole("button", { name: /(open|toggle|show|expand)[^a-z]*(side ?bar|menu|navigation|drawer)|hamburger/i }).first();
+      if (await btn.count()) await btn.click({ timeout: 2500 }).catch(() => {}); else await openMenusRaw();
+      await page.waitForTimeout(900);
+    }
+    return (await sideVisible()) > 0 ? 1 : 0;
+  };
   try {
     if (await openMenus()) await page.waitForTimeout(800);
     found.menuLinks = await page.evaluate(() => [...document.querySelectorAll("a[href]")].map((a) => a.href).filter((h) => h.startsWith(location.origin) && !h.includes("#"))).catch(() => []);
     const listLabels = () => page.evaluate((src) => {
       const bad = new RegExp(src, "i"); const out = []; const side = []; const seen = new Set();
+      // nearest ancestor that is a sidebar. A whole-page layout root that merely carries a state class ("sidebar-collapsed") is not one.
+      const SIDE = "[id*=sidebar i],[class*=sidebar i],[class*=sidenav i],aside";
+      const sideOf = (el) => { for (let a = el; a; a = a.parentElement) { if (!a.matches?.(SIDE)) continue; const r = a.getBoundingClientRect(); if (innerWidth && r.width >= innerWidth * 0.9 && r.height >= innerHeight * 0.9) continue; return a; } return null; };
       const roots = document.querySelectorAll("nav,aside,[role=navigation],[role=tablist],[class*=sidebar i],[class*=sidenav i],[class*=menu i],[class*=navbar i],header");
       for (const root of roots) for (const el of root.querySelectorAll("a:not([href]),a[href='#'],a[href^='javascript'],[role=menuitem],[role=tab],[role=link],button,li[tabindex],div[tabindex],li[class*=item i],[class*=nav-item i],[class*=menu-item i]")) {
-        const r = el.getBoundingClientRect(); if ((!r.width || !r.height) && !el.closest("[id*=sidebar i],[class*=sidebar i],aside,nav")) continue;
+        const r = el.getBoundingClientRect(); if ((!r.width || !r.height) && !(sideOf(el) || el.closest("nav"))) continue;
         const t = (el.innerText || el.getAttribute("aria-label") || "").trim().replace(/\s+/g, " "); if (!t || t.length > 40 || seen.has(t) || bad.test(t) || bad.test(el.getAttribute("aria-label") || "")) continue;
-        if (!el.closest("[id*=sidebar i],[class*=sidebar i],aside") && el.closest("header,[class*=lang i],[class*=theme i],[class*=dropdown i],[class*=topbar i],[class*=profile i],[class*=user i],[class*=setting i]")) continue;
+        if (!sideOf(el) && el.closest("header,[class*=lang i],[class*=theme i],[class*=dropdown i],[class*=topbar i],[class*=profile i],[class*=user i],[class*=setting i]")) continue;
         if (el.closest("form,[class*=ag-chart i],[class*=chart i],[class*=legend i],canvas,svg") || el.matches("[type=submit]")) continue;
-        seen.add(t); (el.closest("[id*=sidebar i],[class*=sidebar i],aside") ? side : out).push(t);
+        seen.add(t); (sideOf(el) ? side : out).push(t);
       }
-      return side.length ? side : out; // with a sidebar, only sidebar items are clicked (header/user menus hold log-out, language and theme)
+      return side.length ? side : ([...document.querySelectorAll(SIDE)].some((e) => { const r = e.getBoundingClientRect(); return !(r.width >= innerWidth * 0.9 && r.height >= innerHeight * 0.9); }) ? [] : out); // with a sidebar, only sidebar items are clicked (header/user menus hold log-out, language and theme)
     }, MUTATING.source).catch(() => []);
     const done = new Set();
+    // A real mouse click on the visible element (inside the sidebar when there is one): Angular/React menus often listen on the
+    // inner <a>, so el.click() on the wrapper <li> does nothing. Falls back to a DOM click.
+    const clickLabel = async (t) => {
+      try {
+        for (const scope of [page.locator("aside,#sidebar-menu,[class*=sidebar-menu i],[class*=sidenav i]"), page]) {
+          const loc = scope.getByText(t, { exact: true }).filter({ visible: true });
+          if (await loc.count()) { await loc.first().click({ timeout: 3000 }); return true; }
+        }
+      } catch { /* fall through */ }
+      return page.evaluate((t) => {
+        const els = document.querySelectorAll("a:not([href]),a[href='#'],a[href^='javascript'],[role=menuitem],[role=tab],[role=link],button,li[tabindex],div[tabindex],li,[class*=nav-item i],[class*=menu-item i]");
+        for (const el of els) { const x = (el.innerText || el.getAttribute("aria-label") || "").trim().replace(/\s+/g, " "); if (x === t) { el.click(); return true; } }
+        return false;
+      }, t).catch(() => false);
+    };
+    const reset = async () => { await page.goto(startUrl, { waitUntil: "domcontentloaded", timeout: 30000 }).catch(() => {}); await page.waitForLoadState("networkidle", { timeout: 8000 }).catch(() => {}); await page.waitForTimeout(1200); if (await openMenus()) await page.waitForTimeout(800); };
+    const waitNav = async (before) => { for (let k = 0; k < 24 && page.url() === before; k++) await page.waitForTimeout(300); await page.waitForTimeout(500); };
+    const capture = async (label) => {
+      const now = page.url(); let np; try { np = pathKey(now); } catch { np = null; }
+      if (!(np && new URL(now).origin === origin && np !== startPath && !found.some((f) => f.path === np) && !UNSAFE_LINK.test(np))) return false;
+      await page.waitForLoadState("networkidle", { timeout: 6000 }).catch(() => {});
+      const snap = await takeSnap(page); const feat = await featureScan(page);
+      const links = await page.evaluate(() => [...document.querySelectorAll("a[href]")].map((a) => a.href).filter((h) => h.startsWith(location.origin) && !h.includes("#"))).catch(() => []);
+      found.push({ path: np, label, snap, feat, links }); log(`صفحة جديدة بالنقر على «${label}» → ${np}`);
+      return true;
+    };
     for (let pass = 0; pass < 3; pass++) {
     const labels = (await listLabels()).filter((l) => !done.has(l)); if (!labels.length) break; log(`عناصر تنقّل مرشّحة (جولة ${pass + 1}): ${labels.length} — ${labels.slice(0, 12).join(" | ")}`);
     for (const label of labels.slice(0, max)) {
       done.add(label);
-      if (pathKey(page.url()) !== startPath) { await page.goto(startUrl, { waitUntil: "domcontentloaded", timeout: 30000 }).catch(() => {}); await page.waitForTimeout(1200); await openMenus(); await page.waitForTimeout(500); }
+      if (pathKey(page.url()) !== startPath) await reset();
+      const known = new Set(await listLabels());
       const before = page.url();
-      const clicked = await page.evaluate((t) => {
-        const els = document.querySelectorAll("a:not([href]),a[href='#'],a[href^='javascript'],[role=menuitem],[role=tab],[role=link],button,li[tabindex],div[tabindex],li,[class*=nav-item i],[class*=menu-item i]");
-        for (const el of els) { const x = (el.innerText || el.getAttribute("aria-label") || "").trim().replace(/\s+/g, " "); if (x === t) { el.click(); return true; } }
-        return false;
-      }, label).catch(() => false);
-      if (!clicked) continue;
-      for (let k = 0; k < 10 && page.url() === before; k++) await page.waitForTimeout(300);
-      await page.waitForTimeout(400);
-      const now = page.url(); let np; try { np = pathKey(now); } catch { np = null; }
-      if (np && new URL(now).origin === origin && np !== startPath && !found.some((f) => f.path === np) && !UNSAFE_LINK.test(np)) {
-        await page.waitForLoadState("networkidle", { timeout: 6000 }).catch(() => {});
-        const snap = await takeSnap(page); const feat = await featureScan(page);
-        const links = await page.evaluate(() => [...document.querySelectorAll("a[href]")].map((a) => a.href).filter((h) => h.startsWith(location.origin) && !h.includes("#"))).catch(() => []);
-        found.push({ path: np, label, snap, feat, links }); log(`صفحة جديدة بالنقر على «${label}» → ${np}`);
-        await page.goto(startUrl, { waitUntil: "domcontentloaded", timeout: 30000 }).catch(() => {}); await page.waitForTimeout(1500); if (await openMenus()) await page.waitForTimeout(800);
+      if (!(await clickLabel(label))) { await reset(); if (!(await clickLabel(label))) { log(`  تعذّر النقر على «${label}»`); continue; } }
+      await waitNav(before);
+      log(`  «${label}» → ${(() => { try { return pathKey(page.url()); } catch { return "?"; } })()}`);
+      if (await capture(label)) { await reset(); continue; }
+      if (page.url() === before) {
+        // no navigation: a collapsible group? Its children appear as new sidebar labels — click each one inside the expanded group.
+        await page.waitForTimeout(500);
+        const kids = (await listLabels()).filter((l) => !known.has(l) && !done.has(l));
+        if (kids.length) log(`مجموعة «${label}» تحوي ${kids.length}: ${kids.slice(0, 12).join(" | ")}`);
+        for (const kid of kids.slice(0, max)) {
+          done.add(kid); const b2 = page.url();
+          if (!(await clickLabel(kid))) continue;
+          await waitNav(b2);
+          if (await capture(`${label} › ${kid}`)) { await reset(); await clickLabel(label); await page.waitForTimeout(700); }
+          else if (page.url() !== b2) await page.goBack().catch(() => {});
+        }
       } else { await page.keyboard.press("Escape").catch(() => {}); if (page.url() !== before) await page.goBack().catch(() => {}); }
     }
     }
@@ -192,4 +236,100 @@ export function tileReport(aBuf, bBuf, tile = 900) {
     heat = PNG.sync.write(png);
   }
   return { tiles, worst, heat, heightA: a.height, heightB: b.height };
+}
+
+// ---------- privacy: no real person's data leaves a signed-in capture ----------
+// Replaces, in every text file of a finished copy: all e-mail addresses (the account's and any other person's seen in API
+// data), the account's id, its first/last name, and the first/last-name fields of recorded API data. Run twice = same result.
+export const DEMO_EMAIL = "demo.parent@example.test";
+export const FAKE_ID = "de0de0de0de0de0de0de0de0de0de0de";
+const EMAIL_RE = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+/g;
+const BIN_EXT = /\.(png|jpe?g|gif|webp|ico|woff2?|ttf|eot|otf|zip|mp4|webm|mp3|pdf|map|gz|br|bin|avif)$/i;
+const CODE_EXT = /\.(m?js|css|scss|ts|cjs)$/i;
+const esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+function walkFiles(dir, acc = []) { for (const e of readdirSync(dir, { withFileTypes: true })) { if (e.name === "node_modules" || e.name === ".git") continue; const f = join(dir, e.name); e.isDirectory() ? walkFiles(f, acc) : acc.push(f); } return acc; }
+export function anonymizeOut(out, pii = {}, log = () => {}) {
+  const files = walkFiles(out).filter((f) => !BIN_EXT.test(f) && !/\.zip$/i.test(f) && !/MANIFEST\.sha256/.test(f));
+  const isApi = (f) => /[\\/]capture[\\/]api\.json$/.test(f);
+  const decodeApi = (f) => { try { return JSON.parse(readFileSync(f, "utf8")); } catch { return null; } };
+  const textCt = (ct) => /json|text|xml|html|javascript|svg/i.test(ct || "");
+  // pass 1: every e-mail address that appears in data files (and in decoded API bodies)
+  const emails = new Map(); for (const e of pii.emails || []) emails.set(e.toLowerCase(), DEMO_EMAIL);
+  const note = (str) => { for (const m of str.match(EMAIL_RE) || []) { const k = m.toLowerCase(); if (!emails.has(k) && !/@example\.test$/i.test(k)) emails.set(k, `demo.user${emails.size}@example.test`); } };
+  const apiDocs = new Map();
+  for (const f of files) {
+    if (isApi(f)) { const d = decodeApi(f); if (d) { apiDocs.set(f, d); for (const r of Object.values(d)) if (r && r.body && textCt(r.ct)) { try { note(Buffer.from(r.body, "base64").toString("utf8")); } catch { /* skip */ } } } continue; }
+    if (CODE_EXT.test(f)) continue; if (statSync(f).size > 20e6) continue;
+    try { note(readFileSync(f, "utf8")); } catch { /* skip */ }
+  }
+  const list = [...emails.keys()].sort((a, b) => b.length - a.length);
+  const emailRx = list.length ? new RegExp(list.map(esc).join("|"), "gi") : null;
+  const ids = [...(pii.ids || [])].filter((x) => x && x !== FAKE_ID);
+  const nameRx = (v) => (v && v.length > 1 ? new RegExp(`\\b${esc(v)}\\b`, "g") : null);
+  const firstRx = nameRx(pii.first), lastRx = nameRx(pii.last);
+  const KEY_RX = /(\\*"\w*?(first|last)[ _-]?name\w*\\*"\s*:\s*\\*")([^"\\]*)/gi;
+  const scrub = (s, data) => {
+    if (emailRx && /@/.test(s)) s = s.replace(emailRx, (m) => emails.get(m.toLowerCase()) || m);
+    for (const id of ids) if (s.includes(id)) s = s.split(id).join(FAKE_ID);
+    if (data) {
+      s = s.replace(KEY_RX, (_m, a, w) => a + (/^first/i.test(w) ? "Demo" : "User"));
+      if (firstRx) s = s.replace(firstRx, "Demo"); if (lastRx) s = s.replace(lastRx, "User");
+    }
+    return s;
+  };
+  let changed = 0;
+  for (const f of files) {
+    try {
+      if (apiDocs.has(f)) {
+        let d = apiDocs.get(f); let dirty = false;
+        // request keys carry ids and e-mails too (".../guardians/<id>"): rename them so replay still matches the anonymised app
+        const d2 = {}; for (const [k, v] of Object.entries(d)) {
+          let nk = scrub(k, false);
+          if (v && typeof v.req === "string") { const nr = scrub(v.req, true); if (nr !== v.req) { v.req = nr; dirty = true; const m = /^(\S+) (.*?)( #[0-9a-f]+)?$/.exec(k); if (m) nk = apiKey(m[1], scrub(m[2], false), nr); } } // the stored request body holds ids too: rekey so replay matches what the anonymised app sends
+          if (nk !== k) dirty = true; d2[nk] = v;
+        } d = d2;
+        for (const r of Object.values(d)) { if (!(r && r.body && textCt(r.ct))) continue; const t = Buffer.from(r.body, "base64").toString("utf8"); const n = scrub(t, true); if (n !== t) { r.body = Buffer.from(n, "utf8").toString("base64"); dirty = true; } }
+        if (dirty) { writeFileSync(f, JSON.stringify(d)); changed++; } continue;
+      }
+      if (statSync(f).size > 60e6) continue;
+      const code = CODE_EXT.test(f); const t = readFileSync(f, "utf8"); const n = scrub(t, !code); if (n !== t) { writeFileSync(f, n); changed++; }
+    } catch { /* unreadable: leave */ }
+  }
+  log(`إخفاء البيانات الشخصية: ${emails.size} بريد إلكتروني استُبدل، ${changed} ملف عُدّل`);
+  const map = [["email", "الأصل / original", "البديل / replacement"], ...[...emails.entries()].map(([a, b]) => ["email", a, b])];
+  for (const id of ids) map.push(["account-id", id, FAKE_ID]); if (pii.first) map.push(["first-name", pii.first, "Demo"]); if (pii.last) map.push(["last-name", pii.last, "User"]);
+  return { emails: emails.size, files: changed, map };
+}
+
+// ---------- fidelity: how close is the running copy to the signed-in original, page by page ----------
+// For each page whose original screenshot + feature scan were taken from the real signed-in site, load the same path in the copy
+// and compare: look (pixels, 1280x800 viewport), structure (headings, menu, buttons, inputs, tables, cards) and "it renders".
+const jac = (a, b) => { const A = new Set(a.map((x) => String(x).toLowerCase().trim()).filter(Boolean)), B = new Set(b.map((x) => String(x).toLowerCase().trim()).filter(Boolean)); if (!A.size && !B.size) return null; let i = 0; for (const x of A) if (B.has(x)) i++; return i / (A.size + B.size - i); };
+export async function fidelityReport({ browser, base, shots, features, compare, log = () => {}, max = 40 }) {
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+  await ctx.addCookies([{ name: "gitobe_gate", value: "ok", url: base }]).catch(() => {});
+  const pages = []; let missing = 0;
+  try {
+    for (const [key, orig] of [...shots.entries()].slice(0, max)) {
+      const W = orig.readUInt32BE(16), H = orig.readUInt32BE(20); if (W < 300 || W > 3000 || H < 300 || H > 3000) continue;
+      const pg = await ctx.newPage(); await pg.setViewportSize({ width: W, height: H }); let miss = 0;
+      pg.on("response", (r) => { const t = r.request().resourceType(); if ((t === "fetch" || t === "xhr") && (r.status() === 404 || r.status() === 502)) miss++; });
+      try {
+        await pg.goto(base + key, { waitUntil: "domcontentloaded", timeout: 30000 }).catch(() => {});
+        await pg.waitForLoadState("networkidle", { timeout: 9000 }).catch(() => {}); await pg.waitForTimeout(1500);
+        const shot = await pg.screenshot({ type: "png" }); const visual = compare(orig, shot);
+        const feat = await featureScan(pg).catch(() => null); const ref = features?.[key];
+        const txt = await pg.evaluate(() => document.body.innerText.trim()).catch(() => "");
+        const rendered = txt.length > 30 && !/\/(login|signin|sign-in)\b/i.test(new URL(pg.url()).pathname) ? 1 : 0;
+        let structure = null;
+        if (ref && feat) { const cats = ["headings", "nav", "buttons", "inputs", "cards"].map((c) => jac(ref[c] || [], feat[c] || [])); cats.push(jac((ref.tables || []).flat(), (feat.tables || []).flat())); const v = cats.filter((x) => x !== null); if (v.length) structure = Math.round((100 * v.reduce((a, b) => a + b, 0)) / v.length); }
+        const score = structure === null ? Math.round(0.6 * visual + 40 * rendered) : Math.round(0.4 * visual + 0.4 * structure + 20 * rendered);
+        pages.push({ path: key, visual, structure, rendered, missingApi: miss, score }); missing += miss;
+        log(`  ${key}: مظهر ${visual}% · بنية ${structure ?? "—"}% · ${rendered ? "يُعرض" : "لا يُعرض"} · API ناقص ${miss} → ${score}%`);
+      } catch { pages.push({ path: key, visual: 0, structure: null, rendered: 0, missingApi: miss, score: 0 }); }
+      finally { await pg.close().catch(() => {}); }
+    }
+  } finally { await ctx.close().catch(() => {}); }
+  const avg = (k) => { const v = pages.map((p) => p[k]).filter((x) => x !== null && x !== undefined); return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length) : null; };
+  return { overall: avg("score"), visual: avg("visual"), structure: avg("structure"), rendered: Math.round(100 * (avg("rendered") ?? 0)), pages, pagesCount: pages.length, missingApi: missing };
 }

@@ -1,0 +1,2295 @@
+{
+ "/main/landing-page": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/landing-page",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "EN",
+   "User guide",
+   "Total Guardians 3 Total Registered Guardians",
+   "Total Instructors 10 Registered Instructors In The Platform",
+   "Total Learners 7 Total Enrolled Learners",
+   "Total Courses 20 Courses Currently Available",
+   "Total Classes 9 Total Classes In The Platform",
+   "Likes, Legend item 1 of 3",
+   "Dislikes, Legend item 2 of 3",
+   "Total AI Messages, Legend item 3 of 3",
+   "Sunday, Legend item 1 of 7",
+   "Monday, Legend item 2 of 7",
+   "Tuesday, Legend item 3 of 7",
+   "Wednesday, Legend item 4 of 7",
+   "Thursday, Legend item 5 of 7",
+   "Friday, Legend item 6 of 7",
+   "Saturday, Legend item 7 of 7"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 5,
+  "cards": []
+ },
+ "/main/school-management/schools": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/school-management/schools",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Learning Center Name (EN)",
+    "Learning Center Name (Native)",
+    "Code",
+    "Email",
+    "Phone",
+    "Status",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management/programs": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/program-management/programs",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Program Name (EN)",
+    "Program Name (Native)",
+    "Program Provider",
+    "Active",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/class-management/classes": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/class-management/classes",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Class",
+    "Learning Center",
+    "Program",
+    "Program Stage",
+    "Academic Year",
+    "Status",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/course-management/courses": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/course-management/courses",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/instructor-management/instructors": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/instructor-management/instructors",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Instructor Name",
+    "Email",
+    "Phone",
+    "Status",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/learner-management/learners": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/learner-management/learners",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Learner Name",
+    "Email",
+    "Learning Center",
+    "Status",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management/game-content": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/program-management/game-content",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Title (En)",
+    "Game Type",
+    "Difficulty",
+    "Language",
+    "Active",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/out-of-scope": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/out-of-scope",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Enable horizontal scroll",
+   "View",
+   "«",
+   "‹",
+   "1",
+   "2",
+   "3",
+   "15",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Learner ID",
+    "Question",
+    "Created At",
+    "Actions"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/noise-word-handling/library": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/noise-word-handling/library",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Noise Word Name",
+    "Word",
+    "Normalized",
+    "Language",
+    "Category",
+    "Severity",
+    "Enabled",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/avatar-configuration/personalization": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/avatar-configuration/personalization",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Add Avatar",
+   "Save"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/students-exams/list": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/students-exams/list",
+  "headings": [
+   "ee",
+   "participants exam",
+   "TestFINALE",
+   "test",
+   "TEST",
+   "Introduction to Accounting & Accounting Equation",
+   "Accounting Basics",
+   "acc participation",
+   "participation homework",
+   "Test",
+   "Mir Test"
+  ],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "OPEN",
+   "Open Exam",
+   "Open Quiz",
+   "Open Homework",
+   "Prev",
+   "1",
+   "2",
+   "3",
+   "Next"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "ee",
+   "participants exam",
+   "TestFINALE",
+   "test",
+   "TEST",
+   "Introduction to Accounting & Accounting Equation",
+   "Accounting Basics",
+   "acc participation",
+   "participation homework",
+   "Test",
+   "Mir Test"
+  ]
+ },
+ "/main/user-management/user-list": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/user-management/user-list",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "×"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/academic-configuration/academic-years": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/academic-configuration/academic-years",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Label",
+    "Start Date",
+    "End Date",
+    "Current",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/master-management-v2/menus": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/master-management-v2/menus",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "«",
+   "‹",
+   "1",
+   "2",
+   "3",
+   "8",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "ID",
+    "Page Name",
+    "Routing Path",
+    "Parent Menu",
+    "Menu Group",
+    "Order",
+    "Is Default",
+    "Is Active",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/audit-trail": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/audit-trail",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Close Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Filters",
+   "Export",
+   "Refresh",
+   "Enable horizontal scroll",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "Log ID",
+    "User",
+    "Operation",
+    "Status",
+    "Menu",
+    "Date & Time",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/noise-word-handling": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/noise-word-handling",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/noise-word-handling/logs": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/noise-word-handling/logs",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Enable horizontal scroll",
+   "View",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Original Message",
+    "Sanitized Message",
+    "Detected Word",
+    "Language",
+    "Action Applied",
+    "Category",
+    "Timestamp",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/out-of-scope-questions": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-experience": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/user-experience",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Enable horizontal scroll",
+   "View",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "ID",
+    "Rating",
+    "Comment",
+    "Submitted At",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/avatar-configuration": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/avatar-configuration",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "Avatar Configuration"
+  ]
+ },
+ "/main/camera-settings": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/camera-settings",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Reset",
+   "Save"
+  ],
+  "inputs": [
+   "select:select-one Select Avatar",
+   "input:text Camera Settings",
+   "input:text Camera FOV",
+   "input:text X",
+   "input:text Y",
+   "input:text Z"
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/avatar-configuration/language-definition": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/avatar-configuration/language-definition",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "ID",
+    "Language Name",
+    "Language Code",
+    "Direction",
+    "Voices",
+    "Status",
+    "Actions"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/academic-configuration": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/academic-configuration",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/academic-configuration/terms": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/academic-configuration/terms",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Term Name",
+    "Term Name (Native)",
+    "Status",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/system-configuration/platform-features": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/system-configuration/platform-features",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Refresh",
+   "Save"
+  ],
+  "inputs": [
+   "input:checkbox"
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/faq": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/faq",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "select:select-one Filter by Subject",
+   "select:select-one Filter by Category",
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Question (English)",
+    "Question (Native)",
+    "Sort Order",
+    "Active",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/faq-categories": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/faq-categories",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Name (English)",
+    "Name (Native)",
+    "Slug",
+    "Sort Order",
+    "Active",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/program-management/programs",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Program Name (EN)",
+    "Program Name (Native)",
+    "Program Provider",
+    "Active",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management/program-stages": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/program-management/program-stages",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Stage Name",
+    "Stage Name (Native)",
+    "Stage Code",
+    "Order",
+    "Active",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management/subjects": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/program-management/subjects",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "2",
+   "3",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Subject Name",
+    "Subject Name (Native)",
+    "Subject Code",
+    "Active",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management/topics": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/program-management/topics",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Topic Name",
+    "Topic Name (Native)",
+    "Order",
+    "Active",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management/lessons": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/program-management/lessons",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "2",
+   "3",
+   "8",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Code",
+    "Lesson Name",
+    "Topic",
+    "Order",
+    "Active",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management/learning-objectives": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/program-management/learning-objectives",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "2",
+   "3",
+   "8",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Objective Description",
+    "Topic Name",
+    "Difficulty",
+    "Active",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/learner-management": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/learner-management",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "Learner Management"
+  ]
+ },
+ "/main/learner-management/program-enrollments": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/learner-management/program-enrollments",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Learner Name",
+    "Program",
+    "Stage",
+    "Academic Year",
+    "Progress (%)",
+    "Status",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/learner-management/course-enrollments": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/course-management": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/course-management/courses",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "2",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Course Name",
+    "Class",
+    "Subject",
+    "Instructor",
+    "Requirement",
+    "Learners",
+    "Status",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/students-exams": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/students-exams/list",
+  "headings": [
+   "ee",
+   "participants exam",
+   "TestFINALE",
+   "test",
+   "TEST",
+   "Introduction to Accounting & Accounting Equation",
+   "Accounting Basics",
+   "acc participation",
+   "participation homework",
+   "Test",
+   "Mir Test"
+  ],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "OPEN",
+   "Open Exam",
+   "Open Quiz",
+   "Open Homework",
+   "Prev",
+   "1",
+   "2",
+   "3",
+   "Next"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "ee",
+   "participants exam",
+   "TestFINALE",
+   "test",
+   "TEST",
+   "Introduction to Accounting & Accounting Equation",
+   "Accounting Basics",
+   "acc participation",
+   "participation homework",
+   "Test",
+   "Mir Test"
+  ]
+ },
+ "/main/students-exams/discrepancies": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/students-exams/discrepancies",
+  "headings": [
+   "Ready to Release",
+   "TestFINALE",
+   "Accounting Fundamentals: Assets, Liabilities, and Equity",
+   "The Accounting Equation"
+  ],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Open Quiz >",
+   "Open Exam >"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "TestFINALE",
+   "Accounting Fundamentals: Assets, Liabilities, and Equity",
+   "The Accounting Equation"
+  ]
+ },
+ "/main/guardian-management": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/landing-page",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Total Guardians 3 Total Registered Guardians",
+   "Total Instructors 10 Registered Instructors In The Platform",
+   "Total Learners 7 Total Enrolled Learners",
+   "Total Courses 20 Courses Currently Available",
+   "Total Classes 9 Total Classes In The Platform",
+   "Likes, Legend item 1 of 3",
+   "Dislikes, Legend item 2 of 3",
+   "Total AI Messages, Legend item 3 of 3",
+   "Sunday, Legend item 1 of 7",
+   "Monday, Legend item 2 of 7",
+   "Tuesday, Legend item 3 of 7",
+   "Wednesday, Legend item 4 of 7",
+   "Thursday, Legend item 5 of 7",
+   "Friday, Legend item 6 of 7",
+   "Saturday, Legend item 7 of 7"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 5,
+  "cards": [
+   "Feedback Sentiment",
+   "Learners Per School"
+  ]
+ },
+ "/main/guardian-management/guardians": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/landing-page",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Total Guardians 3 Total Registered Guardians",
+   "Total Instructors 10 Registered Instructors In The Platform",
+   "Total Learners 7 Total Enrolled Learners",
+   "Total Courses 20 Courses Currently Available",
+   "Total Classes 9 Total Classes In The Platform",
+   "Likes, Legend item 1 of 3",
+   "Dislikes, Legend item 2 of 3",
+   "Total AI Messages, Legend item 3 of 3",
+   "Sunday, Legend item 1 of 7",
+   "Monday, Legend item 2 of 7",
+   "Tuesday, Legend item 3 of 7",
+   "Wednesday, Legend item 4 of 7",
+   "Thursday, Legend item 5 of 7",
+   "Friday, Legend item 6 of 7",
+   "Saturday, Legend item 7 of 7"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 5,
+  "cards": [
+   "Feedback Sentiment",
+   "Learners Per School"
+  ]
+ },
+ "/main/guardian-management/learner-guardian-relationships": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/landing-page",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Total Guardians 3 Total Registered Guardians",
+   "Total Instructors 10 Registered Instructors In The Platform",
+   "Total Learners 7 Total Enrolled Learners",
+   "Total Courses 20 Courses Currently Available",
+   "Total Classes 9 Total Classes In The Platform",
+   "Likes, Legend item 1 of 3",
+   "Dislikes, Legend item 2 of 3",
+   "Total AI Messages, Legend item 3 of 3",
+   "Sunday, Legend item 1 of 7",
+   "Monday, Legend item 2 of 7",
+   "Tuesday, Legend item 3 of 7",
+   "Wednesday, Legend item 4 of 7",
+   "Thursday, Legend item 5 of 7",
+   "Friday, Legend item 6 of 7",
+   "Saturday, Legend item 7 of 7"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 5,
+  "cards": [
+   "Feedback Sentiment",
+   "Learners Per School"
+  ]
+ },
+ "/main/company-management": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/landing-page",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Total Guardians 3 Total Registered Guardians",
+   "Total Instructors 10 Registered Instructors In The Platform",
+   "Total Learners 7 Total Enrolled Learners",
+   "Total Courses 20 Courses Currently Available",
+   "Total Classes 9 Total Classes In The Platform",
+   "Likes, Legend item 1 of 3",
+   "Dislikes, Legend item 2 of 3",
+   "Total AI Messages, Legend item 3 of 3",
+   "Sunday, Legend item 1 of 7",
+   "Monday, Legend item 2 of 7",
+   "Tuesday, Legend item 3 of 7",
+   "Wednesday, Legend item 4 of 7",
+   "Thursday, Legend item 5 of 7",
+   "Friday, Legend item 6 of 7",
+   "Saturday, Legend item 7 of 7"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 5,
+  "cards": [
+   "Feedback Sentiment",
+   "Learners Per School"
+  ]
+ },
+ "/main/company-management/company-list": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/landing-page",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Total Guardians 3 Total Registered Guardians",
+   "Total Instructors 10 Registered Instructors In The Platform",
+   "Total Learners 7 Total Enrolled Learners",
+   "Total Courses 20 Courses Currently Available",
+   "Total Classes 9 Total Classes In The Platform",
+   "Likes, Legend item 1 of 3",
+   "Dislikes, Legend item 2 of 3",
+   "Total AI Messages, Legend item 3 of 3",
+   "Sunday, Legend item 1 of 7",
+   "Monday, Legend item 2 of 7",
+   "Tuesday, Legend item 3 of 7",
+   "Wednesday, Legend item 4 of 7",
+   "Thursday, Legend item 5 of 7",
+   "Friday, Legend item 6 of 7",
+   "Saturday, Legend item 7 of 7"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 5,
+  "cards": [
+   "Feedback Sentiment",
+   "Learners Per School"
+  ]
+ },
+ "/main/company-management/intern-list": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/landing-page",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Total Guardians 3 Total Registered Guardians",
+   "Total Instructors 10 Registered Instructors In The Platform",
+   "Total Learners 7 Total Enrolled Learners",
+   "Total Courses 20 Courses Currently Available",
+   "Total Classes 9 Total Classes In The Platform",
+   "Likes, Legend item 1 of 3",
+   "Dislikes, Legend item 2 of 3",
+   "Total AI Messages, Legend item 3 of 3",
+   "Sunday, Legend item 1 of 7",
+   "Monday, Legend item 2 of 7",
+   "Tuesday, Legend item 3 of 7",
+   "Wednesday, Legend item 4 of 7",
+   "Thursday, Legend item 5 of 7",
+   "Friday, Legend item 6 of 7",
+   "Saturday, Legend item 7 of 7"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 5,
+  "cards": [
+   "Feedback Sentiment",
+   "Learners Per School"
+  ]
+ },
+ "/main/company-management/intern-company-list": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/landing-page",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Total Guardians 3 Total Registered Guardians",
+   "Total Instructors 10 Registered Instructors In The Platform",
+   "Total Learners 7 Total Enrolled Learners",
+   "Total Courses 20 Courses Currently Available",
+   "Total Classes 9 Total Classes In The Platform",
+   "Likes, Legend item 1 of 3",
+   "Dislikes, Legend item 2 of 3",
+   "Total AI Messages, Legend item 3 of 3",
+   "Sunday, Legend item 1 of 7",
+   "Monday, Legend item 2 of 7",
+   "Tuesday, Legend item 3 of 7",
+   "Wednesday, Legend item 4 of 7",
+   "Thursday, Legend item 5 of 7",
+   "Friday, Legend item 6 of 7",
+   "Saturday, Legend item 7 of 7"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 5,
+  "cards": [
+   "Feedback Sentiment",
+   "Learners Per School"
+  ]
+ },
+ "/main/instructor-management": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/instructor-management",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "Instructor Management"
+  ]
+ },
+ "/main/instructor-management/guidance": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/instructor-management/guidance",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Title (EN)",
+    "Title (Native)",
+    "Course",
+    "Collection",
+    "Active",
+    "Ingested",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/class-management": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/class-management",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/school-management": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/school-management/schools",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "No.",
+    "Learning Center Name (EN)",
+    "Learning Center Name (Native)",
+    "Code",
+    "Email",
+    "Phone",
+    "Status",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-management/roles": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/user-management/roles",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "User Role",
+    "Description",
+    "Role Status",
+    "Created By",
+    "Creation Date and Time",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-management/user-role-mapping": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/user-management/user-role-mapping",
+  "headings": [
+   "UnMapped User",
+   "Mapped User"
+  ],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Back to List",
+   "Cancel",
+   "Save"
+  ],
+  "inputs": [
+   "select:select-one Select Role"
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "UnMapped User",
+   "Mapped User"
+  ]
+ },
+ "/main/user-management/user-groups": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/user-management/user-groups",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "ID",
+    "Name",
+    "Description",
+    "Users Count",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/master-management-v2": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/master-management-v2",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/landing-list/MOD001": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/landing-list/MOD001",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Filters",
+   "Select Options",
+   "Add",
+   "Enable horizontal scroll",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   []
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/MOD001/form/create": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/MOD001/form/create",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator"
+  ],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/assignment/rules/edit": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/assignment/rules/new": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/assignment/rules": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/availability/vacation/create": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/system-reports/report-list": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/system-reports/generate": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-management/user-add": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/user-management/user-add",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Back to List",
+   "Cancel",
+   "Create User",
+   "Open options",
+   "Lebanon +961"
+  ],
+  "inputs": [
+   "input:text Username",
+   "input:text First Name",
+   "input:text Middle Name",
+   "input:text Last Name",
+   "select:select-one Gender",
+   "input:date Date of Birth",
+   "select:select-one Status",
+   "input:text Email",
+   "input:tel",
+   "input:text Street",
+   "input:text City",
+   "input:text State/Province",
+   "input:text ZIP/Postal Code",
+   "input:text Country",
+   "input:text Emergency Contact Name",
+   "select:select-one Nationality",
+   "input:text Country of Residence",
+   "select:select-one Time Zone",
+   "input:text Languages Spoken"
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-management/role-add": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/user-management/role-add",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Back to List",
+   "Cancel",
+   "Save"
+  ],
+  "inputs": [
+   "input:text Role Name",
+   "select:select-one Status",
+   "textarea:textarea Description"
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-management/role-edit": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/user-management/user-groups/add": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/user-management/user-groups/add",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Back to List",
+   "Cancel",
+   "Create User Group",
+   "Open options"
+  ],
+  "inputs": [
+   "input:text Group Name *",
+   "textarea:textarea Description"
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "User Group Details",
+   "Group Members"
+  ]
+ },
+ "/main/smtp-configuration/add": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/smtp-configuration/add",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Back to List",
+   "Cancel",
+   "Create SMTP Configuration"
+  ],
+  "inputs": [
+   "input:text URL *",
+   "input:text Username *",
+   "input:text From Email *",
+   "input:text From Name *",
+   "input:password Password *",
+   "input:number Port *",
+   "input:checkbox SMTP Auth",
+   "input:checkbox StartTLS",
+   "input:checkbox Default"
+  ],
+  "tables": [],
+  "charts": 0,
+  "cards": [
+   "SMTP Configuration Details"
+  ]
+ },
+ "/main/smtp-configuration": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/main/smtp-configuration",
+  "headings": [],
+  "nav": [],
+  "buttons": [
+   "Open Sidebar",
+   "Notifications",
+   "User Guide",
+   "EN",
+   "User guide",
+   "Demo User Administrator",
+   "Export",
+   "Refresh",
+   "Add",
+   "Enable horizontal scroll",
+   "View",
+   "Edit",
+   "Delete",
+   "«",
+   "‹",
+   "1",
+   "›",
+   "»"
+  ],
+  "inputs": [
+   "input:text Search...",
+   "select:select-one Rows Per Page"
+  ],
+  "tables": [
+   [
+    "URL",
+    "Username",
+    "From",
+    "From Name",
+    "Port",
+    "Default",
+    "Action"
+   ]
+  ],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management/subjects/curriculum": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management/lessons/view": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management/topics/view": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management/topics/edit": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ },
+ "/main/program-management/lessons/edit": {
+  "title": "ABG - AI Tutor Admin Portal",
+  "path": "/",
+  "headings": [],
+  "nav": [],
+  "buttons": [],
+  "inputs": [],
+  "tables": [],
+  "charts": 0,
+  "cards": []
+ }
+}

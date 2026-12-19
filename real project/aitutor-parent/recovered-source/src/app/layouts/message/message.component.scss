@@ -1,0 +1,396 @@
+$panel-height: calc(100vh - 140px);
+$border-color: #e0e0e0;
+$sent-bg: #0d6efd;
+$sent-text: #ffffff;
+$received-bg: #f0f0f0;
+$received-text: #333333;
+$hover-bg: #f5f7fa;
+$active-bg: #e8f0fe;
+
+.messaging-page {
+  padding-bottom: 0;
+}
+
+.messaging-panels {
+  height: $panel-height;
+  overflow: hidden;
+}
+
+.panel {
+  height: 100%;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.panel-left {
+  padding: 0;
+}
+
+.panel-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 12px 12px 8px;
+  border-bottom: 1px solid $border-color;
+  flex-shrink: 0;
+}
+
+.tab-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.unread-pill {
+  min-width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  padding: 0 6px;
+  font-size: 10px;
+  line-height: 18px;
+  background: #ffffff;
+  color: #0d6efd;
+}
+
+.panel-search {
+  padding: 8px 12px;
+  flex-shrink: 0;
+  border-bottom: 1px solid $border-color;
+}
+
+.panel-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.chat-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background 0.15s;
+  border: 0;
+  border-bottom: 1px solid $border-color;
+  background: transparent;
+  width: 100%;
+  text-align: left;
+
+  &:hover {
+    background: $hover-bg;
+  }
+
+  &.active {
+    background: $active-bg;
+  }
+}
+
+.item-avatar,
+.chat-avatar,
+.contact-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #0d6efd;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.item-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.item-name {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.item-preview {
+  font-size: 12px;
+  color: #888888;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 2px;
+}
+
+.item-meta {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.item-time {
+  font-size: 11px;
+  color: #aaaaaa;
+}
+
+.badge-role {
+  font-size: 10px;
+  font-weight: 500;
+  color: #0d6efd;
+  background: #e8f0fe;
+  border-radius: 4px;
+  padding: 1px 5px;
+  white-space: nowrap;
+}
+
+.unread-badge {
+  background: #0d6efd;
+  color: #ffffff;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.panel-middle {
+  padding: 0;
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid $border-color;
+  flex-shrink: 0;
+  background: #fafafa;
+}
+
+.chat-header-info {
+  flex: 1;
+}
+
+.chat-header-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.chat-header-role {
+  font-size: 12px;
+  color: #888888;
+}
+
+.chat-header-new-label {
+  font-size: 11px;
+  color: #aaaaaa;
+  font-style: italic;
+}
+
+.messages-area {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.msg-date-label {
+  align-self: center;
+  font-size: 12px;
+  color: #6c757d;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  padding: 4px 12px;
+  margin: 4px 0;
+}
+
+.msg-row {
+  display: flex;
+  justify-content: flex-start;
+
+  &.msg-row-sent {
+    justify-content: flex-end;
+  }
+}
+
+.msg-status-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -4px;
+}
+
+.msg-status-label {
+  max-width: 70%;
+  padding: 0 4px;
+  font-size: 11px;
+  color: #6c757d;
+}
+
+.msg-bubble {
+  max-width: 70%;
+  border-radius: 12px;
+  padding: 10px 14px;
+
+  &.msg-sent {
+    background: $sent-bg;
+    color: $sent-text;
+    border-bottom-right-radius: 2px;
+  }
+
+  &.msg-received {
+    background: $received-bg;
+    color: $received-text;
+    border-bottom-left-radius: 2px;
+  }
+}
+
+.msg-content {
+  font-size: 14px;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.msg-footer {
+  margin-top: 4px;
+}
+
+.msg-time {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+.send-bar {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 10px 12px;
+  border-top: 1px solid $border-color;
+  flex-shrink: 0;
+  background: #fafafa;
+}
+
+.send-btn {
+  white-space: nowrap;
+}
+
+.send-input {
+  flex: 1;
+  resize: none;
+  border-radius: 20px;
+  font-size: 13px;
+  padding: 8px 14px;
+  max-height: 100px;
+  overflow-y: auto;
+}
+
+.panel-right {
+  padding: 0;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px 16px;
+}
+
+.contact-name {
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  margin: 12px 0 4px;
+}
+
+.contact-role-badge {
+  font-size: 12px;
+  color: #0d6efd;
+  background: #e8f0fe;
+  border-radius: 12px;
+  padding: 2px 10px;
+  margin-bottom: 20px;
+}
+
+.contact-details {
+  width: 100%;
+  border-top: 1px solid $border-color;
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detail-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.detail-label {
+  font-size: 11px;
+  color: #aaaaaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-value {
+  font-size: 13px;
+  color: #333333;
+  word-break: break-all;
+}
+
+.empty-state {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  text-align: center;
+}
+
+.empty-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #555555;
+  margin-bottom: 6px;
+}
+
+.empty-sub {
+  font-size: 13px;
+  color: #aaaaaa;
+}
+
+@media (max-width: 1200px) {
+  .panel-left,
+  .panel-middle,
+  .panel-right {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .messaging-panels {
+    height: auto;
+  }
+
+  .panel {
+    min-height: 420px;
+  }
+}

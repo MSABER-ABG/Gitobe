@@ -1,0 +1,153 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/sc/api/role/get-roles-list",
+ "response": {
+  "content": [
+   {
+    "roleName": "Adminstrator",
+    "roleIdentity": "feb60287-bacc-4b12-9da0-00c32461da32"
+   },
+   {
+    "roleName": "Adminstrator Verdis",
+    "roleIdentity": "cb9e6eed-332c-4044-b95d-5a176044acfb"
+   },
+   {
+    "roleName": "Adminstrator Compliance",
+    "roleIdentity": "b7810801-8729-45a0-8694-a9e1d3b362bc"
+   },
+   {
+    "roleName": "Company",
+    "roleIdentity": "cce22398-2aaf-41b3-ad65-6b852a5a1a81"
+   },
+   {
+    "roleName": "User",
+    "roleIdentity": "5f93e998-04e0-4306-8cf5-bf231ad8d94b"
+   },
+   {
+    "roleName": "Teacher",
+    "roleIdentity": "e42f12ee-fa1b-4c19-aee3-8f9fdf3b5b5f"
+   },
+   {
+    "roleName": "Parent",
+    "roleIdentity": "69dcf6c7-2758-44af-8aa1-4375cb3824f3"
+   },
+   {
+    "roleName": "User2",
+    "roleIdentity": "d5113cfb-b9ed-40a5-9bf7-6592b0d1eb47"
+   },
+   {
+    "roleName": "Chatbot",
+    "roleIdentity": "e47b8485-3758-4154-bfc6-d42e29bbcea0"
+   },
+   {
+    "roleName": "Avatar",
+    "roleIdentity": "615bbbe6-3fc4-4924-920e-cac4c946289b"
+   },
+   {
+    "roleName": "Adminstrator AI Tutor",
+    "roleIdentity": "8782000e-6278-4eef-8677-6e7eb4754f1c"
+   },
+   {
+    "roleName": "Adminstrator Reports",
+    "roleIdentity": "c4842593-33c7-47a0-95c2-c41dcf97273c"
+   },
+   {
+    "roleName": "Compliance NS",
+    "roleIdentity": "887cf5a3-3b45-456f-8887-7e6ada2083db"
+   },
+   {
+    "roleName": "Compliance PS",
+    "roleIdentity": "182064e9-fb19-4c99-a257-cd26ee06c1f2"
+   },
+   {
+    "roleName": "Subscriber",
+    "roleIdentity": "44bf8d0f-8c68-4992-bc40-5c1b1eb41d4e"
+   },
+   {
+    "roleName": "Administrator Call Center",
+    "roleIdentity": "fb1175e2-1f81-4c2a-a74f-53210eff9fc5"
+   },
+   {
+    "roleName": "Verdis User",
+    "roleIdentity": "7568c3eb-7369-4cce-bf74-b597927fbd58"
+   },
+   {
+    "roleName": "Admin- Education",
+    "roleIdentity": "f366ad23-4d14-4895-a354-8c3b7f18136a"
+   },
+   {
+    "roleName": "test7",
+    "roleIdentity": "28587e61-967e-4e3c-a8da-5f839fe2de24"
+   },
+   {
+    "roleName": "Admninstrator Mac",
+    "roleIdentity": "f0ae5f66-bec5-4bd5-a1eb-054b2e770990"
+   },
+   {
+    "roleName": "Adminstrator Fraud",
+    "roleIdentity": "9c73db62-b047-494a-988f-d0cf3e4aa913"
+   },
+   {
+    "roleName": "Administrator Checker",
+    "roleIdentity": "11727fec-04d3-4337-b851-ed563948bc54"
+   },
+   {
+    "roleName": "Translation Administrator",
+    "roleIdentity": "34915371-5425-49ae-9bcb-0e57dc4a6357"
+   },
+   {
+    "roleName": "Adminstrator ERM",
+    "roleIdentity": "50e48989-cc42-428b-831c-c74af4049c52"
+   },
+   {
+    "roleName": "ACE SSO User",
+    "roleIdentity": "2871aee5-7c01-4bf2-86ac-9fc23c52f6fa"
+   },
+   {
+    "roleName": "Reporting SSO User",
+    "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+   },
+   {
+    "roleName": "Learner",
+    "roleIdentity": "3f5dd701-bb1a-4e50-9810-1d4aba889114"
+   },
+   {
+    "roleName": "DataVeil SDM Checker",
+    "roleIdentity": "cd8d1c9e-3538-4008-8478-9079e3a7b531"
+   },
+   {
+    "roleName": "dataveil admin",
+    "roleIdentity": "4a4a60a2-c8d8-458c-be88-cd1a1733e67b"
+   },
+   {
+    "roleName": "DataVeil User",
+    "roleIdentity": "743846ab-8980-4528-851c-aa3334bd5a84"
+   },
+   {
+    "roleName": "Business",
+    "roleIdentity": "4810368f-cb08-437f-861c-35c47574a44c"
+   },
+   {
+    "roleName": "Data Engineer",
+    "roleIdentity": "5f9070c8-d528-475b-b482-04bb258db0a5"
+   },
+   {
+    "roleName": "Contracter",
+    "roleIdentity": "a3088950-2972-4494-b4f9-628304d0f300"
+   },
+   {
+    "roleName": "Maker DataVeil",
+    "roleIdentity": "331c605cfce76a5c214a8ea0fc4cc360"
+   },
+   {
+    "roleName": "Checker DataVeil",
+    "roleIdentity": "4e1aa02ad5c54146872a3abfa900a21b"
+   },
+   {
+    "roleName": "callcenter-v2 admin",
+    "roleIdentity": "63c5f495-bcd9-367e-b570-842a9f4a1612"
+   }
+  ]
+ }
+}

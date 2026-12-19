@@ -1,0 +1,45 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/course/api/v1/courses/class/{id}/learner/{id}/enrollment-status",
+ "response": {
+  "data": [
+   {
+    "courseId": "019f8b18-dda6-758c-873e-bf698de6994f",
+    "courseNameEn": "English",
+    "courseNameNative": "الإنجليزية",
+    "requirementType": "mandatory",
+    "startDate": "2026-07-22",
+    "expiryDate": "2027-02-22",
+    "canEnrollUntil": null,
+    "publishedStatus": "DRAFT",
+    "enrolled": true
+   },
+   {
+    "courseId": "019f8aed-3169-7011-ba04-8ff78b9f4a12",
+    "courseNameEn": "Introduction To Accounting - Section A",
+    "courseNameNative": "مقدمة في المحاسبة  - الشعبة أ",
+    "requirementType": "optional",
+    "startDate": "2026-07-22",
+    "expiryDate": "2027-02-22",
+    "canEnrollUntil": "2026-11-30",
+    "publishedStatus": "DRAFT",
+    "enrolled": true
+   },
+   {
+    "courseId": "019f8b15-cec9-7b4f-8fb6-878f45b2ab15",
+    "courseNameEn": "Private Equity And Venture Capital",
+    "courseNameNative": "الأسهم الخاصة ورأس المال المغامر",
+    "requirementType": "optional",
+    "startDate": "2026-07-20",
+    "expiryDate": "2027-02-22",
+    "canEnrollUntil": "2026-09-13",
+    "publishedStatus": "DRAFT",
+    "enrolled": false
+   }
+  ],
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

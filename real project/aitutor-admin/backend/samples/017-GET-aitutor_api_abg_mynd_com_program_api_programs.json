@@ -1,0 +1,87 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/program/api/programs",
+ "response": {
+  "data": {
+   "content": [
+    {
+     "id": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "educationStageId": null,
+     "nameEn": "Education Program",
+     "nameNative": "البرنامج التعليمي",
+     "curriculumProvider": "N\\A",
+     "description": "A primary-level program designed for all learners",
+     "isActive": true,
+     "experienceModes": [
+      "VIDEOS",
+      "AI_INTERACTIVE",
+      "GAMING"
+     ],
+     "createdAt": "2026-04-23T11:21:53.147217",
+     "updatedAt": "2026-05-16T06:00:40.016555"
+    },
+    {
+     "id": "4562b0e7-e1c4-49f4-85ca-c54f1c361a71",
+     "educationStageId": null,
+     "nameEn": "Westcliff Academic Program",
+     "nameNative": "البرنامج الأكاديمي لمدرسة ويستكليف",
+     "curriculumProvider": "Westcliff",
+     "description": "Academic program for Westcliff School covering the defined curriculum structure, learning stages, subjects, topics, lessons, and related educational content for enrolled learners.",
+     "isActive": true,
+     "experienceModes": [
+      "VIDEOS",
+      "AI_INTERACTIVE",
+      "GAMING"
+     ],
+     "createdAt": "2026-05-25T10:29:30.28198",
+     "updatedAt": "2026-05-25T10:29:30.282003"
+    },
+    {
+     "id": "adfaad91-0b66-4633-8277-bb2383c48508",
+     "educationStageId": null,
+     "nameEn": "BSc Of Accounting And Finance",
+     "nameNative": "بكالوريوس العلوم في المحاسبة والتمويل",
+     "curriculumProvider": "BAF",
+     "description": "The BSc In Accounting And Finance Equips Students With The Knowledge And Practical Skills Needed To Understand Accounting Systems, Financial Markets, And Effective Financial Management. The Program Covers Financial And Managerial Accounting, Auditing, Tax",
+     "isActive": true,
+     "experienceModes": [
+      "VIDEOS",
+      "AI_INTERACTIVE",
+      "GAMING"
+     ],
+     "createdAt": "2026-07-22T16:48:44.892451",
+     "updatedAt": "2026-08-03T18:33:21.651156"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 2000,
+    "sort": {
+     "unsorted": true,
+     "sorted": false,
+     "empty": true
+    },
+    "offset": 0,
+    "unpaged": false,
+    "paged": true
+   },
+   "totalPages": 1,
+   "totalElements": 3,
+   "last": true,
+   "numberOfElements": 3,
+   "size": 2000,
+   "number": 0,
+   "sort": {
+    "unsorted": true,
+    "sorted": false,
+    "empty": true
+   },
+   "first": true,
+   "empty": false
+  },
+  "code": 200,
+  "message": "Programs retrieved successfully",
+  "devMessage": ""
+ }
+}

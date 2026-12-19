@@ -1,0 +1,11 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/learner/api/parent-reports",
+ "response": {
+  "code": 403,
+  "status": "FEATURE_DISABLED",
+  "message": "This platform feature is disabled.",
+  "data": null
+ }
+}

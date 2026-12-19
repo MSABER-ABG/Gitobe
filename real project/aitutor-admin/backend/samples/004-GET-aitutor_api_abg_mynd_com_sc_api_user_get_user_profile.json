@@ -1,0 +1,20 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/sc/api/user/get-user-profile",
+ "response": {
+  "content": {
+   "userName": "demo.parent@example.test",
+   "emailId": "demo.parent@example.test",
+   "firstName": "Demo",
+   "lastName": "User",
+   "status": true,
+   "roleList": [
+    {
+     "roleName": "Reporting SSO User",
+     "roleIdentity": "1fdd923c-fd1c-4389-b6d1-3f579de09269"
+    }
+   ]
+  }
+ }
+}

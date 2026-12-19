@@ -1,0 +1,24 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/chat/api/noise-dictionary/category/all",
+ "response": {
+  "data": [
+   {
+    "categoryId": 1,
+    "categoryDesc": "Sexual"
+   },
+   {
+    "categoryId": 2,
+    "categoryDesc": "Violence"
+   },
+   {
+    "categoryId": 3,
+    "categoryDesc": "Hate"
+   }
+  ],
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

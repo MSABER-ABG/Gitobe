@@ -1,0 +1,151 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/learner/api/program-enrollments",
+ "response": {
+  "data": {
+   "content": [
+    {
+     "id": "c0ccb505-c1aa-4c4f-872d-2c9ea7205278",
+     "learnerId": "c49f5e79-0940-4aab-9776-d1b26d6336a4",
+     "learnerFullName": "Maryam Al Doseri",
+     "programmeId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "programmeName": "Education Program",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageName": "Stage 4",
+     "academicYearId": "019d31ce-4a0c-735d-883c-83aef8a8d26f",
+     "status": "ENROLLED",
+     "progressPercentage": 15,
+     "enrolledAt": "2026-03-26T20:45:05.312218",
+     "completedAt": null,
+     "createdAt": "2026-03-26T20:45:05.326152",
+     "updatedAt": "2026-04-26T17:55:56.100706"
+    },
+    {
+     "id": "15fbd783-a6a8-4dde-87cb-927aa92ba4bb",
+     "learnerId": "4ff8458b-a4a9-430a-9d22-7590c8045f97",
+     "learnerFullName": "Fatima Al Zayani",
+     "programmeId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "programmeName": "Education Program",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageName": "Stage 4",
+     "academicYearId": "019d31ce-a3d6-7eec-ba03-430701303ba2",
+     "status": "ENROLLED",
+     "progressPercentage": null,
+     "enrolledAt": "2026-05-06T16:34:28.256218",
+     "completedAt": null,
+     "createdAt": "2026-05-06T16:34:29.054184",
+     "updatedAt": "2026-05-29T19:18:02.373528"
+    },
+    {
+     "id": "aca1cba6-89b0-422c-a386-548854a56191",
+     "learnerId": "32754cd5-12cd-41b0-af11-1745753edd7f",
+     "learnerFullName": "Bayan Learner",
+     "programmeId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "programmeName": "Education Program",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageName": "Stage 4",
+     "academicYearId": "019d31ce-4a0c-735d-883c-83aef8a8d26f",
+     "status": "ENROLLED",
+     "progressPercentage": null,
+     "enrolledAt": "2026-10-05T09:28:09.087822",
+     "completedAt": null,
+     "createdAt": "2026-10-05T09:28:09.102061",
+     "updatedAt": "2026-10-05T09:28:09.102261"
+    },
+    {
+     "id": "ec703d8b-9263-4475-b34b-0a1c0ba720ad",
+     "learnerId": "5b4c9ca5-151b-420a-bbaa-aa273d35e83d",
+     "learnerFullName": "Ahmed Al Khalifa",
+     "programmeId": "adfaad91-0b66-4633-8277-bb2383c48508",
+     "programmeName": "BSc Of Accounting And Finance",
+     "programStageId": "701a849b-2244-490f-8edf-f21a476a09a6",
+     "programStageName": "Stage 1",
+     "academicYearId": "019d31ce-a3d6-7eec-ba03-430701303ba2",
+     "status": "ENROLLED",
+     "progressPercentage": 0,
+     "enrolledAt": "2026-03-25T10:55:36.353053",
+     "completedAt": null,
+     "createdAt": "2026-03-25T10:55:36.374067",
+     "updatedAt": "2026-10-06T14:18:35.655383"
+    },
+    {
+     "id": "66da4891-9a43-49cf-8b55-a4ca2b657ea2",
+     "learnerId": "1e38ae7b-e731-425b-85da-66c3dd0a1196",
+     "learnerFullName": "Rabih Shoujaa",
+     "programmeId": "adfaad91-0b66-4633-8277-bb2383c48508",
+     "programmeName": "BSc Of Accounting And Finance",
+     "programStageId": "701a849b-2244-490f-8edf-f21a476a09a6",
+     "programStageName": "Stage 1",
+     "academicYearId": "019d31ce-4a0c-735d-883c-83aef8a8d26f",
+     "status": "ENROLLED",
+     "progressPercentage": null,
+     "enrolledAt": "2026-10-16T20:41:40.737812",
+     "completedAt": null,
+     "createdAt": "2026-10-16T20:41:41.422788",
+     "updatedAt": "2026-10-16T20:41:41.422788"
+    },
+    {
+     "id": "a3a842f5-a36e-4e7b-8ee1-5d506ea8dcaf",
+     "learnerId": "15e29050-e4f0-4930-b82c-6a5cc450ed98",
+     "learnerFullName": "Gulf Learner",
+     "programmeId": "f4ce065d-35c2-4323-9120-e787406a498e",
+     "programmeName": "Education Program",
+     "programStageId": "74c97b28-4ffd-46c4-94e0-db37bf8e8898",
+     "programStageName": "Stage 4",
+     "academicYearId": "019d31ce-4a0c-735d-883c-83aef8a8d26f",
+     "status": "ENROLLED",
+     "progressPercentage": null,
+     "enrolledAt": "2026-10-30T14:06:24.679923",
+     "completedAt": null,
+     "createdAt": "2026-10-30T14:06:25.174986",
+     "updatedAt": "2026-10-30T14:06:25.174986"
+    },
+    {
+     "id": "46ece2e3-7fa9-4f69-9401-e1e4dbf29634",
+     "learnerId": "33805d83-9339-4eb9-a43c-3a2133c684c3",
+     "learnerFullName": "Christy Daher",
+     "programmeId": "adfaad91-0b66-4633-8277-bb2383c48508",
+     "programmeName": "BSc Of Accounting And Finance",
+     "programStageId": "701a849b-2244-490f-8edf-f21a476a09a6",
+     "programStageName": "Stage 1",
+     "academicYearId": null,
+     "status": "ENROLLED",
+     "progressPercentage": null,
+     "enrolledAt": "2026-11-02T12:47:14.12196",
+     "completedAt": null,
+     "createdAt": "2026-11-02T12:47:14.572221",
+     "updatedAt": "2026-11-05T09:05:20.389826"
+    }
+   ],
+   "pageable": {
+    "pageNumber": 0,
+    "pageSize": 100,
+    "sort": {
+     "unsorted": true,
+     "sorted": false,
+     "empty": true
+    },
+    "offset": 0,
+    "paged": true,
+    "unpaged": false
+   },
+   "totalPages": 1,
+   "totalElements": 7,
+   "last": true,
+   "numberOfElements": 7,
+   "size": 100,
+   "number": 0,
+   "sort": {
+    "unsorted": true,
+    "sorted": false,
+    "empty": true
+   },
+   "first": true,
+   "empty": false
+  },
+  "code": 200,
+  "message": "Program enrollments retrieved successfully",
+  "devMessage": ""
+ }
+}

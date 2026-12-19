@@ -1,0 +1,45 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/system/api/v1/faq-categories/all",
+ "response": {
+  "data": [
+   {
+    "id": "2",
+    "slug": "teacher",
+    "nameEn": "Teacher",
+    "nameNative": "Teacher",
+    "isActive": true,
+    "sortOrder": 2,
+    "createdAt": "2026-06-16T19:47:30.084923",
+    "updatedAt": "2026-06-16T19:47:30.084923",
+    "isDeleted": false
+   },
+   {
+    "id": "3",
+    "slug": "admin",
+    "nameEn": "Admin",
+    "nameNative": "Admin",
+    "isActive": true,
+    "sortOrder": 3,
+    "createdAt": "2026-06-16T19:47:30.254603",
+    "updatedAt": "2026-06-16T19:47:30.254603",
+    "isDeleted": false
+   },
+   {
+    "id": "01a0d7e4-328e-7cc2-a380-5f3de6fd2066",
+    "slug": "qa-auto-cat-444644",
+    "nameEn": "QA-AUTO FaqCategory 444644",
+    "nameNative": "فئة اختبار",
+    "isActive": true,
+    "sortOrder": 99,
+    "createdAt": "2026-09-25T09:27:31.727074",
+    "updatedAt": "2026-09-25T09:27:31.727074",
+    "isDeleted": false
+   }
+  ],
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

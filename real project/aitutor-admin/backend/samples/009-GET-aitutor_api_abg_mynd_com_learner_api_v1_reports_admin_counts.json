@@ -1,0 +1,14 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/learner/api/v1/reports/admin/counts",
+ "response": {
+  "data": {
+   "totalLearners": 7,
+   "totalGuardians": 3
+  },
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

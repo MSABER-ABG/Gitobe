@@ -1,0 +1,13 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/instructor/api/v1/reports/admin/counts",
+ "response": {
+  "data": {
+   "totalInstructors": 10
+  },
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}

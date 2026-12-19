@@ -1,0 +1,22 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/ace-common/api/portals",
+ "response": {
+  "data": [
+   {
+    "portalId": 7,
+    "projectId": 3,
+    "projectName": "AI Tutor",
+    "projectVar": "aitutor",
+    "appVar": "aitparent",
+    "portalName": "AI Tutor Parent",
+    "portalUrl": "https://aitutor-parent.abg-mynd.com",
+    "defaultLanguageCode": null
+   }
+  ],
+  "code": 2000,
+  "message": "",
+  "devMessage": ""
+ }
+}

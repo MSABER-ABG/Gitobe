@@ -1,0 +1,350 @@
+@use "../public/assets/scss/app.scss";
+@use "../public/assets/scss/icons.scss";
+@import "glightbox/dist/css/glightbox.css";
+@import "quill/dist/quill.snow.css";
+@import "quill/dist/quill.bubble.css";
+@import "flatpickr/dist/flatpickr.css";
+@import "ngx-toastr/toastr";
+ 
+// Component overrides - global styling
+@import "app/styles/component-overrides";
+ 
+/* Explicit medium button size to mirror Bootstrap sm/lg */
+.btn-md {
+  --bs-btn-padding-y: 0.45rem;
+  --bs-btn-padding-x: 0.95rem;
+  --bs-btn-font-size: 1rem;
+  --bs-btn-border-radius: var(--bs-btn-border-radius);
+}
+ 
+.no-pad-left-bottom {
+  padding-left: 0;
+  padding-bottom: 0;
+}
+ 
+@import "@ace/ace/styles/ace-theme.css";
+ 
+ 
+ 
+ 
+/* ──────────────────────────────────────────────
+   ngx-toastr — branded look
+   ────────────────────────────────────────────── */
+#toast-container {
+  pointer-events: none;
+  & > div {
+    pointer-events: auto;
+  }
+}
+.auth-logo img {
+  width: 330px !important;
+  height: 70px !important;
+}
+
+.login-page {
+  background-color: white !important;
+}
+
+#toast-container > .ngx-toastr {
+  width: 260px;
+  max-width: calc(100vw - 32px);
+  min-height: 56px;
+  padding: 14px 44px 14px 56px;
+  margin: 0 0 12px;
+  background-color: #ffffff;
+  background-position: 18px center;
+  background-size: 22px 22px;
+  border-radius: 12px;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16), 0 2px 6px rgba(15, 23, 42, 0.06);
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  opacity: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+#toast-container > .ngx-toastr:hover {
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.22), 0 4px 8px rgba(15, 23, 42, 0.08);
+}
+
+#toast-container > .ngx-toastr::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  inset-inline-start: 0;
+  width: 4px;
+  background: var(--color-primary, #3333ff);
+}
+
+.ngx-toastr .toast-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 2px;
+  color: #0f172a;
+}
+
+.ngx-toastr .toast-message {
+  color: #334155;
+  word-break: break-word;
+}
+
+.ngx-toastr .toast-close-button {
+  position: absolute;
+  top: 10px;
+  inset-inline-end: 12px;
+  color: #94a3b8;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1;
+  text-shadow: none;
+  opacity: 1;
+  transition: color 0.15s ease;
+}
+
+.ngx-toastr .toast-close-button:hover {
+  color: #0f172a;
+}
+
+/* Per-variant accent */
+#toast-container > .toast-error::before    { background: #dc2626; }
+#toast-container > .toast-success::before  { background: #16a34a; }
+#toast-container > .toast-warning::before  { background: #f59e0b; }
+#toast-container > .toast-info::before     { background: var(--color-primary, #3333ff); }
+
+/* RTL — flip padding so icon sits on the inline-end side */
+[dir="rtl"] #toast-container > .ngx-toastr {
+  padding: 14px 56px 14px 44px;
+  background-position: calc(100% - 18px) center;
+}
+
+[dir="rtl"] #toast-container > .ngx-toastr::before {
+  inset-inline-start: auto;
+  inset-inline-end: 0;
+}
+
+/* Progress bar slimmer + branded */
+.ngx-toastr .toast-progress {
+  height: 3px;
+  opacity: 0.85;
+}
+.toast-error .toast-progress    { background-color: #dc2626; }
+.toast-success .toast-progress  { background-color: #16a34a; }
+.toast-warning .toast-progress  { background-color: #f59e0b; }
+.toast-info .toast-progress     { background-color: var(--color-primary, #3333ff); }
+
+@media (max-width: 480px) {
+  #toast-container > .ngx-toastr {
+    width: calc(100vw - 24px);
+  }
+}
+
+
+
+
+// ─── PrimeNG base styles missing from ACE theme ────────────────────────────
+// The source project loads primeng/resources/themes/saga-blue/theme.css globally.
+// The ACE theme has zero PrimeNG dialog CSS so the rules below are absent here.
+
+// 1. Overlay backdrop
+.p-component-overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+  transition-duration: 0.2s;
+}
+
+.p-component-overlay-enter {
+  animation: p-component-overlay-enter-animation 150ms forwards;
+}
+
+.p-component-overlay-leave {
+  animation: p-component-overlay-leave-animation 150ms forwards;
+}
+
+@keyframes p-component-overlay-enter-animation {
+  from { background-color: transparent; }
+  to   { background-color: rgba(0, 0, 0, 0.4); }
+}
+
+@keyframes p-component-overlay-leave-animation {
+  from { background-color: rgba(0, 0, 0, 0.4); }
+  to   { background-color: transparent; }
+}
+
+// 2. Dialog content background — without this the content area is transparent
+//    and gaps between section cards reveal the page behind the dialog.
+.p-dialog .p-dialog-content {
+  background: #ffffff;
+  color: #495057;
+}
+
+// 3. Dialog close button — without this the browser renders a default bordered
+//    <button> box around the X icon instead of a clean circular icon button.
+.p-dialog .p-dialog-header .p-dialog-header-icon {
+  border: 0 none;
+  background: transparent;
+  color: #6c757d;
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, color 0.2s;
+
+  &:hover {
+    color: #495057;
+    background: #e9ecef;
+  }
+}
+// 4. Confirm popup — p-confirmPopup renders unstyled without a PrimeNG theme
+.p-confirm-popup {
+  background: #ffffff;
+  color: #495057;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  min-width: 220px;
+
+  &::before {
+    border-color: transparent transparent #dee2e6 transparent;
+  }
+
+  &::after {
+    border-color: transparent transparent #ffffff transparent;
+  }
+
+  .p-confirm-popup-content {
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+  }
+
+  .p-confirm-popup-icon {
+    font-size: 1.25rem;
+    color: #e65100;
+  }
+
+  .p-confirm-popup-footer {
+    padding: 0.5rem 1rem 0.75rem;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+
+    button {
+      padding: 0.35rem 0.85rem;
+      border-radius: 4px;
+      border: 1px solid #dee2e6;
+      font-size: 0.85rem;
+      cursor: pointer;
+      background: #ffffff;
+      color: #495057;
+      transition: background 0.15s;
+
+      &:first-child {
+        &:hover { background: #f8f9fa; }
+      }
+
+      &:last-child {
+        background: #dc3545;
+        border-color: #dc3545;
+        color: #ffffff;
+        &:hover { background: #c82333; border-color: #c82333; }
+      }
+    }
+  }
+}
+// ────────────────────────────────────────────────────────────────────────────
+
+.app-sidebar-menu {
+  width: 350px !important;
+}
+
+body .content-page {
+  margin-left: 350px !important;
+}
+
+// body .topbar-custom {
+//   left: 350px !important;
+// }
+
+body[data-sidebar="hidden"] .content-page,
+body[data-leftbar-size="condensed"] .content-page {
+  margin-left: 0 !important;
+}
+
+// body[data-sidebar="hidden"] .topbar-custom,
+// body[data-leftbar-size="condensed"] .topbar-custom {
+//   left: 0 !important;
+// }
+
+[dir="rtl"] body .content-page {
+  margin-left: 0 !important;
+  margin-right: 350px !important;
+}
+
+// [dir="rtl"] body .topbar-custom {
+//   left: 0 !important;
+//   right: 350px !important;
+// }
+
+[dir="rtl"] body[data-sidebar="hidden"] .content-page,
+[dir="rtl"] body[data-leftbar-size="condensed"] .content-page {
+  margin-right: 0 !important;
+}
+
+// [dir="rtl"] body[data-sidebar="hidden"] .topbar-custom,
+// [dir="rtl"] body[data-leftbar-size="condensed"] .topbar-custom {
+//   right: 0 !important;
+// }
+.ace-breadcrumb {
+  margin-top: 5px !important;
+  margin-bottom: 15px !important;
+}
+
+.modal-title {
+  font-size: 1.35rem !important;
+  font-weight: 600 !important;
+}
+
+.brand-mynd::after {
+  content: " - Guardian Portal";
+}
+
+.edit-loading.dropdown-loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.04);
+  color: var(--input-color, #6c757d);
+  font-size: 0.875rem;
+}
+
+.edit-loading.dropdown-loading p {
+  margin: 0;
+}
+
+.edit-spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  border-top-color: var(--default-color, #3333ff);
+  border-radius: 50%;
+  animation: edit-spinner 0.8s linear infinite;
+  flex: 0 0 auto;
+}
+
+@keyframes edit-spinner {
+  to {
+    transform: rotate(360deg);
+  }
+}
+

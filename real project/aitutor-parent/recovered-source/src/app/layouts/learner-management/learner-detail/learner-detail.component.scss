@@ -1,0 +1,139 @@
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  width: 100%;
+}
+
+.metric-card-wrapper {
+  display: flex;
+}
+
+.metric-box {
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 20px;
+  border-radius: 5px;
+  background-color: #fff;
+  box-shadow: 3px 3px 3px rgba(15, 23, 42, 0.06);
+  border: 1px solid #eef2f7;
+}
+
+.metric-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.metric-label {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: normal;
+  color: #222;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.metric-value {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 18px;
+  color: #333fff;
+  font-feature-settings: 'ss01' on, 'cv01' on, 'cv11' on;
+}
+
+.metric-description {
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 14px;
+  color: #666666;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.metric-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  i {
+    font-size: 20px;
+    color: #fff;
+  }
+}
+
+@media (max-width: 991px) {
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 575px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-box {
+    padding: 16px;
+  }
+}
+
+// Tag badges (matches admin-gui personalization pattern)
+.tag-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  background: var(--primary-light, #33f);
+  color: #fff;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+
+  &--success {
+    background: #1bc47d;
+  }
+
+  &--warning {
+    background: #f97316;
+  }
+
+  &--info {
+    background: #3333ff;
+  }
+
+  &--primary {
+    background: #8145f5;
+  }
+}
+
+.form-section-icon {
+  font-size: 20px;
+  color: #3333ff;
+  line-height: 1;
+}
+
+:host ::ng-deep app-tablev2 .table-responsive.box-color.mb-3.relative {
+  margin-bottom: 0 !important;
+}
+
+:host ::ng-deep app-tablev2 .table-responsive.box-color {
+  border-top: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+}

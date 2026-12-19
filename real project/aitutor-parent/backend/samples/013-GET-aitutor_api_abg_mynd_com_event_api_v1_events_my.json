@@ -1,0 +1,11 @@
+{
+ "method": "GET",
+ "host": "aitutor-api.abg-mynd.com",
+ "path": "/event/api/v1/events/my",
+ "response": {
+  "data": [],
+  "code": 200,
+  "message": "Success",
+  "devMessage": ""
+ }
+}
