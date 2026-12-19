@@ -31,7 +31,8 @@ function openInTab(id, setBusy, setErr) {
 }
 
 export default function Projects() {
-  const [busy, setBusy] = useState(null); const [err, setErr] = useState(null);
+  const [busy, setBusy] = useState(null); const [err, setErr] = useState(null); const [del, setDel] = useState(null); const [delBusy, setDelBusy] = useState(false);
+  const doDelete = async () => { const id = del; setDelBusy(true); await fetch(`/api/projects/${id}/delete`, { method: "POST" }).catch(() => {}); setDelBusy(false); setDel(null); if (open === id) setOpen(null); fetch("/api/projects").then((r) => r.json()).then(setList).catch(() => {}); };
   const [list, setList] = useState(null); const [view, setView] = useState("real"); const [open, setOpen] = useState(null);
   useEffect(() => { let live = true; const get = () => fetch("/api/projects").then((r) => r.json()).then((d) => live && setList(d)).catch(() => {}); get(); const id = setInterval(get, 5000); return () => { live = false; clearInterval(id); }; }, []);
   const shown = useMemo(() => (list || []).filter((p) => (view === "all" ? true : view === "done" ? p.status === "done" : p.status === "done" && p.projKind === "real")).sort((a, b) => b.createdAt - a.createdAt), [list, view]);
@@ -59,6 +60,18 @@ export default function Projects() {
           <a key={k} role="tab" aria-selected={view === k} className={view === k ? "on" : ""} href="#/projects" onClick={(e) => { e.preventDefault(); setView(k); }}>{L(n)}</a>))}
       </div>
 
+      {del && (() => { const p = (list || []).find((x) => x.id === del); return (
+        <div className="pj-modal" role="dialog" aria-modal="true" onClick={() => !delBusy && setDel(null)}>
+          <div className="pj-modal-box" onClick={(e) => e.stopPropagation()}>
+            <h3>{L(T("مسح هذا المشروع؟", "Delete this project?"))}</h3>
+            <p className="small"><b dir="ltr">{p?.name}</b> <span className="muted">#{del}</span></p>
+            <p className="small muted">{L(T("يُحذف مجلد المشروع بكل ملفاته (النسخة والتقارير وملف ZIP) من القرص. لا يمكن التراجع. لا يتأثر ما رُفع على GitHub، ولا جلسات الدخول المحفوظة.", "The project folder and all its files (copy, reports, ZIP) are removed from disk. This cannot be undone. Nothing on GitHub and no saved sign-in sessions are touched."))}</p>
+            <div className="row gap" style={{ justifyContent: "flex-end" }}>
+              <button type="button" className="btn sm gray" disabled={delBusy} onClick={() => setDel(null)}>{L(T("إلغاء", "Cancel"))}</button>
+              <button type="button" className="btn sm danger" disabled={delBusy} onClick={doDelete}><Icon name="trash" size={14} /> {delBusy ? "…" : L(T("مسح نهائيًا", "Delete for good"))}</button>
+            </div>
+          </div>
+        </div>); })()}
       {list === null && <p className="muted">…</p>}
       {list && shown.length === 0 && <p className="muted">{L(T("لا مشاريع في هذا العرض.", "No projects in this view."))}</p>}
 
@@ -83,6 +96,7 @@ export default function Projects() {
                 <a className="btn sm light" href={`#/outputs?p=${p.id}`}><Icon name="layers" size={14} /> {L(T("المخرجات", "Outputs"))}</a>
                 {p.zip && <a className="btn sm" href={`/api/download/${p.id}`}><Icon name="download" size={14} /> ZIP</a>}
                 <button type="button" className="btn sm gray" onClick={() => setOpen(isOpen ? null : p.id)} aria-expanded={isOpen}>{isOpen ? L(T("إخفاء", "Hide")) : L(T("تفاصيل", "Details"))}</button>
+                {p.status !== "running" && <button type="button" className="btn sm danger" onClick={() => setDel(p.id)}><Icon name="trash" size={14} /> {L(T("مسح", "Delete"))}</button>}
               </div>
             </div>
             <div className="pj-metrics">

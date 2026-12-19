@@ -132,6 +132,8 @@ export default function Outputs() {
           {shown.map((p) => (
             <button key={p.id} type="button" className={`pchip ${p.id === sel ? "on" : ""}`} onClick={() => setSel(p.id)}>
               <span className={`dot ${p.status}`} /><b dir="ltr">{p.name}</b>
+              <span className="pchip-t muted" dir="ltr">{String(p.target || "").replace(/^https?:\/\//, "").slice(0, 60)}</span>
+              <span className="pchip-d muted">{new Date(p.createdAt).toLocaleString(document.documentElement.lang === "en" ? "en-GB" : "ar-EG", { dateStyle: "medium", timeStyle: "short" })}</span>
               {avg(p) !== null && <em>{avg(p)}%</em>}{p.suggestions > 0 && <i className="cnt">{p.suggestions}</i>}
               {p.status !== "running" && <span role="button" tabIndex={0} className="chip-x" aria-label={t("del.btn")} onClick={(e) => { e.stopPropagation(); askDelete([p.id]); }}>×</span>}
             </button>
