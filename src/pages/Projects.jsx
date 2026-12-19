@@ -7,16 +7,19 @@ const T = (ar, en) => ({ ar, en });
 const IN_REPO = { "aitutor-admin.abg-mynd.com": "aitutor-admin", "aitutor-parent.abg-mynd.com": "aitutor-parent", "app.answerthis.io": "answerthis" };
 const fmtMs = (ms) => (ms < 1000 ? ms + "ms" : ms < 60000 ? (ms / 1000).toFixed(1) + "s" : Math.floor(ms / 60000) + "m " + Math.round((ms % 60000) / 1000) + "s");
 const fmtDate = (t) => new Date(t).toLocaleString(document.documentElement.lang === "en" ? "en-GB" : "ar-EG", { dateStyle: "medium", timeStyle: "short" });
-// only the signed-in fidelity report counts: older runs compared against the logged-out page and would inflate the figure
-const score = (p) => p.metrics?.fidelity?.overall ?? null;
+// "full" = the signed-in fidelity report (look + structure + render over many pages). "basic" = the older single-page pixel check
+// against the logged-out page: shown dashed and never counted in the average, because it can read 100% for a login screen.
+const fidelity = (p) => p.metrics?.fidelity?.overall ?? null;
+const basic = (p) => (p.checks?.length ? Math.round(p.checks.reduce((a, c) => a + c.score, 0) / p.checks.length) : null);
+const score = (p) => fidelity(p) ?? basic(p);
 const tone = (n) => (n == null ? "#8a94a6" : n >= 85 ? "#0f7b6c" : n >= 65 ? "#b86e00" : "#c4314b");
 
-function Ring({ value }) {
+function Ring({ value, dashed }) {
   const v = value ?? 0, r = 26, c = 2 * Math.PI * r;
   return (
     <svg width="64" height="64" viewBox="0 0 64 64" aria-label={value == null ? "n/a" : value + "%"}>
       <circle cx="32" cy="32" r={r} fill="none" stroke="#e1ecf7" strokeWidth="6" />
-      {value != null && <circle cx="32" cy="32" r={r} fill="none" stroke={tone(value)} strokeWidth="6" strokeLinecap="round" strokeDasharray={`${(c * v) / 100} ${c}`} transform="rotate(-90 32 32)" />}
+      {value != null && <circle cx="32" cy="32" r={r} fill="none" stroke={tone(value)} strokeWidth="6" strokeLinecap="round" strokeDasharray={dashed ? `3 4` : `${(c * v) / 100} ${c}`} transform="rotate(-90 32 32)" />}
       <text x="32" y="37" textAnchor="middle" fontSize="15" fontWeight="700" fill={tone(value)}>{value == null ? "—" : value + "%"}</text>
     </svg>
   );
@@ -38,7 +41,7 @@ export default function Projects() {
   const shown = useMemo(() => (list || []).filter((p) => (view === "all" ? true : view === "done" ? p.status === "done" : p.status === "done" && p.projKind === "real")).sort((a, b) => b.createdAt - a.createdAt), [list, view]);
   const latest = useMemo(() => { const m = {}; for (const p of shown) if (!m[p.name]) m[p.name] = p.id; return m; }, [shown]);
   const real = (list || []).filter((p) => p.status === "done" && p.projKind === "real");
-  const sc = real.map(score).filter((x) => x != null);
+  const sc = real.map(fidelity).filter((x) => x != null);
   const sum = (f) => real.reduce((a, p) => a + (f(p) || 0), 0);
 
   return (
@@ -79,7 +82,9 @@ export default function Projects() {
         {shown.map((p) => { const m = p.metrics || {}, f = m.fidelity, s = score(p); const isOpen = open === p.id; const total = (p.steps || []).reduce((a, x) => a + (x.ms || 0), 0); const repo = IN_REPO[p.name]; return (
           <article key={p.id} className={`card pj-card ${p.status}`}>
             <div className="pj-main">
-              <Ring value={s} />
+              <div className="pj-ring"><Ring value={s} dashed={fidelity(p) == null && s != null} />
+                <span className="pj-ringcap" title={fidelity(p) != null ? "" : s != null ? L(T("مقارنة بصرية بسيطة بصفحة واحدة (استخراج أقدم). لا تُحسب في المتوسط.", "A simple single-page pixel check (older extraction). Not counted in the average.")) : L(T("لم تُقس هذه النسخة: استخراج قديم أو سريع بلا تقرير دقة.", "This copy was not measured: an old or quick extraction without a fidelity report."))}>
+                  {fidelity(p) != null ? L(T("دقة كاملة", "full report")) : s != null ? L(T("مقارنة بسيطة", "basic check")) : L(T("لم تُقس", "not measured"))}</span></div>
               <div className="pj-id">
                 <div className="row gap wrap"><b className="pj-name" dir="ltr">{p.name}</b>
                   <span className={`pj-tag ${p.projKind}`}>{p.projKind === "real" ? L(T("حقيقي", "Real")) : L(T("تجريبي", "Demo"))}</span>
