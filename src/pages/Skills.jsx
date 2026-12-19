@@ -86,7 +86,7 @@ export default function Skills() {
         <div className="vt-list">
           {CANDIDATES.map((c) => { const v = VERDICT[c.verdict] || VERDICT.review; return (
             <article key={c.id} className="vt-card">
-              <div className="vt-top"><b>{c.name}</b><span className="muted small">{c.repo}</span><span className="vt-v" style={{ color: v.c, background: v.bg }}>{L(v.n)}</span></div>
+              <div className="vt-top"><b>{c.name}</b>{c.adopted && <span className="vt-ad">{L(T("معتمدة ومربوطة", "Adopted & attached"))}</span>}<span className="muted small">{c.repo}</span><span className="vt-v" style={{ color: v.c, background: v.bg }}>{L(v.n)}</span></div>
               <p dir="auto">{L(c.summary)}</p>
               {c.findings?.length > 0 && <ul>{c.findings.map((f, i) => <li key={i} dir="auto">{L(f)}</li>)}</ul>}
               {c.use && <p className="small"><b>{L(T("القرار", "Decision"))}:</b> {L(c.use)}</p>}

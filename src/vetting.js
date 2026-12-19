@@ -3,24 +3,25 @@
 // obfuscation, credential access, hidden unicode, prompt-injection phrases) and then read by hand. Nothing was executed.
 // verdict: review | reject | conditional | accept
 const T = (ar, en) => ({ ar, en });
+// adopted: true means the text was copied into agent-skills/ (hash recorded in SOURCES.md) and attached to agents in data.js.
 export const CANDIDATES = [
-  { id: "binary-analysis-patterns", name: "binary-analysis-patterns", repo: "wshobson/agents · sickn33/agentic-awesome-skills", verdict: "accept",
+  { id: "binary-analysis-patterns", adopted: true, name: "binary-analysis-patterns", repo: "wshobson/agents · sickn33/agentic-awesome-skills", verdict: "accept",
     summary: T("نصوص مرجعية فقط: أنماط التجميع (x86-64 وARM) وتدفق التحكم وبنى البيانات وسكربتات Ghidra/IDA كأمثلة. قرأتُ النسختين كاملتين (SKILL.md و references/details.md).", "Reference text only: assembly patterns (x86-64, ARM), control flow, data structures, Ghidra/IDA scripting examples. Both copies read in full (SKILL.md and references/details.md)."),
     findings: [
       T("لا يوجد أي أمر شبكة أو تنفيذ أو تثبيت أو وصول إلى مفاتيح. الكتل البرمجية أمثلة تعليمية داخل Markdown.", "No network, execution, install or credential access. Code blocks are teaching examples inside Markdown."),
       T("لا أحرف مخفية ولا تعليقات HTML ولا عبارات تحاول توجيه الوكيل. نسخة sickn33 تضيف حدود تحليل (تحليل الملفات كبيانات خاملة وعدم التشغيل خارج بيئة معزولة).", "No hidden characters, HTML comments or phrases that steer the agent. The sickn33 copy adds analysis boundaries (treat files as inert data; run only in an isolated sandbox)."),
       T("وسم risk: critical في الواجهة الأمامية هو تصنيف ذاتي للموضوع، وليس سلوكًا في الملف.", "The 'risk: critical' front-matter tag is a self-label of the topic, not behaviour in the file."),
     ],
-    use: T("آمنة. أنسب نسخة هي نسخة wshobson لأنها مقسّمة ومتوافقة مع حجم المهارة. لم تُرفق بأي وكيل بعد، وتنتظر موافقتك.", "Safe. The wshobson copy fits best. Not attached to any agent yet; waiting for your approval.") },
+    use: T("معتمدة (بموافقتك). نُسخت نسخة wshobson إلى agent-skills/ وربطت بالمحلّل الثابت.", "Adopted (with your approval). The wshobson copy is in agent-skills/ and attached to the Static analyst.") },
 
-  { id: "clone-audit", name: "clone-audit", repo: "nexu-io/open-design (plugins/community/clone-audit-mrlv3nl4)", verdict: "accept",
+  { id: "clone-audit", adopted: true, name: "clone-audit", repo: "nexu-io/open-design (plugins/community/clone-audit-mrlv3nl4)", verdict: "accept",
     summary: T("مهارة نصية من 100 سطر تفحص نسخة الموقع: الأصول والخطوط، وسكربتات التتبع، وبقايا العلامة الأصلية واللغة، والـTODO، والروابط الخارجية. قرأتُ SKILL.md وملفي open-design.json وprovenance.json والمرجع.", "A 100-line text skill that audits a site copy: assets and fonts, tracking scripts, source-brand and language residue, TODOs, external links. Read SKILL.md, open-design.json, provenance.json and the reference."),
     findings: [
       T("لا سكربتات ولا اتصالات. الصلاحية الوحيدة المعلنة هي prompt:inject أي إضافة النص إلى التعليمات.", "No scripts and no connections. The only declared capability is prompt:inject (adds the text to the prompt)."),
       T("تنص المهارة نفسها على: لا تنفّذ شيفرة مشروع غير موثوقة ولا تثبّت حزمًا ولا تطلب الشبكة دون إذن.", "The skill itself says: do not run untrusted project code, install packages or use the network without authorization."),
       T("مصدرها مجتمعي (مؤلف مجهول)، لكن المحتوى كله مقروء ولا يحتوي ما يُقلق. الملف المرجعي مخرجات تدقيق قديمة لموقع آخر.", "Community-authored (unknown author), but all content is read and nothing concerning. The reference file is an old audit output for another site."),
     ],
-    use: T("آمنة ومفيدة مباشرة: تناسب خطوة التحقق في Gitobe (بقايا التتبع والعلامة في النسخة). أقترح اعتمادها لوكيل المدقق.", "Safe and directly useful for Gitobe's verify step (tracking and brand residue in copies). Recommended for the Checker agent.") },
+    use: T("معتمدة (بموافقتك) وربطت بالمدقق البصري ووكيل التحقق.", "Adopted (with your approval) and attached to the Visual Checker and the Verifier.") },
 
   { id: "trailmark-structural", name: "trailmark-structural", repo: "trailofbits/skills (plugins/trailmark)", verdict: "conditional",
     summary: T("يبني رسم بنية الشيفرة (hotspots وtaint وblast radius) عبر مكتبة trailmark. قرأتُ SKILL.md كاملًا (168 سطرًا). تحلل المصدر البرمجي وليس الملفات الثنائية.", "Builds a code-structure graph (hotspots, taint, blast radius) with the trailmark library. SKILL.md read in full (168 lines). It analyses source code, not binaries."),
@@ -40,6 +41,14 @@ export const CANDIDATES = [
       T("نصها يوجب أدوات غير موجودة عندنا (omowright و team mode debug-squad)، فلا فائدة من استنساخ تلك الأسطر.", "Its text mandates tools we do not have (omowright, debug-squad team mode), so those lines are dead weight."),
     ],
     use: T("المنهجية آمنة وتصلح للمدقق والمتتبع. نأخذ المراجع المنهجية فقط، لا dap.mjs ولا أي تثبيت، حتى تطلب ذلك.", "The method is safe and fits the Checker and Tracer. Take the methodology references only, no dap.mjs and no installs, until you ask.") },
+
+  { id: "protocol-reverse-engineering", adopted: true, name: "protocol-reverse-engineering", repo: "wshobson/agents (plugins/reverse-engineering)", verdict: "accept",
+    summary: T("البديل المناسب لـ protocol-reverse. قرأتُ SKILL.md (243 سطرًا) والمرجعين references/protocol-documentation.md و references/binary-encryption-analysis.md كاملة.", "The suitable replacement for protocol-reverse. SKILL.md (243 lines) and both references (protocol-documentation.md, binary-encryption-analysis.md) read in full."),
+    findings: [
+      T("توثيق عام لأدوات معروفة (Wireshark وtshark وtcpdump وmitmproxy وScapy وBoofuzz) مع قوالب توثيق ومحلّل Lua وتحليل إنتروبيا. لا اتصالات ولا إخفاء ولا عبارات تضغط على الوكيل.", "Generic documentation for well-known tools (Wireshark, tshark, tcpdump, mitmproxy, Scapy, Boofuzz) plus spec templates, a Lua dissector and entropy analysis. No connections, obfuscation or phrases pressuring the agent."),
+      T("أمثلة Scapy تعيد إرسال الحزم وBoofuzz يرسل مدخلات عشوائية إلى هدف: اختبار نشط يلزمه تفويض مكتوب. لا يُنفَّذ أي منها من Gitobe.", "The Scapy examples replay packets and Boofuzz sends fuzzed input to a target: active testing that needs written authorization. Gitobe runs none of it."),
+    ],
+    use: T("معتمدة كمرجع نصي. وبنينا فوقها محلّل Gitobe الداخلي (server/protocol.mjs) الذي يعمل على ما سجّله Gitobe فعلًا.", "Adopted as a text reference. Gitobe's own analyzer (server/protocol.mjs) is built on top and works on what Gitobe actually recorded.") },
 
   { id: "binary-ninja-reverse", name: "binary-ninja-reverse", repo: "zhaoxuya520/reverse-skill (+ fosdickio/binary_ninja_mcp)", verdict: "reject",
     summary: T("مهارة قصيرة تدير Binary Ninja عبر جسر MCP. قرأتُ SKILL.md كاملًا، وحزمة npm المنشورة binary-ninja-mcp@1.0.0 كاملة (client وindex وtools)، وفحصتُ إضافة Binary Ninja.", "A short skill driving Binary Ninja through an MCP bridge. SKILL.md read in full, the published npm package binary-ninja-mcp@1.0.0 read in full (client, index, tools), and the Binary Ninja plugin scanned."),

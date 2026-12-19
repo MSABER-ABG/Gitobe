@@ -8,6 +8,7 @@ import Outputs from "./pages/Outputs.jsx";
 import Network from "./pages/Network.jsx";
 import Guide from "./pages/Guide.jsx";
 import Skills from "./pages/Skills.jsx";
+import Projects from "./pages/Projects.jsx";
 
 // Hash routes: #/ (run) · #/outputs · #/network (process path + agent network) · #/guide/<tab> (all reference pages)
 const GUIDE_TABS = ["about", "pipeline", "team", "architect", "verify", "arch", "start"];
@@ -15,12 +16,14 @@ const NAV = [
   ["/guide", "home", "nav.guide"],
   ["/", "play", "nav.run"],
   ["/outputs", "layers", "nav.outputs"],
+  ["/projects", "box", "nav.projects"],
   ["/network", "team", "nav.flow"],
   ["/skills", "tool", "nav.skills"],
 ];
 function resolve(route) {
   if (route === "/network") return { Page: Network, active: "/network" };
   if (route === "/outputs") return { Page: Outputs, active: "/outputs" };
+  if (route === "/projects") return { Page: Projects, active: "/projects" };
   if (route === "/skills") return { Page: Skills, active: "/skills" };
   const seg = route.startsWith("/guide") ? route.split("/")[2] : route.replace(/^\//, "");
   if (route.startsWith("/guide") || GUIDE_TABS.includes(seg)) return { Page: Guide, props: { tab: GUIDE_TABS.includes(seg) ? seg : "about" }, active: "/guide" };

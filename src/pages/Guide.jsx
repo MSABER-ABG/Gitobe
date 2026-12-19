@@ -11,7 +11,7 @@ import Start from "./Start.jsx";
 const T = (ar, en) => ({ ar, en });
 // The seven reference pages that used to fill the sidebar now live as tabs of one page.
 export const TABS = [
-  ["about", T("نظرة عامة", "Overview"), Home],
+  ["about", T("الرئيسية", "Home"), Home],
   ["pipeline", T("المراحل والبوابات", "Phases & gates"), Pipeline],
   ["team", T("فريق الوكلاء", "Agent team"), Team],
   ["architect", T("المعماري", "Architect"), Architect],

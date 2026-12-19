@@ -1,0 +1,933 @@
+{
+ "host": "aitutor-admin.abg-mynd.com",
+ "summary": {
+  "REST/JSON": 73
+ },
+ "http": [
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/system/api/v1/platform-features",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 324,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /assets/i18n/translation_en.json",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 95980,
+   "reqBody": null,
+   "detail": {
+    "pagination": [
+     "Total",
+     "Next"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/aitutor-api.abg-mynd.com/notification-service/api/in-app/count #a66b23c2bb",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 136,
+   "reqBody": "json",
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/sc/api/user/get-user-profile",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 240,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/sc/api/user/get-password-policy",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 419,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/ace-common/api/languages/enabled",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 202,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/ace-common/api/portals/default-language/current",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 98,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/ace-common/api/security/screen",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 6801,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/learner/api/v1/reports/admin/counts",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 94,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/instructor/api/v1/reports/admin/counts",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 79,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/course/api/v1/reports/admin/counts",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 92,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/learner/api/v1/reports/admin/learners-per-school",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 269,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/chat/api/v1/dashboard/admin",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 3960,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/ace-common/api/menus/portal-order/current-user",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 585,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/ace-common/api/menus",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 13952,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/program/api/schools?page=0&size=100",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 4741,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/program/api/programs?page=0&size=2000",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2013,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/course/api/v1/cohorts?page=0&size=2000",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 8875,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/course/api/v1/courses/all",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 43695,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/instructor/api/instructors?page=0&size=100",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 7725,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/program/api/schools/all",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 4432,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/learner/api/learners?page=0&size=100",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 5247,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/assessment/api/v1/game-content/all",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 7043,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/chat/api/out-of-scope",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 79142,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/chat/api/noise-dictionary/category/all",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 174,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/chat/api/noise-dictionary",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 600,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/chat/chat/api/v1/language/active",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2951,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/avatar/api/v1/avatar",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2018,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/assessment/api/v1/assessments/admin/list-summary",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 70780,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/course/api/v1/cohort-learners/cohort/019f8adc-3680-7512-8b19-0ff58ec39908",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 58,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/course/api/v1/cohort-learners/cohort/019f8adb-aa57-7cac-9dea-01050a360f87",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 1273,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/course/api/v1/cohort-learners/cohort/019dbaaa-c4e7-7faa-b5a9-eef155a33e09",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 58,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/course/api/v1/cohort-learners/cohort/019dbac9-1815-78d2-8ad7-517dae5cd691",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 58,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/course/api/v1/cohort-learners/cohort/019df324-6d10-7d5c-a958-83a3b99c5e5d",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 422,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/course/api/v1/cohort-learners/cohort/019e6b00-79c6-71de-ba5a-2119022b4f68",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 58,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/course/api/v1/courses/class/019f8adb-aa57-7cac-9dea-01050a360f87/learner/33805d83-9339-4eb9-a43c-3a2133c684c3/enrollment-status",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 993,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/course/api/v1/courses/class/019f8adb-aa57-7cac-9dea-01050a360f87/learner/1e38ae7b-e731-425b-85da-66c3dd0a1196/enrollment-status",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 994,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/course/api/v1/courses/class/019f8adb-aa57-7cac-9dea-01050a360f87/learner/5b4c9ca5-151b-420a-bbaa-aa273d35e83d/enrollment-status",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 994,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/system/api/v1/system-configuration/all",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 1039,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/ace-common/api/menus?applyAccessRules=false&filterByPortal=true",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 19678,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/chat/api/noise-dictionary/logs",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 199880,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/chat/api/v1/user-experience?page=0&size=50",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 403,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/avatar/api/v1/language/all",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2447,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/system/api/v1/terms?activeOnly=false",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 639,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/system/api/v1/subjects",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 454,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/system/api/v1/faq-categories",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 381,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/system/api/v1/faqs/all",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 24156,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/system/api/v1/faq-categories/all",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 729,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/program/api/program-stages?page=0&size=2000",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2772,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/program/api/subjects?page=0&size=2000",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 7944,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/program/api/topics?page=0&size=2000",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 33003,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/program/api/lessons?page=0&size=2000",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 86244,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/program/api/learning-objectives?page=0&size=2000",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 33499,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/program/api/programs?page=0&size=100",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2011,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/program/api/program-stages?page=0&size=100",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2770,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/learner/api/program-enrollments?page=0&size=100",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 4268,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/instructor/api/instructors?page=0&size=1000",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 7727,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/assessment/api/v1/assessments/all",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 68129,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/assessment/api/v1/learner-assessment-results/admin/exams/discrepancies",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 9105,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/instructor/api/v1/guidance/all",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2429,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/aitutor-api.abg-mynd.com/sc/api/role/get-count?skip=0&limit=10",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 14,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/sc/api/role/get-access-filter",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 305,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/aitutor-api.abg-mynd.com/sc/api/role/get-roles?skip=0&limit=10",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2768,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/aitutor-api.abg-mynd.com/sc/api/role/get-roles?skip=0&limit=0 #d751713988",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 12690,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/ace-common/api/user-groups",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 52,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/sc/api/user/get-unMappedCompany",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 87,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/sc/api/authority/isAddUserAllowed",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 16,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/aitutor-api.abg-mynd.com/sc/api/user/get-user-profile-list #d751713988",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 14,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/sc/api/role/get-roles-list",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 3016,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/sc/api/authority/isAddRoleAllowed",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 16,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/sc/api/role/undefined/get-role/false",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 6418,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/aitutor-api.abg-mynd.com/sc/api/user/list?skip=0&limit=1000 #d751713988",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 37571,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/aitutor-api.abg-mynd.com/ace-common/api/smtp-configuration",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 1736,
+   "reqBody": null,
+   "detail": {
+    "envelope": "data"
+   },
+   "notes": []
+  }
+ ],
+ "websockets": []
+}

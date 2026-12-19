@@ -11,6 +11,7 @@ import { chromium } from "playwright-core";
 import { PNG } from "pngjs";
 import { RUNS, saveJob, loadJob, learning, recordRun } from "./store.mjs";
 import { makeHandler, apiKey } from "./mirror-handler.mjs";
+import { analyzeProtocols } from "./protocol.mjs";
 import { UNSAFE_LINK, anonymizeOut, DEMO_EMAIL, FAKE_ID, fidelityReport, pathKey, motionProbe, buildBackend, tileReport, exploreNav, featureScan } from "./extras.mjs";
 import { craftBin, craftSession, collect } from "./craft.mjs";
 import { profileDir, hasSession, isLoginOpen, openRealChrome } from "./sessions.mjs";
@@ -102,6 +103,10 @@ async function takeSnapHtml(page) {
 async function capturePage(br, url, { settleMs, recordApi, ctx, save, challengeWaitMs = 25000, onWait, explore = 0, onFound }) {
   const page = await br.newPage({ viewport: { width: 1280, height: 800 }, userAgent: UA });
   let docHtml = null; const docs = []; const origin = new URL(url).origin;
+  if (recordApi) page.on("websocket", (ws) => {
+    const url = ws.url(); const push = (dir) => (e) => { const L = (ctx.wsFrames ||= []); if (L.length >= 600) return; const raw = typeof e.payload === "string" ? Buffer.from(e.payload) : e.payload; L.push({ url, dir, op: typeof e.payload === "string" ? "text" : "binary", data: Buffer.from(raw).subarray(0, 2048).toString("base64") }); };
+    ws.on("framereceived", push("in")); ws.on("framesent", push("out"));
+  });
   page.on("response", async (r) => {
     try {
       const req = r.request(), u = r.url(), rt = req.resourceType();
@@ -389,6 +394,7 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
         for (const [p, f] of Object.entries(F)) { if (!f) continue; md.push(`## ${p}  —  ${f.title || ""}`, f.headings.length ? "**العناوين:** " + f.headings.join(" · ") : "", f.nav.length ? "**القائمة:** " + f.nav.join(" · ") : "", f.buttons.length ? "**الأزرار:** " + f.buttons.join(" · ") : "", f.inputs.length ? "**الحقول:** " + f.inputs.join(" · ") : "", ...f.tables.map((t) => "**جدول:** " + t.join(" | ")), f.charts ? `**رسوم/كانفاس:** ${f.charts}` : "", f.cards.length ? "**بطاقات:** " + f.cards.join(" · ") : "", ""); }
         writeFileSync(join(out, "FEATURES.md"), md.filter((x) => x !== "").join("\n")); writeFileSync(join(out, "capture", "features.json"), JSON.stringify(F, null, 1));
       } catch { /* optional */ }
+      try { const pr = analyzeProtocols(ctx, out, { host: base.hostname }); log(job, `البروتوكولات: ${Object.entries(pr.protocols).map(([k, v]) => k + " ×" + v).join(" · ") || "—"}${pr.websockets ? " · WebSocket ×" + pr.websockets : ""}`); } catch (e) { log(job, "protocols: " + String(e.message).slice(0, 80)); }
       try { ctx.backend = buildBackend(ctx, out, { host: base.hostname }); log(job, `الواجهة الخلفية المرصودة: ${ctx.backend.endpoints} نقطة · ${ctx.backend.hosts} مضيف · ${ctx.backend.graphqlOps} عملية GraphQL`); } catch (e) { log(job, "backend: " + String(e.message).slice(0, 100)); }
       writeFileSync(join(out, "README.md"), `# نسخة محلية من ${base.hostname}\n\n\`\`\`\nnode serve.mjs\n\`\`\`\nثم افتح http://localhost:8080\n\nردود الـ API المسجّلة تُعاد من capture/api.json؛ أي طلب غير مسجّل يمرَّر للموقع الأصلي. الخادم الأصلي لا يُنسخ.\n`);
       if (useSession) {

@@ -48,6 +48,10 @@ export const SKILLS = [
   { id: "g-readable", source: "gitobe", covers: ["js", "web"], name: { ar: "تنسيق الشيفرة المصغّرة", en: "Un-minify to readable code" }, desc: { ar: "يعيد طباعة JS وCSS بتنسيق مقروء عند غياب source maps.", en: "Re-prints JS and CSS in a readable layout when source maps are absent." } },
   { id: "g-maps", source: "gitobe", covers: ["js", "web"], name: { ar: "استعادة الشيفرة من source maps", en: "Source-map recovery" }, desc: { ar: "يستعيد الملفات الأصلية من sourcesContent عند وجود الخرائط.", en: "Recovers original files from sourcesContent when maps exist." } },
   { id: "g-evolve", source: "gitobe", covers: ["*"], name: { ar: "سجل التعلّم والتطور", en: "Learning ledger & evolution" }, desc: { ar: "يسجّل نتائج كل تشغيل ويقترح ترقيات لإعدادات الوكلاء تُطبَّق بموافقة مدير المشروع.", en: "Records every run and proposes agent upgrades applied with the project manager's approval." } },
+  { id: "binary-analysis-patterns", source: "skill", covers: ["native", "firmware"], name: { ar: "أنماط تحليل الثنائيات", en: "Binary analysis patterns" }, desc: { ar: "مرجع نصي معتمد بعد قراءة كاملة: أنماط التجميع (x86-64/ARM) وتدفق التحكم وبنى البيانات وسكربتات Ghidra/IDA. المصدر: wshobson/agents.", en: "Reviewed text reference: assembly patterns (x86-64/ARM), control flow, data structures, Ghidra/IDA scripting. Source: wshobson/agents." } },
+  { id: "protocol-reverse-engineering", source: "skill", covers: ["*"], name: { ar: "هندسة عكسية للبروتوكولات", en: "Protocol reverse engineering" }, desc: { ar: "مرجع نصي معتمد بعد قراءة كاملة: التقاط الحركة وتحليلها وتوثيق البروتوكولات المخصصة وتحليل الإنتروبيا والتشفير. المصدر: wshobson/agents.", en: "Reviewed text reference: capturing and analysing traffic, documenting custom protocols, entropy and encryption analysis. Source: wshobson/agents." } },
+  { id: "clone-audit", source: "skill", covers: ["web"], name: { ar: "تدقيق النسخ", en: "Clone audit" }, desc: { ar: "مهارة نصية معتمدة بعد قراءة كاملة: تفحص النسخة بحثًا عن بقايا التتبع والعلامة الأصلية والـTODO والروابط الخارجية. المصدر: nexu-io/open-design.", en: "Reviewed text skill: audits a copy for tracking, source-brand residue, TODOs and external links. Source: nexu-io/open-design." } },
+  { id: "g-protocol", source: "gitobe", covers: ["web", "js"], name: { ar: "محلّل البروتوكولات", en: "Protocol analyzer" }, desc: { ar: "أداة Gitobe الداخلية: تصنّف كل رد مسجّل (REST وGraphQL وgRPC-Web وProtobuf وJSON-RPC وSSE وثنائي) وتفكّ protobuf بلا ملف proto وتحلل إطارات WebSocket. تعمل محليًا بلا اتصال.", en: "Gitobe's in-house tool: classifies every recorded response (REST, GraphQL, gRPC-Web, Protobuf, JSON-RPC, SSE, binary), decodes protobuf without a .proto and analyses WebSocket frames. Runs locally, no network." } },
 ];
 
 export const TARGETS = [
@@ -91,7 +95,7 @@ export const AGENTS = [
     outputs: [{ ar: "بيئة معزولة", en: "Isolated environment" }, { ar: "تقرير الجاهزية", en: "Readiness report" }, { ar: "لقطة أساس", en: "Baseline snapshot" }] },
   { id: "static", team: "analysis", icon: "cpu", name: { ar: "محلل ساكن", en: "Static Analyst" }, phases: [3], handoff: "runtime",
     role: { ar: "يرسم خريطة الهدف: المكوّنات ونقاط الدخول والاستيراد والتصدير والسلاسل النصية وبنية الاستدعاء.", en: "Maps the target: components, entry points, imports and exports, strings and call structure." },
-    skills: ["rea-mcp", "hopper", "ghidra", "ida"],
+    skills: ["rea-mcp", "hopper", "ghidra", "ida", "binary-analysis-patterns", "protocol-reverse-engineering", "g-protocol"],
     outputs: [{ ar: "جرد المكونات", en: "Component inventory" }, { ar: "خريطة الاستدعاء", en: "Call map" }, { ar: "فهرس الأصول", en: "Asset index" }] },
   { id: "runtime", team: "analysis", icon: "live", name: { ar: "محلل التشغيل", en: "Runtime Analyst" }, phases: [4], handoff: "tracer",
     role: { ar: "يراقب السلوك أثناء التشغيل: الطلبات الشبكية والملفات والبروتوكولات، دون المساس ببيانات حية.", en: "Observes behaviour at run time: network requests, files and protocols, without touching live data." },
@@ -99,7 +103,7 @@ export const AGENTS = [
     outputs: [{ ar: "تسجيل التشغيل", en: "Run recording" }, { ar: "عقود API والبروتوكول", en: "API and protocol contracts" }, { ar: "مخطط الحالات", en: "State diagram" }] },
   { id: "tracer", team: "analysis", icon: "target", name: { ar: "متتبع الميزات", en: "Feature Tracer" }, phases: [5], handoff: "reconstructor",
     role: { ar: "يربط كل ميزة بالكود المسؤول عنها ويكتب فرضية وسجل أدلة لكل ميزة مع درجة الثقة.", en: "Ties every feature to the code responsible for it and writes a hypothesis and evidence log with a confidence level." },
-    skills: ["rea-mcp", "evidence-ledger"],
+    skills: ["rea-mcp", "evidence-ledger", "protocol-reverse-engineering", "g-protocol"],
     outputs: [{ ar: "مصفوفة الميزة ↔ الكود", en: "Feature ↔ code matrix" }, { ar: "سجل أدلة بدرجات ثقة", en: "Evidence log with confidence" }, { ar: "قائمة «غير محدد»", en: "“Undetermined” list" }] },
 
   { id: "reconstructor", team: "build", icon: "code", name: { ar: "معيد بناء السورس", en: "Source Reconstructor" }, phases: [6], handoff: "specwriter",
@@ -117,7 +121,7 @@ export const AGENTS = [
 
   { id: "verifier", team: "quality", icon: "flask", name: { ar: "مُتحقق التطابق", en: "Parity Verifier" }, phases: [9], handoff: "documenter",
     role: { ar: "يقارن النسخة المُعاد توليدها بالأصل في اختبارات تفاضلية ويحسب نسبة التطابق.", en: "Compares the regenerated program with the original in differential tests and computes the parity rate." },
-    skills: ["difftest"],
+    skills: ["difftest", "clone-audit"],
     outputs: [{ ar: "تقرير التطابق", en: "Parity report" }, { ar: "اختلافات مبرَّرة", en: "Justified differences" }, { ar: "حكم القبول", en: "Acceptance verdict" }] },
   { id: "auditor", team: "quality", icon: "eye", name: { ar: "مراجع الأدلة", en: "Evidence Auditor" }, phases: [3, 4, 5, 6, 7, 8, 9], handoff: "coordinator",
     role: { ar: "يراجع كل استنتاج: بلا دليل لا يُقبل. يرفض الادعاءات غير المسندة ويعيدها لصاحبها.", en: "Reviews every conclusion: without evidence it is not accepted. Rejects unsupported claims and sends them back." },
@@ -130,13 +134,13 @@ export const AGENTS = [
   // Added from Craft Anything's workflow and Gitobe's own engine
   { id: "capturer", team: "analysis", icon: "live", name: { ar: "وكيل الالتقاط بالمتصفح", en: "Browser Capture Agent" }, phases: [3, 4], handoff: "static",
     role: { ar: "يفتح الموقع بمتصفح حقيقي، يحمّل كل أصوله، يسجّل طلبات الـ API ولقطات الشاشة بثلاثة عروض، ويستخرج رموز التصميم.", en: "Opens the site in a real browser, saves every asset, records API calls and screenshots at three widths, and extracts design tokens." },
-    skills: ["g-browser", "g-replay", "craft-web", "craft-cleanroom"], outputs: [{ ar: "أصول الموقع", en: "Site assets" }, { ar: "ردود API مسجّلة", en: "Recorded API responses" }, { ar: "لقطات الأصل", en: "Original screenshots" }] },
+    skills: ["g-browser", "g-replay", "craft-web", "craft-cleanroom", "g-protocol"], outputs: [{ ar: "أصول الموقع", en: "Site assets" }, { ar: "ردود API مسجّلة", en: "Recorded API responses" }, { ar: "لقطات الأصل", en: "Original screenshots" }] },
   { id: "craftengine", team: "analysis", icon: "terminal", name: { ar: "محرك Craft Anything", en: "Craft Anything Engine" }, phases: [3, 4, 5], handoff: "static",
     role: { ar: "يشغّل أدوات Craft Anything الحقيقية في جلسة MCP واحدة: فتح الموقع، التقاط التصميم والتخطيط، تحليل JavaScript، وخريطة الوحدات.", en: "Runs the real Craft Anything tools in one MCP session: open the site, capture design and layout, analyse JavaScript and map modules." },
     skills: ["craft-web", "craft-js", "craft-core", "craft-cli", "craft-cleanroom"], outputs: [{ ar: "تحليل JS", en: "JS analysis" }, { ar: "التقاط التصميم", en: "Design capture" }, { ar: "خريطة الوحدات", en: "Module graph" }] },
   { id: "checker", team: "quality", icon: "eye", name: { ar: "المدقق البصري", en: "Visual Checker" }, phases: [8, 9], handoff: "verifier",
     role: { ar: "يشغّل النسخة المعاد بناؤها ويقارنها بالأصل بكسلاً ببكسل عند ثلاثة عروض، ويرصد الطلبات التي ما زالت تعتمد على الموقع الأصلي.", en: "Runs the rebuilt copy and compares it with the original pixel by pixel at three widths, and flags requests still depending on the original site." },
-    skills: ["g-visual", "craft-app", "craft-web"], outputs: [{ ar: "نسب المطابقة", en: "Match scores" }, { ar: "لقطات النسخة", en: "Copy screenshots" }] },
+    skills: ["g-visual", "craft-app", "craft-web", "clone-audit"], outputs: [{ ar: "نسب المطابقة", en: "Match scores" }, { ar: "لقطات النسخة", en: "Copy screenshots" }] },
   { id: "manager", team: "command", icon: "star", name: { ar: "مدير المشروع", en: "Project Manager" }, phases: "all", handoff: "coordinator",
     role: { ar: "صاحب القرار: يوافق أو يرفض اقتراحات إكمال الشيفرة وترقيات الوكلاء قبل تنفيذها.", en: "The decision maker: approves or rejects code-completion suggestions and agent upgrades before they run." },
     skills: ["evidence-ledger", "craft-core"], outputs: [{ ar: "قرارات الموافقة", en: "Approval decisions" }] },

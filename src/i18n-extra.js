@@ -5,7 +5,7 @@ export const EXTRA = {
     "run.go": "ابدأ", "run.legal": "بالضغط تؤكد أن الاستخدام قانوني ولمشروع تملكه أو مصرّح لك بفحصه (صفحات عامة فقط).", "run.dl": "تحميل المشروع (ZIP)",
     "ag.compliance": "مسؤول الامتثال", "ag.triage": "محلل الفرز", "ag.toolsmith": "صانع الأدوات", "ag.static": "المحلل الساكن", "ag.tracer": "متتبع الميزات",
     "ag.specwriter": "كاتب المواصفة", "ag.builder": "المُنشئ", "ag.verifier": "المتحقق", "ag.documenter": "موثّق التسليم",
-    "nav.run": "تشغيل RE", "nav.skills": "المهارات والأدوات", "nav.toggle": "فتح/إغلاق القائمة", "nav.arch": "المعمارية والأدوات",
+    "nav.run": "تشغيل RE", "nav.skills": "المهارات والأدوات", "nav.projects": "المشاريع المستخرجة", "nav.toggle": "فتح/إغلاق القائمة", "nav.arch": "المعمارية والأدوات",
     
     "run.env": "جاهزية الجهاز", "run.node": "إصدار Node", "run.nodeBad": "أقدم من المطلوب لـ REA (24.22.1 أو أحدث). الموقع يعمل، لكن تشغيل REA لمسارات التطبيقات قد يفشل.",
     "run.nodeOk": "مناسب لـ REA", "run.noApi": "الخادم المحلي غير متاح. شغّل المشروع بـ npm run dev (الوضع الحي المنشور لا يملك خادماً للتنفيذ).",
@@ -37,7 +37,7 @@ export const EXTRA = {
     "run.go": "Start", "run.legal": "By pressing you confirm lawful use on a project you own or may examine (public pages only).", "run.dl": "Download project (ZIP)",
     "ag.compliance": "Compliance Officer", "ag.triage": "Triage Analyst", "ag.toolsmith": "Toolsmith", "ag.static": "Static Analyst", "ag.tracer": "Feature Tracer",
     "ag.specwriter": "Spec Writer", "ag.builder": "Builder", "ag.verifier": "Verifier", "ag.documenter": "Documenter",
-    "nav.run": "Run RE", "nav.skills": "Skills & tools", "nav.toggle": "Toggle menu", "nav.arch": "Architecture & tools",
+    "nav.run": "Run RE", "nav.skills": "Skills & tools", "nav.projects": "Extracted projects", "nav.toggle": "Toggle menu", "nav.arch": "Architecture & tools",
     
     "run.env": "Machine readiness", "run.node": "Node version", "run.nodeBad": "Older than REA requires (24.22.1 or newer). The site works, but REA app analysis may fail.",
     "run.nodeOk": "Suitable for REA", "run.noApi": "The local server is unavailable. Start the project with npm run dev (a deployed live page has no execution server).",
