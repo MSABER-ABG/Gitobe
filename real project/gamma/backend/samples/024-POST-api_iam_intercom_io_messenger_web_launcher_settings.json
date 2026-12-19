@@ -1,0 +1,24 @@
+{
+ "method": "POST",
+ "host": "api-iam.intercom.io",
+ "path": "/messenger/web/launcher_settings",
+ "requestSample": "app_id=ihnzqaok&v=3&g=2b657b81d990b36d72419e0b1b04b27cebdc765e&s=bc79ef15-6395-495e-9aa6-635bd1277c20&r=&platform=web&installation_type=js-snippet&installation_version=undefined&Idempotency-Key=7de41f75762e068c&internal=&is_intersection_booted=false&page_title=Gamma&user_active_company_id=dlezysmfmgg7ql0&user_data=%7B%22email%22%3A%22demo.user0%40example.test%22%2C%22user_id%22%3A%22de0de0de0de0de0de0de0de0de0de0de%22%2C%22user_hash%22%3A%22cec03cce3da9705f40a60e2ff24618cc2e72c1c7896b69eda6194ec53a793c3d%22%2C%22anonymous_id%22%3A%2213dc039c-7e39-42ad-ba37-70c2248b7aac%22%7D&referer=https%3A%2F%2Fgamma.app%2Fdocs%2",
+ "response": {
+  "alignment": "right",
+  "color": "#0540aD",
+  "color_dark": "#538efb",
+  "has_required_features": true,
+  "horizontal_padding": 20,
+  "instant_boot_enabled": true,
+  "launcher_logo_url": null,
+  "launcher_logo_dark_url": null,
+  "messenger_layout": "widget",
+  "messenger_mode_switcher_enabled": false,
+  "secondary_color": "#002253",
+  "secondary_color_dark": "#002253",
+  "show_launcher": false,
+  "theme_mode": "light",
+  "updated_at": 1797657240,
+  "vertical_padding": 20
+ }
+}

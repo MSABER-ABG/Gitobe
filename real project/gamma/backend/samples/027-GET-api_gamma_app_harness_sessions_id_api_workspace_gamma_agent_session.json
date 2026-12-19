@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "api.gamma.app",
+ "path": "/harness-sessions/{id}/api/workspace/gamma-agent/session",
+ "response": {
+  "error": "Invalid session storage path: path must identify a file or directory"
+ }
+}

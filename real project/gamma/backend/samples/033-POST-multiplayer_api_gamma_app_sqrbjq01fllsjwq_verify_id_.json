@@ -1,0 +1,13 @@
+{
+ "method": "POST",
+ "host": "multiplayer.api.gamma.app",
+ "path": "/sqrbjq01fllsjwq/verify/{id}",
+ "requestSample": "{\"clientCount\":5,\"totalCount\":4785}",
+ "response": {
+  "lastKnownItem": {},
+  "itemSummary": {
+   "clientCount": 5,
+   "totalCount": 4785
+  }
+ }
+}

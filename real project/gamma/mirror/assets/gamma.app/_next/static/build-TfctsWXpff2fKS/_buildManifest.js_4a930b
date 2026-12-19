@@ -1,0 +1,1599 @@
+self.__BUILD_MANIFEST = {
+  "/": [
+    "static/immutable/chunks/0lcowzh_jz3k7.js"
+  ],
+  "/404": [
+    "static/immutable/chunks/0a5vujackxzx5.js"
+  ],
+  "/500": [
+    "static/immutable/chunks/03dgu-yxht5nb.js"
+  ],
+  "/__challenge": [
+    "static/immutable/chunks/0hz9cxgwp8h1-.js"
+  ],
+  "/_app.sites": [
+    "static/immutable/chunks/2c4nsbnf-m9rw.js"
+  ],
+  "/_error": [
+    "static/immutable/chunks/15ocvdqp-81ob.js"
+  ],
+  "/_offline": [
+    "static/immutable/chunks/33mv1ixv1vusp.js"
+  ],
+  "/add-password": [
+    "static/immutable/chunks/1i12rj20r3kp0.js"
+  ],
+  "/admin/ai-images": [
+    "static/immutable/chunks/1jz212sk-t99l.js"
+  ],
+  "/admin/ai-images/evals": [
+    "static/immutable/chunks/1r2dt_let4f7y.js"
+  ],
+  "/admin/ai-images/evals/[id]": [
+    "static/immutable/chunks/3_raj3-bd0do_.js"
+  ],
+  "/admin/ai-images/evals/new": [
+    "static/immutable/chunks/31036e-fkgks_.js"
+  ],
+  "/admin/ai-images/trials": [
+    "static/immutable/chunks/3cn44tg8xjl5z.js"
+  ],
+  "/admin/ai-images/trials/[id]": [
+    "static/immutable/chunks/0oo__rkulcwve.js"
+  ],
+  "/admin/ai-images/trials/new": [
+    "static/immutable/chunks/3qmzcq0lj1x7_.js"
+  ],
+  "/admin/gml-sandbox": [
+    "static/immutable/chunks/0piwuj1so6c8-.js"
+  ],
+  "/admin/render-generation": [
+    "static/immutable/chunks/0ejs0ts6zz5hi.js"
+  ],
+  "/admin/template-library": [
+    "static/immutable/chunks/1la5n-2e2yajt.js"
+  ],
+  "/admin/template-library/screenshots": [
+    "static/immutable/chunks/346gr6dzvy665.js"
+  ],
+  "/agents": [
+    "static/immutable/chunks/19b2og29q0wts.js"
+  ],
+  "/aurora": [
+    "static/immutable/chunks/0bfmu7-j3ba47.js"
+  ],
+  "/aurora/[docId]": [
+    "static/immutable/chunks/3g9bygb9g1s6c.js"
+  ],
+  "/aurora/generate": [
+    "static/immutable/chunks/3zxwmjgowpq6u.js"
+  ],
+  "/auth-success": [
+    "static/immutable/chunks/2gj9wt0-dj_0j.js"
+  ],
+  "/auth/done": [
+    "static/immutable/chunks/3g441555hw8-c.js"
+  ],
+  "/auth/error": [
+    "static/immutable/chunks/29_lljbtd715z.js"
+  ],
+  "/auth/workspace-redirect": [
+    "static/immutable/chunks/11wu5ilx2haej.js"
+  ],
+  "/brand/[[...path]]": [
+    "static/immutable/chunks/3amdolyv1h6cl.js"
+  ],
+  "/browser-activity/drive-html": [
+    "static/immutable/chunks/2vuwas9a1c67-.js"
+  ],
+  "/browser-activity/gml-render": [
+    "static/immutable/chunks/3-4k0yzn6808b.js"
+  ],
+  "/browser-activity/html": [
+    "static/immutable/chunks/3pu4nbm1r3wj_.js"
+  ],
+  "/browser-activity/render-html": [
+    "static/immutable/chunks/31w1i05_-niu7.js"
+  ],
+  "/checkout/error": [
+    "static/immutable/chunks/0nnn7rodj6-qp.js"
+  ],
+  "/checkout/success": [
+    "static/immutable/chunks/2yfm5vbmwxrfe.js"
+  ],
+  "/confirm-email-change": [
+    "static/immutable/chunks/1wh9km7_m90ca.js"
+  ],
+  "/contact-sales": [
+    "static/immutable/chunks/231--blz99og4.js"
+  ],
+  "/create": [
+    "static/immutable/chunks/45a0474g4_a6c.js"
+  ],
+  "/create/from-template": [
+    "static/immutable/chunks/2whkdaey1lh1b.js"
+  ],
+  "/create/generate": [
+    "static/immutable/chunks/0gao07ayabv9h.js"
+  ],
+  "/create/generate-v3": [
+    "static/immutable/chunks/41-2os5mzl51l.js"
+  ],
+  "/create/generate/[id]": [
+    "static/immutable/chunks/1qmb5zpm8xlr_.js"
+  ],
+  "/create/import": [
+    "static/immutable/chunks/1fiuf8ule4782.js"
+  ],
+  "/create/import-ppt/[id]": [
+    "static/immutable/chunks/1d9r52t_faj6j.js"
+  ],
+  "/create/paste": [
+    "static/immutable/chunks/3ipv4ub19u9ap.js"
+  ],
+  "/create/studio": [
+    "static/immutable/chunks/1wr30sdejkx3f.js"
+  ],
+  "/create/studio/[id]": [
+    "static/immutable/chunks/351vbl8wvz5qc.js"
+  ],
+  "/demo/[docId]": [
+    "static/immutable/chunks/2efppb1how8k0.js"
+  ],
+  "/design/[sessionId]": [
+    "static/immutable/chunks/1ntagd_7aoia0.js"
+  ],
+  "/docs-robot/[docId]": [
+    "static/immutable/chunks/19y69k60n4ivr.js"
+  ],
+  "/docs/[docId]": [
+    "static/immutable/chunks/1oy6ii3gfzdc6.js"
+  ],
+  "/docs/[docId]/brand-eval": [
+    "static/immutable/chunks/2u3r00iyt5mm_.js"
+  ],
+  "/docs/[docId]/snapshots": [
+    "static/immutable/chunks/2df5plkv0dh2a.js"
+  ],
+  "/docs/doc-viewer": [
+    "static/immutable/chunks/0lr-1mgaxz24d.js"
+  ],
+  "/docs/presenter/[docId]": [
+    "static/immutable/chunks/2u_n54ryc611e.js"
+  ],
+  "/docs/screenshot": [
+    "static/immutable/chunks/1nemo0pftx7no.js"
+  ],
+  "/editor-frame": [
+    "static/immutable/chunks/0ym3r8923imzi.js"
+  ],
+  "/embed/[docId]": [
+    "static/immutable/chunks/2cjzt25a4uq0a.js"
+  ],
+  "/example/[docId]": [
+    "static/immutable/chunks/1aeailqey7i_h.js"
+  ],
+  "/external-link": [
+    "static/immutable/chunks/1jpar2x28hhfd.js"
+  ],
+  "/feedback": [
+    "static/immutable/chunks/3ju8v9qngej4x.js"
+  ],
+  "/forgot": [
+    "static/immutable/chunks/2_az911qsoxgg.js"
+  ],
+  "/generate-v3/[id]": [
+    "static/immutable/chunks/0irx50g1q6g6-.js"
+  ],
+  "/generate/[id]": [
+    "static/immutable/chunks/2bfa66lo8k4jl.js"
+  ],
+  "/generations-robot/[generationId]": [
+    "static/immutable/chunks/0zy199fhuijuu.js"
+  ],
+  "/generations/[generationId]": [
+    "static/immutable/chunks/2tr0dhwa24xyu.js"
+  ],
+  "/invitations/docs/[docId]": [
+    "static/immutable/chunks/26ilgr9nu1u8q.js"
+  ],
+  "/invitations/workspaces/[workspaceId]": [
+    "static/immutable/chunks/1laza92sayuem.js"
+  ],
+  "/login-as": [
+    "static/immutable/chunks/2x-hu813fa53u.js"
+  ],
+  "/marketing/[locale]": [
+    "static/immutable/chunks/0_l55iilqccdz.js"
+  ],
+  "/marketing/[locale]/formats-first": [
+    "static/immutable/chunks/2bpsyvj3vjjn3.js"
+  ],
+  "/marketing/[locale]/pricing": [
+    "static/immutable/chunks/2ywtih58rh799.js"
+  ],
+  "/marketing/[locale]/pricing/teams": [
+    "static/immutable/chunks/0av8jgrtryryo.js"
+  ],
+  "/marketing/acceptable-use-policy": [
+    "static/immutable/chunks/0-xqggzpsyn1n.js"
+  ],
+  "/marketing/cookie-notice": [
+    "static/immutable/chunks/34y-fdiv0wc4k.js"
+  ],
+  "/marketing/dpa": [
+    "static/immutable/chunks/1p0i4l6vofek9.js"
+  ],
+  "/marketing/legal": [
+    "static/immutable/chunks/35rb3yeoh5kud.js"
+  ],
+  "/marketing/privacy": [
+    "static/immutable/chunks/1p8g52_780bd1.js"
+  ],
+  "/marketing/privacy-08092024": [
+    "static/immutable/chunks/0qls04s7bav2z.js"
+  ],
+  "/marketing/subprocessors": [
+    "static/immutable/chunks/0gely3lnd842a.js"
+  ],
+  "/marketing/terms": [
+    "static/immutable/chunks/3bsnlwv08yrgn.js"
+  ],
+  "/marketing/terms/archive": [
+    "static/immutable/chunks/1fhz63w2zd4c3.js"
+  ],
+  "/marketing/terms/terms-3-24-2023": [
+    "static/immutable/chunks/2-3nvqin3qp8o.js"
+  ],
+  "/marketing/third-party-terms": [
+    "static/immutable/chunks/2f-cwx5u4rpac.js"
+  ],
+  "/mcp/analytics": [
+    "static/immutable/chunks/41sjmolmqx0ok.js"
+  ],
+  "/mcp/export": [
+    "static/immutable/chunks/05uahzu2-2lq9.js"
+  ],
+  "/mcp/generate": [
+    "static/immutable/chunks/2ndzkx719-_46.js"
+  ],
+  "/mcp/generate-image": [
+    "static/immutable/chunks/2z9vfl4-9yv0l.js"
+  ],
+  "/mcp/generate-video": [
+    "static/immutable/chunks/1ybg5l7fqe740.js"
+  ],
+  "/mcp/panel": [
+    "static/immutable/chunks/2fkm7025t3cru.js"
+  ],
+  "/media/images/[[...mediaId]]": [
+    "static/immutable/chunks/3ejymzagx7xy8.js"
+  ],
+  "/mobile-app": [
+    "static/immutable/chunks/44toazw0r4y8l.js"
+  ],
+  "/new": [
+    "static/immutable/chunks/3hp9yud1lukub.js"
+  ],
+  "/oauth/consent": [
+    "static/immutable/chunks/301mtn_b8b_yr.js"
+  ],
+  "/oauth/error": [
+    "static/immutable/chunks/0c4acbzlv6eb2.js"
+  ],
+  "/partner-referral": [
+    "static/immutable/chunks/015ks4h7wiqqe.js"
+  ],
+  "/ppt-import-debug": [
+    "static/immutable/chunks/39-rl8jdmc4oh.js"
+  ],
+  "/published/[docId]": [
+    "static/immutable/chunks/17r3l73pkn8g_.js"
+  ],
+  "/published_mobile/[docId]": [
+    "static/immutable/chunks/255scrq9cobph.js"
+  ],
+  "/reauthenticate": [
+    "static/immutable/chunks/26kljc97_6d7s.js"
+  ],
+  "/remix/[id]": [
+    "static/immutable/chunks/41l8w60vq6jqp.js"
+  ],
+  "/remix/from/[id]": [
+    "static/immutable/chunks/3ngsdg54wt9k_.js"
+  ],
+  "/reset": [
+    "static/immutable/chunks/35dbmq-amdtj8.js"
+  ],
+  "/sandbox/[pageName]": [
+    "static/immutable/chunks/34lwmi_v76e8i.js"
+  ],
+  "/sandbox/activities/debugger": [
+    "static/immutable/chunks/2v7ms6iwa_8w1.js"
+  ],
+  "/sandbox/activities/editing-phrases": [
+    "static/immutable/chunks/2s9kg25v26b3m.js"
+  ],
+  "/sandbox/aurora/editor": [
+    "static/immutable/chunks/3mxm0hd790ajl.js"
+  ],
+  "/sandbox/canvas-interactions": [
+    "static/immutable/chunks/0_8_531qfbs8e.js"
+  ],
+  "/sandbox/canvas-interactions/[fixtureId]": [
+    "static/immutable/chunks/0uqd3yrlhfkvl.js"
+  ],
+  "/sandbox/gml-preview": [
+    "static/immutable/chunks/1vefhlqax844i.js"
+  ],
+  "/sandbox/grid-interactions/[fixtureId]": [
+    "static/immutable/chunks/1x6pagkq-e2cf.js"
+  ],
+  "/sandbox/recreate-lab": [
+    "static/immutable/chunks/3keo35s82gies.js"
+  ],
+  "/settings": [
+    "static/immutable/chunks/0w296a7193vnq.js"
+  ],
+  "/setup": [
+    "static/immutable/chunks/2m-1ep-86wrem.js"
+  ],
+  "/signin": [
+    "static/immutable/chunks/3fqn-dwkttk1z.js"
+  ],
+  "/signup": [
+    "static/immutable/chunks/0cih-3x7nrc9w.js"
+  ],
+  "/skills/[[...skillId]]": [
+    "static/immutable/chunks/39mc04u4e-njs.js"
+  ],
+  "/social/[platform]/oauth-success": [
+    "static/immutable/chunks/0cnml-9kleict.js"
+  ],
+  "/sso": [
+    "static/immutable/chunks/35jv5l3_9kdd-.js"
+  ],
+  "/sso/error": [
+    "static/immutable/chunks/0kqlbyy1t8_8e.js"
+  ],
+  "/themes/share/[themeId]": [
+    "static/immutable/chunks/1bkg_uy10i_2m.js"
+  ],
+  "/tldraw": [
+    "static/immutable/chunks/2t3z__1cy718e.js"
+  ],
+  "/tldraw2": [
+    "static/immutable/chunks/41scmcaj-37oz.js"
+  ],
+  "/user-deleted": [
+    "static/immutable/chunks/1csndrvz0z-6s.js"
+  ],
+  "/workspaces/[orgId]/join": [
+    "static/immutable/chunks/0yqhlal16j3j4.js"
+  ],
+  "__rewrites": {
+    "afterFiles": [],
+    "beforeFiles": [
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "gamma-gamma-app\\.vercel\\.app"
+          }
+        ],
+        "source": "/:path((?!editor-frame$|_next/|.*\\.[a-zA-Z0-9]+$).*)",
+        "destination": "/404"
+      },
+      {
+        "source": "/templates/([\\w-]*-|):id(\\w+)",
+        "destination": "/templates/:id"
+      },
+      {
+        "source": "/folders/:channelSlug*",
+        "destination": "/"
+      },
+      {
+        "source": "/settings/(members|sharing|design|sso|audit-logs|unowned-folders|ownerless-files|public-links|content-center|my-connectors|api-keys|billing)",
+        "destination": "/settings"
+      },
+      {
+        "source": "/settings/my-connectors/:connectorKey",
+        "destination": "/settings"
+      },
+      {
+        "source": "/settings/sharing/connectors/:connectorKey",
+        "destination": "/settings"
+      },
+      {
+        "source": "/sites/:siteId/pages/:pageId/preview",
+        "destination": "/sites/:siteId/pages/:pageId"
+      },
+      {
+        "source": "/docs/:docId/preview",
+        "destination": "/docs/:docId"
+      },
+      {
+        "has": [
+          {
+            "type": "header",
+            "key": "user-agent",
+            "value": "(.*)(Googlebot\\/|Googlebot-Mobile|Googlebot-Image|Googlebot-News|Googlebot-Video|AdsBot-Google([^-]|$)|AdsBot-Google-Mobile|Feedfetcher-Google|Mediapartners-Google|Mediapartners \\(Googlebot\\)|APIs-Google|Google-InspectionTool|Storebot-Google|GoogleOther|bingbot|Slurp|LinkedInBot|msnbot|Adidxbot|facebookexternalhit|DuckDuckBot|Twitterbot|Facebot|BUbiNG|Applebot|Y!J|Slack-ImgProxy|SkypeUriPreview|Slackbot|Google-Adwords-Instant|WhatsApp|BingPreview\\/|Yahoo Link Preview|AppInsights|Discordbot|DuckDuckGo-Favicons-Bot|AppEngine-Google|Google Web Preview|google-xrawler|Google-Structured-Data-Testing-Tool|Google-PhysicalWeb|Google Favicon|Chrome-Lighthouse|HeadlessChrome|Google-Site-Verification|SentiBot|Google-Certificates-Bridge|Google-Read-Aloud|Google-Safety|Iframely|developers\\.google\\.com\\/\\+\\/web\\/snippet|facebookcatalog\\/|meta-externalagent\\/|meta-externalfetcher\\/|MicrosoftPreview\\/|Iframely|Bluesky Cardyb|atlassian-bot|Notion\\/|[wW]get|Python-urllib|python-requests|aiohttp|httpx|libwww-perl|httpunit|Nutch|Go-http-client|phpcrawl|jyxobot|FAST-WebCrawler|FAST Enterprise Crawler|BIGLOTRON|Teoma|convera|seekbot|Gigabot|Gigablast|exabot|ia_archiver|GingerCrawler|webmon |HTTrack|grub\\.org|UsineNouvelleCrawler|antibot|netresearchserver|speedy|fluffy|findlink|msrbot|panscient|yacybot|AISearchBot|ips-agent|tagoobot|MJ12bot|woriobot|yanga|buzzbot|mlbot|yandex\\.com\\/bots|purebot|Linguee Bot|CyberPatrol|voilabot|Baiduspider|citeseerxbot|spbot|twengabot|postrank|Turnitin|scribdbot|page2rss|sitebot|linkdex|ezooms|dotbot|Mail\\.RU_Bot|discobot|heritrix|findthatfile|europarchive\\.org|NerdByNature\\.Bot|(sistrix|SISTRIX) [cC]rawler|Ahrefs(Bot|SiteAudit)|fuelbot|CrunchBot|IndeedBot|mappydata|woobot|ZoominfoBot|PrivacyAwareBot|Multiviewbot|SWIMGBot|Grobbot|eright|Apercite|semanticbot|Aboundex|domaincrawler|wbsearchbot|summify|CCBot|edisterbot|SeznamBot|ec2linkfinder|gslfbot|aiHitBot|intelium_bot)(.*)"
+          }
+        ],
+        "source": "/(docs|example|public)/:slug",
+        "destination": "/docs-robot/:slug"
+      },
+      {
+        "has": [
+          {
+            "type": "header",
+            "key": "user-agent",
+            "value": "(.*)(Googlebot\\/|Googlebot-Mobile|Googlebot-Image|Googlebot-News|Googlebot-Video|AdsBot-Google([^-]|$)|AdsBot-Google-Mobile|Feedfetcher-Google|Mediapartners-Google|Mediapartners \\(Googlebot\\)|APIs-Google|Google-InspectionTool|Storebot-Google|GoogleOther|bingbot|Slurp|LinkedInBot|msnbot|Adidxbot|facebookexternalhit|DuckDuckBot|Twitterbot|Facebot|BUbiNG|Applebot|Y!J|Slack-ImgProxy|SkypeUriPreview|Slackbot|Google-Adwords-Instant|WhatsApp|BingPreview\\/|Yahoo Link Preview|AppInsights|Discordbot|DuckDuckGo-Favicons-Bot|AppEngine-Google|Google Web Preview|google-xrawler|Google-Structured-Data-Testing-Tool|Google-PhysicalWeb|Google Favicon|Chrome-Lighthouse|HeadlessChrome|Google-Site-Verification|SentiBot|Google-Certificates-Bridge|Google-Read-Aloud|Google-Safety|Iframely|developers\\.google\\.com\\/\\+\\/web\\/snippet|facebookcatalog\\/|meta-externalagent\\/|meta-externalfetcher\\/|MicrosoftPreview\\/|Iframely|Bluesky Cardyb|atlassian-bot|Notion\\/|[wW]get|Python-urllib|python-requests|aiohttp|httpx|libwww-perl|httpunit|Nutch|Go-http-client|phpcrawl|jyxobot|FAST-WebCrawler|FAST Enterprise Crawler|BIGLOTRON|Teoma|convera|seekbot|Gigabot|Gigablast|exabot|ia_archiver|GingerCrawler|webmon |HTTrack|grub\\.org|UsineNouvelleCrawler|antibot|netresearchserver|speedy|fluffy|findlink|msrbot|panscient|yacybot|AISearchBot|ips-agent|tagoobot|MJ12bot|woriobot|yanga|buzzbot|mlbot|yandex\\.com\\/bots|purebot|Linguee Bot|CyberPatrol|voilabot|Baiduspider|citeseerxbot|spbot|twengabot|postrank|Turnitin|scribdbot|page2rss|sitebot|linkdex|ezooms|dotbot|Mail\\.RU_Bot|discobot|heritrix|findthatfile|europarchive\\.org|NerdByNature\\.Bot|(sistrix|SISTRIX) [cC]rawler|Ahrefs(Bot|SiteAudit)|fuelbot|CrunchBot|IndeedBot|mappydata|woobot|ZoominfoBot|PrivacyAwareBot|Multiviewbot|SWIMGBot|Grobbot|eright|Apercite|semanticbot|Aboundex|domaincrawler|wbsearchbot|summify|CCBot|edisterbot|SeznamBot|ec2linkfinder|gslfbot|aiHitBot|intelium_bot)(.*)"
+          }
+        ],
+        "source": "/generations/:generationId",
+        "destination": "/generations-robot/:generationId"
+      },
+      {
+        "source": "/acceptable-use-policy",
+        "destination": "/marketing/acceptable-use-policy"
+      },
+      {
+        "source": "/cookie-notice",
+        "destination": "/marketing/cookie-notice"
+      },
+      {
+        "source": "/dpa",
+        "destination": "/marketing/dpa"
+      },
+      {
+        "source": "/legal",
+        "destination": "/marketing/legal"
+      },
+      {
+        "source": "/privacy",
+        "destination": "/marketing/privacy"
+      },
+      {
+        "source": "/privacy-08092024",
+        "destination": "/marketing/privacy-08092024"
+      },
+      {
+        "source": "/terms",
+        "destination": "/marketing/terms"
+      },
+      {
+        "source": "/terms/archive",
+        "destination": "/marketing/terms/archive"
+      },
+      {
+        "source": "/terms/3-24-2023",
+        "destination": "/marketing/terms/terms-3-24-2023"
+      },
+      {
+        "source": "/subprocessors",
+        "destination": "/marketing/subprocessors"
+      },
+      {
+        "source": "/third-party-terms",
+        "destination": "/marketing/third-party-terms"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/en/pricing/:path*",
+        "destination": "/marketing/en/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/ar/pricing/:path*",
+        "destination": "/marketing/ar/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/bg/pricing/:path*",
+        "destination": "/marketing/bg/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/bs/pricing/:path*",
+        "destination": "/marketing/bs/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/cs/pricing/:path*",
+        "destination": "/marketing/cs/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/da/pricing/:path*",
+        "destination": "/marketing/da/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/de/pricing/:path*",
+        "destination": "/marketing/de/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/el/pricing/:path*",
+        "destination": "/marketing/el/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/es/pricing/:path*",
+        "destination": "/marketing/es/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/et/pricing/:path*",
+        "destination": "/marketing/et/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/fa/pricing/:path*",
+        "destination": "/marketing/fa/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/fi/pricing/:path*",
+        "destination": "/marketing/fi/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/fr/pricing/:path*",
+        "destination": "/marketing/fr/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/he/pricing/:path*",
+        "destination": "/marketing/he/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/hi/pricing/:path*",
+        "destination": "/marketing/hi/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/hr/pricing/:path*",
+        "destination": "/marketing/hr/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/hu/pricing/:path*",
+        "destination": "/marketing/hu/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/id/pricing/:path*",
+        "destination": "/marketing/id/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/it/pricing/:path*",
+        "destination": "/marketing/it/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/ja/pricing/:path*",
+        "destination": "/marketing/ja/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/kn/pricing/:path*",
+        "destination": "/marketing/kn/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/ko/pricing/:path*",
+        "destination": "/marketing/ko/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/lt/pricing/:path*",
+        "destination": "/marketing/lt/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/lv/pricing/:path*",
+        "destination": "/marketing/lv/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/nl/pricing/:path*",
+        "destination": "/marketing/nl/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/no/pricing/:path*",
+        "destination": "/marketing/no/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/pl/pricing/:path*",
+        "destination": "/marketing/pl/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/pt-br/pricing/:path*",
+        "destination": "/marketing/pt-br/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/ro/pricing/:path*",
+        "destination": "/marketing/ro/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/ru/pricing/:path*",
+        "destination": "/marketing/ru/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/sl/pricing/:path*",
+        "destination": "/marketing/sl/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/sq/pricing/:path*",
+        "destination": "/marketing/sq/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/sr/pricing/:path*",
+        "destination": "/marketing/sr/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/sv/pricing/:path*",
+        "destination": "/marketing/sv/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/th/pricing/:path*",
+        "destination": "/marketing/th/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/tl/pricing/:path*",
+        "destination": "/marketing/tl/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/tr/pricing/:path*",
+        "destination": "/marketing/tr/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/ur/pricing/:path*",
+        "destination": "/marketing/ur/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/uk/pricing/:path*",
+        "destination": "/marketing/uk/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/uz/pricing/:path*",
+        "destination": "/marketing/uz/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/vi/pricing/:path*",
+        "destination": "/marketing/vi/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/zh-cn/pricing/:path*",
+        "destination": "/marketing/zh-cn/pricing/:path*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/zh-tw/pricing/:path*",
+        "destination": "/marketing/zh-tw/pricing/:path*"
+      },
+      {
+        "source": "/announcements/customer-advisory-board",
+        "destination": "/docs/u3sq95ne8livoyf"
+      },
+      {
+        "source": "/en/announcements/customer-advisory-board",
+        "destination": "/docs/u3sq95ne8livoyf"
+      },
+      {
+        "source": "/en/announcements/gamma-3.0",
+        "destination": "/example/gamma-3.0"
+      },
+      {
+        "source": "/es/announcements/gamma-3.0",
+        "destination": "/example/gamma-3.0"
+      },
+      {
+        "source": "/ja/announcements/gamma-3.0",
+        "destination": "/example/gamma-3.0"
+      },
+      {
+        "source": "/ko/announcements/gamma-3.0",
+        "destination": "/example/gamma-3.0"
+      },
+      {
+        "source": "/fr/announcements/gamma-3.0",
+        "destination": "/example/gamma-3.0"
+      },
+      {
+        "source": "/pt-br/announcements/gamma-3.0",
+        "destination": "/example/gamma-3.0"
+      },
+      {
+        "source": "/zh-cn/announcements/gamma-3.0",
+        "destination": "/example/gamma-3.0"
+      },
+      {
+        "source": "/zh-tw/announcements/gamma-3.0",
+        "destination": "/example/gamma-3.0"
+      },
+      {
+        "source": "/de/announcements/gamma-3.0",
+        "destination": "/example/gamma-3.0"
+      },
+      {
+        "source": "/ar/announcements/gamma-3.0",
+        "destination": "/example/gamma-3.0"
+      },
+      {
+        "source": "/en/announcements/:slug*",
+        "destination": "/docs/:slug*"
+      },
+      {
+        "source": "/es/announcements/:slug*",
+        "destination": "/docs/:slug*"
+      },
+      {
+        "source": "/ja/announcements/:slug*",
+        "destination": "/docs/:slug*"
+      },
+      {
+        "source": "/ko/announcements/:slug*",
+        "destination": "/docs/:slug*"
+      },
+      {
+        "source": "/fr/announcements/:slug*",
+        "destination": "/docs/:slug*"
+      },
+      {
+        "source": "/pt-br/announcements/:slug*",
+        "destination": "/docs/:slug*"
+      },
+      {
+        "source": "/zh-cn/announcements/:slug*",
+        "destination": "/docs/:slug*"
+      },
+      {
+        "source": "/zh-tw/announcements/:slug*",
+        "destination": "/docs/:slug*"
+      },
+      {
+        "source": "/de/announcements/:slug*",
+        "destination": "/docs/:slug*"
+      },
+      {
+        "source": "/ar/announcements/:slug*",
+        "destination": "/docs/:slug*"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/en",
+        "destination": "/marketing/en"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/ar",
+        "destination": "/marketing/ar"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/bg",
+        "destination": "/marketing/bg"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/bs",
+        "destination": "/marketing/bs"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/cs",
+        "destination": "/marketing/cs"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/da",
+        "destination": "/marketing/da"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/de",
+        "destination": "/marketing/de"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/el",
+        "destination": "/marketing/el"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/es",
+        "destination": "/marketing/es"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/et",
+        "destination": "/marketing/et"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/fa",
+        "destination": "/marketing/fa"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/fi",
+        "destination": "/marketing/fi"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/fr",
+        "destination": "/marketing/fr"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/he",
+        "destination": "/marketing/he"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/hi",
+        "destination": "/marketing/hi"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/hr",
+        "destination": "/marketing/hr"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/hu",
+        "destination": "/marketing/hu"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/id",
+        "destination": "/marketing/id"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/it",
+        "destination": "/marketing/it"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/ja",
+        "destination": "/marketing/ja"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/kn",
+        "destination": "/marketing/kn"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/ko",
+        "destination": "/marketing/ko"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/lt",
+        "destination": "/marketing/lt"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/lv",
+        "destination": "/marketing/lv"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/nl",
+        "destination": "/marketing/nl"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/no",
+        "destination": "/marketing/no"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/pl",
+        "destination": "/marketing/pl"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/pt-br",
+        "destination": "/marketing/pt-br"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/ro",
+        "destination": "/marketing/ro"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/ru",
+        "destination": "/marketing/ru"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/sl",
+        "destination": "/marketing/sl"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/sq",
+        "destination": "/marketing/sq"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/sr",
+        "destination": "/marketing/sr"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/sv",
+        "destination": "/marketing/sv"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/th",
+        "destination": "/marketing/th"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/tl",
+        "destination": "/marketing/tl"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/tr",
+        "destination": "/marketing/tr"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/ur",
+        "destination": "/marketing/ur"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/uk",
+        "destination": "/marketing/uk"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/uz",
+        "destination": "/marketing/uz"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/vi",
+        "destination": "/marketing/vi"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/zh-cn",
+        "destination": "/marketing/zh-cn"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/zh-tw",
+        "destination": "/marketing/zh-tw"
+      },
+      {
+        "has": [
+          {
+            "type": "host",
+            "value": "(gamma.app|[a-zA-Z0-9-]*-gamma-app.vercel.app|production-vercel-app.gamma.app)"
+          }
+        ],
+        "source": "/pricing/:path*",
+        "destination": "/marketing/en/pricing/:path*"
+      },
+      {
+        "source": "/:path*.map",
+        "destination": "/404"
+      }
+    ],
+    "fallback": []
+  },
+  "sortedPages": [
+    "/",
+    "/404",
+    "/500",
+    "/__challenge",
+    "/_app",
+    "/_app.sites",
+    "/_error",
+    "/_offline",
+    "/add-password",
+    "/admin/ai-images",
+    "/admin/ai-images/evals",
+    "/admin/ai-images/evals/new",
+    "/admin/ai-images/evals/[id]",
+    "/admin/ai-images/trials",
+    "/admin/ai-images/trials/new",
+    "/admin/ai-images/trials/[id]",
+    "/admin/gml-sandbox",
+    "/admin/render-generation",
+    "/admin/template-library",
+    "/admin/template-library/screenshots",
+    "/agents",
+    "/api/aurora/fetch-deck",
+    "/api/aurora/generate-deck",
+    "/api/aurora/html-flatten",
+    "/api/aurora/list-styles",
+    "/api/aurora/search-styles",
+    "/api/browser-activities",
+    "/api/browser-scripts/[scriptId]",
+    "/api/card-json",
+    "/api/comment-content",
+    "/api/dev/pointer-trace",
+    "/api/disable-draft-mode",
+    "/api/doc-ai-html",
+    "/api/doc-json/[docId]",
+    "/api/domains/connectToken",
+    "/api/domains/validateTLD",
+    "/api/enable-draft-mode",
+    "/api/error",
+    "/api/healthcheck",
+    "/api/icons/search",
+    "/api/icons/[slug]",
+    "/api/revalidate",
+    "/api/revalidate-announcement",
+    "/api/schema",
+    "/api/theme-preview/[id]/[hash]",
+    "/api/transloadit/signature",
+    "/api/version",
+    "/aurora",
+    "/aurora/generate",
+    "/aurora/[docId]",
+    "/auth/done",
+    "/auth/error",
+    "/auth/workspace-redirect",
+    "/auth-success",
+    "/brand/[[...path]]",
+    "/browser-activity/drive-html",
+    "/browser-activity/gml-render",
+    "/browser-activity/html",
+    "/browser-activity/render-html",
+    "/checkout/error",
+    "/checkout/success",
+    "/confirm-email-change",
+    "/contact-sales",
+    "/create",
+    "/create/from-template",
+    "/create/generate",
+    "/create/generate/[id]",
+    "/create/generate-v3",
+    "/create/import",
+    "/create/import-ppt/[id]",
+    "/create/paste",
+    "/create/studio",
+    "/create/studio/[id]",
+    "/demo/[docId]",
+    "/design/[sessionId]",
+    "/docs/doc-viewer",
+    "/docs/presenter/[docId]",
+    "/docs/screenshot",
+    "/docs/[docId]",
+    "/docs/[docId]/brand-eval",
+    "/docs/[docId]/snapshots",
+    "/docs-robot/[docId]",
+    "/editor-frame",
+    "/embed/[docId]",
+    "/example/[docId]",
+    "/external-link",
+    "/feedback",
+    "/forgot",
+    "/generate/[id]",
+    "/generate-v3/[id]",
+    "/generations/[generationId]",
+    "/generations-robot/[generationId]",
+    "/invitations/docs/[docId]",
+    "/invitations/workspaces/[workspaceId]",
+    "/login-as",
+    "/marketing/acceptable-use-policy",
+    "/marketing/cookie-notice",
+    "/marketing/dpa",
+    "/marketing/legal",
+    "/marketing/privacy",
+    "/marketing/privacy-08092024",
+    "/marketing/subprocessors",
+    "/marketing/terms",
+    "/marketing/terms/archive",
+    "/marketing/terms/terms-3-24-2023",
+    "/marketing/third-party-terms",
+    "/marketing/[locale]",
+    "/marketing/[locale]/formats-first",
+    "/marketing/[locale]/pricing",
+    "/marketing/[locale]/pricing/teams",
+    "/mcp/analytics",
+    "/mcp/export",
+    "/mcp/generate",
+    "/mcp/generate-image",
+    "/mcp/generate-video",
+    "/mcp/panel",
+    "/media/images/[[...mediaId]]",
+    "/mobile-app",
+    "/new",
+    "/oauth/consent",
+    "/oauth/error",
+    "/partner-referral",
+    "/ppt-import-debug",
+    "/published/[docId]",
+    "/published_mobile/[docId]",
+    "/reauthenticate",
+    "/remix/from/[id]",
+    "/remix/[id]",
+    "/reset",
+    "/sandbox/activities/debugger",
+    "/sandbox/activities/editing-phrases",
+    "/sandbox/aurora/editor",
+    "/sandbox/canvas-interactions",
+    "/sandbox/canvas-interactions/[fixtureId]",
+    "/sandbox/gml-preview",
+    "/sandbox/grid-interactions/[fixtureId]",
+    "/sandbox/recreate-lab",
+    "/sandbox/[pageName]",
+    "/settings",
+    "/setup",
+    "/signin",
+    "/signup",
+    "/skills/[[...skillId]]",
+    "/social/[platform]/oauth-success",
+    "/sso",
+    "/sso/error",
+    "/themes/share/[themeId]",
+    "/tldraw",
+    "/tldraw2",
+    "/user-deleted",
+    "/workspaces/[orgId]/join"
+  ]
+};self.__BUILD_MANIFEST_CB && self.__BUILD_MANIFEST_CB()

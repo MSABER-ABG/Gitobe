@@ -1,0 +1,9 @@
+{
+ "method": "GET",
+ "host": "api.gamma.app",
+ "path": "/harness-sessions/{id}/api/workspace/gamma-agent/session/research/runs",
+ "response": {
+  "path": "gamma-agent/session/research/runs",
+  "entries": []
+ }
+}

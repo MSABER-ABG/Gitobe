@@ -1,0 +1,9 @@
+{
+ "method": "POST",
+ "host": "events.api.gamma.app",
+ "path": "/v1/t",
+ "requestSample": "{\"timestamp\":\"2026-12-19T18:50:47.323Z\",\"integrations\":{},\"event\":\"dictation.button_exposure\",\"type\":\"track\",\"properties\":{\"workspaceId\":\"dlezysmfmgg7ql0\",\"visible\":true,\"flag_enabled\":true,\"app_locale\":\"en\",\"surface\":\"agent_entry\",\"is_mobile_app\":false},\"context\":{\"gitSHA\":\"cf41c2e7\",\"deviceCategory\":\"desktop\",\"page\":{\"path\":\"/\",\"referrer\":\"\",\"search\":\"\",\"title\":\"Gamma\",\"url\":\"https://gamma.app/\"},\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\",\"userAgentData\":{\"brands\":[{\"brand\":\"Google Chrome\",\"version\":\"159\"},{\"b",
+ "response": {
+  "success": true
+ }
+}

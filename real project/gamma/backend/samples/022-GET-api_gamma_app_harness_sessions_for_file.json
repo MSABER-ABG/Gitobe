@@ -1,0 +1,12 @@
+{
+ "method": "GET",
+ "host": "api.gamma.app",
+ "path": "/harness-sessions/for-file",
+ "response": {
+  "session": {
+   "id": "2026-11-08T02-34-52-285Z_2ee36d3e-7b28-48df-92ab-ef0e02b80244",
+   "title": "Agentic BioChain — Part 2: Orchestration, Share...",
+   "lastActivity": 1794105292286
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "api.gamma.app",
+ "path": "/template-library/workspace-templates",
+ "response": {
+  "templates": []
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "method": "GET",
+ "host": "api.gamma.app",
+ "path": "/harness-sessions/{id}/api/workspace/files/gamma-agent/session/generations/{id}/publish-g_ptesl6s90uoq5l3.json",
+ "response": {
+  "gammaId": "a7db3qcvpqjh3s6",
+  "fileId": "g_ptesl6s90uoq5l3",
+  "mainPageId": "a7db3qcvpqjh3s6",
+  "url": "https://gamma.app/docs/a7db3qcvpqjh3s6"
+ }
+}

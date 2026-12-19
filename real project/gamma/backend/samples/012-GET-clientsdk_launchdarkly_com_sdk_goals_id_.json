@@ -1,0 +1,18 @@
+{
+ "method": "GET",
+ "host": "clientsdk.launchdarkly.com",
+ "path": "/sdk/goals/{id}",
+ "response": [
+  {
+   "key": "4d5ae6c4-2c9d-4fb4-ad50-6e30aea0bb13",
+   "kind": "click",
+   "selector": "[data-test-id=\"ai-credits-upsell\"]",
+   "urls": [
+    {
+     "kind": "substring",
+     "substring": "https://"
+    }
+   ]
+  }
+ ]
+}

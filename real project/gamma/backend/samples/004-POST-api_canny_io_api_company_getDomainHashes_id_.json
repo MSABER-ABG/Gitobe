@@ -1,0 +1,10 @@
+{
+ "method": "POST",
+ "host": "api.canny.io",
+ "path": "/api/company/getDomainHashes/{id}",
+ "response": {
+  "domainHashes": [
+   "9fff39019d652180843bd2614e9ec19dcbffc23a51685539a8f33bdb8938aa4b"
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "api.churnkey.co",
+ "path": "/v1/api/orgs/7blc4aqmp/passive/config",
+ "response": {
+  "enabled": false
+ }
+}

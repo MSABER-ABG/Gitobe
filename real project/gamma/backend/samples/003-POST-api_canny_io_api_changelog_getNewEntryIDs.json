@@ -1,0 +1,15 @@
+{
+ "method": "POST",
+ "host": "api.canny.io",
+ "path": "/api/changelog/getNewEntryIDs",
+ "requestSample": "companyID=62fec2ae4f80df44a5abffe5",
+ "response": {
+  "result": {
+   "entryIDs": [
+    "6b0f9caaf179a0249e788e05",
+    "6b0f6216f179a0249e75acf1",
+    "6adfa60dfb9f73d63d1f52fd"
+   ]
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "method": "PUT",
+ "host": "api.knock.app",
+ "path": "/v1/users/de0de0de0de0de0de0de0de0de0de0de",
+ "requestSample": "{}",
+ "response": {
+  "id": "de0de0de0de0de0de0de0de0de0de0de",
+  "updated_at": "2026-12-19T18:58:46.549Z",
+  "created_at": null,
+  "__typename": "User"
+ }
+}

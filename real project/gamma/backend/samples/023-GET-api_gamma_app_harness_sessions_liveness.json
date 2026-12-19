@@ -1,0 +1,11 @@
+{
+ "method": "GET",
+ "host": "api.gamma.app",
+ "path": "/harness-sessions/liveness",
+ "response": {
+  "liveness": {
+   "2026-11-08T02-34-52-285Z_2ee36d3e-7b28-48df-92ab-ef0e02b80244": false,
+   "2026-11-08T02-34-06-408Z_2e310933-fe61-423c-98f2-110d1ec90b07": false
+  }
+ }
+}

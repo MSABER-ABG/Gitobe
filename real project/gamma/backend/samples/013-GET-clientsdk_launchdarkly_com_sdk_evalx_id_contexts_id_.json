@@ -1,0 +1,10204 @@
+{
+ "method": "GET",
+ "host": "clientsdk.launchdarkly.com",
+ "path": "/sdk/evalx/{id}/contexts/{id}",
+ "response": {
+  "100TemplatesUpsell": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "100templates": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "accentImageFit": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "adaptive-pricing": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "addBlockCatShortcuts": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "icons",
+   "variation": 1,
+   "version": 9507
+  },
+  "addCard2": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "adminForceLogout": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "adminWorkspaceSettingsControl": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "agentCatalog": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "76ebd01f-1265-4376-aa57-0f48dca8a679",
+    "ruleIndex": 2
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "agentClient": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "agentConnectorCitations": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "agentCustomModelPicker": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "agentDetachedAlerts": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "agentEntryHideGetStarted": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "agentEntryTips": {
+   "flagVersion": 8,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "agentEntryTipsExperiment": {
+   "flagVersion": 5,
+   "prerequisites": [
+    "agentEntryTips"
+   ],
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": "all",
+   "variation": 0,
+   "version": 9507
+  },
+  "agentModel.animate": {
+   "flagVersion": 14,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "",
+   "variation": 0,
+   "version": 9507
+  },
+  "agentModel.corrector": {
+   "flagVersion": 40,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "",
+   "variation": 0,
+   "version": 9507
+  },
+  "agentModel.immersive": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": "",
+   "variation": 0,
+   "version": 9507
+  },
+  "agentModel.removeBackground": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "ideogram-remove-bg",
+   "variation": 0,
+   "version": 9507
+  },
+  "agentModelPresets.default": {
+   "flagVersion": 18,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "c95ddca3-b5b7-4dcd-b9bf-b3f7484cd3e1",
+    "ruleIndex": 4
+   },
+   "trackEvents": true,
+   "value": "low",
+   "variation": 0,
+   "version": 9507
+  },
+  "agentPace": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "agentPlanMode": {
+   "flagVersion": 27,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "planModeDefault": true,
+    "planModeToggle": true
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "agentQuickEdits": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "agentSandboxSlotTargeting": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "agentSelectArea": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "agentSessionSharing": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "agentTranscriptEmission": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "agentTurnFeedbackToAgent": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "agentWebSearch.exaType": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "auto",
+   "variation": 0,
+   "version": 9507
+  },
+  "agentWebpageEntry": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "ai-credits": {
+   "flagVersion": 14,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": {
+    "enabled": true,
+    "referralBonus": 200,
+    "signup": 400
+   },
+   "variation": 2,
+   "version": 9507
+  },
+  "ai-credits-refill": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": {
+    "creditsThreshold": 200,
+    "creditsToAdd": 600,
+    "untilHoursAgo": 12
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "ai-deployment-circuit-breaker": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "ai-deployment-circuit-breaker-enabled": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "ai-image-editing": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "ai-image-generation-moderation": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "ai-image-orchestration-enabled": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "ai.disabledDeployments": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": {
+    "disabledDeployments": []
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "aiAnimate": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiAnimations": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiApiHostEnabled": {
+   "flagVersion": 31,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "14560e63-9f4b-4cb2-85b1-18d21be95d7d",
+    "ruleIndex": 1
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiApiHostEnabledBuddyChat": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "e727ec13-aaec-4374-aa2c-47bc08208b37",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiApiHostEnabledDesign": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiApiHostEnabledImageEdit": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiApiHostEnabledImageGenerate": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiApiHostEnabledImportPpt": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "63e7733a-a5c1-4853-9b12-ff1d89655fc1",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiApiHostEnabledImportPptGraphql": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiApiHostEnabledMediaGraphql": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiApiHostPrompts": {
+   "flagVersion": 28,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "fea40603-3046-431a-ac1f-dc52b9c74860",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": {
+    "DetermineGenerateSettings": true,
+    "EditCardWithLayout": true,
+    "EnhanceAIImage": true,
+    "GenerateCardLayoutVariants": true,
+    "GenerateCardWithLayout": true,
+    "GenerateDiagram": true,
+    "GenerateOutlineSimple": true,
+    "GenerateOutlineStory": true,
+    "GenerateSpeakerNotes": true,
+    "SuggestCardTopics": true,
+    "SuggestExtraKeywords": true,
+    "SuggestImageEdits": true
+   },
+   "variation": 5,
+   "version": 9507
+  },
+  "aiAutocomplete": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiCardCountDefault": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": 10,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiCardNotes": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiChat": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiChatJsx": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiCreditsUpsellCopy": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "2be0fdb5-c292-4f02-81cc-573b22e18261",
+    "ruleIndex": 0
+   },
+   "trackEvents": false,
+   "value": "createWithoutLimits",
+   "variation": 0,
+   "version": 9507
+  },
+  "aiDebits": {
+   "flagVersion": 27,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": {
+    "autocomplete": 2,
+    "chatSuggestion": 10,
+    "generateCard": 5,
+    "generateImage": 10,
+    "generateV2": 40,
+    "wizardCreation": 40
+   },
+   "variation": 0,
+   "version": 9507
+  },
+  "aiDecisionsKillSwitch": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiGeneratedImages": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiGeneratedImagesAdvancedOptions": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiGeneratedImagesCount": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": 3,
+   "variation": 3,
+   "version": 9507
+  },
+  "aiGeneratedImagesDefaultModel": {
+   "flagVersion": 433,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "flux-2-klein",
+   "variation": 12,
+   "version": 9507
+  },
+  "aiGeneratedImagesInWizard": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiGeneratorDefaultImageProvider": {
+   "flagVersion": 61,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "aiGenerated",
+   "variation": 1,
+   "version": 9507
+  },
+  "aiGeneratorDefaultPresentationSettings": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": {
+    "cardWidth": "lg"
+   },
+   "variation": 0,
+   "version": 9507
+  },
+  "aiIconProvider": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "pictographicIcons",
+   "variation": 1,
+   "version": 9507
+  },
+  "aiImageBulkDelete": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiImageEditing": {
+   "flagVersion": 14,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiImageGenV2": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiImageHistoryTabs": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiImageModelSelectorRedesign": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiImageProviderGiphy": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiImageProviderPexels": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiImageProviderPictographic": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiImageProviderUnsplash": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiImagesDashboard": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiInfographics": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiInteractionsToCharge": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": [],
+   "variation": 0,
+   "version": 9507
+  },
+  "aiJSX": {
+   "flagVersion": 16,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiPremiumModels": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiRenderGeneration": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiRequestRetries": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": {
+    "chat": 3,
+    "wizard": 0,
+    "wizardAdvanced": 0,
+    "wizardStreaming": 0
+   },
+   "variation": 0,
+   "version": 9507
+  },
+  "aiRequestTimeouts": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": {
+    "basicReply": 15000,
+    "classify": 15000,
+    "getOutlineForTopic": 15000,
+    "rateImages": 15000,
+    "suggestContent": 90000
+   },
+   "variation": 3,
+   "version": 9507
+  },
+  "aiRewrite": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiSearchEnabled": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiSearchInGenerate": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiSearchMode": {
+   "flagVersion": 25,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": "Disabled",
+   "variation": 2,
+   "version": 9507
+  },
+  "aiSearchOptional": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiSearchProvider": {
+   "flagVersion": 26,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "serper",
+   "variation": 4,
+   "version": 9507
+  },
+  "aiSocialFormat": {
+   "flagVersion": 18,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiStudioMode": {
+   "flagVersion": 14,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiStudioModelPicker": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiStyleReferenceUpload": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "dc6f8e25-673c-499c-9027-ce58935750b1",
+    "ruleIndex": 3
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiStyleReferenceUpsell": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiWizard": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiWizardAdvanced": {
+   "flagVersion": 30,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiWizardAverageWaitAdvanced": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": 120,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiWizardAverageWaitGuided": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": 75,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiWizardBingImages": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiWizardGenerateTimeout": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": 280000,
+   "variation": 5,
+   "version": 9507
+  },
+  "aiWizardGoogleImages": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiWizardOutlineMaxWait": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": 15000,
+   "variation": 3,
+   "version": 9507
+  },
+  "aiWizardStreaming": {
+   "flagVersion": 16,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aiWizardUploadImages": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "aiWizardWebImages": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "aijsxShrinkImages": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "algoliaSearch": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "allGoogleFonts": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "alwaysChargeMediaDrawerCredits": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "analytics-data-source": {
+   "flagVersion": 24,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "clickhouse",
+   "variation": 1,
+   "version": 9507
+  },
+  "animateImageModel": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "runway-gen4-turbo",
+   "variation": 1,
+   "version": 9507
+  },
+  "announcementMarch2026": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "annualPlanCopy": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": "percentage",
+   "variation": 0,
+   "version": 9507
+  },
+  "annualPlanCopyTest": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": "dollars",
+   "variation": 1,
+   "version": 9507
+  },
+  "annualUpgrade": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "anthropicGenerate": {
+   "flagVersion": 26,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "appleSignIn": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "arrowAutocomplete": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "asyncGenerationPollIntervalMs": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": 10000,
+   "variation": 0,
+   "version": 9507
+  },
+  "auditLogs": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "auroraFiles": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "autoOpenBuddyPanelOnGenerate": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "autoZoomToFit": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "autocomplete": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "automatedImageProvider": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "automations": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "automationsRuns": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "azureOpenAI": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "baseten-generate-image-url": {
+   "flagVersion": 48,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "https://model-6wgo2943.api.baseten.co/production/predict",
+   "variation": 4,
+   "version": 9507
+  },
+  "baseten-generate-playground-url": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "https://model-owpdxvew.api.baseten.co/production/predict",
+   "variation": 1,
+   "version": 9507
+  },
+  "baseten-generate-qwen-image-fast-url": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "https://model-03yemdnw.api.baseten.co/environments/production/predict",
+   "variation": 4,
+   "version": 9507
+  },
+  "baseten-generate-qwen-image-url": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "https://model-4w70reo3.api.baseten.co/environments/production/predict",
+   "variation": 3,
+   "version": 9507
+  },
+  "beautifyCard": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "billingCreditsUiRevamp": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "billingCycleMonthly": {
+   "flagVersion": 14,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "blockCheckoutWhenPurchasesDisabled": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "blockReactions": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "blockReflowAnimation": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "borderless": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "brandBoardDashboardEditableUi": {
+   "flagVersion": 9,
+   "prerequisites": [
+    "brandUi"
+   ],
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "brandBoardEditableUi": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "brandBoardHarnessEditableUi": {
+   "flagVersion": 9,
+   "prerequisites": [
+    "brandUi"
+   ],
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "brandDashboardUi": {
+   "flagVersion": 11,
+   "prerequisites": [
+    "brandUi"
+   ],
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "brandHarness": {
+   "flagVersion": 12,
+   "prerequisites": [
+    "agentCatalog"
+   ],
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "bf277323-06f3-42a0-8a06-cddd1d169188",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "brandImageLabels": {
+   "flagVersion": 6,
+   "prerequisites": [
+    "brandHarness"
+   ],
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "brandSelectorUi": {
+   "flagVersion": 4,
+   "prerequisites": [
+    "brandUi"
+   ],
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "brandUi": {
+   "flagVersion": 7,
+   "prerequisites": [
+    "brandHarness"
+   ],
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "browserDictation": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "browserTabTitleForAgentStatus": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "buddy-validate-img-proxy-url": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "buddyAgentOverrides.model": {
+   "flagVersion": 21,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "0cfcefbd-e510-4984-a69a-3333bf45d117",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": "claude-haiku-5-5",
+   "variation": 5,
+   "version": 9507
+  },
+  "buddyCleanupDeckInfo": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "buddyCreditsDisplay": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "0286c7e8-8a1e-45dd-81aa-d72c2900d1b0",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "buddyEdit": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "buddyEditFreePeriod": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "buddyEditGa": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "buddySearchHelpDocs": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "buddySelectiveAccept": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "buddySuggestions": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "buddyTokenLimits": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "cardPreviewMaxTokens": 100,
+    "maxTokens": 5000
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "bulkUploadAccentImages": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "businessProductCheckout": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "buyCreditsAutoRecharge": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "buyCreditsAutoRecharge2": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "buyCreditsOneTime": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "buyCreditsOneTime2": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "bypassChurnkeyCancellation": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "canvasBackdrops": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "canvasComments": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "canvasInteractions": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "card1InCard2": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "cardDesigner": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "cardGrid": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "cardLayoutResizing": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "cardLayoutsEnabled": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "cardMarginElements": {
+   "flagVersion": 14,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "cardMarginsV2": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "cardPageStyles": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "cardViewedThreshold": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": 1000,
+   "variation": 2,
+   "version": 9507
+  },
+  "cardWidthOptions": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "changeLayoutModal": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "changelog": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "channelActivity": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "chargeGeneratorCredits": {
+   "flagVersion": 20,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "chartConversion": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "chartInlineLabels": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "chartsThemeSettings": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "chatCompletionOverrides.model": {
+   "flagVersion": 81,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "",
+   "variation": 0,
+   "version": 9507
+  },
+  "chatCompletionOverrides.timeToFirstTokenTimeout": {
+   "flagVersion": 24,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": 30000,
+   "variation": 4,
+   "version": 9507
+  },
+  "churnkeyCancelFlowEnabled": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "churnkeyFailedPaymentWallEnabled": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "churnkeyPauseWallEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "circleSmartLayouts": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "classicGammaLabel": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "combinedCreditsUpgradeModal": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "combinedCreditsUpgradeModalDebug": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "commentRail": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "condensedThemePicker": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "condensedThemePickerSplit": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "8491adba-5d7a-4cec-8992-e238904cce64",
+    "ruleIndex": 0
+   },
+   "trackEvents": false,
+   "value": "randomized",
+   "variation": 2,
+   "version": 9507
+  },
+  "connectorGrowthEnabled": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "connectorGrowthHoldout": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "consolidationNoticeButterbar": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "contentCenter": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "contentFontFacePickerEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "contentFontPickerEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "contextualUpsellModal": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "7a4f5311-715e-4cc8-843d-b4f57f1e8c34",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "copyCardsToDeck": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "createFilePage": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "createGenerateV2": {
+   "flagVersion": 21,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "createGenerateV3": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "createSiteAi": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "createWithAiSplashV2": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "createv2": {
+   "flagVersion": 20,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "credit-refresh": {
+   "flagVersion": 39,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "creditAmount": 0,
+    "creditRefreshDelayHrs": 0,
+    "creditThreshold": 0,
+    "refreshCredits": false,
+    "sendEmail": false
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "creditWarningBlocking": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "creditsBreakdownCardRollout": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "creditsCopyVariant": {
+   "flagVersion": 15,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "deemphasized",
+   "variation": 3,
+   "version": 9507
+  },
+  "creditsCostMultiplier": {
+   "flagVersion": 68,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "2ba769cf-21f6-47ae-a5d0-f83ca7869750",
+    "ruleIndex": 2
+   },
+   "trackEvents": true,
+   "value": {
+    "costs": {
+     "custom": {
+      "costs": {
+       "agent": {
+        "costs": {
+         "datalab/marker": 0
+        }
+       },
+       "image": {
+        "default": 425
+       },
+       "image_edit_animate": {
+        "default": 400
+       },
+       "image_edit_remove_background": {
+        "default": 400
+       },
+       "image_edit_upscale": {
+        "default": 400
+       },
+       "image_edit_vectorize": {
+        "default": 400
+       }
+      },
+      "default": 400
+     },
+     "high": {
+      "costs": {
+       "agent": {
+        "costs": {
+         "datalab/marker": 0
+        }
+       },
+       "image": {
+        "default": 425
+       },
+       "image_edit_animate": {
+        "default": 400
+       },
+       "image_edit_remove_background": {
+        "default": 400
+       },
+       "image_edit_upscale": {
+        "default": 400
+       },
+       "image_edit_vectorize": {
+        "default": 400
+       }
+      },
+      "default": 400
+     },
+     "low": {
+      "costs": {
+       "agent": {
+        "costs": {
+         "datalab/marker": 0
+        }
+       },
+       "image": {
+        "default": 425
+       },
+       "image_edit_animate": {
+        "default": 400
+       },
+       "image_edit_remove_background": {
+        "default": 400
+       },
+       "image_edit_upscale": {
+        "default": 400
+       },
+       "image_edit_vectorize": {
+        "default": 400
+       }
+      },
+      "default": 500
+     },
+     "medium": {
+      "costs": {
+       "agent": {
+        "costs": {
+         "claude-sonnet-5-5": 325,
+         "datalab/marker": 0
+        }
+       },
+       "image": {
+        "default": 425
+       },
+       "image_edit_animate": {
+        "default": 400
+       },
+       "image_edit_remove_background": {
+        "default": 400
+       },
+       "image_edit_upscale": {
+        "default": 400
+       },
+       "image_edit_vectorize": {
+        "default": 400
+       }
+      },
+      "default": 400
+     },
+     "none": {
+      "costs": {
+       "agent": {
+        "costs": {
+         "datalab/marker": 0
+        }
+       },
+       "image": {
+        "default": 425
+       },
+       "image_edit_animate": {
+        "default": 400
+       },
+       "image_edit_remove_background": {
+        "default": 400
+       },
+       "image_edit_upscale": {
+        "default": 400
+       },
+       "image_edit_vectorize": {
+        "default": 400
+       }
+      },
+      "default": 400
+     }
+    },
+    "default": 400
+   },
+   "variation": 25,
+   "version": 9507
+  },
+  "cubeSandboxEgressProbe": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "cubeSandboxEnvdAuth": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "customCardSize": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "customCodeBlock": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "customCssEditing": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "customInstructions": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "customMcpServers": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "customThemes": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "NONE",
+   "variation": 0,
+   "version": 9507
+  },
+  "dalle3": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "dalle3Free": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "darkModeSupport": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "dashboardV2": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "dataSyncClockDriftTolerance": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": 10,
+   "variation": 1,
+   "version": 9507
+  },
+  "dataSyncErrorThreshold": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": 10,
+   "variation": 2,
+   "version": 9507
+  },
+  "datadog-ai-metrics-v2-name": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "datadog-direct-intake-api": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "date-command": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "daytona-excessive-usage-permitted": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "debugCardViewed": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "deckAnnotation": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "deckEvaluationCalibration": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "deckGenFreeImageModelOverride": {
+   "flagVersion": 16,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": "",
+   "variation": 0,
+   "version": 9507
+  },
+  "deckStyledImages": {
+   "flagVersion": 15,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "deckViewSnapshots": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "defaultArtStylePreset": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "illustration",
+   "variation": 1,
+   "version": 9507
+  },
+  "defaultCanvasCards": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "deleteSite": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "demoWorkspaceSharedConnectors": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": "",
+   "variation": 1,
+   "version": 9507
+  },
+  "designAnything": {
+   "flagVersion": 45,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "5165d089-02d0-437f-9c87-f40da44ce196",
+    "ruleIndex": 2
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "designAnythingPromoEndDate": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": "2026-04-17T00:00:00-07:00",
+   "variation": 0,
+   "version": 9507
+  },
+  "designGenerate.preferModel.premium": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": "",
+   "variation": 0,
+   "version": 9507
+  },
+  "designGenerate.preferModel.standard": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "gpt-image-2-mini",
+   "variation": 1,
+   "version": 9507
+  },
+  "designTierPromoPrices": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "low": {
+     "edit": 20,
+     "generate": 20
+    }
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "diagramDrawing": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "diagramDrawingEditor": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "diagramsOct25": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "disableAiErrorLogging": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "disablePurchasesOnDispute": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "disableRateLimit": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "disableRemoveBackground": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "disableTextSearchFuzziness": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "disabledImageFallbackModels": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": [
+    "flux-1-schnell",
+    "imagen-3-flash",
+    "imagen-3-pro",
+    "imagen-4-fast",
+    "imagen-4-pro",
+    "imagen-4-ultra",
+    "luma-ray-2",
+    "luma-ray-2-flash",
+    "gpt-image-1-low",
+    "gpt-image-1-medium",
+    "gpt-image-1-high"
+   ],
+   "variation": 2,
+   "version": 9507
+  },
+  "disabledVideoModels": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": [],
+   "variation": 1,
+   "version": 9507
+  },
+  "doc-zoom": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "docAlwaysZoomToFit": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "docEditorForcePublicStatic": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "docFullWidth": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "docImport": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "docPreview": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "docShowcase": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "downloadableGammaFiles": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "draftingMode": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "dragAndDropV2": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "dragHandleInOutlineEditor": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "dragToFreeForm": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "drawingBlock": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "dummyExposureCheck": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "a45aa830-4329-4d9b-bb2c-f2059967297a",
+    "ruleIndex": 2
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "dummyGlobalExposureCheck": {
+   "flagVersion": 4,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "duplicateDestinationPicker": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "duplicateFromSnapshot": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "duplicateTemplateDestinationPicker": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "durableTrackingKinesisEnabled": {
+   "flagVersion": 21,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "editCard2": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "editCardModel": {
+   "flagVersion": 119,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "claude-haiku-5-5",
+   "variation": 9,
+   "version": 9507
+  },
+  "editCardParallelPrompt": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "editCardPrompt": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "EditCard2",
+   "variation": 1,
+   "version": 9507
+  },
+  "editCardReasoningEffort": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "none",
+   "variation": 1,
+   "version": 9507
+  },
+  "editImageText": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "editorAnimationsDefault": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "editorAnimationsEnabled": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "editorOnboardingFlow": {
+   "flagVersion": 14,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "checklistWidget",
+   "variation": 0,
+   "version": 9507
+  },
+  "editorReplay": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "editorUpsell": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "12a7417d-2f30-42de-8162-0883ccf5c701",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": "upgrade",
+   "variation": 2,
+   "version": 9507
+  },
+  "embedCustomFontsInPptx": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "embeddedStripeCheckout": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "emphasizeTemplatesInCreate": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "da9c90e9-3561-4234-9e2c-6a2cc449eda1",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": "control",
+   "variation": 0,
+   "version": 9507
+  },
+  "enableBirdieScript": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "enableBlockGuard": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "enableCardVirtualization": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "enableCharts": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "enableConceptualServerTracking": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "enableInAppNotifications": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "enablePausedSubscriptions": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "enableSCIMProvision": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "enableShrinkContainment": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "enableStandaloneCreditInvoiceRetry": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "enforce-credits-limit": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "enforceLimit": true,
+    "maxCredits": 2000
+   },
+   "variation": 0,
+   "version": 9507
+  },
+  "enterpriseMigrationCompleted": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "enterpriseProduct": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "expandedMajorForm": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "export": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "exportBadgeUpsell": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "deb58aac-5c2a-4713-8fd5-5d4238b26140",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "exportCard": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "exportCardPDFPPT": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "exportCardRange": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "exportFeedbackScreenshots": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "exportOverflowWarning": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "exportQualityChoice": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "exportScaleContentToFit": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "exportScaleContentToFitScreenshot": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "exportUrlDownload": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "exportZoomToFitToggle": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "extractInfographicText": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "fasterScreenshot": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "feedbackToBuddyChat": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "fileThemes": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "filesDashboard": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "filesTopBar": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "filmstrip": {
+   "flagVersion": 16,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "filterContentErasingTrs": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "first-view-email": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "fixOverflowButton": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "fixedCardSizeOnMobile": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "fixedFormattingBar": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "fluidToCanvas": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "flux1Pro": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "flux1Quick": {
+   "flagVersion": 21,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "flux1Schnell": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "flux1Ultra": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "flux2Flex": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "flux2Klein": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "flux2Max": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "flux2Pro": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "flux3": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "flux3Klein": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "fluxKontextFast": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "fluxKontextMax": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "fluxKontextPro": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "folderPermissions": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "formatAwareScreenshots": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "free-trial": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": {
+    "enabled": false,
+    "noCreditCardForTrial": false,
+    "trialPeriodDays": 0
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "freeClassicUpgrades": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "freeCreditsPurchase": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "freePlanCardLimit": {
+   "flagVersion": 26,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "gamma5": true,
+    "legacyGenerators": true
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "freeformFlow": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "frontierImport": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "galleryV2": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gamma5": {
+   "flagVersion": 36,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gamma5CancelInterstitial": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gamma5EmployeeTools": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gamma5ForceIn": {
+   "flagVersion": 33,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "f59d6cf5-699a-40ac-a88e-88dd41738a0f",
+    "ruleIndex": 1
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gamma5ForceInInactive": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "enabled": false
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "gamma5Holdout-ld-holdout": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gamma5ImageEditor": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gamma5LaunchCarousel": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gamma5ModalNudge": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "cooldownDays": 14,
+    "enabled": true
+   },
+   "variation": 0,
+   "version": 9507
+  },
+  "gamma5Next": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gamma5OptInAvailable": {
+   "flagVersion": 15,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gamma5Outage": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": {
+    "level": "off"
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "gamma5PillOptIn": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gamma5Signup": {
+   "flagVersion": 70,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gamma5SignupKillSwitch": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gammaAnywherePanel": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gammaFileDownload": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gammaRebrand": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gammaRebrandModal": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gammaStandardThemeAdmin": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gemini25FlashImage": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gemini31FlashImage": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gemini31FlashImageHd": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gemini31FlashImageMini": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gemini31FlashLiteImage": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gemini3ProImage": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "geminiGenerate": {
+   "flagVersion": 58,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "geminiGenerate2": {
+   "flagVersion": 16,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "geminiGenerateOutline": {
+   "flagVersion": 25,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "geminiNanoBanana21": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "geminiNanoBanana3": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "geminiProGenerate": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gen3ByDefault": {
+   "flagVersion": 17,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gen3ConsultantTemplates": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gen3Entry": {
+   "flagVersion": 24,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "40ced8b5-20b1-44a2-b0ab-358fd8819f00",
+    "ruleIndex": 1
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gen3EscapeHatch": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gen3Mobile": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gen3MobileIntroNux": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gen4CreditGatingClient": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "generateArtificialLatencyMs": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": 0,
+   "variation": 0,
+   "version": 9507
+  },
+  "generateCardLayoutVariants": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "generateDeck.modelConfig": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": {
+    "model": "claude-sonnet-4-5-20250929"
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "generateDeck2": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "generateDeck3": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "generateDeckBackendSelection": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "generateDeckBasePrompt": {
+   "flagVersion": 34,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "GenerateDeck2.5",
+   "variation": 2,
+   "version": 9507
+  },
+  "generateDeckCardLayouts": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "generateDeckDesignGuide": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "generateDeckFromRemixModel": {
+   "flagVersion": 15,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "claude-sonnet-4-6",
+   "variation": 6,
+   "version": 9507
+  },
+  "generateDeckLayoutExamples": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "generateDeckMaxCards": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": 60,
+   "variation": 3,
+   "version": 9507
+  },
+  "generateDeckModel": {
+   "flagVersion": 105,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "gpt-5-mini",
+   "variation": 2,
+   "version": 9507
+  },
+  "generateDeckParallelPrompt": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "GenerateDeckContinuous",
+   "variation": 1,
+   "version": 9507
+  },
+  "generateDeckPasteModel": {
+   "flagVersion": 109,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "gpt-6.1-terra",
+   "variation": 14,
+   "version": 9507
+  },
+  "generateDeckPreserveBasePrompt": {
+   "flagVersion": 26,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "GenerateDeck2.5Preserve",
+   "variation": 3,
+   "version": 9507
+  },
+  "generateDeckPreserveModel": {
+   "flagVersion": 94,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "claude-sonnet-4-6",
+   "variation": 7,
+   "version": 9507
+  },
+  "generateDeckPrompt": {
+   "flagVersion": 44,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "be3032c6-6605-42dc-b7b8-df229e2ed305",
+    "ruleIndex": 0
+   },
+   "trackEvents": false,
+   "value": "GenerateDeckWithLayout",
+   "variation": 3,
+   "version": 9507
+  },
+  "generateDeckReasoningEffort": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "none",
+   "variation": 1,
+   "version": 9507
+  },
+  "generateDeckTemplate": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "generateExtensiveAutoTemplateMapping": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "07acc82a-c8cb-48fb-a271-727919109315",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "generateGraphyCharts": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "generateImageQueryGuideV2": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "generateOutlineModel": {
+   "flagVersion": 53,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "claude-sonnet-4-6",
+   "variation": 5,
+   "version": 9507
+  },
+  "generateOutlinePrompt": {
+   "flagVersion": 32,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "GenerateOutlineStoryContinuous",
+   "variation": 4,
+   "version": 9507
+  },
+  "generateOutlineSearchModel": {
+   "flagVersion": 79,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "exa",
+   "variation": 3,
+   "version": 9507
+  },
+  "generateOutlineStoryModel": {
+   "flagVersion": 15,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "exa",
+   "variation": 0,
+   "version": 9507
+  },
+  "generateOutlineStoryUseContinuous": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "generateParallel": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "generateParallelFree": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "generateSmartDiagrams": {
+   "flagVersion": 18,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "generateTheme": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "generationNotifications": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "generatorCreditsLaunch": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "generatorDefaultTextAmount": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "md",
+   "variation": 0,
+   "version": 9507
+  },
+  "generatorGPT4": {
+   "flagVersion": 29,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "generatorGPT4o": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "generatorImageCards": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "generatorLazyImages": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "getDocsDisabled": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "global-pii-interceptor": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "google-anthropic-regions": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {},
+   "variation": 0,
+   "version": 9507
+  },
+  "googleOneTap": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "googleSheetSync": {
+   "flagVersion": 26,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "googleSlidesExport": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gpt-image-1-5": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gpt4oImage": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gpt4oImageLow": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gpt4oImageMedium": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gpt4oMiniGenerate": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gptImage2": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gptImage25Flare": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gptImage25Sunburst": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gptImage26Flare": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gptImage26Sunburst": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gptImage2Hd": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gptImage2Mini": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "gptImageMini": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "graph-ql-subscriptions": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "graphicFormat": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "gridNode": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "groups": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "growthAiCreditsCopyUpsellExperiment": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": "createWithoutLimits",
+   "variation": 0,
+   "version": 9507
+  },
+  "growthSkipThemePickerOnFirstDeck": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "guideCustomThemes": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "guideCustomThemesKillSwitch": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "guideInviteTeammates": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "guideMcpArrivalWelcomeExperiment": {
+   "flagVersion": 4,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": "composer_welcome",
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessAiCustomCode": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": [
+    "low",
+    "medium",
+    "high"
+   ],
+   "variation": 3,
+   "version": 9507
+  },
+  "harnessAnimate": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessAsyncTools": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessAuthoredLookFramePlate": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessAuthoredLookNoDonor": {
+   "flagVersion": 5,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": [],
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessBrandImportSizedLaunch": {
+   "flagVersion": 6,
+   "prerequisites": [
+    "brandHarness"
+   ],
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessBrowserInProcess": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessCreditStatus": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessCriticAskCheck": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessCriticAskCheckPowerLevels": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": [],
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessCriticRemixLensPowerLevels": {
+   "flagVersion": 4,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": [
+    "medium",
+    "high"
+   ],
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessCriticTextSizeFix": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessDebug": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessDecisionsQaContrastMode": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "review",
+   "variation": 2,
+   "version": 9507
+  },
+  "harnessDecisionsQaContrastPowerLevels": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": [
+    "low",
+    "medium",
+    "high",
+    "custom"
+   ],
+   "variation": 2,
+   "version": 9507
+  },
+  "harnessDecisionsQaCropMode": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "review",
+   "variation": 2,
+   "version": 9507
+  },
+  "harnessDecisionsQaCropPowerLevels": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": [
+    "low",
+    "medium",
+    "high",
+    "custom"
+   ],
+   "variation": 2,
+   "version": 9507
+  },
+  "harnessDedicatedRedis": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessDrawnDiagrams": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": [
+    "high"
+   ],
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessDynamicSkills": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "99ca80da-208a-4b69-a711-dc748dae37ba",
+    "ruleIndex": 2
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessDynamicToolLoading": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessEagerPdfExtraction": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessEditLook": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": [],
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessEditPromptVariant": {
+   "flagVersion": 5,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": "a",
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessEditRedesign": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessFolders": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessHostedSourceUploads": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessHtmlCharts": {
+   "flagVersion": 4,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessHtmlGeneration": {
+   "flagVersion": 15,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessHtmlHostedFrame": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessIconLibrary": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessImportDirectEditing": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessImportPreferRedesign": {
+   "flagVersion": 4,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessImportWorkflows": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessLayoutRoomEdits": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": [],
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessMediaChoiceActivation": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessMediaLibrary": {
+   "flagVersion": 14,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessNetworkEgressControls": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessNoReply": {
+   "flagVersion": 6,
+   "prerequisites": [
+    "slackAgent.sessions"
+   ],
+   "reason": {
+    "kind": "PREREQUISITE_FAILED",
+    "prerequisiteKey": "slackAgent.sessions"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessPollingFallback": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessReformatDeck": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessRestateControlPlane": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessSandboxPrewarm": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessSessionHistory": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessSessionHistorySql": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessSingleCardGeneration": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessSkillRoutingGuide": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessSkipInternetAccessPrompt": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessSourceAddDatalab": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessSourceDigest": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessStoppedCompaction": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessStreamingPptxImport": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessStudio": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "auto",
+   "variation": 2,
+   "version": 9507
+  },
+  "harnessSupergamma": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessSwapPolishQa": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessSwapPolishQaPaintModel": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "gpt-image-2.5-flare-hd",
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessSwapPolishQaPowerLevels": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": [],
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessSwapWriterBatchSize": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": 1,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessSwapWriterCardPreviews": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessSwapWriterStyleRules": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessTidyImagesDefault": {
+   "flagVersion": 4,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessTidyPermissionForm": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "harnessUpfrontUpscale": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessWebImages": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "harnessWriterParametricDiagrams": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "hasProAccess": {
+   "flagVersion": 15,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "headingSpacingTighten": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "heroSmartLayouts": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "hideClassicGeneratorButton": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "hideNonGraphyCharts": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "hidePaymentOverdueButterbar": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "hideTeamPlan": {
+   "flagVersion": 16,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "hidreamFast": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "highCreditsPurchaseLimit": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "highlight": {
+   "flagVersion": 28,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": {
+    "enableStrictPrivacy": true,
+    "enabled": false
+   },
+   "variation": 2,
+   "version": 9507
+  },
+  "highlightPlusToFree": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "hocuspocusOnAuthenticate": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "htmlBlockAnimations": {
+   "flagVersion": 4,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "htmlBlockHostedFrame": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "htmlFiles": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "i18nEnabled": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "iapCreditPacksEnabled": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "iapEnabled": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "icon-library-turbopuffer-read": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "icon-library-turbopuffer-write": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "iconLibraryEditor": {
+   "flagVersion": 15,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "ideogram": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "ideogram2": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "ideogram3": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "ideogram3Flash": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "ideogram4": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "ideogram45": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "ideogramRemoveBg": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "ideogramTurboFree": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "ideogramV3Custom": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "illustrationDiagrams": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "image-editing-prototype": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "imageCardFontReference": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "imageCardGenerateWithText": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "imageCardModel": {
+   "flagVersion": 22,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "gpt-image-2-mini",
+   "variation": 12,
+   "version": 9507
+  },
+  "imageCardService": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "imageCardText": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "imageCardsDebug": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "imageCardsPrompt": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "GenerateDeckImageCards2",
+   "variation": 0,
+   "version": 9507
+  },
+  "imageCardsUX": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "imagePanelLayout": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "imagen": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "imagen3": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "imagen4": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "imagen4Fast": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "imagenFlash": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "imagenFree": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "imagesInDiagrams": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "imagesInDiagramsRelease2": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "imagesInTemplatePreview": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "749013bb-e2b4-485f-940e-69faa10b79d9",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "imagineEditImage": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "imgProxy": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "import-ppt-use-transloadit": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "importPdf": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "importPptModels": {
+   "flagVersion": 66,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": {
+    "bigModel": "claude-sonnet-4-6",
+    "fastModel": "claude-sonnet-4-6",
+    "reasoningEffort": "none"
+   },
+   "variation": 2,
+   "version": 9507
+  },
+  "importSlidePrompt": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "importUrl": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "inAppDynamicSkills": {
+   "flagVersion": 4,
+   "prerequisites": [
+    "harnessDynamicSkills"
+   ],
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "inactiveWorkspacesInUserEndpoint": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "indirectTax": {
+   "flagVersion": 29,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "addressCollection": false,
+    "taxCollection": false,
+    "vatIdCollection": false
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "infographicModel": {
+   "flagVersion": 20,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "gpt-image-2-mini",
+   "variation": 4,
+   "version": 9507
+  },
+  "inlineStyles": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "input-moderation-kill-switch": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "insertDate": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "insertWidgetBottom": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "instructionsInterview": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "intercom": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "intercomPricingLauncher": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "invoiceSyncDelayMs": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": 5000,
+   "variation": 2,
+   "version": 9507
+  },
+  "isMobileBillingPolicyCompliant": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "knockKillSwitch": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "knownGoodHostnames": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": [
+    "harneyrealestate.com",
+    "syllab.ai",
+    "gurushala.co",
+    "tu-crema-antiarrugas-te--phjg25h.gamma.site",
+    "grazie-mille-vinos-ab05wjt.gamma.site",
+    "cka0640-t7txpfs.gamma.site",
+    "cka6140-p3o405n.gamma.site",
+    "gammatech.notion.site"
+   ],
+   "variation": 0,
+   "version": 9507
+  },
+  "labelBlock": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "lambda-screenshot": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "launchBonus": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "66b276ae-791d-4fac-9013-0678506c4521",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": {},
+   "variation": 1,
+   "version": 9507
+  },
+  "launchdarkly-export-test": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "layoutDrawerSteering": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "layoutResizing": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "leanChartCapture": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "leonardoGammaLora": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "leonardoMotion2": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "leonardoMrpeepersLora": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "leonardoPhoenix": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "lightDarkLogos": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "limitFontFiles": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "linkedInPost": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "linkedinSkillPublish": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "llamaGenerate": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "lumaPhoton": {
+   "flagVersion": 15,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "lumaRay2": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "lumaRay2Flash": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mandatoryReferrer": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "markdownExport": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "marketingSiteI18n": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "masklessEditModel": {
+   "flagVersion": 58,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "gpt-image-2-mini",
+   "variation": 12,
+   "version": 9507
+  },
+  "math": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "maxCardsIncrease": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "maxModeModal": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": "off",
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpAgentGenerationsEnabled": {
+   "flagVersion": 18,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpAsyncGenerate": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpChatGptPanelEnabled": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpChatGptProfileEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpChatGptReferenceFiles": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpChatGptSettingsEnabled": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpClaudePanelEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpConnectorResultCorpus": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpConnectorResultSpooling": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpCreateOutlineEnabled": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpDataDogDiagnosticHeaderLogs": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpEditGammaCardIdsEnabled": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpEditGammaEnabled": {
+   "flagVersion": 6,
+   "prerequisites": [
+    "mcpAgentGenerationsEnabled"
+   ],
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpEnabledConnectors": {
+   "flagVersion": 31,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "none",
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpEnforceTokenAudience": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpGammaOutlineEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpGammaSharingEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpGenerateAppUseNewVercelFrontend": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpGenerateWidgetSizingV2": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpImageModelSelectionEnabled": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpImageReferenceImportEnabled": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpImageReferencesEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpImageUploadsEnabled": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpImagesEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpImportClaudeDesignEnabled": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpInternalToolsEnabled": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpPlanAwareSchemas": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": "control",
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpReferenceImageUploadsEnabled": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpSessionPanelEnabled": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpToolPermissionsEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpToolStage": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "ga",
+   "variation": 0,
+   "version": 9507
+  },
+  "mcpWidgetAsyncGenerationPollIntervalMs": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": 30000,
+   "variation": 1,
+   "version": 9507
+  },
+  "mcpWriteConnectors": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": "highspot,gong,glean,stackone,flora",
+   "variation": 1,
+   "version": 9507
+  },
+  "media-library-turbopuffer-read": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "media-library-turbopuffer-sweeper": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "media-library-turbopuffer-write": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mediaLibrary": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mediaLibraryReferences": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "membersOutOfCreditsBanner": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mobile-create-gamma-email": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mobileEditing": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mobileHeaderUpsell": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "mobileSharePanel": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "mobileWebToAppCooldownDays": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": 14,
+   "variation": 0,
+   "version": 9507
+  },
+  "mobileWebToAppTest": {
+   "flagVersion": 5,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": "control",
+   "variation": 0,
+   "version": 9507
+  },
+  "monitoring.apiEventLoopWatchdog": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "monitoring.graphqlMemoryDelta": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "monitoring.requestMemoryDelta": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "monotypeFontsEnabled": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "monthlyBillingEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "muddy": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "muddyIntroNux": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "multiColorPictographic": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "multipageEditor": {
+   "flagVersion": 22,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "multipageEditorNewBadgeAndAlert": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "multipageSites": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "multipleSites": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "newAccountSettingsUI": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "newSmartLayouts": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "noImagesInGenerate": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "noWelcomeDoc": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "notification-connector": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": "off",
+   "variation": 1,
+   "version": 9507
+  },
+  "notificationsKillSwitch": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "oauth-redirect-allowlist-editing": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "oauthProvider": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "offline": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "offlineEditing": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "onboardingAgentStep": {
+   "flagVersion": 4,
+   "reason": {
+    "inExperiment": true,
+    "kind": "RULE_MATCH",
+    "ruleId": "26214f7c-b94e-4d70-aab0-b35bd5255a7d",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "onboardingPricingModal": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "onboardingV3": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "oocBonus": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {},
+   "variation": 1,
+   "version": 9507
+  },
+  "openAiStatus": {
+   "flagVersion": 22,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "NORMAL",
+   "variation": 0,
+   "version": 9507
+  },
+  "orbitFill": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "outageButterbar": {
+   "flagVersion": 165,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": {
+    "enabled": false
+   },
+   "variation": 0,
+   "version": 9507
+  },
+  "ownerlessFilesInSettings": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "parametricSmartDiagrams": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "passwordProtectedDoc": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "passwordResetUI": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "passwordSignup": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pauseOfferOnCancelFlowEnabled": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "pdf-gamma-badge": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pdfCompressionMethod": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "postprocess",
+   "variation": 1,
+   "version": 9507
+  },
+  "pdfSkipGhostscript": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pdfUseSharpCompression": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pending-subscription-upgrades": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "pendingCreditsPurchaseRollout": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pendingSubscriptionUpgrades": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "perfOnEditorRendered": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "personalizedCreateWithAi": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "pexelsImageSearch": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pictographicIconsSearch": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pictographicImageSearch": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "plan-credits": {
+   "flagVersion": 20,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "business": {
+     "enabled": true,
+     "maxCredits": 20000,
+     "monthlyCredits": 10000,
+     "welcomeBonusCredits": 0
+    },
+    "enterprise": {
+     "enabled": true,
+     "maxCredits": 2147483647,
+     "monthlyCredits": 0,
+     "welcomeBonusCredits": 0
+    },
+    "plus": {
+     "enabled": true,
+     "maxCredits": 3000,
+     "monthlyCredits": 1500,
+     "welcomeBonusCredits": 0
+    },
+    "pro": {
+     "enabled": true,
+     "maxCredits": 8000,
+     "monthlyCredits": 4000,
+     "welcomeBonusCredits": 0
+    },
+    "team": {
+     "enabled": true,
+     "maxCredits": 12000,
+     "monthlyCredits": 6000,
+     "welcomeBonusCredits": 0
+    },
+    "ultra": {
+     "enabled": true,
+     "maxCredits": 40000,
+     "monthlyCredits": 20000,
+     "welcomeBonusCredits": 0
+    }
+   },
+   "variation": 4,
+   "version": 9507
+  },
+  "planCreditsLaunch": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "playground3": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "playgroundModel": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "plus-credits": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": {
+    "creditsToAdd": 400,
+    "enabled": true
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "plusAllowanceChange": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "enabled": true,
+    "noticeEndTime": "2026-11-28T19:00:00Z",
+    "switchTime": "2026-10-28T19:00:00Z"
+   },
+   "variation": 0,
+   "version": 9507
+  },
+  "plusSlideLimitPaintedDoor": {
+   "flagVersion": 4,
+   "reason": {
+    "inExperiment": true,
+    "kind": "RULE_MATCH",
+    "ruleId": "b8ac888d-403b-4832-8650-653bb94860d1",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pngExport": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pooledCredits": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "popularBadge": {
+   "flagVersion": 28,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "4f9b0892-058b-456e-8ab6-9b3ef6126243",
+    "ruleIndex": 0
+   },
+   "trackEvents": false,
+   "value": "plus",
+   "variation": 1,
+   "version": 9507
+  },
+  "positionedTextOnImage": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "postGenPaidPlanBanner": {
+   "flagVersion": 14,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "posthogSessionReplay": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "pptImport": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pptImportServerTransforms": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pptImportV2": {
+   "flagVersion": 43,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pptxBackgroundRasters": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pptxBackgroundSourceBytes": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "pptxCompressMedia": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pptxNativeCharts": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "pptxNativeTables": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pptxWidescreenExport": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "presentFullScreen": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "presentFullWidth": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "presentModeCursor": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "c55f09ba-4082-4cdf-b918-8218133f69f1",
+    "ruleIndex": 2
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "presentModeFlat": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "presentScaleFont": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "presentZoom": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "price-variant": {
+   "flagVersion": 86,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "customerPortalAllowsSubscriptionUpdate": true,
+    "priceIds": [
+     "ug4cl8r0xi4phs8",
+     "19w0hqwqffv8ddz",
+     "nm8y4cozc8kqqm8",
+     "rp8035kwajuelfe",
+     "5te8fdx0azrs68g",
+     "yq11gkrk4m05pcv"
+    ]
+   },
+   "variation": 6,
+   "version": 9507
+  },
+  "pricingTestApril2024": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "proImageComparisonRollout": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "proTargetedUpgradeModal": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": "none",
+   "variation": 0,
+   "version": 9507
+  },
+  "productDiscount": {
+   "flagVersion": 48,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "couponId": null,
+    "discountPercent": 0,
+    "enabled": false,
+    "priceIds": []
+   },
+   "variation": 1,
+   "version": 9507
+  },
+  "productDiscountBanner": {
+   "flagVersion": 18,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "hideAt": "2026-12-04T17:00:00-08:00"
+   },
+   "variation": 0,
+   "version": 9507
+  },
+  "profileMenuWorkspaceAwareness": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "public-api-mcp-upload-tokens": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.agentGenerations": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.agentJobs.editsWorkerConcurrency": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": 5,
+   "variation": 2,
+   "version": 9507
+  },
+  "publicApi.agentJobs.freeMaxInFlight": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": 2,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.agentJobs.generationsWorkerConcurrency": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": 5,
+   "variation": 2,
+   "version": 9507
+  },
+  "publicApi.allowGenerateFromNonTemplateGammas": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.alpha": {
+   "flagVersion": 14,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.deductEstimatedCreditsUpfront": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.diagnosticCardJsonFetch": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.disabledImageModels": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": [
+    "imagen-3-flash",
+    "imagen-3-pro",
+    "imagen-4-fast",
+    "imagen-4-pro",
+    "imagen-4-ultra",
+    "playground-3",
+    "ideogram-v2",
+    "ideogram-v2-turbo",
+    "ideogram-v2a",
+    "ideogram-v2a-turbo",
+    "flux-1-schnell",
+    "gpt-image-1-low",
+    "hidream-i1-fast",
+    "hidream-i1-dev",
+    "hidream-i1-full",
+    "luma-ray-2",
+    "luma-ray-2-flash"
+   ],
+   "variation": 2,
+   "version": 9507
+  },
+  "publicApi.editGamma": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.editGammaCardIds": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.exportsEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.gammaSharing": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.generateDeckBasePromptKey": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "GenerateDeck2.5",
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.generateDeckModel": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "claude-sonnet-4-6",
+   "variation": 2,
+   "version": 9507
+  },
+  "publicApi.generateDeckOverrideModel": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "",
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.generateFromTemplate": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.imageGammaModelEnabled": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.imageModelSelectionEnabled": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.imageReferenceImportEnabled": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.imageReferencesEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.imageUploadsEnabled": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.imagesEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.imports": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.listGammas": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.mattTest": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.mcpEmbedClientTypes": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.multipageGeneration.enabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.multipageGeneration.pageConcurrency": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": 10,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.processRemoteImageUrls": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.referenceImageUploadsEnabled": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.search": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.streamIdleReadTimeout": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.streamIdleReadTimeoutMs": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": 0,
+   "variation": 1,
+   "version": 9507
+  },
+  "publicApi.stylePresets": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publicApi.sweepFailedGenerationsJob": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "publishing": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "purchaseDomain": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pyimportPptNonVisualImport": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "pyramidSmartLayouts": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "quickEditLayoutDrawer": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "quiverArrow2": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "qwenImage": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "qwenImageFast": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "reactivateSubscription": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "realUserMetrics": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "reauthentication-enabled": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "recaptcha": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": {
+    "checkboxRiskLevels": [
+     "medium"
+    ],
+    "enabled": true
+   },
+   "variation": 0,
+   "version": 9507
+  },
+  "recraftModel": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "recraftSvgModel": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "recraftV4Model": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "recraftV4ProModel": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "recraftV4SvgModel": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "redis-queue-screenshots": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "remix": {
+   "flagVersion": 28,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "remixAPI": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "remixImageUnderstanding": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "remixImportFile": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "remixPromptSuggestions": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "remixTemplatesShowImagePanel": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "remove-background-model": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "recraft",
+   "variation": 0,
+   "version": 9507
+  },
+  "removeBackground": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "renderCollapsedCards": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "requirePendingSubscriptionUpgrades": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "requireSsoForAdmin": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "rewriteImagePrompts": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "rewriteInitialDeckImageQueries": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "c6511e98-3e2b-4c00-bf47-8f586cb83bba",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "rumSampleRate": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": 1,
+   "variation": 0,
+   "version": 9507
+  },
+  "runwayGen45": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "salesTax": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "sample-feature": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "saved-media-dynamodb-authoritative-read": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "saved-media-dynamodb-authoritative-write": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "saved-media-dynamodb-dual-write": {
+   "flagVersion": 19,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "saved-media-dynamodb-shadow-read": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "saved-media-dynamodb-shadow-read-missing-log": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "savedMediaLibrary": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "savedStyleReferences": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "scalePresentationsToFit": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "scaleToFit": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "scaleToFitDefault": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "scheduledDowngrades": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "school-discount": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": {
+    "couponId": null,
+    "discountPercent": 0,
+    "enabled": false
+   },
+   "variation": 0,
+   "version": 9507
+  },
+  "scimGroupSync": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "screenshotAllOfficialTemplateCards": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "screenshotsEnabled": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "scrollToTopOnGenerationComplete": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "sdxlModel": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "search-partial-matching": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "search-v2-turbopuffer": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "searchEngineIndexing": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "separateCredits": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "sept2025Announcement": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "sessionsApiExecution": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "shareFeedback": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "sharedPageActivation": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "showCreditsBalanceForPaidPlans": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "c28dcf18-e8b5-4d52-9574-046e69fe483b",
+    "ruleIndex": 0
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "signupRedirectTo": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "CREATE",
+   "variation": 2,
+   "version": 9507
+  },
+  "signupWorkEmailLabel": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "site-indexing": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "siteAnimationsEnabled": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "siteIndexingLegacyCutoffDate": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "2025-11-25",
+   "variation": 0,
+   "version": 9507
+  },
+  "siteIndexingUi": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "sites": {
+   "flagVersion": 15,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "sitesNav": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "skipGhostscriptForType3Fonts": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "slack.teammate_app": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "slackAgent.maxConcurrentRuns": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": 10000,
+   "variation": 0,
+   "version": 9507
+  },
+  "slackAgent.sessions": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "slackAppV2": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "slackWorkObjectEmbeds": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "smartDiagrams": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "smartLayoutConfigExperiments": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "smartLayoutSkins": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "socialFormat": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "spicyMayo": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "splitSectionsModel": {
+   "flagVersion": 15,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "claude-sonnet-4-6",
+   "variation": 5,
+   "version": 9507
+  },
+  "sso": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "stagedGenerationOverview": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "stateSalesTaxNotice": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "statsSmartLayouts": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "streamResumingEnabled": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "stretchFixedSizeCards": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "stripe-sqs-webhook": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "studioModeV2": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "styleImage.preferModel.default.free": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "flux-2-klein",
+   "variation": 0,
+   "version": 9507
+  },
+  "styleImage.preferModel.default.plus": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "ideogram-v4-turbo",
+   "variation": 0,
+   "version": 9507
+  },
+  "styleImage.preferModel.default.pro": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "ideogram-v4-turbo",
+   "variation": 0,
+   "version": 9507
+  },
+  "styleImage.preferModel.precise.free": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "gpt-image-2.5-flare-mini",
+   "variation": 0,
+   "version": 9507
+  },
+  "styleImage.preferModel.precise.plus": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "gpt-image-2.5-flare-mini",
+   "variation": 0,
+   "version": 9507
+  },
+  "styleImage.preferModel.precise.pro": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "gpt-image-2.5-flare",
+   "variation": 0,
+   "version": 9507
+  },
+  "styleRefsDefaultModel": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "gemini-3.1-flash-image-mini",
+   "variation": 0,
+   "version": 9507
+  },
+  "subscriptionConfirmationRedesign": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "summaryFirstMiniForm": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "swapMenu": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "switchSSODomainTable": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "tabsWithOverflow": {
+   "flagVersion": 13,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "targetedUpgradeModal": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": "hidden",
+   "variation": 0,
+   "version": 9507
+  },
+  "targetedUpgradeModal2": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "upsellModal",
+   "variation": 0,
+   "version": 9507
+  },
+  "teamProductCheckout": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "tempManualSCIM": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "childWorkspaceId": "parentWorkspaceId",
+    "jn3pbll9qtzfl6w": "i9c2u39p6f0ghmy"
+   },
+   "variation": 2,
+   "version": 9507
+  },
+  "tempSSOAdmins": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": {},
+   "variation": 1,
+   "version": 9507
+  },
+  "templateAPI": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "templateInstructions": {
+   "flagVersion": 39,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "templateUpgradeButton": {
+   "flagVersion": 10,
+   "prerequisites": [
+    "classicGammaLabel"
+   ],
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "textOverAccent": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "textboxCollage": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "theme-svg-preview": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "themeCreationV2": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "themeEditorDrawer": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "themeImportAi": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "themeTextPreviewSVGs": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "themesv3": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "themesv3Base": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "tldraw2": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "tourNextDestination": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "/",
+   "variation": 0,
+   "version": 9507
+  },
+  "transactionalFilmstrip": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "turbopuffer-workspace-read": {
+   "flagVersion": 82,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "turbopuffer-workspace-write": {
+   "flagVersion": 72,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "typographyPtScale": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "ultraProductCheckout": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "unifiedEditor": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "unifiedFontFetch": {
+   "flagVersion": 12,
+   "reason": {
+    "kind": "RULE_MATCH",
+    "ruleId": "773e2154-a6ce-4566-a9a5-7abf4a209802",
+    "ruleIndex": 1
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "unifiedSeatManagement": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "unsplashImageSearch": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "update-workspace-subscription": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "updateFileUser": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "uploadPDF": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "uploadSiteSitemap": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "uploadThemeImagesToProd": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "upsellModalPricingLayout": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": "control",
+   "variation": 0,
+   "version": 9507
+  },
+  "upsellUXEnabled_Plus": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "upsellUXEnabled_Pro": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "useContainerizedFileMergeLambda": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "useFileCollaborators": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "useFilePermissions": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "useGraphyCharts": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "useIdeogramExtraction": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "useMultiDomainCapture": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "useNewChartingColorSet": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "useTransactionBlockPlugin": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "useWorkOSEventsAPI": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "useWorkspaceSkillsSharing": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "userCustomInstructions": {
+   "flagVersion": 8,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "userInfoModalReorder": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "userTrainingOptOut": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "allPlans",
+   "variation": 2,
+   "version": 9507
+  },
+  "vantara": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "vantaraSnippet": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": "OFF",
+   "variation": 1,
+   "version": 9507
+  },
+  "variantInDocPreview": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "variations-holdout-ld-holdout": {
+   "flagVersion": 4,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "variations-workspace-holdout-ld-holdout": {
+   "flagVersion": 4,
+   "reason": {
+    "inExperiment": true,
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "variationsEligible": {
+   "flagVersion": 5,
+   "reason": {
+    "inExperiment": true,
+    "kind": "RULE_MATCH",
+    "ruleId": "34c69271-4482-4124-9c76-68775f0cae43",
+    "ruleIndex": 1
+   },
+   "trackEvents": true,
+   "trackReason": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "veo3": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "veo3Fast": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "videoExport": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "videoExportTransitions": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "videoNarration": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "videoUpload": {
+   "flagVersion": 5,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "virtualizeEmbeds": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "virustotal": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "visualsMenuEnabled": {
+   "flagVersion": 9,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "voiceMode": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "waitForGammaPersistenceMeta": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "webImageProviderType": {
+   "flagVersion": 10,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": "2",
+   "variation": 1,
+   "version": 9507
+  },
+  "webImageSearch": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "wordChunkerSpeedupOnDone": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "workspaceAnnouncementButterbar": {
+   "flagVersion": 31,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": {
+    "enabled": false
+   },
+   "variation": 0,
+   "version": 9507
+  },
+  "workspaceCaptureAutoRollout": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "workspaceCardTemplates": {
+   "flagVersion": 6,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "workspaceCustomInstructions": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  },
+  "workspaceFolderMediaLibrary": {
+   "flagVersion": 11,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "workspaceGuestsInSettings": {
+   "flagVersion": 14,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "workspaceSelfServeSso": {
+   "flagVersion": 3,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "workspaceSettings": {
+   "flagVersion": 7,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": false,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "workspaceSharingSettings": {
+   "flagVersion": 4,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "workspaceTemplates": {
+   "flagVersion": 21,
+   "reason": {
+    "kind": "FALLTHROUGH"
+   },
+   "trackEvents": true,
+   "value": true,
+   "variation": 0,
+   "version": 9507
+  },
+  "zendesk": {
+   "flagVersion": 2,
+   "reason": {
+    "kind": "OFF"
+   },
+   "trackEvents": false,
+   "value": false,
+   "variation": 1,
+   "version": 9507
+  }
+ }
+}

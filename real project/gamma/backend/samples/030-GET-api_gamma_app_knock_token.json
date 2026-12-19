@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "api.gamma.app",
+ "path": "/knock/token",
+ "response": {
+  "token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ZGxsMmI5bnV6ZTl1Z3IiLCJpYXQiOjE3OTc3MDY3MTUsImV4cCI6MTc5NzcxMDMxNX0.REDACTED_BY_GITOBE"
+ }
+}

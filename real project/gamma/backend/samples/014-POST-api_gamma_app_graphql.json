@@ -1,0 +1,109 @@
+{
+ "method": "POST",
+ "host": "api.gamma.app",
+ "path": "/graphql",
+ "requestSample": "{\"operationName\":\"Products\",\"variables\":{\"workspaceId\":\"dlezysmfmgg7ql0\"},\"query\":\"query Products($workspaceId: ID, $productPriceFilter: ProductPriceInput, $productType: ProductType) {\\n  products(\\n    workspaceId: $workspaceId\\n    productPriceFilter: $productPriceFilter\\n    productType: $productType\\n  ) {\\n    id\\n    key\\n    prices {\\n      id\\n      price\\n      currency\\n      discount {\\n        price\\n        discountPercent\\n        discountAmount\\n        __typename\\n      }\\n      frequencyUnit\\n      frequencyInterval\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}",
+ "response": {
+  "data": {
+   "products": [
+    {
+     "id": "re9b3apvp40b22n",
+     "key": "enterprise",
+     "prices": [],
+     "__typename": "Product"
+    },
+    {
+     "id": "f09azfnpnu325ao",
+     "key": "business",
+     "prices": [
+      {
+       "id": "2jotrb5lzyoqb7l",
+       "price": 48000,
+       "currency": "USD",
+       "discount": null,
+       "frequencyUnit": "year",
+       "frequencyInterval": 1,
+       "__typename": "ProductPrice"
+      }
+     ],
+     "__typename": "Product"
+    },
+    {
+     "id": "22ptarvzw65gry0",
+     "key": "ultra",
+     "prices": [
+      {
+       "id": "5te8fdx0azrs68g",
+       "price": 10000,
+       "currency": "USD",
+       "discount": null,
+       "frequencyUnit": "month",
+       "frequencyInterval": 1,
+       "__typename": "ProductPrice"
+      },
+      {
+       "id": "yq11gkrk4m05pcv",
+       "price": 108000,
+       "currency": "USD",
+       "discount": null,
+       "frequencyUnit": "year",
+       "frequencyInterval": 1,
+       "__typename": "ProductPrice"
+      }
+     ],
+     "__typename": "Product"
+    },
+    {
+     "id": "i6n6dkhej0l8cdm",
+     "key": "plus",
+     "prices": [
+      {
+       "id": "ug4cl8r0xi4phs8",
+       "price": 1200,
+       "currency": "USD",
+       "discount": null,
+       "frequencyUnit": "month",
+       "frequencyInterval": 1,
+       "__typename": "ProductPrice"
+      },
+      {
+       "id": "19w0hqwqffv8ddz",
+       "price": 10800,
+       "currency": "USD",
+       "discount": null,
+       "frequencyUnit": "year",
+       "frequencyInterval": 1,
+       "__typename": "ProductPrice"
+      }
+     ],
+     "__typename": "Product"
+    },
+    {
+     "id": "gv4rxkuityu6xzd",
+     "key": "pro",
+     "prices": [
+      {
+       "id": "nm8y4cozc8kqqm8",
+       "price": 2500,
+       "currency": "USD",
+       "discount": null,
+       "frequencyUnit": "month",
+       "frequencyInterval": 1,
+       "__typename": "ProductPrice"
+      },
+      {
+       "id": "rp8035kwajuelfe",
+       "price": 21600,
+       "currency": "USD",
+       "discount": null,
+       "frequencyUnit": "year",
+       "frequencyInterval": 1,
+       "__typename": "ProductPrice"
+      }
+     ],
+     "__typename": "Product"
+    }
+   ]
+  }
+ }
+}

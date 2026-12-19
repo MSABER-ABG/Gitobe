@@ -1,0 +1,9 @@
+{
+ "method": "POST",
+ "host": "ai.api.gamma.app",
+ "path": "/ai/v2/render-generation",
+ "requestSample": "{\"promptKey\":\"SuggestExtraKeywords\",\"interactionId\":\"aPOErxhCEF8VO9UfQrOiH\",\"workspaceId\":\"dlezysmfmgg7ql0\",\"variables\":{\"artStylePrompt\":\"Modern vector illustration. Clean, defined linework with flat color fills and minimal gradients. Mix of contemporary editorial illustration and Japanese-influenced art.\",\"themePrompt\":\"\",\"numKeywords\":10,\"language\":\"English (US)\"}}",
+ "response": {
+  "result": "geometric\nminimalist\nbalanced\nbold\nstylized\ngraphic\nharmonious\nrefined\nplayful\ncrisp"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "method": "POST",
+ "host": "ai.api.gamma.app",
+ "path": "/graphql",
+ "requestSample": "{\"operationName\":\"AvailableStyledImageModels\",\"variables\":{\"input\":{\"workspaceId\":\"dlezysmfmgg7ql0\",\"styleReferenceKey\":\"narrative_illustration\"}},\"query\":\"query AvailableStyledImageModels($input: AvailableStyledImageModelsInput!) {\\n  availableStyledImageModels(input: $input) {\\n    autoModelId\\n    models {\\n      id\\n      creditsPerImage\\n      productFeature\\n      __typename\\n    }\\n    __typename\\n  }\\n}\"}",
+ "response": {
+  "data": {
+   "availableStyledImageModels": {
+    "autoModelId": "flux-2-klein",
+    "models": [
+     {
+      "id": "ideogram-v4-turbo",
+      "creditsPerImage": 10,
+      "productFeature": "ai_models_plus",
+      "__typename": "AvailableStyledImageModel"
+     },
+     {
+      "id": "gpt-image-2.5-flare-mini",
+      "creditsPerImage": 5,
+      "productFeature": null,
+      "__typename": "AvailableStyledImageModel"
+     },
+     {
+      "id": "gpt-image-2.5-flare",
+      "creditsPerImage": 10,
+      "productFeature": "ai_models_plus",
+      "__typename": "AvailableStyledImageModel"
+     },
+     {
+      "id": "gpt-image-2.5-flare-hd",
+      "creditsPerImage": 20,
+      "productFeature": "ai_premium_models",
+      "__typename": "AvailableStyledImageModel"
+     },
+     {
+      "id": "gpt-image-2-mini",
+      "creditsPerImage": 5,
+      "productFeature": null,
+      "__typename": "AvailableStyledImageModel"
+     },
+     {
+      "id": "gpt-image-2",
+      "creditsPerImage": 20,
+      "productFeature": "ai_premium_models",
+      "__typename": "AvailableStyledImageModel"
+     },
+     {
+      "id": "flux-2-klein",
+      "creditsPerImage": 2,
+      "productFeature": null,
+      "__typename": "AvailableStyledImageModel"
+     }
+    ],
+    "__typename": "AvailableStyledImageModelsResult"
+   }
+  }
+ }
+}

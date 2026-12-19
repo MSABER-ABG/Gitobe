@@ -1,0 +1,121 @@
+{
+ "method": "GET",
+ "host": "api.gamma.app",
+ "path": "/user",
+ "response": {
+  "id": "de0de0de0de0de0de0de0de0de0de0de",
+  "firstName": "Demo",
+  "lastName": "User",
+  "displayName": "Demo User",
+  "email": "demo.user0@example.test",
+  "normalizedEmail": null,
+  "createdTime": "2024-10-21T17:44:24.180Z",
+  "updatedTime": "2024-10-21T17:44:58.764Z",
+  "sessionSignOutTime": null,
+  "authProvider": "GOOGLE",
+  "authProviderId": "google-oauth2|116785558633107359020",
+  "profileImageUrl": "https://lh3.googleusercontent.com/a/ACg8ocLOx-FB8KzmiVJpF5MP3xHzGlnfAmOiUxXy2C1S4PcZX8LTEA=s96-c",
+  "billingCustomerId": null,
+  "disabled": false,
+  "disabledReason": null,
+  "disabledComment": null,
+  "deleteRequested": false,
+  "emailSendingDisabled": false,
+  "protected": false,
+  "company": "",
+  "jobFunction": "data",
+  "referrer": "linkedin",
+  "referredByUserId": null,
+  "referredByPartnerId": null,
+  "trainingOptOutTime": null,
+  "authProviders": [
+   {
+    "id": "vq95u50tkujz77b",
+    "userId": "de0de0de0de0de0de0de0de0de0de0de",
+    "authProvider": "GOOGLE",
+    "authProviderId": "google-oauth2|116785558633107359020",
+    "createdTime": "2026-09-13T19:22:50.965Z",
+    "updatedTime": "2026-12-18T09:47:43.258Z",
+    "lastLoginTime": "2026-12-18T09:47:43.257Z"
+   }
+  ],
+  "organizations": [
+   {
+    "id": "dlezysmfmgg7ql0",
+    "name": "Demo's Workspace",
+    "billingCustomerId": null,
+    "slug": "code-ai's-workspace-dlezysmfmgg7ql0",
+    "defaultThemeId": null,
+    "disabled": false,
+    "disabledReason": null,
+    "disabledComment": null,
+    "archived": false,
+    "purchasesDisabledTime": null,
+    "deleteRequested": false,
+    "createdTime": "2024-10-21T17:44:24.219Z",
+    "updatedTime": "2024-10-21T17:44:39.629Z",
+    "logoUrl": null,
+    "signupMetadata": null,
+    "trainingOptOutTime": null,
+    "workspaceMemberPermission": null,
+    "accessLinkPermission": "view",
+    "gammaDataProcessingRole": null,
+    "dataPrivacyGrantedTime": null,
+    "ssoOrganizationId": null,
+    "workOSOrg": null,
+    "workspaceSettings": null,
+    "products": []
+   }
+  ],
+  "workspaceMemberships": [
+   {
+    "workspace": {
+     "id": "dlezysmfmgg7ql0",
+     "name": "Demo's Workspace",
+     "billingCustomerId": null,
+     "slug": "code-ai's-workspace-dlezysmfmgg7ql0",
+     "defaultThemeId": null,
+     "disabled": false,
+     "disabledReason": null,
+     "disabledComment": null,
+     "archived": false,
+     "purchasesDisabledTime": null,
+     "deleteRequested": false,
+     "createdTime": "2024-10-21T17:44:24.219Z",
+     "updatedTime": "2024-10-21T17:44:39.629Z",
+     "logoUrl": null,
+     "signupMetadata": null,
+     "trainingOptOutTime": null,
+     "workspaceMemberPermission": null,
+     "accessLinkPermission": "view",
+     "dataPrivacyGrantedTime": null,
+     "ssoOrganizationId": null,
+     "workOSOrg": null,
+     "subscription": null,
+     "workspaceSettings": null,
+     "products": [],
+     "gammaDataProcessingRole": "controller"
+    },
+    "role": "admin",
+    "disabled": false,
+    "createdTime": "2024-10-21T17:44:24.227Z"
+   }
+  ],
+  "groupMemberships": [],
+  "settings": {
+   "targetingConsent": "rejected",
+   "gamma5OptInStatus": "optIn",
+   "hasSeenGamma5EditorTour": true,
+   "unsubscribeOnboardingEmails": false,
+   "unsubscribeAnnouncementEmails": false
+  },
+  "ssoSettings": {
+   "domainCaptureDate": null,
+   "ssoContactEmail": null,
+   "ssoEmailDomain": null,
+   "workspaceCaptureDate": null,
+   "workspaceName": null
+  },
+  "signupCountryCode": null
+ }
+}

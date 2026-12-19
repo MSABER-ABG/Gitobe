@@ -1,0 +1,20 @@
+{
+ "method": "GET",
+ "host": "api.gamma.app",
+ "path": "/harness-sessions/{id}/file-provenance",
+ "response": {
+  "files": [
+   {
+    "fileId": "g_ptesl6s90uoq5l3",
+    "mainPageId": "a7db3qcvpqjh3s6",
+    "role": "created",
+    "title": "Agentic BioChain — Part 2: Orchestration, Shared Experience and Validation",
+    "thumbnailUrl": "https://assets.api.gamma.app/dlezysmfmgg7ql0/screenshots/a7db3qcvpqjh3s6/s0393h00xoyztga/slide/vH4Syeq6nEKwadT6JXzegrY8p4g",
+    "format": "deck",
+    "archived": false,
+    "updatedTime": "2026-11-08T02:35:43.057Z",
+    "createdTime": "2026-11-08T02:35:41.030Z"
+   }
+  ]
+ }
+}

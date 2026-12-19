@@ -1,0 +1,220 @@
+{
+ "method": "GET",
+ "host": "api.gamma.app",
+ "path": "/harness-sessions/models",
+ "response": {
+  "defaultModel": "claude-opus-5",
+  "models": [
+   {
+    "label": "GPT-6 Astra",
+    "provider": "openai",
+    "defaultThinkingLevel": "low",
+    "vision": true,
+    "value": "gpt-6-astra"
+   },
+   {
+    "label": "GPT-6 Sol",
+    "provider": "openai",
+    "vision": true,
+    "value": "gpt-6-sol"
+   },
+   {
+    "label": "GPT-6.1 Sol",
+    "provider": "openai",
+    "defaultThinkingLevel": "low",
+    "vision": true,
+    "value": "gpt-6.1-sol"
+   },
+   {
+    "label": "GPT-6.1 Terra",
+    "provider": "openai",
+    "vision": true,
+    "value": "gpt-6.1-terra"
+   },
+   {
+    "label": "GPT-6.2 Astra",
+    "provider": "openai",
+    "defaultThinkingLevel": "low",
+    "vision": true,
+    "value": "gpt-6.2-astra"
+   },
+   {
+    "label": "GPT-6.3 Astra",
+    "provider": "openai",
+    "defaultThinkingLevel": "low",
+    "vision": true,
+    "value": "gpt-6.3-astra"
+   },
+   {
+    "label": "GPT-6.2 Sol",
+    "provider": "openai",
+    "defaultThinkingLevel": "low",
+    "vision": true,
+    "value": "gpt-6.2-sol"
+   },
+   {
+    "label": "GPT-6 Luna",
+    "provider": "openai",
+    "vision": true,
+    "value": "gpt-6-luna"
+   },
+   {
+    "label": "Fable 5.1",
+    "provider": "anthropic",
+    "vision": true,
+    "value": "claude-fable-5-1"
+   },
+   {
+    "label": "Fable 5",
+    "provider": "anthropic",
+    "vision": true,
+    "value": "claude-fable-5"
+   },
+   {
+    "label": "Sonnet 5",
+    "provider": "anthropic",
+    "vision": true,
+    "value": "claude-sonnet-5"
+   },
+   {
+    "label": "Sonnet 5.5",
+    "provider": "anthropic",
+    "defaultThinkingLevel": "medium",
+    "vision": true,
+    "value": "claude-sonnet-5-5"
+   },
+   {
+    "label": "Haiku 4.5",
+    "provider": "anthropic",
+    "vision": true,
+    "value": "claude-haiku-4-5"
+   },
+   {
+    "label": "Haiku 5.5",
+    "provider": "anthropic",
+    "vision": true,
+    "value": "claude-haiku-5-5"
+   },
+   {
+    "label": "Opus 5",
+    "provider": "anthropic",
+    "defaultThinkingLevel": "medium",
+    "vision": true,
+    "value": "claude-opus-5"
+   },
+   {
+    "label": "Opus 5.5",
+    "provider": "anthropic",
+    "defaultThinkingLevel": "medium",
+    "vision": true,
+    "value": "claude-opus-5-5"
+   },
+   {
+    "label": "GPT-5.6 Luna",
+    "provider": "openai",
+    "vision": true,
+    "value": "gpt-5.6-luna"
+   },
+   {
+    "label": "GPT-5.6 Sol",
+    "provider": "openai",
+    "vision": true,
+    "value": "gpt-5.6-sol"
+   },
+   {
+    "label": "GPT-5.6 Terra",
+    "provider": "openai",
+    "vision": true,
+    "value": "gpt-5.6-terra"
+   },
+   {
+    "label": "Gemini 3.8 Flash",
+    "provider": "google",
+    "bifrostProviders": [
+     "gemini",
+     "vertex"
+    ],
+    "defaultThinkingLevel": "medium",
+    "vision": true,
+    "value": "gemini-3.8-flash"
+   },
+   {
+    "label": "Gemini 4 Argon",
+    "provider": "google",
+    "bifrostProviders": [
+     "vertex"
+    ],
+    "defaultThinkingLevel": "medium",
+    "vision": true,
+    "value": "gemini-4-argon"
+   },
+   {
+    "label": "Gemini 4 Hydrogen",
+    "provider": "google",
+    "bifrostProviders": [
+     "gemini",
+     "vertex"
+    ],
+    "defaultThinkingLevel": "medium",
+    "vision": true,
+    "value": "gemini-4-hydrogen"
+   },
+   {
+    "label": "Gemini 4 Neon",
+    "provider": "google",
+    "bifrostProviders": [
+     "gemini",
+     "vertex"
+    ],
+    "defaultThinkingLevel": "medium",
+    "vision": true,
+    "value": "gemini-4-neon"
+   }
+  ],
+  "imageModels": [
+   "flux-kontext-fast",
+   "flux-kontext-pro",
+   "flux-2-pro",
+   "flux-2-max",
+   "flux-2-flex",
+   "flux-2-klein",
+   "flux-3-image",
+   "flux-3-image-klein",
+   "ideogram-v3",
+   "ideogram-v3-flash",
+   "ideogram-v4.5-mini",
+   "ideogram-v4.5",
+   "ideogram-v4.5-hd",
+   "gemini-2.5-flash-image",
+   "gemini-3-pro-image",
+   "gemini-3-pro-image-hd",
+   "gemini-3.1-flash-lite-image",
+   "gemini-3.1-flash-image-mini",
+   "gemini-3.1-flash-image",
+   "gemini-3.1-flash-image-hd",
+   "gemini-nano-banana-2.1-mini",
+   "gemini-nano-banana-2.1",
+   "gemini-nano-banana-2.1-hd",
+   "gemini-nano-banana-3-mini",
+   "gemini-nano-banana-3",
+   "quiver-arrow-2",
+   "quiver-arrow-2-telos",
+   "gpt-image-2-mini",
+   "gpt-image-2",
+   "gpt-image-2-hd",
+   "gpt-image-2.5-flare-mini",
+   "gpt-image-2.5-flare",
+   "gpt-image-2.5-flare-hd",
+   "gpt-image-2.5-sunburst-mini",
+   "gpt-image-2.5-sunburst",
+   "gpt-image-2.5-sunburst-hd",
+   "gpt-image-2.6-flare-mini",
+   "gpt-image-2.6-flare",
+   "gpt-image-2.6-flare-hd",
+   "gpt-image-2.6-sunburst-mini",
+   "gpt-image-2.6-sunburst",
+   "gpt-image-2.6-sunburst-hd"
+  ],
+  "defaultImageModel": "gpt-image-2.5-flare-mini"
+ }
+}

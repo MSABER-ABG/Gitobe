@@ -1,0 +1,6115 @@
+{
+ "host": "gamma.app",
+ "summary": {
+  "REST/JSON": 382,
+  "Text": 1,
+  "HTML": 12,
+  "GraphQL": 69,
+  "XML": 20
+ },
+ "http": [
+  {
+   "request": "GET /__proxy/api.gamma.app/user",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 2776,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/user-context #a53e502574",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 400,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.canny.io/api/changelog/getNewEntryIDs #f192baecf9",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 106,
+   "reqBody": "form",
+   "detail": {
+    "envelope": "result"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.canny.io/api/company/getDomainHashes/62fec2ae4f80df44a5abffe5",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 85,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions?workspaceId=dlezysmfmgg7ql0",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 368,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/models",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 3483,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #fe86bf1c83",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #6e306e6fcc",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.canny.io/api/users/identify #8291bb1f67",
+   "method": "POST",
+   "status": 200,
+   "proto": "Text",
+   "ct": "text/plain",
+   "bytes": 7,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #773d25539e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #9241d8ff7b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #0fe5a1edfc",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #406bf12e21",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /_next/data/build-TfctsWXpff2fKS/index.json",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 3,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/clientsdk.launchdarkly.com/sdk/goals/61e83cfd8ac5a016e6f0d0b6",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 166,
+   "reqBody": null,
+   "detail": {
+    "array": 1
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/clientsdk.launchdarkly.com/sdk/evalx/61e83cfd8ac5a016e6f0d0b6/contexts/eyJraW5kIjoibXVsdGkiLCJ1c2VyIjp7ImtleSI6IjZkbGwyYjludXplOXVnciIsImZpcnN0TmFtZSI6ImNvZGUiLCJsYXN0TmFtZSI6ImFpIiwiZW1h",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 137236,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/hmac/generate #fe95cf653a",
+   "method": "POST",
+   "status": 201,
+   "proto": "HTML",
+   "ct": "text/html; charset=utf-8",
+   "bytes": 64,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #73a5354382",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 1412,
+   "reqBody": "json",
+   "detail": {
+    "operation": "Products",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #dc555b215b",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 965,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetWorkspace",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #2a0ba58608",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #3eb29672e9",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 85,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFolders",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #94510ca305",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 206,
+   "reqBody": "json",
+   "detail": {
+    "operation": "getCredits",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #918d3cad53",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 15151,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFiles",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #c5a05d646e",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 23,
+   "reqBody": "json",
+   "detail": {
+    "operation": "AgentSavedBrands",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #55e7da56a4",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 136,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetTemplateFilesForWorkspace",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #3bf72db8e0",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 31,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetWorkspaceSubscription",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #763d0081f5",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/template-library/workspace-templates?workspaceId=dlezysmfmgg7ql0",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #b6d0789e83",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 23,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetSkills",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #7c336786c9",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 214,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetWorkspaceConnectorAccessSettings",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #4fbd7b2c20",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 32,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetMcpIntegrations",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/clientsdk.launchdarkly.com/sdk/evalx/61e83cfd8ac5a016e6f0d0b6/contexts/eyJraW5kIjoibXVsdGkiLCJ1c2VyIjp7ImtleSI6IjZkbGwyYjludXplOXVnciIsImZpcnN0TmFtZSI6ImNvZGUiLCJsYXN0TmFtZSI6ImFpIiwiZW1h",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 138261,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/template-library/templates/suggested?limit=8&locale=en&format=deck",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 12124,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #2dc9095c3d",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #308f06eba8",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #d1321652af",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #2bfbf133c6",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #ef5963c25b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #94ffe6bb49",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #69b67f9a3b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #3d5b175d78",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 51,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetWorkspaceInviteCode",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #b78f7ca694",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #625f705ec8",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #3cea81e96e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #f3528e491d",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #2519ac5a69",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #5434e21291",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/metrics #2f2c6974a3",
+   "method": "POST",
+   "status": 200,
+   "proto": "HTML",
+   "ct": "text/html",
+   "bytes": 0,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pubd1816668e8c2bc25ca86419d71c47f80&dd-evp-origin-version=6.18.0&dd-evp-origin=browser&dd-request-id=d37c3252-0fac-4a",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 53,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #a6f3a77398",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 34015,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFiles",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/media/library-availability?workspaceId=dlezysmfmgg7ql0",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 18,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.churnkey.co/v1/api/orgs/7blc4aqmp/passive/config",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 17,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #dd1645b1df",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #7969e1f4a6",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #1e721d9506",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #ce033c2a81",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #6c853f0c84",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 42405,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetUserSavedMedia",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #2802c08e3f",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #1cc3abe1c8",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #7e006e6e5c",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #419c568b93",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #f5cdf36423",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 45292,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetWorkspaceMediaLibrary",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #105fc5c494",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #c121c43701",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #84d0c3e9cd",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #049cc20147",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #74f9739813",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #c0e9690895",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #b7e611f9de",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #c57299f04e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #0b8ec9ab97",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #c909ef2836",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #e33e3bf83f",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #51df484b59",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #ddbe41b0eb",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #016866e93e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #0504cf3056",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #c08720887b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #54f783555f",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #02ffda01b5",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #3271a77bd0",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #312cc8fc6d",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #f496b27f58",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #507176db48",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #ca824ad830",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #9d68f6ffa8",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #48942db509",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #3c67e8aefe",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #2d1b170fd6",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #23b80e3743",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #e8db149366",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 8027,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #2702df648a",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #ed74c29d10",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #163bbe4884",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 41789,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetWorkspaceMediaLibrary",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #85499bc38f",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #917a43e820",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 23,
+   "reqBody": "json",
+   "detail": {
+    "operation": "BrandDashboardBrands",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #c7364326de",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #e086681ecd",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #dd1116269e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #c657c0ac9d",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 23,
+   "reqBody": "json",
+   "detail": {
+    "operation": "BrandDashboardArchivedBrands",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #eb3754ec4b",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #a07822c930",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #cedbc6bd6c",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #917883f9f8",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #30f86625b3",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #dc61b693c8",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/metrics #4b1f0a6bbf",
+   "method": "POST",
+   "status": 200,
+   "proto": "HTML",
+   "ct": "text/html",
+   "bytes": 0,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #2b0caa8563",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /api/version",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 153,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #bcaddadf38",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 34,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetUnownedFolderCount",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #d3ad01f8cb",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #b8828f75ba",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #78e6cc0d34",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #974011efb8",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #3f253c6853",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #f9f307b3a0",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #8c14c74390",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #e80f78ccdc",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #cd8da713c9",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #dc10debdb9",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 31,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetDesignSessions",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #ebb9567aa6",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 38310,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetDocGenerations",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #471445db8b",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #6a1d9cfe94",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #af2ef8955f",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #578fb4d937",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #9fe68c3218",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #3ea6cb3710",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #ecc98dc22a",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #f3f85270da",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #78d3e85289",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #1aad096db1",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #59b6f09ef9",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #58a052353d",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #be72bda4ce",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 8285,
+   "reqBody": "other",
+   "detail": {
+    "operation": null,
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #66ef32a6bc",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #4907af1ee8",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #0f2fdcb10f",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #c9deac2107",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #df70f9a767",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #194e70d66d",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #607595a7c5",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 8027,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #68a33fc0f5",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/for-file?fileId=g_ptesl6s90uoq5l3",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 174,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/liveness?workspaceId=dlezysmfmgg7ql0",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 154,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #f58026a5fd",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #a3deac1ea3",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #3a0c365f20",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/launcher_settings #9d119be8e9",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 416,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #15ccc68858",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 23,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetThemes",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #71690d14fc",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 22,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetWorkspaceFonts",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #6d7809533d",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 226321,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetGlobalFonts",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/launcher_settings #9b472c6764",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 416,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #651780727b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #556764bc7a",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 884967,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetThemes",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #ceb283e3b0",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #27cd377c5f",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/2026-11-08T02-34-52-285Z_2ee36d3e-7b28-48df-92ab-ef0e02b80244/preview",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 1519960,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/2026-11-08T02-34-52-285Z_2ee36d3e-7b28-48df-92ab-ef0e02b80244/file-provenance",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 432,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/2026-11-08T02-34-52-285Z_2ee36d3e-7b28-48df-92ab-ef0e02b80244/api/workspace/gamma-agent/session",
+   "method": "GET",
+   "status": 400,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 80,
+   "reqBody": null,
+   "detail": {
+    "errorShape": [
+     "error"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/2026-11-08T02-34-52-285Z_2ee36d3e-7b28-48df-92ab-ef0e02b80244/api/workspace/files/gamma-agent/session/generations/agentic-biochain-part2/brief.xml",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "application/xml",
+   "bytes": 11042,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/2026-11-08T02-34-52-285Z_2ee36d3e-7b28-48df-92ab-ef0e02b80244/api/workspace/files/gamma-agent/session/generations/agentic-biochain-part2/publish-g_ptesl6s90",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 154,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #e2e5c9f409",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 97,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileFolder",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/2026-11-08T02-34-52-285Z_2ee36d3e-7b28-48df-92ab-ef0e02b80244/api/workspace/gamma-agent/session/research/runs",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 57,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #b86fd34bdc",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #dad250dad8",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/launcher_settings #5c58ab2349",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 416,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #090bb4e600",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 386,
+   "reqBody": "json",
+   "detail": {
+    "operation": "AgentRefDocMetadata",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #399a64667f",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/knock/token",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 812,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #6c288ebffd",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 154,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileAccessRequests",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #7efdbf4f64",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #9d070a1b02",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "PUT /__proxy/api.knock.app/v1/users/de0de0de0de0de0de0de0de0de0de0de #99914b932b",
+   "method": "PUT",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 102,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #2296693306",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #b73b269cc3",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/multiplayer.api.gamma.app/a7db3qcvpqjh3s6/verify/3743516738 #19e1920b68",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 119,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #4c5947fb13",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #6a8c9cb31e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/metrics #642ed7aa2f",
+   "method": "POST",
+   "status": 200,
+   "proto": "HTML",
+   "ct": "text/html",
+   "bytes": 0,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #837ab63e15",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 10209,
+   "reqBody": "other",
+   "detail": {
+    "operation": null,
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #e01673054e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #0c96ece16a",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #114e7aa8a7",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #8e40347651",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #7f1817a9c3",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #4423576f8b",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 4709,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileThemeData",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn-staging.gamma.app/_app_static/icons/v0/arrow-right.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 441,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn.gamma.app/_app_static/icons/v0/file.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 581,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn.gamma.app/_app_static/icons/v0/brain.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 1717,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #38aef3230f",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 154,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileAccessRequests",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #48608e2c3e",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 150,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetDocBrief",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #9904cebb19",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #d3566978f4",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #ac598d844a",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #dea5750626",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #d752a58c09",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #554ba14374",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #865745ff75",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/multiplayer.api.gamma.app/sqrbjq01fllsjwq/verify/3051345520 #a0a2f593e5",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 70,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #7762016e60",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #1b19643c6d",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #ee872600dd",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #62072b7f7e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #3b160edefe",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #5a854f576d",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #46e0d469d8",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #f1a40435e4",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #1f80ef1226",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #8143727bbf",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #a45afdacf4",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 9074,
+   "reqBody": "other",
+   "detail": {
+    "operation": null,
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #5f6183d88f",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #b76f805f6a",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/launcher_settings #4405373cf1",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 416,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #55e31d72ce",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #6a43249ab4",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 4709,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileThemeData",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn.gamma.app/_app_static/icons/v0/shapes.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 709,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn.gamma.app/_app_static/icons/v0/scanner-gun.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 1149,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/launcher_settings #827693a3f6",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 416,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #af2a4f164e",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #c82537afa6",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 154,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileAccessRequests",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #5bb21414f4",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 150,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetDocBrief",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #aa49dddb4a",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #ebf0c4164d",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #9e85e089c9",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #783135425d",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 19310,
+   "reqBody": "other",
+   "detail": {
+    "operation": null,
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #a3fc88fbe6",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #9148b39108",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #de0c760d7a",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #e9ce3ba8c8",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #b52c3e570a",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #fd241ec36b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #647068c9cb",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #6ba890fbe7",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #5db738411c",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #2ecbde9d4b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #8d4f7e429c",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #d5593df08f",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 14540,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileThemeData",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/launcher_settings #773bd543df",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 416,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #07d4d1df9e",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 154,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileAccessRequests",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #586030927f",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 150,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetDocBrief",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #7f3297aabe",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #5379d41908",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #eb046a9f96",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #ca03d3203b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #1dd148997d",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/metrics #e6e1a31387",
+   "method": "POST",
+   "status": 200,
+   "proto": "HTML",
+   "ct": "text/html",
+   "bytes": 0,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #4158782248",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 19326,
+   "reqBody": "other",
+   "detail": {
+    "operation": null,
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #7cc681b2fe",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #b328bdd684",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #523d6fbc1f",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #846aa27c76",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #a14d969cfe",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 14540,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileThemeData",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #ffd191e8a5",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #2859d7d039",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #358bb1268d",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #9cb8e10c28",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #3675226024",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #e37bd601a8",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #952a364f26",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/launcher_settings #a3b1e75f0b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 416,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #a6a48a5ea7",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 154,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileAccessRequests",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #681bd6b756",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 150,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetDocBrief",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #60bff498be",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #f976c17bb0",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #de94871227",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #8a4c40f67a",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #49b872f558",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #d424a7260c",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #6a5576be63",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #45b3d30170",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 9589,
+   "reqBody": "other",
+   "detail": {
+    "operation": null,
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #12ee76655e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #faf8de8559",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #bd48c81c8a",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #784cd56316",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 4709,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileThemeData",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #005672cc29",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #8a0ba138ac",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn.gamma.app/_app_static/icons/v0/robot.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 1119,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn.gamma.app/_app_static/icons/v0/database.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 1095,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn.gamma.app/_app_static/icons/v0/microphone.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 662,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn.gamma.app/_app_static/icons/v0/language.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 1198,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn.gamma.app/_app_static/icons/v0/rocket.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 1085,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn.gamma.app/_app_static/icons/v0/expand.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 655,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn.gamma.app/_app_static/icons/v0/globe.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 1113,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #cdc92b57d3",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 154,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileAccessRequests",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #66615daa42",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 150,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetDocBrief",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/cdn.gamma.app/_app_static/icons/v0/chart-diagram.svg?ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 403,
+   "proto": "XML",
+   "ct": "application/xml",
+   "bytes": 263,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #ba806afa66",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #1a100bcb7d",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #8b73b83dc0",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #464eab1581",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #455634c43d",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #0ee5009d34",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #ed1d6a1d0b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #92130104d9",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 9120,
+   "reqBody": "other",
+   "detail": {
+    "operation": null,
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #81f91fd40c",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 4709,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileThemeData",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #000489c125",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 154,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileAccessRequests",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #57400bb614",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 150,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetDocBrief",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #3dc930c0ff",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #7ed68f906f",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #142f507978",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #b6cd0bf07f",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #c71a69235b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #2c678740ea",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #442bcdd10f",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #4c9aa84778",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #aefde43a49",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #f062b8062c",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #812f2ad7eb",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #83dd9a9c86",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #492b9376fd",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #0e7567009a",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #c5206ec3cc",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #d489538124",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 12341,
+   "reqBody": "other",
+   "detail": {
+    "operation": null,
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #387ca3efab",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #7c75093afd",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #61f98dd130",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/for-file?fileId=g_o1av3qne73ymcjv",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 174,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #e24d96decd",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 363,
+   "reqBody": "json",
+   "detail": {
+    "operation": "AgentRefDocMetadata",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #316f58cc9a",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #4cea24507a",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #61f41132b4",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/2026-11-08T02-34-06-408Z_2e310933-fe61-423c-98f2-110d1ec90b07/preview",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 1529411,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/2026-11-08T02-34-06-408Z_2e310933-fe61-423c-98f2-110d1ec90b07/file-provenance",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 409,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/2026-11-08T02-34-06-408Z_2e310933-fe61-423c-98f2-110d1ec90b07/api/workspace/gamma-agent/session",
+   "method": "GET",
+   "status": 400,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 80,
+   "reqBody": null,
+   "detail": {
+    "errorShape": [
+     "error"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/2026-11-08T02-34-06-408Z_2e310933-fe61-423c-98f2-110d1ec90b07/api/workspace/files/gamma-agent/session/generations/agentic-biochain-part1/publish-g_o1av3qne7",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 154,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/2026-11-08T02-34-06-408Z_2e310933-fe61-423c-98f2-110d1ec90b07/api/workspace/files/gamma-agent/session/generations/agentic-biochain-part1/brief.xml",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "application/xml",
+   "bytes": 11536,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #2399af7fc3",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 97,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileFolder",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/api.gamma.app/harness-sessions/2026-11-08T02-34-06-408Z_2e310933-fe61-423c-98f2-110d1ec90b07/api/workspace/gamma-agent/session/research/runs",
+   "method": "GET",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 57,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/iconscdn.pictographic.ai/image/ptofMu1Fkw6ssAEeGRSD.svg?stroke=45&ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 4505,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/iconscdn.pictographic.ai/image/CzAvrznZqvmlCIZiR0vG.svg?stroke=45&ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 4850,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/iconscdn.pictographic.ai/image/uTVLGH76Oo4k6Gy6NUQh.svg?stroke=45&ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 2243,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/iconscdn.pictographic.ai/image/RysGX9yxXeb2xPR8mCVnTc.svg?stroke=45&ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 2983,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "GET /__proxy/iconscdn.pictographic.ai/image/6EMg7gxGgDKokh4fAwe2Dr.svg?stroke=45&ctx=accessory-img-inline-svg",
+   "method": "GET",
+   "status": 200,
+   "proto": "XML",
+   "ct": "image/svg+xml",
+   "bytes": 2746,
+   "reqBody": null,
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #c9e3556a95",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #be00f3dde8",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #02a7af2310",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 154,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetFileAccessRequests",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #44e146745d",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #ab6eeb9bfe",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #f9cf52deac",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #8d9ca4d95f",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #4269e76535",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #765cccee32",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #0b0b7ae70f",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #f71279108c",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #ec6726141d",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #a88e11caac",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #0f9e2fbf63",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #d43267791a",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #99155418f2",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #a2c9b07d53",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #0a3ea8a6d9",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 31,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetWorkspaceSubscription",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #e891055c15",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 1064,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetWorkspaceMembers",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #83074fd82c",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #bda3254a5a",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #bf29806d66",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #13942518fb",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #a4f9977916",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #ce9fb9f361",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/metrics #8d45105b72",
+   "method": "POST",
+   "status": 200,
+   "proto": "HTML",
+   "ct": "text/html",
+   "bytes": 0,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #3f751eada1",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #a3f7a38ccc",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #dec180186e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #ee8bef9628",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #a46972072c",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #05f7e3f5fa",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #d5e05cf8fa",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #099a2fb568",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #23029efee9",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #971fa70df9",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/metrics #5c4546f3bd",
+   "method": "POST",
+   "status": 200,
+   "proto": "HTML",
+   "ct": "text/html",
+   "bytes": 0,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #9c7813be86",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #c39218b961",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 234,
+   "reqBody": "json",
+   "detail": {
+    "operation": "WorkspaceAccessLinkFileStats",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #87d063e6fe",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #c0dfe60d76",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #2ccee7ece3",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #d4ca9b51bd",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #ff4d16debc",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #1fde46e929",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #61b065193b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #6f370090d5",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #f48772463f",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #d9af96b01f",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #6fe05f2539",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 617,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetIconLibraries",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #b7ef3bddf8",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #34719cd6cb",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #b9a77d78ce",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #812bf69251",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #76fa2fa016",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #94a02338ae",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #43ce06eefe",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #7d293de5ec",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #6a9900efcd",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/browser-intake-datadoghq.com/api/v2/logs?ddsource=browser&dd-api-key=pubd1816668e8c2bc25ca86419d71c47f80&dd-evp-origin-version=6.18.0&dd-evp-origin=browser&dd-request-id=bfce8768-9c47-40",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 53,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/metrics #966e068c58",
+   "method": "POST",
+   "status": 200,
+   "proto": "HTML",
+   "ct": "text/html",
+   "bytes": 0,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #ee7326f308",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #717bbbb914",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 99,
+   "reqBody": "json",
+   "detail": {
+    "operation": "WorkspaceSSOOrganization",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #c2f6e2708d",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #cd1c09d8af",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #fb9c55a473",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #3b1c027956",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #40832cf1cf",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #317d94b2f3",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #effb6265a3",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #c4f7db9a09",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #806aeac11e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #ec9c890b39",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #fd3e8238e9",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #73e1a9253f",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #cbd98a2c1d",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #50f1db2801",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #d679fb0383",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #c16ddad609",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 38,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetContentCenterNotice",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #333466acea",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #c9af3c370e",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #41f3982e60",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #b96cbf8149",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 31,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetUnownedFolders",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #dd8760e452",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/metrics #9b75808961",
+   "method": "POST",
+   "status": 200,
+   "proto": "HTML",
+   "ct": "text/html",
+   "bytes": 0,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #325c72b877",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #9a6d5b24cd",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #38356b0860",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #733f02ca59",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #49857d9bcf",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #3df48756b5",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #a9748216e3",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #756d9ba846",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #5bd1bae66e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #e6e625e873",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #79cd0d39e9",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #1d1301053c",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #cdd11bcc73",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #4208d69a16",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 30,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetPublicApiKeys",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #1ed6b98875",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #403f1bfefa",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #46b62dae6a",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #fca7531cd5",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #28b38b5263",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #ab336fa97e",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #a26b9aa33b",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/metrics #41cc2038fb",
+   "method": "POST",
+   "status": 200,
+   "proto": "HTML",
+   "ct": "text/html",
+   "bytes": 0,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #be9cba4391",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #b52c3441ba",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 11625,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetDocGeneration",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #39e4834c20",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #ea2e915242",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #ee7eac839d",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #5288d79328",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #d87623c072",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #1970acbea3",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #803ebf6519",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #341bea35e5",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #f513d633d6",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #35fad902be",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/ai.api.gamma.app/graphql #87eb3fcad9",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 960,
+   "reqBody": "json",
+   "detail": {
+    "operation": "AvailableStyledImageModels",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/ai.api.gamma.app/ai/v2/render-generation #5876abfd1f",
+   "method": "POST",
+   "status": 201,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 106,
+   "reqBody": "json",
+   "detail": {
+    "envelope": "result"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/ai.api.gamma.app/ai/v2/render-generation #88d8c1d9a7",
+   "method": "POST",
+   "status": 201,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 131,
+   "reqBody": "json",
+   "detail": {
+    "envelope": "result"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/metrics #6ca575d11a",
+   "method": "POST",
+   "status": 200,
+   "proto": "HTML",
+   "ct": "text/html",
+   "bytes": 0,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #1dda256ff5",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #50a614b91f",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 9909,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetDocGeneration",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #cba6ce4f2c",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #c5781f205e",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #120e40c5da",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #f494d2a589",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #1e1c714302",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #6781513258",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #8276947f82",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #cfd0713620",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #2b886493ae",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #817819d948",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #4137cb57fa",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/ai.api.gamma.app/ai/v2/render-generation #ab869a4088",
+   "method": "POST",
+   "status": 201,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 110,
+   "reqBody": "json",
+   "detail": {
+    "envelope": "result"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #f937e0ae6d",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api.gamma.app/graphql #e4281057b6",
+   "method": "POST",
+   "status": 200,
+   "proto": "GraphQL",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 13526,
+   "reqBody": "json",
+   "detail": {
+    "operation": "GetDocGeneration",
+    "kind": "query"
+   },
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/diagnostic/61e83cfd8ac5a016e6f0d0b6 #62e272da9a",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/i #7ecbbac0c9",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/p #ed405ac1bf",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #83a4616146",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7960,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #9746a2c476",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #0a15f90f88",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/o698378.ingest.us.sentry.io/api/5776661/envelope/?sentry_version=7&sentry_key=824b9acd00f449f283554475ff8303bb&sentry_client=sentry.javascript.nextjs%2F11.11.0 #7f9ad3be5d",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 2,
+   "reqBody": "other",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.api.gamma.app/v1/t #698621ed17",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 16,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #b1fdb7ac25",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/ping #2bf1972276",
+   "method": "POST",
+   "status": 200,
+   "proto": "REST/JSON",
+   "ct": "application/json; charset=utf-8",
+   "bytes": 7959,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/events.launchdarkly.com/events/bulk/61e83cfd8ac5a016e6f0d0b6 #c86eaaf1f9",
+   "method": "POST",
+   "status": 202,
+   "proto": "REST/JSON",
+   "ct": "application/json",
+   "bytes": 0,
+   "reqBody": "json",
+   "detail": {},
+   "notes": []
+  },
+  {
+   "request": "POST /__proxy/api-iam.intercom.io/messenger/web/metrics #e798b432d4",
+   "method": "POST",
+   "status": 200,
+   "proto": "HTML",
+   "ct": "text/html",
+   "bytes": 0,
+   "reqBody": "form",
+   "detail": {},
+   "notes": []
+  }
+ ],
+ "websockets": [
+  {
+   "url": "wss://api.gamma.app/graphql",
+   "frames": 174,
+   "in": 49,
+   "out": 125,
+   "flavour": [
+    "GraphQL over WebSocket"
+   ],
+   "messageTypes": {
+    "→ subscribe": 55,
+    "→ connection_init": 26,
+    "← connection_ack": 26,
+    "← next": 13
+   },
+   "sequence": [
+    "→ connection_init",
+    "← connection_ack",
+    "→ subscribe",
+    "→ connection_init",
+    "← connection_ack",
+    "→ subscribe",
+    "→ connection_init",
+    "← connection_ack",
+    "→ subscribe",
+    "→ connection_init",
+    "← connection_ack",
+    "→ subscribe",
+    "→ connection_init",
+    "← connection_ack"
+   ]
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-kX6GSw4Ie8bb2eYdm79KH_-iTNU_Gk5kI6V3muZppyp3Njo_oR1YEgnOo7DNIk8VCVRcp0xAq7OuXFV4wfYUvf5zB0AnsGLTv0Tt?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 4,
+   "in": 0,
+   "out": 4,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-FPPs539IEmAKdWXqRDUWkJXLFi3Eg9u2NFxx94lMmmxE0Hw0RNkduyglOLK1gcAZd7id6gYd36VuRX18FoiXe-jwIvedmlvAJOvJ?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-e1ZoAar4O844oCgwi_eUqlRTfh-RQ2aLV1zsAruTPP_zeiDOkKAAd89k6rKnyUcjiOKCDyaa5twQ2FyT-b4OpNReOWiRtz-iRB7b?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-kzaEER1_OPQNN6WSckyQ8KA17CYT4pWF9oGa6lSDZrbERX47YH6uQMwcSC5RyoIqgbyUxgaT6qmAtsI3ZVPHEuw5aaa2MxXRoTJH?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-kKIHw37nA2MFapIplffTis2i_evBDgt3dI3dLV6a_qRUWmZuLdNGK4BHiKELJQ8tJLP9r8nz1xsVYQZWXxbFTbHQssxuYJXLemVz?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-BNN_1s8t1v2OZy2psgdXGi4XSqwcNO3SjLYj-ssA2ee-2nPrRlvuxTU6r2xW0QwJUPFygRPCqaJk3qMSEApLn8WwSa-XTP2x4QSK?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=a7db3qcvpqjh3s6&SCHEMA_VERSION=198&SHARE_TOKEN=",
+   "frames": 26,
+   "in": 13,
+   "out": 13,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=g_ptesl6s90uoq5l3&SHARE_TOKEN=",
+   "frames": 20,
+   "in": 9,
+   "out": 11,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://api.knock.app/ws/v1/websocket?user_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ZGxsMmI5bnV6ZTl1Z3IiLCJpYXQiOjE3OTc3MDY0MzAsImV4cCI6MTc5NzcxMDAzMH0.REDACTED_BY_GITOBE&api_key=pk_E0IL_q64ZtJtZbuIWzRxNr4d-NTviUlDi6DW7QjsXC4&&vsn=2.0.0",
+   "frames": 3,
+   "in": 1,
+   "out": 2,
+   "flavour": [],
+   "messageTypes": {
+    "→ 7": 1,
+    "← 7": 1,
+    "→ null": 1
+   },
+   "sequence": [
+    "→ 7",
+    "← 7",
+    "→ null"
+   ]
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=a7db3qcvpqjh3s6&SCHEMA_VERSION=198&SHARE_TOKEN=&HAS_LOCAL_STATE=true",
+   "frames": 12,
+   "in": 7,
+   "out": 5,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=sqrbjq01fllsjwq&SCHEMA_VERSION=198&SHARE_TOKEN=",
+   "frames": 30,
+   "in": 16,
+   "out": 14,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=g_b8iuanu3o9otlvs&SHARE_TOKEN=",
+   "frames": 22,
+   "in": 12,
+   "out": 10,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://api.knock.app/ws/v1/websocket?user_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ZGxsMmI5bnV6ZTl1Z3IiLCJpYXQiOjE3OTc3MDY0ODQsImV4cCI6MTc5NzcxMDA4NH0.REDACTED_BY_GITOBE&api_key=pk_E0IL_q64ZtJtZbuIWzRxNr4d-NTviUlDi6DW7QjsXC4&&vsn=2.0.0",
+   "frames": 2,
+   "in": 1,
+   "out": 1,
+   "flavour": [],
+   "messageTypes": {
+    "→ 7": 1,
+    "← 7": 1
+   },
+   "sequence": [
+    "→ 7",
+    "← 7"
+   ]
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-4lxJj8VGmypRT5sKETqr4Tu3Uo2VY54UvlY4r0tCfpMenVPQ7VXh9ZxxGSkYDkR720lcCXxMs3NJLRolkZwPC773SY4C-ZW4hlMz?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-d8eR1ORD8166WLUFA20WNqUUXYtTrdVHQLt-5GGBfHmvq6S61t0AtEaarrf7Q-x0lkpiXscYWk1_AosC3zmBy--gBLOn0gd5cyZU?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=wxaybcuubb8tgxc&SCHEMA_VERSION=198&SHARE_TOKEN=",
+   "frames": 18,
+   "in": 9,
+   "out": 9,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=g_vtfzp0injrn2bsn&SHARE_TOKEN=",
+   "frames": 8,
+   "in": 4,
+   "out": 4,
+   "flavour": [
+    "Binary frames",
+    "Protobuf frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://api.knock.app/ws/v1/websocket?user_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ZGxsMmI5bnV6ZTl1Z3IiLCJpYXQiOjE3OTc3MDY1MjEsImV4cCI6MTc5NzcxMDEyMX0.REDACTED_BY_GITOBE&api_key=pk_E0IL_q64ZtJtZbuIWzRxNr4d-NTviUlDi6DW7QjsXC4&&vsn=2.0.0",
+   "frames": 2,
+   "in": 1,
+   "out": 1,
+   "flavour": [],
+   "messageTypes": {
+    "→ 7": 1,
+    "← 7": 1
+   },
+   "sequence": [
+    "→ 7",
+    "← 7"
+   ]
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=k1rbh6lhna91r2r&SCHEMA_VERSION=198&SHARE_TOKEN=",
+   "frames": 17,
+   "in": 6,
+   "out": 11,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=g_o63bwmicp701bhb&SHARE_TOKEN=",
+   "frames": 11,
+   "in": 4,
+   "out": 7,
+   "flavour": [
+    "Binary frames",
+    "Protobuf frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-YLaT0uTqfrFuiSBbEFb1xbw_u5o5lWkvxOMQoayFR-lvzqvqvEI0r3eKbL2KfMuEEFNmULwkZbGWGyUV4RlBu8SHj51Ge25IRQUm?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://api.knock.app/ws/v1/websocket?user_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ZGxsMmI5bnV6ZTl1Z3IiLCJpYXQiOjE3OTc3MDY1MzIsImV4cCI6MTc5NzcxMDEzMn0.REDACTED_BY_GITOBE&api_key=pk_E0IL_q64ZtJtZbuIWzRxNr4d-NTviUlDi6DW7QjsXC4&&vsn=2.0.0",
+   "frames": 2,
+   "in": 1,
+   "out": 1,
+   "flavour": [],
+   "messageTypes": {
+    "→ 7": 1,
+    "← 7": 1
+   },
+   "sequence": [
+    "→ 7",
+    "← 7"
+   ]
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=k1rbh6lhna91r2r&SCHEMA_VERSION=198&SHARE_TOKEN=&HAS_LOCAL_STATE=true",
+   "frames": 15,
+   "in": 9,
+   "out": 6,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=w40b7v4t9w2ijfy&SCHEMA_VERSION=198&SHARE_TOKEN=",
+   "frames": 25,
+   "in": 13,
+   "out": 12,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=g_yrnp1uwlgyyndeq&SHARE_TOKEN=",
+   "frames": 15,
+   "in": 8,
+   "out": 7,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-WhC5wkJ4Oj8hJ42mKoIlIaA6EB8VxVZ4vCx3l21HF30b4WE-siOjT51USOP2cLZu4N_5nyqivZhiJfWPMax4mdlCOr4em8OROS2Q?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://api.knock.app/ws/v1/websocket?user_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ZGxsMmI5bnV6ZTl1Z3IiLCJpYXQiOjE3OTc3MDY1NjcsImV4cCI6MTc5NzcxMDE2N30.REDACTED_BY_GITOBE&api_key=pk_E0IL_q64ZtJtZbuIWzRxNr4d-NTviUlDi6DW7QjsXC4&&vsn=2.0.0",
+   "frames": 2,
+   "in": 1,
+   "out": 1,
+   "flavour": [],
+   "messageTypes": {
+    "→ 7": 1,
+    "← 7": 1
+   },
+   "sequence": [
+    "→ 7",
+    "← 7"
+   ]
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=2zcltv2g018zary&SCHEMA_VERSION=198&SHARE_TOKEN=",
+   "frames": 25,
+   "in": 13,
+   "out": 12,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=g_g98gmazzkbwodgx&SHARE_TOKEN=",
+   "frames": 15,
+   "in": 8,
+   "out": 7,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://api.knock.app/ws/v1/websocket?user_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ZGxsMmI5bnV6ZTl1Z3IiLCJpYXQiOjE3OTc3MDY2MTksImV4cCI6MTc5NzcxMDIxOX0.REDACTED_BY_GITOBE&api_key=pk_E0IL_q64ZtJtZbuIWzRxNr4d-NTviUlDi6DW7QjsXC4&&vsn=2.0.0",
+   "frames": 2,
+   "in": 1,
+   "out": 1,
+   "flavour": [],
+   "messageTypes": {
+    "→ 7": 1,
+    "← 7": 1
+   },
+   "sequence": [
+    "→ 7",
+    "← 7"
+   ]
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-xiO5u_eUK57UzHh0LE3KeDKu9ZZQO8EVxhJ9rMCTBnD4oNVwsAWSaaOSLlbKEy1-kflf43MDjAj1wu7NdnL-oXEAZd9Fx0aL_W6q?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=y9pzpe04ef5hp4f&SCHEMA_VERSION=198&SHARE_TOKEN=",
+   "frames": 26,
+   "in": 13,
+   "out": 13,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=g_mmzf5tq0jkh7vgc&SHARE_TOKEN=",
+   "frames": 17,
+   "in": 8,
+   "out": 9,
+   "flavour": [
+    "Binary frames",
+    "Protobuf frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://api.knock.app/ws/v1/websocket?user_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ZGxsMmI5bnV6ZTl1Z3IiLCJpYXQiOjE3OTc3MDY2NTUsImV4cCI6MTc5NzcxMDI1NX0.REDACTED_BY_GITOBE&api_key=pk_E0IL_q64ZtJtZbuIWzRxNr4d-NTviUlDi6DW7QjsXC4&&vsn=2.0.0",
+   "frames": 2,
+   "in": 1,
+   "out": 1,
+   "flavour": [],
+   "messageTypes": {
+    "→ 7": 1,
+    "← 7": 1
+   },
+   "sequence": [
+    "→ 7",
+    "← 7"
+   ]
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=ofakfg3tierj4he&SCHEMA_VERSION=198&SHARE_TOKEN=",
+   "frames": 26,
+   "in": 14,
+   "out": 12,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://multiplayer.api.gamma.app/?DOC_ID=g_o1av3qne73ymcjv&SHARE_TOKEN=",
+   "frames": 15,
+   "in": 8,
+   "out": 7,
+   "flavour": [
+    "Binary frames"
+   ],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://api.knock.app/ws/v1/websocket?user_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2ZGxsMmI5bnV6ZTl1Z3IiLCJpYXQiOjE3OTc3MDY3MTUsImV4cCI6MTc5NzcxMDMxNX0.REDACTED_BY_GITOBE&api_key=pk_E0IL_q64ZtJtZbuIWzRxNr4d-NTviUlDi6DW7QjsXC4&&vsn=2.0.0",
+   "frames": 2,
+   "in": 1,
+   "out": 1,
+   "flavour": [],
+   "messageTypes": {
+    "→ 7": 1,
+    "← 7": 1
+   },
+   "sequence": [
+    "→ 7",
+    "← 7"
+   ]
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-SvN0TU0PLea02uRYi2vtns096JNadLvC-8esZS558SdW0Df_F4_JVWxnQ7SOVU5JBIym7iWqKnlXbZMNkLWwa_PzmL7R8M2Z1Mkk?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5---hL2g17RiB1Vi8pfNV6-LjwTYBRN12MryhUBt0gCDufNbDbzqbn-306eTnKy5z3gCevjNwhhXrqMpwhDqOKHejSOV6JC_fCDSqM?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-hukuYfKzGd-TB1nHbuerILVKus3RQwHp12cHz-Ht4aUYVR_Ot5bwoKu9GaSa6wyqwfl9nJm2bqweEQGJtXTkRZZDPVPbYrYyhYmt?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-ixr7kQyUCu4PFZW6u0raexKcmuhKwyxOUoNS0IWuDl5WvpikUwMmCiXkOnF84XM6ZNQQUQLUn2UzcfgAEwQBYchCCrljbtHT6Mjq?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-Q0dB2hMeHy1t2dVsKrruJDa2G2qv8ejYLEt8yL2EhNaY-ofQ0kDxnE_XOobppexMG1dv21kgpUZA_VfWKyXtaK0tA70rc33djQOf?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-JRVzMUo5MITKVXXAwdFKV0rZZSgvNBCjf0Je_n3C1b6RaamDrZFB_e1pFfiErs3_Kezcy69JyMY4wvAwIzmr7LytShvqoA6v_Ijb?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-X22dYeSFxB6FI-oaq0KJXVC-LbnJp0iRzS4M8DigTHoDuBfdfyCHqqd1DK84ip2E-EyKnBfqT6Rw0D2khz9RePIfW0lYoX9VGyFy?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-c0-M5Jqj6kykboWn8fKJ79guzkSLVptArQGLs594fvEStptybyhPBGW15Bw83IoW8uOFQ0O8QpoSBIm2HFAJ6M5mJSXJ0bO-BZTL?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-vurAXIwYcbwbPcVWbwqU64YeP4QjGDl82Y0OqyhmhmDZGTX8h4kR1C4dAJ0DLVzyHv2I-KhO2OvGbTIpmv33SlHX_XOEQeQab7Iq?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-qsiBXqSfd7AdzQ95OdvKXQE0tZopJFDnAmIGfgbg-cXMpQS8nmfLpxmtrXg4lT4LPCHdlTmKY5OJxAZq1yKB8VeISFUq809nt32W?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 3,
+   "in": 0,
+   "out": 3,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  },
+  {
+   "url": "wss://nexus-websocket-a.intercom.io/pubsub/5-tuCjnJr9dPjFzbJT9XsCNYYCiTU8SAIhx3Z5CWx9zzNhhzwrNp31Dc-beN62UgKYEjw1txcqVV-qbA_EAZSEJ96QdxHx-pUvep0A?X-Nexus-New-Client=true&X-Nexus-Version=0.21.0&user_role=user",
+   "frames": 2,
+   "in": 0,
+   "out": 2,
+   "flavour": [],
+   "messageTypes": {},
+   "sequence": []
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "method": "POST",
+ "host": "events.api.gamma.app",
+ "path": "/v1/user-context",
+ "requestSample": "{\"context\":{\"timezone\":\"Europe/Moscow\",\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\",\"locale\":\"en-US\",\"firstPageSeen\":\"https://gamma.app/\",\"campaign\":null}}",
+ "response": {
+  "timezone": "Europe/Moscow",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "locale": "en-US",
+  "firstPageSeen": "https://gamma.app/",
+  "campaign": null,
+  "ip": "198.255.20.18",
+  "location": {
+   "country": "US",
+   "latitude": 37.751,
+   "longitude": -97.822
+  },
+  "browser": {
+   "name": "Chrome",
+   "version": "159.0.0.0"
+  },
+  "os": {
+   "name": "Windows",
+   "version": "10"
+  }
+ }
+}

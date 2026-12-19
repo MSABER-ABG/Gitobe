@@ -1,0 +1,482 @@
+{
+ "method": "GET",
+ "host": "api.gamma.app",
+ "path": "/template-library/templates/suggested",
+ "response": {
+  "templates": [
+   {
+    "id": "sorbet-sprint-finish",
+    "ari": "gamma:template:standard:sorbet-sprint-finish",
+    "name": "Sorbet",
+    "workspace": "gammatemplatelibrary",
+    "description": "A sunny campaign-launch deck on warm cream and hot-orange grounds: fat rounded poster headlines, flat petal-blob and wavy-field illustration entering from the card edges in orange, bubblegum pink, and marigold, hand-drawn sun and sparkle-dash doodles, rounded color tiles with white line icons, pink pill numbering, and warm, hazy, sun-washed documentary photographs.",
+    "brandBase": false,
+    "dark": false,
+    "fileId": "g_di011q83vfei2fw",
+    "kind": "design",
+    "locale": "en",
+    "mainPageId": "d95amvckmh9yfou",
+    "tone": [
+     "playful",
+     "upbeat",
+     "warm",
+     "confident"
+    ],
+    "bestFor": [
+     "Campaign and product launch kickoffs",
+     "Community and loyalty program pitches",
+     "Event and activation plans for internal teams",
+     "Marketing recaps with a few headline numbers"
+    ],
+    "categories": [
+     "marketing-materials"
+    ],
+    "topics": [
+     "business"
+    ],
+    "colors": [
+     "orange",
+     "pink",
+     "yellow"
+    ],
+    "styles": [
+     "bold",
+     "playful",
+     "illustrated",
+     "warm-friendly"
+    ],
+    "createdTime": "2026-10-01T21:06:59.454Z",
+    "updatedTime": "2026-10-20T21:01:35.215Z",
+    "fileUpdatedTime": "2026-10-20T21:02:10.119Z",
+    "thumbnailUrl": "https://cdn.gamma.app/gammatemplatelibrary/template-library/sorbet-sprint-finish/assets/c348a4ab232ed4c4a033c58e9164378a2d621d4586ada21652560378c2f1c08f/thumbnail.jpg",
+    "previewUrl": "https://assets.api.gamma.app/gammatemplatelibrary/screenshots/d95amvckmh9yfou/sorbetsprintfinish001/slide/zdQ7gLtdr6tG9IAn9dCP6FyJJPU",
+    "format": [
+     "deck"
+    ],
+    "cardDimensions": [
+     "16x9"
+    ]
+   },
+   {
+    "id": "counterform",
+    "ari": "gamma:template:standard:counterform",
+    "name": "Counterform",
+    "workspace": "gammatemplatelibrary",
+    "description": "A dark editorial portfolio system built from monumental condensed type, warm monochrome flash-halftone photography, structural signal color, and evidence-led rule work.",
+    "brandBase": false,
+    "dark": true,
+    "fileId": "g_4i0aqxdg1tutaz7",
+    "kind": "design",
+    "locale": "en",
+    "mainPageId": "vyn1x1ecg9msab4",
+    "tone": [
+     "editorial",
+     "confident",
+     "experimental"
+    ],
+    "bestFor": [
+     "designer case studies",
+     "creative portfolios",
+     "studio credentials",
+     "project retrospectives",
+     "art, culture and personal-branding decks"
+    ],
+    "categories": [
+     "portfolio"
+    ],
+    "topics": [
+     "arts",
+     "data-analytics"
+    ],
+    "colors": [
+     "black",
+     "muted-neutrals",
+     "pink"
+    ],
+    "styles": [
+     "bold",
+     "dark",
+     "visual"
+    ],
+    "createdTime": "2026-08-28T22:51:55.975Z",
+    "updatedTime": "2026-10-09T15:15:37.834Z",
+    "fileUpdatedTime": "2026-10-09T19:09:37.940Z",
+    "thumbnailUrl": "https://cdn.gamma.app/gammatemplatelibrary/template-library/counterform/assets/3c17147d3ca98e99fadc034828ad605ddcdfe360be368ad7881845f4cb14e041/thumbnail.jpg",
+    "thumbnailCards": [
+     1,
+     16,
+     19,
+     25
+    ],
+    "previewUrl": "https://assets.api.gamma.app/gammatemplatelibrary/screenshots/vyn1x1ecg9msab4/cf001/slide/W9lh3Na5iHNBw4lnLrO1QKn9X-U",
+    "format": [
+     "deck"
+    ],
+    "cardDimensions": [
+     "16x9"
+    ]
+   },
+   {
+    "id": "salt-air-sprint-finish",
+    "ari": "gamma:template:standard:salt-air-sprint-finish",
+    "name": "Salt Air",
+    "workspace": "gammatemplatelibrary",
+    "description": "A sunlit travel notebook: warm ivory pages, sea-glass teal and terracotta accents, serif headings with handwritten second lines, typewriter frame numbers, and taped documentary photos with shell, stamp and ticket cutouts. Built for itineraries, trip recaps and field notes.",
+    "brandBase": false,
+    "dark": false,
+    "fileId": "g_0zibbyph8g4lz7x",
+    "kind": "design",
+    "locale": "en",
+    "mainPageId": "7v43jxpklok4uds",
+    "tone": [
+     "warm",
+     "nostalgic",
+     "relaxed"
+    ],
+    "bestFor": [
+     "travel itineraries",
+     "trip recaps",
+     "stop-by-stop plans",
+     "day schedules",
+     "field notes",
+     "small tour host guides"
+    ],
+    "categories": [
+     "event",
+     "portfolio",
+     "marketing-materials"
+    ],
+    "topics": [
+     "travel",
+     "food",
+     "nature"
+    ],
+    "colors": [
+     "blue",
+     "muted-neutrals",
+     "orange"
+    ],
+    "styles": [
+     "warm-friendly",
+     "visual",
+     "vintage"
+    ],
+    "createdTime": "2026-10-01T22:47:53.978Z",
+    "updatedTime": "2026-10-06T20:23:34.830Z",
+    "fileUpdatedTime": "2026-10-13T07:19:57.713Z",
+    "thumbnailUrl": "https://cdn.gamma.app/gammatemplatelibrary/template-library/salt-air-sprint-finish/assets/6ef6dc60ba9a15f63a4b0e564cecb5d2293d7e6ae3923471f903ff7ce8124d57/thumbnail.jpg",
+    "previewUrl": "https://assets.api.gamma.app/gammatemplatelibrary/screenshots/7v43jxpklok4uds/saltairsprintfinish001/slide/TXpTDqhXu1SjnnlHFnzuycyppXE",
+    "format": [
+     "deck"
+    ],
+    "cardDimensions": [
+     "16x9"
+    ]
+   },
+   {
+    "id": "quiet-deck-sprint-finish",
+    "ari": "gamma:template:standard:quiet-deck-sprint-finish",
+    "name": "The Quiet Deck",
+    "workspace": "gammatemplatelibrary",
+    "description": "A restrained board-readout deck: deep plum header bands and side rails over pale grounds, a large grotesk title voice with small monospaced eyebrows, hairline rules, and native charts, ruled tables, bar meters, and ring gauges in tonal plum steps.",
+    "brandBase": false,
+    "dark": false,
+    "fileId": "g_fskaq1zky2pozja",
+    "kind": "design",
+    "locale": "en",
+    "mainPageId": "tfkcig75f7si2wt",
+    "tone": [
+     "restrained",
+     "precise",
+     "executive",
+     "calm",
+     "data-led"
+    ],
+    "bestFor": [
+     "quarterly board readouts",
+     "investor updates",
+     "business performance reviews",
+     "finance and operations reporting",
+     "leadership decision requests"
+    ],
+    "categories": [
+     "report",
+     "meeting",
+     "business-planning"
+    ],
+    "topics": [
+     "finance",
+     "business",
+     "data-analytics"
+    ],
+    "colors": [
+     "purple",
+     "white"
+    ],
+    "styles": [
+     "professional",
+     "simple",
+     "modern"
+    ],
+    "createdTime": "2026-10-01T23:36:59.559Z",
+    "updatedTime": "2026-10-09T15:20:31.655Z",
+    "fileUpdatedTime": "2026-10-09T19:08:40.634Z",
+    "thumbnailUrl": "https://cdn.gamma.app/gammatemplatelibrary/template-library/quiet-deck-sprint-finish/assets/ea5ec902a870a5a2b8c6d167b6171addb7a56cc5ff06154a90e83798447cbb60/thumbnail.jpg",
+    "thumbnailCards": [
+     1,
+     4,
+     16,
+     22
+    ],
+    "previewUrl": "https://assets.api.gamma.app/gammatemplatelibrary/screenshots/tfkcig75f7si2wt/quietdecksprintfinish001/slide/dWMmI0o-WC0pnBfR39kqChDS1ew",
+    "format": [
+     "deck"
+    ],
+    "cardDimensions": [
+     "16x9"
+    ]
+   },
+   {
+    "id": "rosette-sprint-finish",
+    "ari": "gamma:template:standard:rosette-sprint-finish",
+    "name": "Rosette",
+    "workspace": "gammatemplatelibrary",
+    "description": "A pink-forward celebration deck for invitations, dinner programs and launch parties. Each slide paints its own bold ground — pink, cobalt, navy, green, magenta or cream — with photos cut into flower, cloud and arch shapes, tilted white label plates for display words, and flat confetti marks. Includes two standalone invite slides, a run-of-show agenda, menu, host and crew spotlights, stat slides, a ticket comparison, a room-by-room schedule table, RSVP and guest-mix charts, a guest guide and a thank-you close.",
+    "brandBase": false,
+    "dark": false,
+    "fileId": "g_vj92yb8ylhozgn0",
+    "kind": "design",
+    "locale": "en",
+    "mainPageId": "8h1rlfxcu8nix3m",
+    "tone": [
+     "celebratory",
+     "warm",
+     "playful",
+     "inviting"
+    ],
+    "bestFor": [
+     "event invitations and RSVPs",
+     "dinner and program agendas",
+     "launch parties and community celebrations",
+     "host and speaker introductions",
+     "thank-you and partner recognition"
+    ],
+    "categories": [
+     "event"
+    ],
+    "topics": [
+     "food"
+    ],
+    "colors": [
+     "pink",
+     "multicolor",
+     "blue"
+    ],
+    "styles": [
+     "playful",
+     "bold",
+     "visual",
+     "warm-friendly"
+    ],
+    "createdTime": "2026-10-01T21:05:24.650Z",
+    "updatedTime": "2026-10-09T15:21:26.385Z",
+    "fileUpdatedTime": "2026-10-13T13:11:47.745Z",
+    "thumbnailUrl": "https://cdn.gamma.app/gammatemplatelibrary/template-library/rosette-sprint-finish/assets/63ac752a7be02882d230ede880fe945eaec74312c75e1459256c41320fc809b6/thumbnail.jpg",
+    "thumbnailCards": [
+     1,
+     12,
+     22,
+     27
+    ],
+    "previewUrl": "https://assets.api.gamma.app/gammatemplatelibrary/screenshots/8h1rlfxcu8nix3m/rosettesprintfinish001/slide/_0x5ThWaGda_LPq8czmntsbcZFc",
+    "format": [
+     "deck"
+    ],
+    "cardDimensions": [
+     "16x9"
+    ]
+   },
+   {
+    "id": "tangerine-sprint-bypass",
+    "ari": "gamma:template:standard:tangerine-sprint-bypass",
+    "name": "Tangerine (Pulse)",
+    "workspace": "gammatemplatelibrary",
+    "description": "A bold, poster-loud 16:9 campaign deck for growth and brand marketers presenting strategy and results to marketing leaders. Blurred tangerine-to-ember gradient fields open, divide, and close the story, while white content slides run on one saturated tangerine accent. Headlines pair heavy all-caps grotesk lines with one oversized condensed serif word in the accent. Solid accent plates carry labeled peers, thin accent rules sit over zero-padded numbered rows, and native charts, bar stats, rising steps, and big-number stat rows make the results read at a glance. A monospace eyebrow and a small wordmark in the corner finish the system.",
+    "brandBase": false,
+    "dark": false,
+    "fileId": "g_ih7acktcym3y5nr",
+    "kind": "design",
+    "locale": "en",
+    "mainPageId": "mq9yrvukr777bsy",
+    "tone": [
+     "energetic",
+     "confident",
+     "punchy",
+     "results-driven"
+    ],
+    "bestFor": [
+     "Campaign strategy and performance reviews",
+     "Growth marketing readouts",
+     "Brand launch plans",
+     "Quarterly marketing updates",
+     "Agency pitches to marketing leaders"
+    ],
+    "categories": [
+     "marketing-materials",
+     "report",
+     "pitch-deck"
+    ],
+    "topics": [
+     "business",
+     "data-analytics"
+    ],
+    "colors": [
+     "orange",
+     "white",
+     "black"
+    ],
+    "styles": [
+     "bold",
+     "modern",
+     "visual"
+    ],
+    "createdTime": "2026-10-01T21:10:42.105Z",
+    "updatedTime": "2026-10-09T15:22:26.195Z",
+    "fileUpdatedTime": "2026-10-10T19:28:30.048Z",
+    "thumbnailUrl": "https://cdn.gamma.app/gammatemplatelibrary/template-library/tangerine-sprint-bypass/assets/1aefb10cca88f995da9da02dad019c17c8cc379ed7d8a18e990935a4202df6a3/thumbnail.jpg",
+    "thumbnailCards": [
+     1,
+     3,
+     8,
+     16
+    ],
+    "previewUrl": "https://assets.api.gamma.app/gammatemplatelibrary/screenshots/mq9yrvukr777bsy/tangerinesprintbypass001/slide/NIfrts-WF_Oq_9f5Bkfe1rgYSiA",
+    "format": [
+     "deck"
+    ],
+    "cardDimensions": [
+     "16x9"
+    ]
+   },
+   {
+    "id": "further-study-sprint-finish",
+    "ari": "gamma:template:standard:further-study-sprint-finish",
+    "name": "Further Study",
+    "workspace": "gammatemplatelibrary",
+    "description": "Editorial report system on warm stone paper: soft blue-to-ember gradient washes, near-black act-break dividers with a warm glow, accent-orange headings, blurred oversized part numerals, and a running header on every page, set in one light grotesque for long-form cultural and research reports.",
+    "brandBase": false,
+    "dark": false,
+    "fileId": "g_n3rmgkfgargdpjr",
+    "kind": "design",
+    "locale": "en",
+    "mainPageId": "j1vsx2zuky0j6yo",
+    "tone": [
+     "editorial",
+     "reflective",
+     "warm",
+     "literary"
+    ],
+    "bestFor": [
+     "cultural and annual reports",
+     "research write-ups",
+     "program reviews",
+     "exhibition and field-study reports",
+     "essay-led briefings"
+    ],
+    "categories": [
+     "report"
+    ],
+    "topics": [
+     "real-estate-architecture",
+     "arts"
+    ],
+    "colors": [
+     "orange",
+     "blue",
+     "muted-neutrals"
+    ],
+    "styles": [
+     "modern",
+     "elegant",
+     "textual"
+    ],
+    "createdTime": "2026-10-01T21:01:19.715Z",
+    "updatedTime": "2026-10-09T15:16:31.453Z",
+    "fileUpdatedTime": "2026-10-09T19:04:58.175Z",
+    "thumbnailUrl": "https://cdn.gamma.app/gammatemplatelibrary/template-library/further-study-sprint-finish/assets/4adf06129fb242d6d19a83ec20269844a07a48267219cc904706433fc7b9fd09/thumbnail.jpg",
+    "thumbnailCards": [
+     1,
+     6,
+     12,
+     26
+    ],
+    "previewUrl": "https://assets.api.gamma.app/gammatemplatelibrary/screenshots/j1vsx2zuky0j6yo/furtherstudysprintfinish001/slide/luju0Q7GUlKmc23iXbVazRP48YQ",
+    "format": [
+     "deck"
+    ],
+    "cardDimensions": [
+     "16x9"
+    ]
+   },
+   {
+    "id": "deep-cut-sprint-finish",
+    "ari": "gamma:template:standard:deep-cut-sprint-finish",
+    "name": "Deep Cut",
+    "workspace": "gammatemplatelibrary",
+    "description": "A loud event-talk deck on alternating deep magenta and deep green grounds, each wearing one bright partner color: poster-scale geometric caps, flat square pixel blocks stepping off the edges, a pixel arrow that points the way, and cutout speaker photography.",
+    "brandBase": false,
+    "dark": true,
+    "fileId": "g_qvxdzwxpgi14r7h",
+    "kind": "design",
+    "locale": "en",
+    "mainPageId": "9vznh12cu1yzxmc",
+    "tone": [
+     "bold",
+     "confident",
+     "energetic",
+     "strategic"
+    ],
+    "bestFor": [
+     "conference and forum talks",
+     "partner sessions",
+     "strategy keynotes",
+     "evening programme speaker slots",
+     "leadership offsite presentations"
+    ],
+    "categories": [
+     "business-planning"
+    ],
+    "topics": [
+     "business"
+    ],
+    "colors": [
+     "pink",
+     "green",
+     "multicolor"
+    ],
+    "styles": [
+     "bold",
+     "dark",
+     "modern"
+    ],
+    "createdTime": "2026-10-01T20:27:16.531Z",
+    "updatedTime": "2026-10-09T15:15:49.404Z",
+    "fileUpdatedTime": "2026-10-13T07:20:00.535Z",
+    "thumbnailUrl": "https://cdn.gamma.app/gammatemplatelibrary/template-library/deep-cut-sprint-finish/assets/da2524cea825b47a446dc415254e5ffcb1316d258f876399d5768f16937980d6/thumbnail.jpg",
+    "thumbnailCards": [
+     1,
+     2,
+     8,
+     22
+    ],
+    "previewUrl": "https://assets.api.gamma.app/gammatemplatelibrary/screenshots/9vznh12cu1yzxmc/deepcutsprintfinish001/slide/iNA-751bvjBW07kxRexZQoCHKUc",
+    "format": [
+     "deck"
+    ],
+    "cardDimensions": [
+     "16x9"
+    ]
+   }
+  ]
+ }
+}

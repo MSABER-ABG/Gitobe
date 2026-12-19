@@ -1,0 +1,9 @@
+{
+ "method": "POST",
+ "host": "browser-intake-datadoghq.com",
+ "path": "/api/v2/logs",
+ "requestSample": "{\"view\":{\"referrer\":\"\",\"url\":\"https://gamma.app/\"},\"service\":\"gamma-client\",\"session_id\":\"e5b1c30e-4ffe-4b0d-8865-5fec19a6717f\",\"session\":{\"id\":\"e5b1c30e-4ffe-4b0d-8865-5fec19a6717f\"},\"usr\":{\"id\":\"de0de0de0de0de0de0de0de0de0de0de\",\"orgId\":\"dlezysmfmgg7ql0\",\"anonymous_id\":\"2a02b7af-bce8-4ffb-a92c-5640cc34e607\"},\"deploymentTimestamp\":1797635705067,\"date\":1797706248118,\"message\":\"LD client took too long to initialize\",\"status\":\"warn\",\"origin\":\"logger\",\"customErrorType\":\"initLDClient\",\"timeToReady\":1320.5,\"ddtags\":\"sdk_version:6.18.0,env:prod,service:gamma-client\"}",
+ "response": {
+  "request_id": "d37c3252-0fac-4a9a-93f9-8871267728ac"
+ }
+}

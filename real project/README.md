@@ -1,16 +1,17 @@
 # Real projects
 
-Working copies of two real, signed-in sites, produced by Gitobe's latest pipeline.
+Working copies of real, signed-in sites, produced by Gitobe's latest pipeline.
 
 | Folder | Source | Pages measured | Match with the signed-in original |
 |---|---|---|---|
 | `aitutor-admin/` | aitutor-admin.abg-mynd.com | 50 of 74 | about 91% (look 92%, structure 84%, all pages render) |
 | `aitutor-parent/` | aitutor-parent.abg-mynd.com | 24 | about 91% (look 92%, structure 84%, all pages render) |
+| `gamma/` | gamma.app | 24 | about 76% (look 72%, structure 64%, all pages render) |
 
 ## Run
 
 ```
-cd aitutor-admin      # or aitutor-parent
+cd aitutor-admin      # or aitutor-parent, answerthis, gamma
 node serve.mjs        # then open the printed address
 ```
 
@@ -27,3 +28,8 @@ recorded responses (`capture/api.json`, readable samples in `backend/samples/`).
 | `answerthis/` | app.answerthis.io | 32 | about 87% (look 81%, structure 85%, all pages render) |
 
 AnswerThis note: the sidebar is a collapsed icon rail (like the original at 1280px). The Library page was not captured, so it shows an error page.
+
+Gamma note: this is the live app (Next.js) running from the saved files, so its menus, modals and page changes work. Its match figure is lower than a
+static snapshot would score, because the live app draws its own data. Secrets that were part of the saved code or responses were replaced
+(a Google API key, Stripe publishable keys, and short-lived Knock tokens); features that need them stay inert offline. The account name and
+workspace name are replaced by `Demo User` and `Demo's Workspace`.

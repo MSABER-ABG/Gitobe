@@ -1,0 +1,19 @@
+{
+ "method": "POST",
+ "host": "multiplayer.api.gamma.app",
+ "path": "/a7db3qcvpqjh3s6/verify/{id}",
+ "requestSample": "{\"id\":{\"client\":3743516738,\"clock\":1},\"length\":1,\"clientCount\":14,\"totalCount\":19772}",
+ "response": {
+  "lastKnownItem": {
+   "id": {
+    "client": 3743516738,
+    "clock": 1
+   },
+   "length": 1
+  },
+  "itemSummary": {
+   "clientCount": 14,
+   "totalCount": 19772
+  }
+ }
+}

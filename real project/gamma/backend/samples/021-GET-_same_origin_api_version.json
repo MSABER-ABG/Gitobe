@@ -1,0 +1,12 @@
+{
+ "method": "GET",
+ "host": "(same origin)",
+ "path": "/api/version",
+ "response": {
+  "gitSha": "cf41c2e7",
+  "deploymentTimestamp": 1797635705067,
+  "vercelHost": "gamma-6pkr99do7-gamma-app.vercel.app",
+  "buildHash": "6pkr99do7",
+  "schemaVersion": 198
+ }
+}

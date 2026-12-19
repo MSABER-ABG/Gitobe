@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "api.gamma.app",
+ "path": "/media/{id}",
+ "response": {
+  "available": true
+ }
+}

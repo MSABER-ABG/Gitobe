@@ -1,0 +1,202 @@
+{
+ "overall": 76,
+ "visual": 72,
+ "structure": 64,
+ "rendered": 100,
+ "pages": [
+  {
+   "path": "/",
+   "visual": 84,
+   "structure": 38,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 69
+  },
+  {
+   "path": "/media/images",
+   "visual": 61,
+   "structure": 97,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 83
+  },
+  {
+   "path": "/brand",
+   "visual": 94,
+   "structure": 96,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 96
+  },
+  {
+   "path": "/settings",
+   "visual": 87,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 92
+  },
+  {
+   "path": "/create",
+   "visual": 27,
+   "structure": 2,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 32
+  },
+  {
+   "path": "/docs/Agentic-BioChain-Part-2-Orchestration-Shared-Experience-and-Valid-a7db3qcvpqjh3s6",
+   "visual": 67,
+   "structure": null,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 80
+  },
+  {
+   "path": "/docs/VLM-vs-OCR-A-Simple-Comparison-sqrbjq01fllsjwq",
+   "visual": 58,
+   "structure": null,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 75
+  },
+  {
+   "path": "/docs/OCR-vs-VLM-Live-Performance-Examples-wxaybcuubb8tgxc",
+   "visual": 66,
+   "structure": null,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 80
+  },
+  {
+   "path": "/docs/AI-GPU-Investment-ROI-Business-Case-k1rbh6lhna91r2r",
+   "visual": 44,
+   "structure": null,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 66
+  },
+  {
+   "path": "/docs/AI-Voice-Agent-ROI-Egypt-Contact-Center-w40b7v4t9w2ijfy",
+   "visual": 45,
+   "structure": null,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 67
+  },
+  {
+   "path": "/docs/AI-Call-Center-Agent-for-Egypt-Multilingual-Market-ROI-2zcltv2g018zary",
+   "visual": 57,
+   "structure": null,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 74
+  },
+  {
+   "path": "/docs/What-the-AI-Agent-Costs-Local-Server-with-Karnak-vs-Cloud-y9pzpe04ef5hp4f",
+   "visual": 70,
+   "structure": null,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 82
+  },
+  {
+   "path": "/docs/Agentic-BioChain-Part-1-From-One-Agent-to-a-Team-ofakfg3tierj4he",
+   "visual": 38,
+   "structure": null,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 63
+  },
+  {
+   "path": "/settings/members",
+   "visual": 89,
+   "structure": 98,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/settings/billing",
+   "visual": 93,
+   "structure": 93,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/settings/sharing",
+   "visual": 86,
+   "structure": 95,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 92
+  },
+  {
+   "path": "/settings/design",
+   "visual": 94,
+   "structure": 94,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 95
+  },
+  {
+   "path": "/settings/sso",
+   "visual": 93,
+   "structure": 90,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 93
+  },
+  {
+   "path": "/settings/content-center",
+   "visual": 93,
+   "structure": 37,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 72
+  },
+  {
+   "path": "/settings/my-connectors",
+   "visual": 92,
+   "structure": 94,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 94
+  },
+  {
+   "path": "/settings/api-keys",
+   "visual": 92,
+   "structure": 89,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 92
+  },
+  {
+   "path": "/generate/378zeduq2dows3a",
+   "visual": 65,
+   "structure": 0,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 46
+  },
+  {
+   "path": "/generate/4jidp5k22mv4wjk",
+   "visual": 65,
+   "structure": 0,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 46
+  },
+  {
+   "path": "/generate/6vkd2zi1v2nxhvt",
+   "visual": 67,
+   "structure": 0,
+   "rendered": 1,
+   "missingApi": 0,
+   "score": 47
+  }
+ ],
+ "pagesCount": 24,
+ "missingApi": 0
+}
