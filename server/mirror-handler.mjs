@@ -13,6 +13,9 @@ export function makeHandler({ root, origin, host, api = {}, offline = false, onP
   const isFile = (p) => p.startsWith(root) && fs.existsSync(p) && fs.statSync(p).isFile();
   const send = (s, p) => {
     const ext = path.extname(p.replace(/_[0-9a-f]{6}$/, "")).toLowerCase(); s.setHeader("content-type", T[ext] || "application/octet-stream"); s.setHeader("access-control-allow-origin", "*");
+    // An offline copy must not talk to the original vendor (telemetry such as Sentry grabs a pristine fetch from a hidden iframe and
+    // would bypass the rewrite below). Same-origin requests, blob/data and websockets to this host stay allowed.
+    if (offline && ext === ".html") s.setHeader("content-security-policy", "connect-src 'self' blob: data: ws://127.0.0.1:* ws://localhost:*");
     if (inject && ext === ".html") { let h = fs.readFileSync(p, "utf8"); h = /<head[^>]*>/i.test(h) ? h.replace(/<head[^>]*>/i, (m) => m + inject) : inject + h; return s.end(h); }
     fs.createReadStream(p).pipe(s);
   };

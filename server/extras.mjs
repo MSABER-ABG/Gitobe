@@ -255,7 +255,10 @@ export function anonymizeOut(out, pii = {}, log = () => {}) {
   const textCt = (ct) => /json|text|xml|html|javascript|svg/i.test(ct || "");
   // pass 1: every e-mail address that appears in data files (and in decoded API bodies)
   const emails = new Map(); for (const e of pii.emails || []) emails.set(e.toLowerCase(), DEMO_EMAIL);
-  const note = (str) => { for (const m of str.match(EMAIL_RE) || []) { const k = m.toLowerCase(); if (!emails.has(k) && !/@example\.test$/i.test(k)) emails.set(k, `demo.user${emails.size}@example.test`); } };
+  // display names ("displayName":"code ai") and the workspace names built from them ("code ai's Workspace") are personal too
+  const displays = new Set(); const DISP_RX = /\\*"(?:displayName|fullName|userName)\\*"\s*:\s*\\*"([^"\\]{3,40})/g;
+  const noteDisp = (str) => { for (const m of str.matchAll(DISP_RX)) { const v = m[1].trim(); if (v && !/^(demo|demo user|user|admin|administrator|null|undefined)$/i.test(v) && !/@/.test(v)) displays.add(v); } };
+  const note = (str) => { noteDisp(str); for (const m of str.match(EMAIL_RE) || []) { const k = m.toLowerCase(); if (!emails.has(k) && !/@example\.test$/i.test(k)) emails.set(k, `demo.user${emails.size}@example.test`); } };
   const apiDocs = new Map();
   for (const f of files) {
     if (isApi(f)) { const d = decodeApi(f); if (d) { apiDocs.set(f, d); for (const r of Object.values(d)) if (r && r.body && textCt(r.ct)) { try { note(Buffer.from(r.body, "base64").toString("utf8")); } catch { /* skip */ } } } continue; }
@@ -269,6 +272,8 @@ export function anonymizeOut(out, pii = {}, log = () => {}) {
   const ids = [...(pii.ids || [])].filter((x) => x && x !== FAKE_ID);
   const nameRx = (v) => (v && v.length > 1 ? new RegExp(`\\b${esc(v)}\\b`, "g") : null);
   const firstRx = nameRx(pii.first), lastRx = nameRx(pii.last);
+  const dispList = [...displays].sort((x, y) => y.length - x.length);
+  const dispRx = dispList.length ? new RegExp(dispList.map(esc).join("|"), "g") : null;
   const KEY_RX = /(\\*"\w*?(first|last)[ _-]?name\w*\\*"\s*:\s*\\*")([^"\\]*)/gi;
   const scrub = (s, data) => {
     if (emailRx && /@|%40/i.test(s)) s = s.replace(emailRx, (m) => emails.get(m.toLowerCase()) || m);
@@ -276,6 +281,7 @@ export function anonymizeOut(out, pii = {}, log = () => {}) {
     if (data) {
       s = s.replace(KEY_RX, (_m, a, w) => a + (/^first/i.test(w) ? "Demo" : "User"));
       if (firstRx) s = s.replace(firstRx, "Demo"); if (lastRx) s = s.replace(lastRx, "User");
+      if (dispRx) s = s.replace(dispRx, (m, off, str) => (str[off + m.length] === "'" ? "Demo" : "Demo User"));
     }
     return s;
   };
@@ -299,6 +305,7 @@ export function anonymizeOut(out, pii = {}, log = () => {}) {
   }
   log(`إخفاء البيانات الشخصية: ${emails.size} بريد إلكتروني استُبدل، ${changed} ملف عُدّل`);
   const map = [["email", "الأصل / original", "البديل / replacement"], ...[...emails.entries()].map(([a, b]) => ["email", a, b])];
+  for (const d of dispList) map.push(["display-name", d, "Demo User"]);
   for (const id of ids) map.push(["account-id", id, FAKE_ID]); if (pii.first) map.push(["first-name", pii.first, "Demo"]); if (pii.last) map.push(["last-name", pii.last, "User"]);
   return { emails: emails.size, files: changed, map };
 }

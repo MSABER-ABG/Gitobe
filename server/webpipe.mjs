@@ -26,7 +26,10 @@ export const findBrowser = () => [process.env.GITOBE_BROWSER, "C:/Program Files/
 
 // Bot-protection interstitials: the page is a small "prove you are human" document, not the site.
 const CHALLENGES = [[/awsWafCookieDomainList|gokuProps|awswaf\.com/i, "AWS WAF"], [/Just a moment\.\.\.|cf-chl|challenge-platform|cf_chl_opt|Attention Required! \| Cloudflare/i, "Cloudflare"], [/px-captcha|_pxhd|perimeterx/i, "PerimeterX"], [/captcha-delivery\.com|datadome/i, "DataDome"], [/bm-verify|Reference\s*(&#35;|#)\s*\d+\.[0-9a-f]+/i, "Akamai"]];
-export const isChallenge = (html) => { if (!html || html.length > 70000) return null; for (const [re, name] of CHALLENGES) if (re.test(html)) return name; return null; };
+export const isChallenge = (html) => {
+  if (!html) return null;
+  // a rendered snapshot can be huge (inlined styles) and still be nothing but the interstitial: judge those by title + markers
+  if (html.length > 70000) return /<title>\s*(Just a moment\.\.\.|Attention Required! \| Cloudflare)/i.test(html) && /challenge-platform|cf-turnstile|_cf_chl|cf-chl/i.test(html) ? "Cloudflare" : null; for (const [re, name] of CHALLENGES) if (re.test(html)) return name; return null; };
 
 const log = (job, line) => { job.logs.push(`[${new Date().toLocaleTimeString("en-GB")}] ${line}`); };
 const sh = (cmd, args) => new Promise((ok, no) => { const p = spawn(cmd, args, { windowsHide: true }); let e = ""; p.stderr.on("data", (d) => { e += d; }); p.on("error", no); p.on("close", (c) => (c === 0 ? ok() : no(new Error(`${cmd} exit ${c}: ${e.slice(0, 200)}`)))); });
@@ -40,10 +43,15 @@ const safeName = (u) => { const x = new URL(u); let n = (x.hostname + x.pathname
 // Sign-in state kept by the page itself (non-HttpOnly cookies / sessionStorage). Real tokens are never stored: JWTs keep their
 // readable header and payload (expiry pushed out) but get a dummy signature, so the offline copy can start while the real
 // server can never accept them.
-const CRED_NAME = /token|auth|session|jwt|identity|name|user|login|sid|role|tenant|portal/i;
+const CRED_NAME = /token|auth|session|jwt|identity|name|user|login|logged.?in|sid|role|tenant|portal/i;
+const OPAQUE_NAME = /session|token|auth|jwt|sid$|secret|key/i;
 const EMAIL_ONLY = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 function fakeJwt(v, pii) { const m = /^([\w-]+)\.([\w-]+)\.([\w-]*)$/.exec(v); if (!m) return null; try { const pl = JSON.parse(Buffer.from(m[2], "base64url").toString()); if (typeof pl !== "object") return null; pl.exp = 2000000000; for (const k of Object.keys(pl)) { const x = pl[k]; if (typeof x !== "string") continue; if (EMAIL_ONLY.test(x)) { pii?.emails.add(x); pl[k] = DEMO_EMAIL; } else if (/user.?id|identity/i.test(k) && /^[0-9a-f]{32}$/i.test(x)) { pii?.ids.add(x); pl[k] = FAKE_ID; } } return `${m[1]}.${Buffer.from(JSON.stringify(pl)).toString("base64url")}.offline`; } catch { return null; } }
-function sanitizeCookies(raw, pii) { const out = {}; for (const kv of String(raw || "").split("; ")) { const i = kv.indexOf("="); if (i < 1) continue; const k = kv.slice(0, i); let v = kv.slice(i + 1); if (!CRED_NAME.test(k) || v.length > 3000) continue; let dv = v; try { dv = decodeURIComponent(v); } catch { /* keep */ } if (/first.?name/i.test(k)) { if (pii) pii.first = dv; v = "Demo"; } else if (/last.?name/i.test(k)) { if (pii) pii.last = dv; v = "User"; } else if (/^[0-9a-f]{32}$/i.test(dv) && /identity|user.?id/i.test(k)) { pii?.ids.add(dv); v = FAKE_ID; } else if (EMAIL_ONLY.test(dv)) { pii?.emails.add(dv); v = DEMO_EMAIL; } out[k] = fakeJwt(v, pii) || v; } return out; }
+function sanitizeCookies(raw, pii) { const out = {}; for (const kv of String(raw || "").split("; ")) { const i = kv.indexOf("="); if (i < 1) continue; const k = kv.slice(0, i); let v = kv.slice(i + 1); if (!CRED_NAME.test(k) || v.length > 3000) continue; let dv = v; try { dv = decodeURIComponent(v); } catch { /* keep */ } if (/first.?name/i.test(k)) { if (pii) pii.first = dv; v = "Demo"; } else if (/last.?name/i.test(k)) { if (pii) pii.last = dv; v = "User"; } else if (/^[0-9a-f]{32}$/i.test(dv) && /identity|user.?id/i.test(k)) { pii?.ids.add(dv); v = FAKE_ID; } else if (EMAIL_ONLY.test(dv)) { pii?.emails.add(dv); v = DEMO_EMAIL; } let fv = fakeJwt(v, pii);
+    // opaque third-party session ids and analytics user ids (Intercom, Segment...) are real identifiers: never keep them
+    if (!fv && OPAQUE_NAME.test(k) && v.length >= 16 && !/^(true|false)$/i.test(v)) fv = "offline-placeholder";
+    if (!fv && /^ajs_user_id$|user.?id$/i.test(k) && v !== FAKE_ID) { pii?.ids.add(dv); fv = FAKE_ID; }
+    out[k] = fv || v; } return out; }
 
 export function rewriteHtml(html, assets, pathPrefix = "") {
   let h = html.replace(/<base[^>]*>/gi, "");
@@ -336,7 +344,12 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
       if (ctx.snap) {
         // signed-in session: the readable copy is the rendered, logged-in page (data baked in, no login or scripts needed)
         writeFileSync(join(mir, "index.html"), withMenu(localLinks(rewriteHtml(ctx.snap, ctx.assets, "/"))));
-        writeFileSync(join(mir, "live.html"), rewriteHtml(ctx.html, ctx.assets));
+        { // Turbopack/Next derive each chunk's identity from its URL under "/_next/". Keep those URLs at the site root
+          // (the mirror handler serves them from assets/<host>/_next) or the runtime never sees its chunks as loaded
+          // and the app stays on its loading screen.
+          let lv = rewriteHtml(ctx.html, ctx.assets);
+          lv = lv.replace(/(\s(?:src|href)=["'])assets\/[^/"']+\/_next\//g, "$1/_next/");
+          writeFileSync(join(mir, "live.html"), lv); }
       } else writeFileSync(join(mir, "index.html"), rewriteHtml(ctx.html, ctx.assets));
       for (const [p, h] of Object.entries(ctx.snapPages || {})) { const f = join(mir, p.replace(/^\/+/, ""), "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, withMenu(localLinks(rewriteHtml(h, ctx.assets, "/")))); delete ctx.pages[p]; }
       for (const [p, h] of Object.entries(ctx.pages)) { const f = join(mir, p.replace(/^\/+/, ""), "index.html"); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, ctx.snap ? withMenu(rewriteHtml(h, ctx.assets, "/")) : rewriteHtml(h, ctx.assets, "/")); }
@@ -351,7 +364,7 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
           else if (j && typeof j === "object") { for (const f of Object.keys(j)) if (Array.isArray(j[f])) j[f] = trim(j[f]); if (changed) v.body = Buffer.from(JSON.stringify(j)).toString("base64"); }
         } catch { /* not JSON */ }
       }
-      { const hosts = [...(ctx.apiHosts || [])]; const inj = `<script>(function(){var H=${JSON.stringify(hosts)},L=${JSON.stringify(ctx.local || {}).replace(/</g, "\u003c")},CK=${JSON.stringify(ctx.fakeCookies || {}).replace(/</g, "\u003c")},SS=${JSON.stringify(ctx.sess || {}).replace(/</g, "\u003c")};try{for(var c in CK)document.cookie=c+"="+CK[c]+";path=/;max-age=31536000";for(var j in SS)if(sessionStorage.getItem(j)==null)sessionStorage.setItem(j,SS[j]);}catch(e){}try{for(var k in L)if(localStorage.getItem(k)==null)localStorage.setItem(k,L[k]);}catch(e){}function fx(u){try{var x=new URL(u,location.href);if(H.indexOf(x.host)>-1)return "/__proxy/"+x.host+x.pathname+x.search;}catch(e){}return u;}var f=window.fetch;window.fetch=function(i,o){if(typeof i==="string")i=fx(i);else if(i&&i.url){var n=fx(i.url);if(n!==i.url)i=new Request(n,i);}return f.call(this,i,o);};var oo=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){arguments[1]=fx(u);return oo.apply(this,arguments);};})();</script>`; writeFileSync(join(out, "capture", "inject.html"), inj); }
+      { const hosts = [...(ctx.apiHosts || [])]; const inj = `<script>(function(){var H=${JSON.stringify(hosts)},OWN=${JSON.stringify(ctx.final?.host || "")},L=${JSON.stringify(ctx.local || {}).replace(/</g, "\u003c")},CK=${JSON.stringify(ctx.fakeCookies || {}).replace(/</g, "\u003c")},SS=${JSON.stringify(ctx.sess || {}).replace(/</g, "\u003c")};try{for(var c in CK)document.cookie=c+"="+CK[c]+";path=/;max-age=31536000";for(var j in SS)if(sessionStorage.getItem(j)==null)sessionStorage.setItem(j,SS[j]);}catch(e){}try{for(var k in L)if(localStorage.getItem(k)==null)localStorage.setItem(k,L[k]);}catch(e){}function fx(u){try{var x=new URL(u,location.href);if(H.indexOf(x.host)>-1)return "/__proxy/"+x.host+x.pathname+x.search;if(OWN&&x.host===OWN&&x.host!==location.host)return x.pathname+x.search;}catch(e){}return u;}var f=window.fetch;window.fetch=function(i,o){if(typeof i==="string")i=fx(i);else if(i&&i.url){var n=fx(i.url);if(n!==i.url)i=new Request(n,i);}return f.call(this,i,o);};var oo=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){arguments[1]=fx(u);return oo.apply(this,arguments);};})();</script>`; writeFileSync(join(out, "capture", "inject.html"), inj); }
       writeFileSync(join(out, "capture", "api.json"), JSON.stringify(ctx.apiRec)); writeFileSync(join(out, "capture", "assets.json"), JSON.stringify(ctx.assets));
       copyFileSync(join(HERE, "mirror-handler.mjs"), join(out, "mirror-handler.mjs"));
       // Signed-in copy, best form: run the site's OWN app from the saved files, answering its API calls from the recordings.
@@ -362,7 +375,7 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
         const moved = []; let snapIdx = ""; let srv = null, b2 = null;
         try {
           snapIdx = readFileSync(join(mir, "index.html"), "utf8");
-          const mkLive = (h) => rewriteHtml(h, ctx.assets).replace(/<base[^>]*>/gi, "").replace(/<head[^>]*>/i, (m) => m + '<base href="/">'); const liveHtml = mkLive(ctx.html);
+          const mkLive = (h) => rewriteHtml(h, ctx.assets).replace(/(\s(?:src|href)=["'])assets\/[^/"']+\/_next\//g, "$1/_next/").replace(/<base[^>]*>/gi, "").replace(/<head[^>]*>/i, (m) => m + '<base href="/">'); const liveHtml = mkLive(ctx.html);
           const tops = new Set([...Object.keys(ctx.snapPages || {}), ...Object.keys(ctx.pages || {})].filter((x) => x && x !== "/"));
           for (const pth of tops) { const from = join(mir, pth.replace(/^\/+/, "")); if (existsSync(from)) { const to = join(mir, "_static", pth.replace(/^\/+/, "")); mkdirSync(dirname(to), { recursive: true }); cpSync(from, to, { recursive: true }); rmSync(from, { recursive: true, force: true }); moved.push([from, to]); } }
           writeFileSync(join(mir, "snapshot.html"), snapIdx); writeFileSync(join(mir, "index.html"), liveHtml);
@@ -376,8 +389,10 @@ export async function runWeb(job, target, { mode = "deep", projKind = "demo", he
             const pg = await b2.newPage({ viewport: { width: 1280, height: 800 } }); const errs = [];
             pg.on("pageerror", (e) => errs.push(String(e).slice(0, 90)));
             await pg.goto(`http://127.0.0.1:${srv.address().port}/`, { waitUntil: "networkidle", timeout: 40000 }).catch(() => {}); await pg.waitForTimeout(2500);
-            txt = await pg.evaluate(() => document.body.innerText.trim()).catch(() => "");
-            ctx.liveMode = txt.length >= Math.max(200, 0.4 * (ctx.info?.text?.length || 0)) && !/\/(login|signin|sign-in)\b/i.test(new URL(pg.url()).pathname) && !/^loading/i.test(txt);
+            // big client-side apps (Next/React) finish drawing a few seconds after the network goes quiet: poll before judging
+            const need = Math.max(200, 0.4 * (ctx.info?.text?.length || 0)); const judge = () => txt.length >= need && !/\/(login|signin|sign-in)\b/i.test(new URL(pg.url()).pathname) && !/^loading/i.test(txt);
+            for (let w = 0; w < 10; w++) { txt = await pg.evaluate(() => document.body.innerText.trim()).catch(() => ""); if (judge()) break; await pg.waitForTimeout(1000); }
+            ctx.liveMode = judge();
             if (!ctx.liveMode) why = `محاولة ${ci + 1}: ${txt.length} حرف · ${new URL(pg.url()).pathname} · «${txt.slice(0, 70).replace(/\s+/g, " ")}»${errs.length ? " · خطأ: " + errs[0] : ""} · المطلوب ${Math.round(0.4 * (ctx.info?.text?.length || 0))}`;
             await pg.close().catch(() => {});
             if (!ctx.liveMode) log(job, why);
