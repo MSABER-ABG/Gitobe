@@ -1,0 +1,42 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/me/statistics",
+ "response": {
+  "ssoUserId": 11808867,
+  "accountCreatedAt": "2026-12-20 22:04:44.384",
+  "numberOfWebSessions": 3,
+  "numberOfWordSessions": 0,
+  "numberOfExtSessions": 0,
+  "numberOfGoogleDocSessions": 0,
+  "synonymsAccepted": 0,
+  "notificationStatus": {
+   "TRANSLATION_FEEDBACK": {},
+   "CONSISTENCY_FEEDBACK": {},
+   "SINGLE_EDIT_TIP": {},
+   "TIPTAP_FEEDBACK": {},
+   "EDITING_MODE_FEEDBACK": {},
+   "TURN_OFF_TRACK_CHANGES_TIP": {},
+   "CITATION_FEEDBACK": {},
+   "REWRITE_FEEDBACK": {},
+   "SYNONYMS_FEEDBACK": {},
+   "SYNONYMS_RANK_TIP": {},
+   "SYNONYMS_TIP": {},
+   "TRIM_FEEDBACK": {},
+   "NPS_FEEDBACK": {},
+   "PAPERPAL_PRIME_TIP": {},
+   "EDITING_MODE_TIP": {},
+   "TRANSLATION_TIP": {}
+  },
+  "translationsRequested": 0,
+  "editingModeSwitches": 0,
+  "consistency": {
+   "opened": 0,
+   "closedWithoutFixing": 0,
+   "fixAll": 0
+  },
+  "isUserActivated": true,
+  "citationsClicked": 1,
+  "firstWordSessionTime": ""
+ }
+}

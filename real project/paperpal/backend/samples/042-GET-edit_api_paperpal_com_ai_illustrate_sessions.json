@@ -1,0 +1,15 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/ai-illustrate/sessions",
+ "response": {
+  "data": [],
+  "meta": {
+   "page": 1,
+   "limit": 20,
+   "total_pages": 0,
+   "total_count": 0,
+   "search_time_ms": 0
+  }
+ }
+}

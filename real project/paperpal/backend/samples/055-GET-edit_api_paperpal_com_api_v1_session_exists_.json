@@ -1,0 +1,10 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/session-exists/",
+ "response": {
+  "ssoUserId": 11808867,
+  "origin": "paperpal-edit-for-word",
+  "doesSessionExist": false
+ }
+}

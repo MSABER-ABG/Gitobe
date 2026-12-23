@@ -1,0 +1,1 @@
+import{j as r}from"./app-BCqLpY4t.js";function o({children:s,className:a=""}){return r.jsxs("div",{className:`border-separator ${a}`,children:[r.jsx("div",{className:"border-h"}),s,r.jsx("div",{className:"border-h"})]})}export{o as default};

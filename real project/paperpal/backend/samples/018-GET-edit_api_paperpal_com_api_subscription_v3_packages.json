@@ -1,0 +1,1729 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/subscription/v3/packages",
+ "response": {
+  "packages": {
+   "paperpal-prime-monthly-v2": {
+    "identifier": 75,
+    "validityInDays": 30,
+    "packageName": "Paperpal Prime Monthly V2",
+    "planMachineName": "paperpal-prime-monthly-v2",
+    "postSuggestionLimit": 0,
+    "price": 25,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "1000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "false",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "500",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "150",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "25000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "500",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"¥ 180\", \"payment_amount\": 18000}, \"eur\": {\"display_amount\": \"€ 22\", \"payment_amount\": 2200}, \"gbp\": {\"display_amount\": \"£ 19\", \"payment_amount\": 1900}, \"inr\": {\"display_amount\": \"₹ 2,199\", \"payment_amount\": 219900}, \"jpy\": {\"display_amount\": \"¥ 3,900\", \"payment_amount\": 3900}, \"krw\": {\"display_amount\": \"₩ 37,000\", \"payment_amount\": 37000}, \"try\": {\"display_amount\": \"₺ 1.375\", \"payment_amount\": 137500}, \"usd\": {\"display_amount\": \"$ 25\", \"payment_amount\": 2500}}",
+    "subscriptionCycle": "MONTHLY",
+    "isDifferentialPricingEnabled": false
+   },
+   "paperpal-prime-monthly": {
+    "identifier": 3,
+    "validityInDays": 30,
+    "packageName": "Paperpal Prime (monthly)",
+    "planMachineName": "paperpal-prime-monthly",
+    "postSuggestionLimit": 0,
+    "price": 25,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "250",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "1000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "true",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"¥ 180\", \"payment_amount\": 18000}, \"eur\": {\"display_amount\": \"€ 22\", \"payment_amount\": 2200}, \"gbp\": {\"display_amount\": \"£ 19\", \"payment_amount\": 1900}, \"inr\": {\"display_amount\": \"₹ 2,199\", \"payment_amount\": 219900}, \"jpy\": {\"display_amount\": \"¥ 3,900\", \"payment_amount\": 3900}, \"krw\": {\"display_amount\": \"₩ 37,000\", \"payment_amount\": 37000}, \"try\": {\"display_amount\": \"₺ 1.375\", \"payment_amount\": 137500}, \"usd\": {\"display_amount\": \"$ 25\", \"payment_amount\": 2500}}",
+    "subscriptionCycle": "MONTHLY",
+    "isDifferentialPricingEnabled": false
+   },
+   "paperpal-prime": {
+    "identifier": 4,
+    "validityInDays": 365,
+    "packageName": "Paperpal Prime",
+    "planMachineName": "paperpal-prime",
+    "postSuggestionLimit": 0,
+    "price": 139,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "250",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "1000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "true",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"¥ 1,050\", \"payment_amount\": 105000}, \"eur\": {\"display_amount\": \"€ 125\", \"payment_amount\": 12500}, \"gbp\": {\"display_amount\": \"£ 109\", \"payment_amount\": 10900}, \"inr\": {\"display_amount\": \"₹ 12,599\", \"payment_amount\": 1259900}, \"jpy\": {\"display_amount\": \"¥ 22,800\", \"payment_amount\": 22800}, \"krw\": {\"display_amount\": \"₩ 216,000\", \"payment_amount\": 216000}, \"try\": {\"display_amount\": \"₺ 7.920\", \"payment_amount\": 792000}, \"usd\": {\"display_amount\": \"$ 144\", \"payment_amount\": 14400}}",
+    "subscriptionCycle": "YEARLY",
+    "isDifferentialPricingEnabled": false
+   },
+   "paperpal-pro-2-year": {
+    "identifier": 81,
+    "validityInDays": 730,
+    "packageName": "Paperpal Pro 2 Year",
+    "planMachineName": "paperpal-pro-2-year",
+    "postSuggestionLimit": 0,
+    "price": 555,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "30000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "30000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "4000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "500",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "true",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "1",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "30000",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"¥ 4,060\", \"payment_amount\": 406000}, \"eur\": {\"display_amount\": \"€ 483\", \"payment_amount\": 48300}, \"gbp\": {\"display_amount\": \"£ 422\", \"payment_amount\": 42200}, \"inr\": {\"display_amount\": \"₹ 48,849\", \"payment_amount\": 4884900}, \"jpy\": {\"display_amount\": \"¥ 88,200\", \"payment_amount\": 88200}, \"krw\": {\"display_amount\": \"₩ 822,000\", \"payment_amount\": 822000}, \"try\": {\"display_amount\": \"₺ 30.525\", \"payment_amount\": 3052500}, \"usd\": {\"display_amount\": \"$ 555\", \"payment_amount\": 55500}}",
+    "subscriptionCycle": "BIENNIAL",
+    "isDifferentialPricingEnabled": false
+   },
+   "paperpal-pro-monthly": {
+    "identifier": 73,
+    "validityInDays": 30,
+    "packageName": "Paperpal Pro Monthly",
+    "planMachineName": "paperpal-pro-monthly",
+    "postSuggestionLimit": 0,
+    "price": 63,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "30000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "30000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "4000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "500",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "true",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "1",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "30000",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"¥ 440\", \"payment_amount\": 44000}, \"eur\": {\"display_amount\": \"€ 51\", \"payment_amount\": 5100}, \"gbp\": {\"display_amount\": \"£ 45\", \"payment_amount\": 4500}, \"inr\": {\"display_amount\": \"₹ 5,199\", \"payment_amount\": 519900}, \"jpy\": {\"display_amount\": \"¥ 9,400\", \"payment_amount\": 9400}, \"krw\": {\"display_amount\": \"₩ 88,000\", \"payment_amount\": 88000}, \"try\": {\"display_amount\": \"₺ 3.245\", \"payment_amount\": 324500}, \"usd\": {\"display_amount\": \"$ 59\", \"payment_amount\": 5900}}",
+    "subscriptionCycle": "MONTHLY",
+    "isDifferentialPricingEnabled": false
+   },
+   "paperpal-prime-3-year": {
+    "identifier": 64,
+    "validityInDays": 1095,
+    "packageName": "Paperpal Prime 3 Year",
+    "planMachineName": "paperpal-prime-3-year",
+    "postSuggestionLimit": 0,
+    "price": 289,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "250",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "1000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "true",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"¥ 2,110\", \"payment_amount\": 211000}, \"eur\": {\"display_amount\": \"€ 251\", \"payment_amount\": 25100}, \"gbp\": {\"display_amount\": \"£ 220\", \"payment_amount\": 22000}, \"inr\": {\"display_amount\": \"₹ 25,399\", \"payment_amount\": 2539900}, \"jpy\": {\"display_amount\": \"¥ 45,900\", \"payment_amount\": 45900}, \"krw\": {\"display_amount\": \"₩ 428,000\", \"payment_amount\": 428000}, \"try\": {\"display_amount\": \"₺ 15.895\", \"payment_amount\": 1589500}, \"usd\": {\"display_amount\": \"$ 289\", \"payment_amount\": 28900}}",
+    "subscriptionCycle": "TRIENNIAL",
+    "isDifferentialPricingEnabled": false
+   },
+   "paperpal-pro-annual": {
+    "identifier": 74,
+    "validityInDays": 365,
+    "packageName": "Paperpal Pro Annual",
+    "planMachineName": "paperpal-pro-annual",
+    "postSuggestionLimit": 0,
+    "price": 348,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "30000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "30000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "4000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "500",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "true",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "1",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "30000",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"¥ 2,540\", \"payment_amount\": 254000}, \"eur\": {\"display_amount\": \"€ 303\", \"payment_amount\": 30300}, \"gbp\": {\"display_amount\": \"£ 264\", \"payment_amount\": 26400}, \"inr\": {\"display_amount\": \"₹ 30,599\", \"payment_amount\": 3059900}, \"jpy\": {\"display_amount\": \"¥ 55,200\", \"payment_amount\": 55200}, \"krw\": {\"display_amount\": \"₩ 516,000\", \"payment_amount\": 516000}, \"try\": {\"display_amount\": \"₺ 19.140\", \"payment_amount\": 1914000}, \"usd\": {\"display_amount\": \"$ 348\", \"payment_amount\": 34800}}",
+    "subscriptionCycle": "YEARLY",
+    "isDifferentialPricingEnabled": false
+   },
+   "paperpal-prime-2-year": {
+    "identifier": 63,
+    "validityInDays": 730,
+    "packageName": "Paperpal Prime 2 Year",
+    "planMachineName": "paperpal-prime-2-year",
+    "postSuggestionLimit": 0,
+    "price": 229,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "250",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "1000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "true",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"¥ 1,670\", \"payment_amount\": 167000}, \"eur\": {\"display_amount\": \"€ 199\", \"payment_amount\": 19900}, \"gbp\": {\"display_amount\": \"£ 174\", \"payment_amount\": 17400}, \"inr\": {\"display_amount\": \"₹ 20,099\", \"payment_amount\": 2009900}, \"jpy\": {\"display_amount\": \"¥ 36,400\", \"payment_amount\": 36400}, \"krw\": {\"display_amount\": \"₩ 339,000\", \"payment_amount\": 339000}, \"try\": {\"display_amount\": \"₺ 12.595\", \"payment_amount\": 1259500}, \"usd\": {\"display_amount\": \"$ 229\", \"payment_amount\": 22900}}",
+    "subscriptionCycle": "BIENNIAL",
+    "isDifferentialPricingEnabled": false
+   },
+   "paperpal-prime-quarterly": {
+    "identifier": 27,
+    "validityInDays": 90,
+    "packageName": "Paperpal Prime Quarterly",
+    "planMachineName": "paperpal-prime-quarterly",
+    "postSuggestionLimit": 0,
+    "price": 55,
+    "features": [
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "250",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "1000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "true",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"￥ 400\", \"payment_amount\": 40000}, \"eur\": {\"display_amount\": \"€ 54\", \"payment_amount\": 5400}, \"gbp\": {\"display_amount\": \"£ 50\", \"payment_amount\": 5000}, \"inr\": {\"display_amount\": \"₹ 4,700\", \"payment_amount\": 470000}, \"jpy\": {\"display_amount\": \"￥ 8,000\", \"payment_amount\": 8000}, \"krw\": {\"display_amount\": \"₩ 77,000\", \"payment_amount\": 77000}, \"try\": {\"display_amount\": \"₺ 3,025\", \"payment_amount\": 302500}, \"usd\": {\"display_amount\": \"$ 55\", \"payment_amount\": 5500}}",
+    "subscriptionCycle": "QUARTERLY",
+    "isDifferentialPricingEnabled": false
+   },
+   "paperpal-prime-2-year-v2": {
+    "identifier": 77,
+    "validityInDays": 730,
+    "packageName": "Paperpal Prime 2 Year V2",
+    "planMachineName": "paperpal-prime-2-year-v2",
+    "postSuggestionLimit": 0,
+    "price": 229,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "1000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "false",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "500",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "150",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "25000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "500",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"¥ 1,670\", \"payment_amount\": 167000}, \"eur\": {\"display_amount\": \"€ 199\", \"payment_amount\": 19900}, \"gbp\": {\"display_amount\": \"£ 174\", \"payment_amount\": 17400}, \"inr\": {\"display_amount\": \"₹ 20,099\", \"payment_amount\": 2009900}, \"jpy\": {\"display_amount\": \"¥ 36,400\", \"payment_amount\": 36400}, \"krw\": {\"display_amount\": \"₩ 339,000\", \"payment_amount\": 339000}, \"try\": {\"display_amount\": \"₺ 12.595\", \"payment_amount\": 1259500}, \"usd\": {\"display_amount\": \"$ 229\", \"payment_amount\": 22900}}",
+    "subscriptionCycle": "BIENNIAL",
+    "isDifferentialPricingEnabled": false
+   },
+   "paperpal-pro-3-year": {
+    "identifier": 82,
+    "validityInDays": 1095,
+    "packageName": "Paperpal Pro 3 Year",
+    "planMachineName": "paperpal-pro-3-year",
+    "postSuggestionLimit": 0,
+    "price": 699,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "30000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "30000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "4000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "500",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "unlimited",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "true",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "1",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "30000",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"¥ 5,100\", \"payment_amount\": 510000}, \"eur\": {\"display_amount\": \"€ 608\", \"payment_amount\": 60800}, \"gbp\": {\"display_amount\": \"£ 531\", \"payment_amount\": 53100}, \"inr\": {\"display_amount\": \"₹ 61,599\", \"payment_amount\": 6159900}, \"jpy\": {\"display_amount\": \"¥ 111,100\", \"payment_amount\": 111100}, \"krw\": {\"display_amount\": \"₩ 1,035,000\", \"payment_amount\": 1035000}, \"try\": {\"display_amount\": \"₺ 38.445\", \"payment_amount\": 3844500}, \"usd\": {\"display_amount\": \"$ 699\", \"payment_amount\": 69900}}",
+    "subscriptionCycle": "TRIENNIAL",
+    "isDifferentialPricingEnabled": false
+   },
+   "corporate-essential": {
+    "identifier": 43,
+    "validityInDays": 3650,
+    "packageName": "Essentials Pack (Universities & Corporates)",
+    "planMachineName": "corporate-essential",
+    "postSuggestionLimit": 0,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "10",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "7000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "5",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "5",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "100",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "1200",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "5",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "1",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "false",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "5",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "subscriptionCycle": "DECENNIAL"
+   },
+   "paperpal-prime-v2": {
+    "identifier": 76,
+    "validityInDays": 365,
+    "packageName": "Paperpal Prime Annual V2",
+    "planMachineName": "paperpal-prime-v2",
+    "postSuggestionLimit": 0,
+    "price": 139,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "1000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "false",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "500",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "150",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "25000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "500",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"¥ 1,050\", \"payment_amount\": 105000}, \"eur\": {\"display_amount\": \"€ 125\", \"payment_amount\": 12500}, \"gbp\": {\"display_amount\": \"£ 109\", \"payment_amount\": 10900}, \"inr\": {\"display_amount\": \"₹ 12,599\", \"payment_amount\": 1259900}, \"jpy\": {\"display_amount\": \"¥ 22,800\", \"payment_amount\": 22800}, \"krw\": {\"display_amount\": \"₩ 216,000\", \"payment_amount\": 216000}, \"try\": {\"display_amount\": \"₺ 7.920\", \"payment_amount\": 792000}, \"usd\": {\"display_amount\": \"$ 144\", \"payment_amount\": 14400}}",
+    "subscriptionCycle": "YEARLY",
+    "isDifferentialPricingEnabled": false
+   },
+   "paperpal-prime-3-year-v2": {
+    "identifier": 78,
+    "validityInDays": 1095,
+    "packageName": "Paperpal Prime 3 Year V2",
+    "planMachineName": "paperpal-prime-3-year-v2",
+    "postSuggestionLimit": 0,
+    "price": 289,
+    "features": [
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "1000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "false",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "500",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "150",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "25000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "500",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"¥ 2,110\", \"payment_amount\": 211000}, \"eur\": {\"display_amount\": \"€ 251\", \"payment_amount\": 25100}, \"gbp\": {\"display_amount\": \"£ 220\", \"payment_amount\": 22000}, \"inr\": {\"display_amount\": \"₹ 25,399\", \"payment_amount\": 2539900}, \"jpy\": {\"display_amount\": \"¥ 45,900\", \"payment_amount\": 45900}, \"krw\": {\"display_amount\": \"₩ 428,000\", \"payment_amount\": 428000}, \"try\": {\"display_amount\": \"₺ 15.895\", \"payment_amount\": 1589500}, \"usd\": {\"display_amount\": \"$ 289\", \"payment_amount\": 28900}}",
+    "subscriptionCycle": "TRIENNIAL",
+    "isDifferentialPricingEnabled": false
+   },
+   "essential": {
+    "identifier": 1,
+    "validityInDays": 30,
+    "packageName": "FREE",
+    "planMachineName": "essential",
+    "postSuggestionLimit": 20,
+    "features": [
+     {
+      "featureName": "US_UK",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "EDITMODE",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CONSISTENCY",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CITATION_BUILDER",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_PRIME_QUERY",
+      "featureLimit": "5",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PLAGIARISM",
+      "featureLimit": "7000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "GENAI",
+      "featureLimit": "5",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "unlimited",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "SUGGESTION_LIMIT",
+      "featureLimit": "200",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "RESEARCH",
+      "featureLimit": "5",
+      "featureLimitType": "DAY"
+     },
+     {
+      "featureName": "QUALITY_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_UPLOAD_LIMIT",
+      "featureLimit": "5",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CHAT_PDF_AI_TOKEN_LIMIT",
+      "featureLimit": "1200",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PRESENTATION",
+      "featureLimit": "1",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "REFERENCE_CHECKS",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "100",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_DETECTION",
+      "featureLimit": "10000",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "PPFM",
+      "featureLimit": "false",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_ILLUSTRATE_CUSTOM",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AGENTS",
+      "featureLimit": "5",
+      "featureLimitType": "MONTH"
+     },
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "0",
+      "featureLimitType": "MONTH"
+     }
+    ],
+    "subscriptionCycle": "MONTHLY"
+   }
+  },
+  "bulkPurchaseSlabs": {
+   "planMachineName": "paperpal-prime-v2",
+   "slabs": [
+    {
+     "startRange": 2,
+     "endRange": 3,
+     "discountPercentage": 10,
+     "slabNumber": 1,
+     "couponCode": "PPTEAMS10"
+    },
+    {
+     "startRange": 4,
+     "endRange": 6,
+     "discountPercentage": 15,
+     "slabNumber": 2,
+     "couponCode": "PPTEAMS15"
+    },
+    {
+     "startRange": 7,
+     "endRange": 10,
+     "discountPercentage": 25,
+     "slabNumber": 3,
+     "couponCode": "PPTEAMS25"
+    }
+   ]
+  }
+ }
+}

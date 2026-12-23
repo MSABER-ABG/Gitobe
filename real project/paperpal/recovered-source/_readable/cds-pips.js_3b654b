@@ -1,0 +1,98 @@
+!(function(t) {
+  var n = "https://", e = "aHR0cHM6Ly9waXBzLnRhYm9vbGEuY29t", r = ["YXJjaGl0ZWN0dXJl", "cGxhdGZvcm1WZXJzaW9u", "dWFGdWxsVmVyc2lvbg=="], a = ["YnJhbmRz", "bW9iaWxl", "bW9kZWw=", "cGxhdGZvcm0=", "cGxhdGZvcm1WZXJzaW9u", "dWFGdWxsVmVyc2lvbg=="], s = "dc";
+  function o() {
+    return "currentScript" in t.document && t.document.currentScript && "src" in t.document.currentScript && "URL" in t && "parse" in t.URL;
+  }
+  function i() {
+    var n2 = null;
+    if (o()) {
+      var e2 = t.URL.parse(t.document.currentScript.src);
+      e2 && (n2 = e2.searchParams);
+    }
+    return n2 || { get: function t2() {
+      return null;
+    } };
+  }
+  function c() {
+    return { get: function t2() {
+      return null;
+    } };
+  }
+  function u(t2) {
+    return t2 ? "&dc=".concat(t2) : "";
+  }
+  try {
+    t.TRC.cdsPips = { userId: null, getHttpsPrefix: function t2() {
+      return n;
+    }, doNothing: function t2() {
+      return true;
+    }, safeGetTfaConfig: function n2(e2, r2, a2) {
+      return t._tfa && t._tfa.config && t._tfa.config.safeGet && t._tfa.config.safeGet(e2, r2, a2);
+    }, safeGetRboxConfig: function t2(n2) {
+      var e2;
+      return (TRCImpl ? TRCImpl.global : {})[n2];
+    }, prepareGenericRequest: function n2(e2, r2) {
+      var a2, s2 = new (t.XDomainRequest || t.XMLHttpRequest)();
+      return s2.open(e2, r2), s2.onload = this.doNothing, s2.onerror = this.doNothing, s2.onprogress = this.doNothing, s2;
+    }, tryToReadUserIdFromLocalStorage: function t2() {
+      try {
+        return window.localStorage["taboola global:user-id"];
+      } catch (t3) {
+        return null;
+      }
+    }, getUserId: function n2() {
+      var e2 = t.TFASC && t.TFASC.tfaUserId && "function" == typeof t.TFASC.tfaUserId.getUserId ? t.TFASC.tfaUserId.getUserId() : null, r2 = t.TRC.pageManager && "function" == typeof t.TRC.pageManager.getUserId ? t.TRC.pageManager.getUserId() : null, a2 = TRC.cdsPips.tryToReadUserIdFromLocalStorage();
+      return e2 || r2 || a2;
+    }, sendFinalReq: function n2(e2, r2) {
+      var a2 = "".concat(this.getHttpsPrefix(), "cds.taboola.com?uid=").concat(this.userId), s2;
+      (null !== e2[0] && (a2 += "&uad=".concat(e2[0])), e2[1] && (e2[1].platform && (a2 += "&ptf=".concat(t.btoa(e2[1].platform)), e2[1].platformVersion && (a2 += "&ptfv=".concat(t.btoa(e2[1].platformVersion)))), e2[1].model && (a2 += "&mdl=".concat(t.btoa(e2[1].model))), e2[1].uaFullVersion && (a2 += "&ufv=".concat(t.btoa(e2[1].uaFullVersion))), e2[1].brands && (a2 += this.parseFullVersionList(e2[1].brands)), "mobile" in e2[1] && (a2 += "&mbl=".concat(t.btoa(e2[1].mobile)))), (a2 += u(r2)) !== "".concat(this.getHttpsPrefix(), "cds.taboola.com?uid=").concat(this.userId)) && this.prepareGenericRequest("GET", a2).send();
+    }, parseFullVersionList: function n2(e2) {
+      for (var r2 = "", a2 = 0; a2 < e2.length; a2++) r2 += "&bnd=".concat(t.btoa(e2[a2].brand), "&bndv=").concat(t.btoa(e2[a2].version));
+      return r2;
+    }, sendSimpleReq: function t2(n2) {
+      var e2 = "".concat(this.getHttpsPrefix(), "cds.taboola.com?uid=").concat(this.userId).concat(u(n2)), r2;
+      this.prepareGenericRequest("GET", e2).send();
+    }, fetchUserAgentData: function n2() {
+      return new Promise(function(n3) {
+        try {
+          navigator && navigator.userAgentData && navigator.userAgentData.getHighEntropyValues ? navigator.userAgentData.getHighEntropyValues(r.map(function(n4) {
+            return t.atob(n4);
+          })).then(function(e2) {
+            var r2 = {};
+            a.forEach(function(n4) {
+              var a2 = t.atob(n4);
+              a2 in e2 && (r2[a2] = e2[a2]);
+            }), Object.keys(r2).length > 0 ? n3(r2) : n3(null);
+          }) : n3(null);
+        } catch (t2) {
+          n3(null);
+        }
+      });
+    }, sendUadRequest: function n2() {
+      var r2 = this;
+      return new Promise(function(n3, a2) {
+        if (r2.safeGetTfaConfig("cds:send-uad-req", false) || r2.safeGetRboxConfig("cds:send-uad")) {
+          var s2 = r2.prepareGenericRequest("GET", t.atob(e));
+          s2.onreadystatechange = function() {
+            if (4 === this.readyState) if (200 === this.status) {
+              var t2 = s2.responseText;
+              t2 ? n3("NULL" !== t2 ? t2 : null) : (__trcWarn("cds: error in pips - status ".concat(this.status, ", return null")), n3(null));
+            } else __trcWarn("cds: error in pips - status ".concat(this.status, ", return null")), n3(null);
+          }, s2.timeout = 3e4, s2.responseType = "text", s2.ontimeout = function() {
+            __trcWarn("cds: error in pips - timeout"), n3(null);
+          }, s2.send();
+        } else n3(null);
+      });
+    }, init: function n2() {
+      var e2 = this, r2, a2 = i().get(s);
+      t.TRC.cdsPips.cdsInitialized || (t.Promise ? (t.__trcWarn = t.__trcWarn || function t2() {
+      }, this.userId = this.getUserId(), this.userId && Promise.all([this.sendUadRequest(), this.fetchUserAgentData()]).then(function(t2) {
+        return e2.sendFinalReq(t2, a2);
+      }, function() {
+        return e2.sendSimpleReq(a2);
+      }), t.TRC.cdsPips.cdsInitialized = true) : t.TRC.cdsPips.cdsInitialized = true);
+    } }, window._trcIsUTactive && (t.TRC.cdsPips.unitestsHelpers = { parseQueryParams: i }), t.TRC.cdsPips.init();
+  } catch (t2) {
+    __trcError("Error running cds", t2);
+  }
+})(window);

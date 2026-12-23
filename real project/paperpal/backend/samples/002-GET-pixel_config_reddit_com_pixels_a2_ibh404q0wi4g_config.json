@@ -1,0 +1,113 @@
+{
+ "method": "GET",
+ "host": "pixel-config.reddit.com",
+ "path": "/pixels/a2_ibh404q0wi4g/config",
+ "response": {
+  "pixelEventConfigs": [
+   {
+    "id": 51397,
+    "trackingType": "SignUp",
+    "triggers": [
+     {
+      "id": 70930,
+      "triggerType": "CLICK",
+      "triggerSelectorType": "CLICK_CSS",
+      "triggerSelectorValue": "[id=\"42633\"]"
+     },
+     {
+      "id": 70931,
+      "triggerType": "CLICK",
+      "triggerSelectorType": "CLICK_CSS",
+      "triggerSelectorValue": "[id=\"42627\"]"
+     },
+     {
+      "id": 70932,
+      "triggerType": "CLICK",
+      "triggerSelectorType": "CLICK_CSS",
+      "triggerSelectorValue": "[id=\"42643\"]"
+     },
+     {
+      "id": 70933,
+      "triggerType": "CLICK",
+      "triggerSelectorType": "CLICK_CSS",
+      "triggerSelectorValue": "[id=\"42640\"]"
+     },
+     {
+      "id": 70934,
+      "triggerType": "CLICK",
+      "triggerSelectorType": "CLICK_CSS",
+      "triggerSelectorValue": "[id=\"42630\"]"
+     },
+     {
+      "id": 70935,
+      "triggerType": "CLICK",
+      "triggerSelectorType": "CLICK_CSS",
+      "triggerSelectorValue": "[id=\"42631\"]"
+     }
+    ]
+   },
+   {
+    "id": 51395,
+    "trackingType": "AddToCart",
+    "triggers": [
+     {
+      "id": 70924,
+      "triggerType": "URL",
+      "triggerSelectorType": "URL_EXACT",
+      "triggerSelectorValue": "https://edit.paperpal.com/"
+     }
+    ],
+    "metadata": [
+     {
+      "metadataType": "ITEM_COUNT",
+      "metadataExtractorType": "FIXED",
+      "metadataFixedValue": "1"
+     }
+    ]
+   },
+   {
+    "id": 51396,
+    "trackingType": "SignUp",
+    "triggers": [
+     {
+      "id": 70925,
+      "triggerType": "CLICK",
+      "triggerSelectorType": "CLICK_CSS",
+      "triggerSelectorValue": "[id=\"42634\"]"
+     },
+     {
+      "id": 70926,
+      "triggerType": "CLICK",
+      "triggerSelectorType": "CLICK_CSS",
+      "triggerSelectorValue": "[id=\"42635\"]"
+     },
+     {
+      "id": 70927,
+      "triggerType": "CLICK",
+      "triggerSelectorType": "CLICK_TEXT",
+      "triggerSelectorValue": "Get Started"
+     },
+     {
+      "id": 70928,
+      "triggerType": "CLICK",
+      "triggerSelectorType": "CLICK_CSS",
+      "triggerSelectorValue": "[id=\"42642\"]"
+     },
+     {
+      "id": 70929,
+      "triggerType": "CLICK",
+      "triggerSelectorType": "CLICK_CSS",
+      "triggerSelectorValue": "[id=\"42641\"]"
+     }
+    ]
+   }
+  ],
+  "aam": {
+   "email": true,
+   "phone_number": true
+  },
+  "esc": {
+   "page_metadata": true
+  }
+ }
+}

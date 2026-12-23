@@ -1,0 +1,9 @@
+{
+ "method": "POST",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/document/{id}/session/start",
+ "requestSample": "{\"browser\":\"Chrome\",\"device\":\"desktop\"}",
+ "response": {
+  "sessionId": "5aca2aa0-072e-4c83-8970-6f1592de06b9"
+ }
+}

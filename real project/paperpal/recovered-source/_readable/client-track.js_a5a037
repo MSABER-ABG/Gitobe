@@ -1,0 +1,128 @@
+!(function() {
+  "use strict";
+  window.cactusglobal_io || (window.cactusglobal_io = {});
+  var r, o, s, e, i, g = "https://cactusglobal.io/v1/", c = (window.cactusglobal_io && window.cactusglobal_io.endpoint && (g = window.cactusglobal_io.endpoint), { referer: document.referrer }), n = true, p = function(t2, e2) {
+    for (e2 = t2 = ""; t2++ < 36; e2 += 51 * t2 & 52 ? (15 ^ t2 ? 8 ^ Math.random() * (20 ^ t2 ? 16 : 4) : 4).toString(16) : "-") ;
+    return e2;
+  }, u = p(), l = (window.cactusglobal_io.view_id = u, ""), a = (window.location.hash, window.location.path, 1200), d = [], m = function() {
+    if (2 <= d.length) {
+      for (var r2 = 0, t2 = d.length - 1; 0 <= t2; t2--) !(function(t3, e2) {
+        setTimeout(function() {
+          y(e2[t3].data, e2[t3].endpoint);
+        }, r2);
+      })(t2, d), r2 += a;
+      setTimeout(w, r2 + a);
+    } else setTimeout(m, a);
+  }, _ = [], w = function() {
+    var t2 = _;
+    _ = [], 0 < t2.length && y(t2), setTimeout(w, 1e3);
+  }, f = {}, h = { wbi: "__twb", crmi: "__tcrm", __ivc: "__ivc" };
+  function b(t2) {
+    for (var e2 = t2 + "=", r2 = document.cookie.split(";"), i2 = 0; i2 < r2.length; i2++) {
+      for (var n2 = r2[i2]; " " == n2.charAt(0); ) n2 = n2.substring(1, n2.length);
+      if (0 == n2.indexOf(e2)) return n2.substring(e2.length, n2.length);
+    }
+    return null;
+  }
+  !(function() {
+    try {
+      r = new XMLHttpRequest(), o = new XMLHttpRequest(), s = new XMLHttpRequest();
+    } catch (t2) {
+      try {
+        r = new ActiveXObject("Msxml2.XMLHTTP"), o = new ActiveXObject("Msxml2.XMLHTTP"), s = new ActiveXObject("Msxml2.XMLHTTP");
+      } catch (t3) {
+        try {
+          r = new ActiveXObject("Microsoft.XMLHTTP"), o = new ActiveXObject("Microsoft.XMLHTTP"), s = new ActiveXObject("Microsoft.XMLHTTP");
+        } catch (t4) {
+        }
+      }
+    }
+  })();
+  var v = function(t2) {
+    var e2, r2, i2 = -1, n2 = -1, a2 = (!window.performance || t2 || (e2 = window.performance).navigation && (i2 = e2.navigation.redirectCount, n2 = e2.navigation.type), (e2 = t2) && (u = e2.stateCheck ? p() : u, c.referer = e2.referer || c.referer, e2.stateCheck && M("", e2)), { location: window.location.toString(), PAGE_DETAILS: c, view_id: u, data: { timestamp: /* @__PURE__ */ new Date(), page_redirects: i2, page_landing_type: n2 } });
+    for (r2 in h) b(h[r2]) && (f[r2] = b(h[r2]));
+    for (r2 in f) a2[r2] = f[r2];
+    o.onreadystatechange = function() {
+      var t3, e3, r3;
+      4 == this.readyState && 200 == this.status && (t3 = "", this.responseText && (t3 = JSON.parse(this.responseText)), (e3 = /* @__PURE__ */ new Date()).setTime(e3.getTime() + 63072e6), e3 = "expires=" + e3.toUTCString(), r3 = "", r3 = t3.origin && "" != t3.origin ? "domain=" + t3.origin : "domain=." + window.location.hostname.match(/editage.*$/)[0], t3.visitor_id && "" != t3.visitor_id && (l = t3.visitor_id, window.cactusglobal_io.visitor_id = t3.visitor_id, document.cookie = "__ivc=" + t3.visitor_id + "; " + e3 + ";" + r3 + ";path=/"), t3.view_id && "" != t3.view_id && (u = t3.view_id, window.cactusglobal_io.view_id = t3.view_id), s.onreadystatechange = function() {
+        4 == this.readyState && 200 == this.status && m();
+      }, s.open("GET", g + "initialize?view_id=" + u, true), s.withCredentials = true, s.send());
+    }, o.open("POST", g.replace(/(api\.)/g, "") + "pre_initialize", true), o.withCredentials = true, o.send(JSON.stringify(a2));
+  };
+  v();
+  var y = function(t2, e2) {
+    e2 = e2 || "log";
+    r.open("POST", g + e2, true), r.withCredentials = true, r.send(JSON.stringify({ ses: u, visitor_id: l, location: window.location.toString(), PAGE_DETAILS: c, data: t2, wbi: f && f.wbi || null, crmi: f && f.crmi || null }));
+  };
+  function t(t2, e2, r2) {
+    t2.addEventListener ? t2.addEventListener(e2, r2, true) : t2.attachEvent ? t2.attachEvent("on" + e2, r2) : (n && _.push({ timestamp: /* @__PURE__ */ new Date(), type: "unsupported_browser" }), n = false);
+  }
+  var A = function(t2) {
+    var e2;
+    if (t2) return e2 = "", e2 += t2.tagName, t2.id && (e2 += "#" + t2.id.replace(/\s+/g, "#")), t2.className && (e2 += "." + t2.className.replace(/\s+/g, ".")), t2.type && (e2 += "[type=" + t2.type + "]"), t2.name && (e2 += "[name=" + t2.name + "]"), e2;
+  }, T = function(t2) {
+    return t2 && t2.length ? (200 < t2.length ? t2.substring(0, 197) + "::>" : t2).replace(/^\s+|\s+$|\s+(?=\s)/g, "") : "";
+  };
+  var E, L, M = function(t2, e2) {
+    var r2 = null, i2 = null;
+    window.performance && !e2 && (e2 = window.performance).timing && (r2 = e2.timing), i2 = "performance" in window && "getEntriesByType" in window.performance && window.performance.getEntriesByType("resource") instanceof Array ? window.performance.getEntriesByType("resource") : null, (d = []).push({ endpoint: "log/page_details/resource", data: { timestamp: /* @__PURE__ */ new Date(), resource_performance: i2 } }), d.push({ endpoint: "log/page_details/page", data: { timestamp: /* @__PURE__ */ new Date(), page_timing: r2 } });
+  };
+  function H(t2, e2) {
+    switch (e2) {
+      case "identifier":
+        if (t2.target && t2.target.parentElement) return A(t2.target.parentElement);
+        break;
+      case "description":
+        if (t2.target && t2.target.parentElement) return t2.target.parentElement.getAttribute("data-description") || "";
+        break;
+      case "class":
+        if (t2.target && t2.target.parentElement) return t2.target.parentElement.getAttribute("class") || "";
+        break;
+      case "id":
+        if (t2.target && t2.target.parentElement) return t2.target.parentElement.getAttribute("id") || "";
+        break;
+      case "outerHTML":
+        if (t2.target && t2.target.parentElement) return T(t2.target.parentElement.outerHTML);
+    }
+  }
+  t(document, "load", M), t(document, "click", function(t2) {
+    t2.target && t2.target.tagName && "input" !== t2.target.tagName.toLowerCase() && "select" !== t2.target.tagName.toLowerCase() && "textarea" !== t2.target.tagName.toLowerCase() && _.push({ timestamp: /* @__PURE__ */ new Date(), type: "click", element: A(t2.target), description: t2.target.getAttribute("data-description") || "", "class": t2.target.getAttribute("class") || "", id: t2.target.getAttribute("id") || "", outer_html: T(t2.target.outerHTML), p_element: H(t2, "identifier"), p_description: H(t2, "description"), p_class: H(t2, "class"), p_id: H(t2, "id"), p_outer_html: H(t2, "outerHTML"), inner_text: T(t2.target.innerText) });
+  }), t(document, "blur", function(t2) {
+    var e2, r2;
+    t2.target && t2.target.tagName && (e2 = t2.target.tagName.toLowerCase(), r2 = "input", t2.target.type && (r2 = t2.target.type.toLowerCase()), t2.target.type && "password" == t2.target.type.toLowerCase() || t2.target.getAttribute("data-description") && "user-dntf" == t2.target.getAttribute("data-description").toLowerCase() || "button" !== e2 && "select" !== e2 && "radio" !== r2 && "checkbox" !== r2 && _.push({ timestamp: /* @__PURE__ */ new Date(), type: "blur", element: A(t2.target), description: t2.target.getAttribute("data-description") || "", "class": t2.target.getAttribute("class") || "", id: t2.target.getAttribute("id") || "", element_value: t2.target.getAttribute("id") || t2.target.getAttribute("name") ? T(t2.target.value) : "::VALUE_HIDDEN::", outer_html: T(t2.target.outerHTML), parent_form: A(t2.target.form), parent_form_action: t2.target.formAction, p_element: H(t2, "identifier"), p_description: H(t2, "description"), p_class: H(t2, "class"), p_id: H(t2, "id"), p_outer_html: H(t2, "outerHTML") }));
+  }), t(document, "change", function(t2) {
+    t2.target && t2.target.tagName && "select" == t2.target.tagName.toLowerCase() ? _.push({ timestamp: /* @__PURE__ */ new Date(), type: "input", element: A(t2.target), description: t2.target.getAttribute("data-description") || "", "class": t2.target.getAttribute("class") || "", id: t2.target.getAttribute("id") || "", element_value: T(t2.target.value), outer_html: T(t2.target.outerHTML), parent_form: A(t2.target.form), parent_form_action: t2.target.formAction, p_element: A(t2.target.parentElement), p_description: t2.target.parentElement.getAttribute("data-description") || "", p_class: t2.target.parentElement.getAttribute("class") || "", p_id: t2.target.parentElement.getAttribute("id") || "", p_outer_html: T(t2.target.parentElement.outerHTML) }) : t2.target && t2.target.tagName && "input" == t2.target.tagName.toLowerCase() && t2.target && t2.target.type && ("radio" == t2.target.type.toLowerCase() || "checkbox" == t2.target.type.toLowerCase()) && _.push({ timestamp: /* @__PURE__ */ new Date(), type: "input", element: A(t2.target), description: t2.target.getAttribute("data-description") || "", "class": t2.target.getAttribute("class") || "", id: t2.target.getAttribute("id") || "", element_value: T((function(t3) {
+      for (var e2 = document.getElementsByName(t3), r2 = [], i2 = 0; i2 < e2.length; i2++) e2[i2].checked && r2.push(e2[i2].value);
+      return 0 < r2.length ? r2.join(", ") : null;
+    })(t2.target.name)), outer_html: T(t2.target.outerHTML), parent_form: A(t2.target.form), parent_form_action: t2.target.formAction, p_element: A(t2.target.parentElement), p_description: t2.target.parentElement.getAttribute("data-description") || "", p_class: t2.target.parentElement.getAttribute("class") || "", p_id: t2.target.parentElement.getAttribute("id") || "", p_outer_html: T(t2.target.parentElement.outerHTML) });
+  }), t(document, "copy", function(t2) {
+    t2.target && _.push({ timestamp: /* @__PURE__ */ new Date(), type: "copy", element: A(t2.target), description: t2.target.getAttribute("data-description") || "", "class": t2.target.getAttribute("class") || "", id: t2.target.getAttribute("id") || "", element_value: T(t2.target.textContent), outer_html: T(t2.target.outerHTML), p_element: A(t2.target.parentElement), p_description: t2.target.parentElement.getAttribute("data-description") || "", p_class: t2.target.parentElement.getAttribute("class") || "", p_id: t2.target.parentElement.getAttribute("id") || "", p_outer_html: T(t2.target.parentElement.outerHTML) });
+  }), (i = function() {
+    var t2;
+    t2 = document.hasFocus(), e !== t2 && (t2 = (e = t2) ? "gained" : "lost", _.push({ timestamp: /* @__PURE__ */ new Date(), type: "window_focus", winodw_focus_state: t2 })), setTimeout(i, 700);
+  })(), E = function(t2, e2) {
+    var r2 = {}, i2 = (t2.getAllResponseHeaders().trim().split(/[\r\n]+/).forEach(function(t3) {
+      var t3 = t3.split(": "), e3 = t3.shift(), t3 = t3.join(": ");
+      r2[e3] = t3;
+    }), t2.responseURL || window.location.origin + "/" + (t2._bigint && t2._bigint.args[1]) || "");
+    _.push({ timestamp: /* @__PURE__ */ new Date(), type: "xhr", method: t2._bigint && t2._bigint.args[0] || "", request_event_trigger: e2 || "", request_url: i2, with_credentials: t2.withCredentials || "", request_type: t2.responseType || "", response_status: t2.status || "", response_status_text: t2.statusText || "", response_headers: r2 || {}, resource_performance: (function(t3, e3) {
+      var r3 = false, i3 = null;
+      if ("performance" in window && "getEntriesByType" in window.performance && window.performance.getEntriesByType("resource") instanceof Array) {
+        for (var n2 = (i3 = window.performance.getEntriesByType("resource")).length - 1; 0 <= n2; n2--) if (i3[n2][t3] && i3[n2][t3] == e3) return r3 = true, i3[n2];
+      } else i3 = null;
+      if (0 == r3) return null;
+    })("name", i2) || {} });
+  }, L = XMLHttpRequest.prototype.open, XMLHttpRequest.prototype.open = function() {
+    this._bigint = { args: arguments || [] }, 2 <= this._bigint.args.length && -1 == this._bigint.args[1].indexOf(g) && (this.addEventListener("load", function() {
+      E(this, "load");
+    }), this.addEventListener("error", function() {
+      E(this, "error");
+    })), L.apply(this, arguments);
+  }, (function(t2) {
+    var e2 = t2._bigint._oB || [];
+    if (t2._bigint = { track: function(t3, e3, r3) {
+      var i2;
+      return -1 !== ["string", "number"].indexOf(typeof t3) && -1 !== ["string", "number"].indexOf(typeof e3) ? (i2 = "", -1 !== ["string", "number"].indexOf(typeof r3) && (i2 = r3), _.push({ timestamp: /* @__PURE__ */ new Date(), type: "custom_event:js", custom_label: T("" + t3), custom_description: T("" + e3), custom_data: T("" + i2) }), true) : (console.warn("BIGINT : Custom tracking : Expected atleast two parameters, either string or number \ngot '" + typeof t3 + "' & '" + typeof e3 + "'"), false);
+    }, biInitialize: v }, 0 < e2.length) for (var r2 = 0; r2 < e2.length; r2++) t2._bigint.track(e2[r2].l, e2[r2].de, e2[r2].da);
+  })(window);
+})();

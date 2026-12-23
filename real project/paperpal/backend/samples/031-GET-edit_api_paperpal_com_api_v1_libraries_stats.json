@@ -1,0 +1,26 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/libraries/stats",
+ "response": {
+  "success": true,
+  "data": {
+   "libraryId": 3609019,
+   "libraryName": "Library",
+   "chatConfig": {
+    "isPrimeUser": false,
+    "fileUploadCap": 5,
+    "monthlyFileUploadCap": 5,
+    "monthlyFileUploadBalance": 5,
+    "pageLimitPerFile": 100,
+    "fileSizeLimit": 50,
+    "aiWordsUsed": 0,
+    "aiWordsLimit": 1200,
+    "dailyFileUploadCap": 5,
+    "aiWordsProcessed": "0",
+    "aiWordsCap": "1,200",
+    "isFirstTimeChatPdfUser": true
+   }
+  }
+ }
+}

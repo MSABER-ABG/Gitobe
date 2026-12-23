@@ -1,0 +1,231 @@
+{
+ "method": "POST",
+ "host": "researcher.life",
+ "path": "/api/subscription/v1/offers/list",
+ "requestSample": "{\"product\":\"Paperpal\",\"country_code\":\"US\",\"partner_code\":\"USA\"}",
+ "response": {
+  "status": 200,
+  "data": [
+   {
+    "id": "577c2128-fe1c-4389-80ea-60bf6e468574",
+    "offer_details": {
+     "type": "discount",
+     "discount_code": "WRITESMART40",
+     "discount_type": "percent",
+     "discount_value": 40
+    },
+    "payment_type": "recurring",
+    "product": "paperpal",
+    "start_at": "2026-01-01 00:00:00",
+    "end_at": "2027-03-31 23:59:59",
+    "data": {
+     "role": "High School/Bachelor's student",
+     "title": "",
+     "description": "",
+     "campaign_name": "Limited-Time Student Offer!",
+     "hide_end_date": true,
+     "disable_auto_apply": false,
+     "user_specific_offer": true
+    },
+    "default": false,
+    "active": true,
+    "pack_machine_names": [
+     "paperpal-prime-chn-annual",
+     "paperpal-prime-chn-quarterly",
+     "paperpal-pro-annual",
+     "paperpal-pro-monthly",
+     "paperpal-prime-monthly-v2",
+     "paperpal-prime-v2"
+    ]
+   },
+   {
+    "id": "e5e34b8d-ad64-48a6-9043-d86e21c6a70f",
+    "offer_details": {
+     "type": "discount",
+     "discount_code": "US2026",
+     "discount_type": "percent",
+     "discount_value": 20
+    },
+    "payment_type": "recurring",
+    "product": "paperpal",
+    "start_at": "2026-05-18 00:00:00",
+    "end_at": "2027-03-31 23:59:59",
+    "data": {
+     "title": "",
+     "description": "",
+     "campaign_name": "New here? Here's a welcome offer, available for 48 hours!",
+     "hide_end_date": true,
+     "userRegistration": {
+      "to": 2,
+      "from": 0,
+      "enable": true
+     },
+     "disable_auto_apply": false,
+     "user_specific_offer": true
+    },
+    "default": false,
+    "active": true,
+    "pack_machine_names": [
+     "paperpal-prime",
+     "paperpal-pro-annual",
+     "paperpal-prime-v2"
+    ]
+   },
+   {
+    "id": "6a123e45-852b-419a-912c-d3db9d4735b6",
+    "offer_details": {
+     "type": "discount",
+     "discount_code": "NEW2026",
+     "discount_type": "percent",
+     "discount_value": 25
+    },
+    "payment_type": "recurring",
+    "product": "paperpal",
+    "start_at": "2026-04-15 00:00:00",
+    "end_at": "2027-03-31 23:59:59",
+    "data": {
+     "title": "",
+     "description": "",
+     "campaign_name": "Welcome back. We've got something for you!",
+     "hide_end_date": true,
+     "userRegistration": {
+      "to": 365,
+      "from": 3,
+      "enable": true
+     },
+     "disable_auto_apply": false,
+     "user_specific_offer": true
+    },
+    "default": false,
+    "active": true,
+    "pack_machine_names": [
+     "paperpal-prime",
+     "paperpal-pro-annual",
+     "paperpal-prime-v2"
+    ]
+   },
+   {
+    "id": "2f5c2f0b-3014-4937-9f78-ef5bf8150bbc",
+    "offer_details": {
+     "type": "discount",
+     "discount_code": "FREE30",
+     "discount_type": "percent",
+     "discount_value": 30
+    },
+    "payment_type": "recurring",
+    "product": "paperpal",
+    "start_at": "2026-01-01 00:00:00",
+    "end_at": "2027-03-31 23:59:59",
+    "data": {
+     "title": "",
+     "description": "",
+     "currentPacks": [
+      "paperpal-free-trial-7-days"
+     ],
+     "campaign_name": "Enjoying your trial? Here's an offer to keep it going!",
+     "hide_end_date": true,
+     "disable_auto_apply": false,
+     "user_specific_offer": true
+    },
+    "default": false,
+    "active": true,
+    "pack_machine_names": [
+     "paperpal-prime",
+     "paperpal-prime-quarterly",
+     "paperpal-pro-annual",
+     "paperpal-prime-v2"
+    ]
+   },
+   {
+    "id": "270db75e-0de6-4dac-a291-17d86424823d",
+    "offer_details": {
+     "type": "discount",
+     "discount_code": "RETURN50",
+     "discount_type": "percent",
+     "discount_value": 50
+    },
+    "payment_type": "recurring",
+    "product": "paperpal",
+    "start_at": "2026-01-01 00:00:00",
+    "end_at": "2027-03-31 23:59:59",
+    "data": {
+     "title": "",
+     "churnUser": {
+      "enable": true
+     },
+     "description": "",
+     "campaign_name": "Welcome back. We've saved our best offer for you!",
+     "hide_end_date": true,
+     "disable_auto_apply": false,
+     "user_specific_offer": true
+    },
+    "default": false,
+    "active": true,
+    "pack_machine_names": [
+     "paperpal-prime",
+     "paperpal-pro-annual",
+     "paperpal-prime-v2"
+    ]
+   },
+   {
+    "id": "1ae9f330-3f82-44f6-b53c-3d3b841e96d8",
+    "offer_details": {
+     "type": "discount",
+     "coupon_type": "upgrade",
+     "discount_code": "SAVEMORE30",
+     "discount_type": "percent",
+     "discount_value": 30
+    },
+    "payment_type": "recurring",
+    "product": "paperpal",
+    "start_at": "2026-01-01 00:00:00",
+    "end_at": "2027-03-31 23:59:59",
+    "data": {
+     "title": "",
+     "description": "",
+     "campaign_name": "Thanks for choosing us!",
+     "hide_end_date": true,
+     "disable_auto_apply": false,
+     "user_specific_offer": false
+    },
+    "default": false,
+    "active": true,
+    "pack_machine_names": [
+     "paperpal-prime-quarterly",
+     "paperpal-prime",
+     "paperpal-pro-annual",
+     "paperpal-prime-v2"
+    ]
+   },
+   {
+    "id": "c1516327-6eac-44e6-9405-a1682746c0b8",
+    "offer_details": {
+     "type": "discount",
+     "discount_code": "SALE30",
+     "discount_type": "percent",
+     "discount_value": "30"
+    },
+    "payment_type": "recurring",
+    "product": "paperpal",
+    "start_at": "2026-01-01 00:00:00",
+    "end_at": "2027-03-31 23:59:59",
+    "data": {
+     "title": "",
+     "description": "",
+     "campaign_name": "Loved the free version? Unlock more for less!",
+     "hide_end_date": true,
+     "disable_auto_apply": false,
+     "user_specific_offer": true
+    },
+    "default": false,
+    "active": true,
+    "pack_machine_names": [
+     "paperpal-prime",
+     "paperpal-prime-quarterly",
+     "paperpal-pro-annual",
+     "paperpal-prime-v2"
+    ]
+   }
+  ]
+ }
+}

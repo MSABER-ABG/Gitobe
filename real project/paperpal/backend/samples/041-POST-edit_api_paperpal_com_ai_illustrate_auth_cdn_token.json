@@ -1,0 +1,8 @@
+{
+ "method": "POST",
+ "host": "edit-api.paperpal.com",
+ "path": "/ai-illustrate/auth/cdn-token",
+ "response": {
+  "status": "ok"
+ }
+}

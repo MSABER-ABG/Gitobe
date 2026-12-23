@@ -1,0 +1,24 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/auth/me",
+ "response": {
+  "firstName": "Demo",
+  "lastName": "User",
+  "email": "demo.user1@example.test",
+  "ssoUserId": 11808867,
+  "isUserActivated": true,
+  "partner": "USA",
+  "showPersona": false,
+  "showPegasusNotice": false,
+  "pegasusNoticeForEssentialUser": false,
+  "role": "Post-Doc/Researcher",
+  "subjectAreas": [],
+  "intent": "Skip",
+  "isNewUser": false,
+  "daysSinceUserCreation": 2,
+  "daysSinceUserCreated": 2,
+  "isTipTapEnabled": true,
+  "clientCode": "GGGRD"
+ }
+}

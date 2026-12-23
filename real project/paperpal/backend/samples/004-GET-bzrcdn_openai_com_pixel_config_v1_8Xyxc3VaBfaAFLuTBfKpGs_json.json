@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "bzrcdn.openai.com",
+ "path": "/pixel-config/v1/8Xyxc3VaBfaAFLuTBfKpGs.json",
+ "response": {
+  "automatic_advanced_matching_enabled": true
+ }
+}

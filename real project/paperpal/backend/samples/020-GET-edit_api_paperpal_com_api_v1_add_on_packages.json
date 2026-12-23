@@ -1,0 +1,69 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/add-on/packages",
+ "response": {
+  "addOns": {
+   "ai-peer-review-10k": {
+    "addOnMachineName": "ai-peer-review-10k",
+    "price": 19,
+    "features": [
+     {
+      "featureName": "AI_PEER_REVIEW",
+      "featureLimit": "10000"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"￥ 150\", \"payment_amount\": 15000}, \"eur\": {\"display_amount\": \"€ 17\", \"payment_amount\": 1700}, \"gbp\": {\"display_amount\": \"£ 15\", \"payment_amount\": 1500}, \"inr\": {\"display_amount\": \"₹ 1,695\", \"payment_amount\": 169500}, \"jpy\": {\"display_amount\": \"￥ 3,000\", \"payment_amount\": 3000}, \"krw\": {\"display_amount\": \"₩ 28,000\", \"payment_amount\": 28000}, \"try\": {\"display_amount\": \"₺ 1.000\", \"payment_amount\": 100000}, \"usd\": {\"display_amount\": \"$ 19\", \"payment_amount\": 1900}}",
+    "isDifferentialPricingEnabled": false
+   },
+   "credits-500": {
+    "addOnMachineName": "credits-500",
+    "price": 11,
+    "features": [
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "500"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"￥ 80\", \"payment_amount\": 8000}, \"eur\": {\"display_amount\": \"€ 10\", \"payment_amount\": 1000}, \"gbp\": {\"display_amount\": \"£ 8\", \"payment_amount\": 800}, \"inr\": {\"display_amount\": \"₹ 969\", \"payment_amount\": 96900}, \"jpy\": {\"display_amount\": \"￥ 1,800\", \"payment_amount\": 1800}, \"krw\": {\"display_amount\": \"₩ 17,000\", \"payment_amount\": 17000}, \"try\": {\"display_amount\": \"₺ 605\", \"payment_amount\": 60500}, \"usd\": {\"display_amount\": \"$ 11\", \"payment_amount\": 1100}}",
+    "isDifferentialPricingEnabled": false
+   },
+   "credits-2000": {
+    "addOnMachineName": "credits-2000",
+    "price": 37,
+    "features": [
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "2000"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"￥ 270\", \"payment_amount\": 27000}, \"eur\": {\"display_amount\": \"€ 32\", \"payment_amount\": 3200}, \"gbp\": {\"display_amount\": \"£ 28\", \"payment_amount\": 2800}, \"inr\": {\"display_amount\": \"₹ 3,259\", \"payment_amount\": 325900}, \"jpy\": {\"display_amount\": \"￥ 5,900\", \"payment_amount\": 5900}, \"krw\": {\"display_amount\": \"₩ 55,000\", \"payment_amount\": 55000}, \"try\": {\"display_amount\": \"₺ 2.035\", \"payment_amount\": 203500}, \"usd\": {\"display_amount\": \"$ 37\", \"payment_amount\": 3700}}",
+    "isDifferentialPricingEnabled": false
+   },
+   "words-10k": {
+    "addOnMachineName": "words-10k",
+    "price": 11,
+    "features": [
+     {
+      "featureName": "WORDS",
+      "featureLimit": "10000"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"￥ 80\", \"payment_amount\": 8000}, \"eur\": {\"display_amount\": \"€ 10\", \"payment_amount\": 1000}, \"gbp\": {\"display_amount\": \"£ 8\", \"payment_amount\": 800}, \"inr\": {\"display_amount\": \"₹ 969\", \"payment_amount\": 96900}, \"jpy\": {\"display_amount\": \"￥ 1,800\", \"payment_amount\": 1800}, \"krw\": {\"display_amount\": \"₩ 17,000\", \"payment_amount\": 17000}, \"try\": {\"display_amount\": \"₺ 605\", \"payment_amount\": 60500}, \"usd\": {\"display_amount\": \"$ 11\", \"payment_amount\": 1100}}",
+    "isDifferentialPricingEnabled": false
+   },
+   "credits-1000": {
+    "addOnMachineName": "credits-1000",
+    "price": 19,
+    "features": [
+     {
+      "featureName": "CREDITS",
+      "featureLimit": "1000"
+     }
+    ],
+    "localPricing": "{\"cny\": {\"display_amount\": \"￥ 140\", \"payment_amount\": 14000}, \"eur\": {\"display_amount\": \"€ 17\", \"payment_amount\": 1700}, \"gbp\": {\"display_amount\": \"£ 14\", \"payment_amount\": 1400}, \"inr\": {\"display_amount\": \"₹ 1,669\", \"payment_amount\": 166900}, \"jpy\": {\"display_amount\": \"￥ 3,000\", \"payment_amount\": 3000}, \"krw\": {\"display_amount\": \"₩ 28,000\", \"payment_amount\": 28000}, \"try\": {\"display_amount\": \"₺ 1.045\", \"payment_amount\": 104500}, \"usd\": {\"display_amount\": \"$ 19\", \"payment_amount\": 1900}}",
+    "isDifferentialPricingEnabled": false
+   }
+  }
+ }
+}

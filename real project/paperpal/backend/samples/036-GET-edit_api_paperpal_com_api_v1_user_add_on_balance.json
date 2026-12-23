@@ -1,0 +1,10 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/user/add-on-balance",
+ "response": {
+  "consumedAddOnBalance": 0,
+  "totalAddOnBalance": 0,
+  "addOnBalance": []
+ }
+}

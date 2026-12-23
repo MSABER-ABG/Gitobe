@@ -11,7 +11,7 @@ Working copies of real, signed-in sites, produced by Gitobe's latest pipeline.
 ## Run
 
 ```
-cd aitutor-admin      # or aitutor-parent, answerthis, gamma
+cd aitutor-admin      # or aitutor-parent, answerthis, gamma, paperpal
 node serve.mjs        # then open the printed address
 ```
 
@@ -25,6 +25,7 @@ recorded responses (`capture/api.json`, readable samples in `backend/samples/`).
   Names of other people inside free text may remain. Review before sharing.
 - The "match" figure is an estimate (pixel look + page structure + renders), per page in `checks/fidelity.json`.
 
+| `paperpal/` | edit.paperpal.com | 9 | look 95% at 1280px, 94% at 768px, 87% at 390px (static snapshot) |
 | `answerthis/` | app.answerthis.io | 32 | about 87% (look 81%, structure 85%, all pages render) |
 
 AnswerThis note: the sidebar is a collapsed icon rail (like the original at 1280px). The Library page was not captured, so it shows an error page.
@@ -33,3 +34,6 @@ Gamma note: this is the live app (Next.js) running from the saved files, so its 
 static snapshot would score, because the live app draws its own data. Secrets that were part of the saved code or responses were replaced
 (a Google API key, Stripe publishable keys, and short-lived Knock tokens); features that need them stay inert offline. The account name and
 workspace name are replaced by `Demo User` and `Demo's Workspace`.
+
+Paperpal note: a static snapshot (the live app failed to start offline, so the saved pages are served). The login token and document
+collaboration tokens were replaced, and the account name is replaced by `Demo User`. Editing and AI features stay inert offline.

@@ -1,0 +1,54 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v2/draft",
+ "response": {
+  "content": [
+   {
+    "documentId": "5dcd6f5b-1419-4c64-9fa6-8a6532b04878",
+    "creationTime": 1797989650915,
+    "latestUpdate": 1797989650915,
+    "snippet": "",
+    "title": "Untitled document",
+    "editorType": "TIPTAP",
+    "reviewNudgeShown": false,
+    "documentOrigin": "PAPERPAL_WEB"
+   },
+   {
+    "documentId": "d4e90959-5415-4082-9aa2-fd121534b190",
+    "creationTime": 1797804285643,
+    "latestUpdate": 1797805864788,
+    "snippet": "",
+    "title": "My first document",
+    "editorType": "TIPTAP",
+    "reviewNudgeShown": false,
+    "documentOrigin": "PAPERPAL_WEB"
+   }
+  ],
+  "pageable": {
+   "sort": {
+    "sorted": true,
+    "unsorted": false,
+    "empty": false
+   },
+   "offset": 0,
+   "pageSize": 10,
+   "pageNumber": 0,
+   "unpaged": false,
+   "paged": true
+  },
+  "last": true,
+  "totalElements": 2,
+  "totalPages": 1,
+  "sort": {
+   "sorted": true,
+   "unsorted": false,
+   "empty": false
+  },
+  "first": true,
+  "size": 10,
+  "number": 0,
+  "numberOfElements": 2,
+  "empty": false
+ }
+}

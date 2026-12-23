@@ -1,0 +1,11 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/citation/document/{id}/style",
+ "response": {
+  "id": 7994,
+  "key": "apa",
+  "name": "APA 7th edition",
+  "isDefaultStyle": true
+ }
+}

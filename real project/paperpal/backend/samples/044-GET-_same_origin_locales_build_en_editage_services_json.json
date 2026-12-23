@@ -1,0 +1,269 @@
+{
+ "method": "GET",
+ "host": "(same origin)",
+ "path": "/locales_build/en/editage-services.json",
+ "response": {
+  "page_title": "Professional English Editing Services by Editage | Paperpal",
+  "card_title": {
+   "default": "From college essays to research papers, our language experts ensure your work is clear, accurate, and ready to submit.",
+   "graduate_student": "Get your essay edited by subject matter experts- for grammar, clarity, and academic tone.",
+   "post_graduate_student": "Ensure flawless work with a language expert’s review",
+   "researcher": "Fast-track your publication journey with expert editing."
+  },
+  "card_subtitle": {
+   "default": "Trusted by 6M+ users, Editage delivers expert editing that boosts quality and lowers rejection.<br>You get a full refund if you are not happy with the quality! Try it now!",
+   "graduate_student": "You get a full refund if you are not happy with the quality! Try it now!",
+   "post_graduate_student": "Trusted by over 90,000 postgraduates, our high value expert editing refines your thesis for precision, clarity, and impact, ensuring it meets academic standards and secures approval.<br>You will receive a full refund if you are not satisfied with the quality! Try it now!",
+   "researcher": "Trusted by over 5 million researchers worldwide to ensure language clarity, accuracy, and academic excellence.<br>Get a full refund if you are not happy with the quality! Try it now!"
+  },
+  "card_poweredby": "Powered by",
+  "service_details": {
+   "standard_formatting": {
+    "title": "Formatting",
+    "info": "For all academic documents",
+    "pricing": "Flat {{price}} <span>up to 15,000 words</span>",
+    "pricing_tooltip": "Delivery plans and pricing for all word counts available",
+    "features": {
+     "formatting_application": "We will apply all formatting guidelines including font, layout, line spacing etc.",
+     "template_application": "Use of a specific template (if required)",
+     "citation_and_reference": "Citation and reference formatting will be done in the required style (APA, MLA, Chicago, etc.)",
+     "applied_required_english": "Language style applied as per requirement (American/British English)"
+    },
+    "delivery_title": "delivery time:",
+    "delivery_content": "2 days for 4,000 words",
+    "content": "Professional manuscript formatting to match journal requirements, covering layout, font, citations, and references"
+   },
+   "standard_proofreading": {
+    "title": "Proofreading",
+    "info": "For correction and consistency",
+    "sub_title": "Common document types:",
+    "description": {
+     "default": "Thesis/dissertations, journal/conference papers, books, case reports, PPTs",
+     "graduate_student": "Thesis/dissertations, essays, term papers, books, grant/college applications, PPTs",
+     "post_graduate_student": "",
+     "researcher": "Journal papers, books, case reports, conference papers, PPTs"
+    },
+    "pricing": "{{price}} <span>for 4,000 words</span>",
+    "pricing_tooltip": "Delivery plans and pricing for all word counts available",
+    "features": {
+     "correct_typo_error": "Correction of all typographical errors like spelling, punctuation, etc.",
+     "style_tense_consistency": "Consistency of style and tense ensured.",
+     "correct_grammer": "Correction of grammatical errors",
+     "applied_required_english": "American/British English applied as required",
+     "no_editing_certificate": "Editing certificate <b>not</b> included"
+    },
+    "delivery_title": "delivery time:",
+    "delivery_content": "1 day for 4,000 words"
+   },
+   "premium_editing": {
+    "title": "Premium Editing",
+    "info": "For excellent structure and flow",
+    "sub_title": "Common document types:",
+    "description": {
+     "default": "Journal papers, thesis, case reports, conference papers",
+     "graduate_student": "Journal papers, thesis, case reports, conference papers",
+     "post_graduate_student": "",
+     "researcher": "Journal papers, thesis, case reports, conference papers"
+    },
+    "pricing": "From {{price}}/word",
+    "pricing_tooltip": "Quicker delivery plans available at extra charge for all word counts",
+    "features": {
+     "editing_certificate": "<b>Free Editing certificate included</b>",
+     "everything_available": "Everything available with Advanced Editing and Formatting service",
+     "in_depth_structural_edit": "Improvements in paper structure, flow, & presentation",
+     "cover_letter": "Constructive feedback with suggested next steps to help in manuscript improvement ",
+     "unlimited_redit": "<b>Unlimited re-editing for 365 days</b>"
+    },
+    "delivery_title": "delivery time:",
+    "delivery_content": "5 days",
+    "content": "Get two experts to review your paper's structure, meaning, and logic along with all benefits mentioned in Journal Article editing"
+   },
+   "standard_editing": {
+    "title": "Advanced Editing",
+    "info": "For language improvement",
+    "pricing": "{{price}} <span>for 4,000 words</span>",
+    "pricing_tooltip": "Quicker delivery plans available at extra charge for all word counts",
+    "features": {
+     "elite_experts": "Two experienced language experts from your subject area format and edit your file",
+     "academic_editing": "Academic editing to ensure your writing is clear, easy-to-understand, and technically correct",
+     "word_count_reduction": "Word count reduction (up to 10%) as required and free formatting",
+     "aspects_of_standard_proofreading": "<b>Free Editing certificate included</b>"
+    },
+    "delivery_title": "delivery time:",
+    "delivery_content": "2 days for 4,000 words",
+    "content": "Seasoned language experts ensure your manuscript is formatted according to journal guidelines and refine your writing to meet the highest academic standards"
+   },
+   "thesis_editing": {
+    "title": "Thesis Editing",
+    "info": "For language improvement",
+    "pricing": "Custom Pricing",
+    "pricing_tooltip": "Quicker delivery plans available at extra charge for all word counts",
+    "features": {
+     "elite_experts": "Two experienced language experts from your subject area will edit your thesis ",
+     "academic_editing": "Academic editing will be done for clarity, readability, and technical accuracy.",
+     "word_count_reduction": "Free formatting will be done to match the required thesis style",
+     "detailed_feedback": "Detailed feedback from editors will be added to help you improve and learn",
+     "editing_certificate": "<b>Free Editing certificate included</b>"
+    },
+    "delivery_title": "delivery time:",
+    "delivery_content": "Custom plans",
+    "content": "Get your thesis edited and reviewed by two native English speaking subject matter experts, ensuring clear and consistent language along with complimentary formatting."
+   },
+   "pre_submission_peer_review": {
+    "title": "Pre-submission peer review",
+    "info": "Eliminate major reasons for manuscript rejection",
+    "pricing": "Was <span style='text-decoration:line-through;'>{{net_price}}</span> now {{price}}",
+    "features": {
+     "review_by_experts": "In-depth review by a expert in your field with a strong track record in publishing and peer reviewing",
+     "constructive_feedback": "Constructive feedback with suggested next steps to help in manuscript improvement",
+     "identify_gaps": "Identification of gaps in your methodology and technical content",
+     "free_recheck": "Get a free recheck by the expert after you revise your paper."
+    },
+    "delivery_title": "delivery time:",
+    "delivery_content": "5 days",
+    "content": "Peer review experts provide detailed feedback on the content of your paper, mirroring the journal peer review process, to improve your manuscript's chances of publication."
+   },
+   "essay_editing": {
+    "title": "Essay Editing",
+    "info": "With word count reduction",
+    "pricing": "{{price}} <span>for 1,000 words</span>",
+    "pricing_tooltip": "Quicker delivery plans available at extra charge for all word counts",
+    "features": {
+     "elite_experts": "Two experienced language experts from your subject area will edit your essay",
+     "academic_editing": "Academic editing will be done for clarity, readability, and technical accuracy.",
+     "word_count_reduction": "Word count reduction (up to 10%) as required along with free formatting ",
+     "detailed_feedback": "Detailed feedback from editors that help you learn"
+    },
+    "delivery_title": "delivery time:",
+    "delivery_content": "1 day for 1,000 words",
+    "content": "Expert editors review and refine your essay for clarity, grammar, and structure with complimentary formatting to help you make a lasting impression"
+   },
+   "journal_article_editing": {
+    "title": "Journal Article Editing",
+    "info": "With free formatting",
+    "pricing": "{{price}} <span>for 4,000 words</span>",
+    "pricing_tooltip": "Quicker delivery plans available at extra charge for all word counts",
+    "features": {
+     "elite_experts": "Two experienced language experts from your subject area will edit your manuscript",
+     "academic_editing": "Use an academic tone while ensuring your writing remains clear, easy to understand, and technically accurate.",
+     "word_count_reduction": "Word count reduction (up to 10%) as required and free formatting",
+     "aspects_of_standard_proofreading": "<b>Free Editing certificate included</b>"
+    },
+    "delivery_title": "delivery time:",
+    "delivery_content": "2 days for 4,000 words",
+    "content": "Ensure your manuscript is clear, consistent, and submission-ready with expert proofreading by subject matter experts."
+   }
+  },
+  "card_tags": {
+   "most_popular": "MOST POPULAR"
+  },
+  "widget_titles": {
+   "sample_modal": "{{service}} Sample"
+  },
+  "price_description": {
+   "per_word": "{{price}} <span>per word</span>"
+  },
+  "cta": {
+   "view_sample": "View Sample",
+   "submit_inquiry": "Submit Enquiry",
+   "learn_more": "Learn More",
+   "get_graphical_abstract": "Get Graphical Abstract",
+   "order_now": "Order Now",
+   "view_more": "View More",
+   "place_order": "Place an Order",
+   "submit_order": "Submit an Order"
+  },
+  "testimonial": {
+   "title": "Hear from users who love Editage"
+  },
+  "why_editage": {
+   "title": "Why choose Expert services?",
+   "benefits": {
+    "22_year_experience": "<b>22+ Years</b> of helping researchers get published",
+    "global_team": "A global team of <b>800 experts</b> covering <b>1600+</b> subject areas",
+    "journal_published": "Researchers have used Editage to publish in <b>35,000+ journals</b>",
+    "global_publisher_choose_editage": "<b>4 out of the top 5</b> global publishers choose <b>Editage</b> as their author services partner"
+   }
+  },
+  "editing_experts": {
+   "title": "Meet our Editing experts",
+   "years_of_experience": "{{years}} years of experience",
+   "papers_edited": "{{paper_count}} papers edited"
+  },
+  "editage_promise": {
+   "title": "The Editage promise",
+   "features": {
+    "24_7_support": {
+     "heading": "24*7 Support Available",
+     "description": "We are working round the clock to ensure your publication success. We respond to all enquiries within one hour."
+    },
+    "money_back": {
+     "heading": "Money Back Guarantee",
+     "description": "If you are not satisfied with our quality, we will refund your entire fees. No questions asked."
+    },
+    "ontime": {
+     "heading": "Always on time",
+     "description": "If we miss our deadline by even a minute, we offer a full refund."
+    },
+    "data_security": {
+     "heading": "Enhanced Data Security",
+     "description": "We use ISO/IEC 27001:2022 certified security systems"
+    }
+   }
+  },
+  "faq": {
+   "title": "Frequently Asked Questions",
+   "questions": {
+    "editage_paperpal_connection": {
+     "title": "What does Editage do? How is it connected to Paperpal?",
+     "description": "Paperpal and Editage both are offerings from CACTUS – a scientific communication and technology company. <br /><br />Editage Author Services is a professional editing, translation, and publication support services company that enables academicians, researchers, scientists, and authors worldwide to publish their work in the best light. Over the past two decades, Editage has helped 500,000+ researchers across 192+ countries to pursue successful publications. The goal is to help researchers improve the quality of their research and increase their chances of publication in international indexed journals.<br /><br />Paperpal is an AI writing tool designed for academic text and is trained on millions of manuscripts enhanced by professionals at Editage.<br /><br />"
+    },
+    "subject_area_covered": {
+     "title": "Which subject areas are covered under Editage’s author services?",
+     "description": "More than 1600 subject areas are covered under Editage’s author services including but not limited to Medical Sciences, Life Sciences, Physical Engineering, Social Sciences, and Business and Economics. A dynamic pool of highly experienced editors, Ph.D. subject matter experts, and top-journal peer reviewers across disciplines exercise their knowledge and expertise to provide tailored support and guidance to authors in their respective subject areas."
+    },
+    "editor_specialization": {
+     "title": "What background and specializations do Editage editors have?",
+     "description": "Most editors at Editage are experienced authors themselves or are Masters, MDs, and PhDs from internationally reputed institutions and universities across disciplines. Every editor passes a stringent selection criterion based on the calibre of their writing in addition to being native English speakers with significant research, publishing, and/or teaching experience in their subject."
+    },
+    "english_editing_pricing": {
+     "title": "What is the Editage pricing for English editing plans?",
+     "description": "Editage’s pricing for English editing plans are determined by the features and benefits that each plan includes. It varies from one plan to another based on your requirements to provide you with the best solutions for accelerated publication success. Editage’s English editing services are majorly categorised into four plans, i.e., Digital Editing, Advanced Editing, Premium Editing, and Scientific Editing. You may choose the plan that suits your needs best. You can also choose our add on services to your selected plan for additional benefits."
+    },
+    "turn_around_time": {
+     "title": "What is the turnaround time for Editage English Editing services?",
+     "description": "Editage’s English editing services have one of the fastest turnaround times with zero compromises on quality. Our quickest turnaround time is less than 5 minutes with Digital Editing. You have complete authority to choose the delivery timeline for your edited manuscript with Editage based on the editing plan that you have selected."
+    },
+    "benefit_from_editage_service": {
+     "title": "Who can benefit from Editage Editing and Publication support services?",
+     "description": "Whether you’re new to research and publishing or you have multiple papers published and cited under your name, Editage is committed to making your publication journey a lot smoother, faster and a lot more efficient. From last-minute proofreading checks for ensuring sentence-level accuracy to getting a team of experts and peer reviewers to ensure that your manuscript is of top-notch quality; our services are designed to assist you right from the editing process to the final journal selection and submission stage."
+    },
+    "editage_plus_benefits": {
+     "title": "What special benefits are available to Editage Plus subscribers?",
+     "description": "As an Editage Plus subscriber, you can enjoy an unlimited Paperpal Prime annual membership, discounts on Editage services, exclusive privileges like unlimited re-edits, favorite editor booking and more."
+    },
+    "editing_vs_proofreading": {
+     "title": "What is the difference between the editing service and the proofreading service?",
+     "description": "There are two major differences between the editing service and the proofreading service.<br/><br/>Proofreading involves the correction of all grammatical and typographical errors in the document. In an editing service, all grammatical and typographical errors are corrected, all technical terms are checked & corrected, and the language and word choice are improved to make the document easier to read and understand. Hence, proofreading will ensure your document is correct while editing will also ensure that your document is attractive.<br/><br/>Proofreading is conducted by industry experts with great attention to detail. Editing is conducted by industry experts that are matched to your specific subject area to ensure all technical terms are accurate."
+    },
+    "document_delivery_support": {
+     "title": "Do you provide support after document delivery if I need rework?",
+     "description": "While the Standard Proofreading, Advanced Editing, and Standard Formatting services only include 1 round of work, we are committed to supporting you in the publication journey. If you require further rework on your document, please contact your customer service manager to know the additional charges for each service."
+    },
+    "cost_estimate": {
+     "title": "How is the cost estimated for these services?",
+     "description": "The cost of your project is determined primarily by your choice of service and your document’s word count. You can find out the exact cost by uploading your document in the respective service form and downloading the quotation."
+    },
+    "professional_service": {
+     "title": "Who should choose Editage’s professional services?",
+     "description": "Our services are suitable for all authors who wish to polish their documents or manuscripts before submission, whether it be to impress their professors/peers/readers or to increase their chances of journal acceptance. We’ve got services designed for every need, budget, and delivery time."
+    },
+    "share_document": {
+     "title": "How can I share my document with you so that it can get edited?",
+     "description": "We have a secure online submission system in place for you to upload documents. Simply click on the submission button for any service you wish to take and upload your document using the form."
+    }
+   }
+  },
+  "offer_banner_text": "10% off on your first Expert Service Order with code ‘PAPERPAL10’"
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "method": "GET",
+ "host": "(same origin)",
+ "path": "/_next/data/{id}/library.json",
+ "response": {}
+}

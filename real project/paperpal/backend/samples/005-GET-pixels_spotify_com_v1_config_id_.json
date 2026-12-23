@@ -1,0 +1,12 @@
+{
+ "method": "GET",
+ "host": "pixels.spotify.com",
+ "path": "/v1/config/{id}",
+ "response": {
+  "pixelId": "a2ce6440a19447d593509fe57bb195e3",
+  "aamFields": [],
+  "cookieOptIn": true,
+  "autoCaptureFields": [],
+  "autoCaptureOptIn": false
+ }
+}

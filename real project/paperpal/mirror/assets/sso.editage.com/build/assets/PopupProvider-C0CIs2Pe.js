@@ -1,0 +1,1 @@
+import{r as o,j as p}from"./app-BCqLpY4t.js";const n=o.createContext();function u({children:s}){const[t,e]=o.useState(!1),r=o.useMemo(()=>({popupShown:t,setPopupShown:e}),[t,e]);return p.jsx(n.Provider,{value:r,children:s})}export{u as P,n as a};

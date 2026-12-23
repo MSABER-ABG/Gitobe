@@ -1,0 +1,26 @@
+{
+ "tiles": [
+  {
+   "i": 0,
+   "y": 0,
+   "mismatch": 4.4
+  },
+  {
+   "i": 1,
+   "y": 900,
+   "mismatch": 95.4
+  },
+  {
+   "i": 2,
+   "y": 1800,
+   "mismatch": 100
+  }
+ ],
+ "worst": {
+  "i": 2,
+  "y": 1800,
+  "mismatch": 100
+ },
+ "heightOriginal": 942,
+ "heightCopy": 2471
+}

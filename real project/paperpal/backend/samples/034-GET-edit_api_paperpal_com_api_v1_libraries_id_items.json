@@ -1,0 +1,33 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/libraries/{id}/items",
+ "response": {
+  "success": true,
+  "data": {
+   "content": [
+    {
+     "id": 15060118,
+     "key": "d4e90959-5415-4082-9aa2-fd121534b190",
+     "itemType": "paperpal_document",
+     "libraryId": 3609019,
+     "title": "My first document",
+     "collections": [
+      8073266
+     ],
+     "labels": [],
+     "dateAdded": "2026-12-20T22:04:45.648Z",
+     "dateModified": "2026-12-20T22:04:45.648Z",
+     "csl": {},
+     "attachments": [],
+     "extractionStatus": "DONE"
+    }
+   ],
+   "page": 0,
+   "size": 25,
+   "totalElements": 1,
+   "totalPages": 1,
+   "last": true
+  }
+ }
+}

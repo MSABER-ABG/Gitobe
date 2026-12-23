@@ -1,0 +1,9 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/libraries/labels",
+ "response": {
+  "success": true,
+  "data": []
+ }
+}

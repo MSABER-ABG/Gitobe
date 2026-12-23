@@ -1,0 +1,11 @@
+{
+ "method": "POST",
+ "host": "cactusglobal.io",
+ "path": "/v1/pre_initialize",
+ "requestSample": "{\"location\":\"https://edit.paperpal.com/\",\"PAGE_DETAILS\":{\"referer\":\"\"},\"view_id\":\"ae3d1514-ffaa-4aa5-a9f5-32077dcbdae5\",\"data\":{\"timestamp\":\"2026-12-23T01:50:23.111Z\",\"page_redirects\":0,\"page_landing_type\":0},\"__ivc\":\"d3935c40-b10f-4e2c-99e7-d5d64ecf99fe\"}",
+ "response": {
+  "origin": ".paperpal.com",
+  "view_id": "ae3d1514-ffaa-4aa5-a9f5-32077dcbdae5",
+  "visitor_id": "d3935c40-b10f-4e2c-99e7-d5d64ecf99fe"
+ }
+}

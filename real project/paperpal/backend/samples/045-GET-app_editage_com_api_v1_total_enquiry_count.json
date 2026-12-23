@@ -1,0 +1,12 @@
+{
+ "method": "GET",
+ "host": "app.editage.com",
+ "path": "/api/v1/total-enquiry-count",
+ "response": {
+  "status": "OK",
+  "code": 200,
+  "data": {
+   "count": 0
+  }
+ }
+}

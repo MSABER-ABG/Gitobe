@@ -1,0 +1,145 @@
+:root {
+  --tt-paperpal-editor-header-border:var(--tt-gray-light-a-200);
+  --tt-paperpal-editor-header-bg:var(--white);
+}
+.dark {
+  --tt-paperpal-editor-header-border:var(--tt-gray-dark-a-200);
+  --tt-paperpal-editor-header-bg:var(--black);
+}
+.paperpal-editor-header {
+  position: unset;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  z-index: 50;
+  height: auto;
+  backdrop-filter: none;
+  border: 0;
+}
+.paperpal-editor-header-actions {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: .5rem;
+}
+body {
+  --tt-toolbar-height:44px;
+  --tt-theme-text:var(--tt-gray-light-900);
+}
+.dark body {
+  --tt-theme-text:var(--tt-gray-dark-900);
+}
+body,
+html {
+  overscroll-behavior-x: none;
+}
+::-webkit-scrollbar {
+  width: .25rem;
+}
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--tt-scrollbar-color) rgba(0, 0, 0, 0);
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--tt-scrollbar-color);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0);
+}
+@media screen and (max-width: 480px) {
+  .paperpal-editor-wrapper {
+    width: 100vw;
+    height: 100vh;
+    overflow: auto;
+  }
+}
+.paperpal-editor-content {
+  max-width: 896px;
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--tt-bg-color);
+}
+.paperpal-editor-content .tiptap.ProseMirror.paperpal-editor {
+  flex: 1;
+  padding: 3rem 6.5rem;
+}
+@media screen and (max-width: 480px) {
+  .paperpal-editor-content .tiptap.ProseMirror.paperpal-editor {
+    padding: 1.5rem 1rem;
+  }
+}
+.spinner-container {
+  width: 100%;
+  height: 100%;
+  flex-grow: 1;
+  flex-shrink: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.spinner-container[data-style=ai-detection-editor] {
+  justify-content: flex-start;
+  padding: 16px;
+}
+.spinner-container[data-style=ai-detection-editor] .animate-spin {
+  display: none;
+}
+.spinner-container .spinner-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+}
+.spinner-container .spinner-content .spinner-loading-text {
+  text-align: center;
+}
+#tip-tap-editor[disabled] .tiptap.ProseMirror {
+  pointer-events: none;
+}
+.inline-citation {
+  display: inline;
+  padding: 0 2px;
+  margin: 0 2px;
+  border-radius: 4px;
+  background: #fff2bb;
+  color: #6f5325;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+}
+.inline-citation:hover:after {
+  content: " \d7";
+  font-weight: 700;
+}
+.inline-failed-citation {
+  color: #dc2626;
+  border-radius: 2px;
+  padding: 0 2px;
+  cursor: pointer;
+  transition: background-color .2s ease;
+}
+.inline-failed-citation:hover {
+  background-color: rgba(220, 38, 38, .1);
+}
+.inline-failed-citation .selection {
+  background-color: rgba(220, 38, 38, .1) !important;
+}
+.citation-conversion-cta {
+  animation: slideInUp .3s ease-out;
+}
+@keyframes slideInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

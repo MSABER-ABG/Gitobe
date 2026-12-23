@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/subscription/history",
+ "response": {
+  "isChurnedUser": false
+ }
+}

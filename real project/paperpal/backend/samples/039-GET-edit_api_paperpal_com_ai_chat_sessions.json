@@ -1,0 +1,576 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/ai-chat/sessions",
+ "response": {
+  "data": [
+   {
+    "session_id": "847f5633-0204-43e9-8128-bda60e82d26c",
+    "session_name": "Finance Research Topics",
+    "session_state": {
+     "ui_surface": "rhs_panel",
+     "pp_session_id": "e144e1e1-e7a0-4dc3-8078-3472495e80b7",
+     "ai_review_paywall": "one_full_review",
+     "source_of_request": "followup_suggestion",
+     "web_search_enabled": "true",
+     "editor_document_ids": [
+      "d4e90959-5415-4082-9aa2-fd121534b190"
+     ],
+     "selected_document_ids": [],
+     "document_owner_user_id": "11808867",
+     "run_uploaded_document_ids": []
+    },
+    "created_at": "2026-12-20T22:19:47Z",
+    "updated_at": "2026-12-20T22:20:54Z",
+    "session_type": "agent",
+    "user_id": "11808867",
+    "agent_id": "ai-chat-agent-user",
+    "session_summary": {
+     "topics": [
+      "Financial markets research",
+      "Asset pricing",
+      "Investor demand and price impacts",
+      "Monetary policy transmission",
+      "Algorithmic trading and liquidity",
+      "Institutional investors",
+      "Passive investing",
+      "Treasury auctions",
+      "AI and asset pricing"
+     ],
+     "summary": "The user asked for recent, reliable, high-quality research on financial markets. The assistant provided a representative selection of 2025–2026 peer-reviewed papers and working papers, covering asset-market replication, investor demand and price impacts, monetary transmission, algorithmic market-making, institutional attention, belief overreaction, passive investing, Treasury auction price pressure, and AI systems for asset-pricing research. It noted which papers were working papers and suggested several as starting points.",
+     "updated_at": "2026-12-20T22:20:53.946984"
+    },
+    "metrics": {
+     "input_tokens": 233837,
+     "total_tokens": 235975,
+     "output_tokens": 2138,
+     "reasoning_tokens": 380,
+     "cache_read_tokens": 181624,
+     "cache_write_tokens": 47975
+    },
+    "total_tokens": 235975,
+    "citation_mapping": {
+     "citations": [
+      {
+       "csl": {
+        "id": "d019da15d3483f77b75c473a61b56832",
+        "DOI": "10.1111/jofi.70100",
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.70100",
+        "ISSN": "0022-1082, 1540-6261",
+        "page": "jofi.70100",
+        "type": "article-journal",
+        "is_oa": true,
+        "title": "Do Experimental Asset Market Results Replicate? High‐Powered Preregistered Replications of 17 Key Results",
+        "author": [
+         {
+          "given": "Christoph",
+          "family": "Huber"
+         },
+         {
+          "given": "Felix",
+          "family": "Holzmeister"
+         },
+         {
+          "given": "Magnus",
+          "family": "Johannesson"
+         },
+         {
+          "given": "Christian",
+          "family": "König‐Kersting"
+         },
+         {
+          "given": "Anna",
+          "family": "Dreber"
+         },
+         {
+          "given": "Jürgen",
+          "family": "Huber"
+         },
+         {
+          "given": "Michael",
+          "family": "Kirchler"
+         }
+        ],
+        "issued": {
+         "date-parts": [
+          [
+           "2026",
+           10,
+           29
+          ]
+         ]
+        },
+        "source": "DOI.org (Crossref)",
+        "abstract": "ABSTRACT Experimental asset markets provide a controlled approach to studying financial markets. We attempt to replicate 17 key results from four prominent studies, collecting new data from 166 markets with 1,544 participants. Only three of the 14 original results reported as statistically significant were successfully replicated. We fail to replicate findings on emotions, self‐control, and gender differences in bubble formation but confirm that experience reduces bubbles and cognitive skills explain trading success. Our study demonstrates the importance of replications in enhancing the credibility of scientific results in this field.",
+        "accessed": {
+         "date-parts": [
+          [
+           "2026",
+           12,
+           20
+          ]
+         ]
+        },
+        "dyson_id": "d019da15d3483f77b75c473a61b56832",
+        "language": "en",
+        "publisher": "Wiley",
+        "indexed_in": [
+         "Scopus",
+         "Medline",
+         "WoS",
+         "Scimago"
+        ],
+        "title-short": "Do Experimental Asset Market Results Replicate?",
+        "is_retracted": false,
+        "is_open_access": true,
+        "container-title": "The Journal of Finance",
+        "sjr_best_quartile": {
+         "year": 2026,
+         "value": "Q1",
+         "source": "SCIMAGO"
+        },
+        "journalAbbreviation": "The Journal of Finance"
+       },
+       "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.70100",
+       "type": "web",
+       "title": "Do Experimental Asset Market Results Replicate? High‐Powered Preregistered Replications of 17 Key Results",
+       "marker": 1,
+       "web_id": "web_13",
+       "dyson_id": "d019da15d3483f77b75c473a61b56832",
+       "verified": true,
+       "publish_date": null,
+       "relevance_tag": "highly relevant",
+       "content_preview": "ABSTRACT Experimental asset markets provide a controlled approach to studying financial markets. We attempt to replicate 17 key results from four prominent studies, collecting new data from 166 markets with 1,544 participants. Only three of the 14 original results reported as statistically significant were successfully replicated. We fail to replicate findings on emotions, self‐control, and gender differences in bubble formation but confirm that experience reduces bubbles and cognitive skills explain trading success. Our study demonstrates the importance of replications in enhancing the credibility of scientific results in this field.",
+       "relevance_snippet": [
+        "Experimental asset markets provide a controlled approach to studying financial markets.",
+        "We attempt to replicate 17 key results from four prominent studies, collecting new data from 166 markets with 1,544 participants."
+       ],
+       "relevance_reasoning": "It examines experimental asset markets by testing whether findings on bubbles, trader characteristics, and trading performance replicate in newly collected market data."
+      },
+      {
+       "csl": {
+        "id": "9ae9a3c702703e7ca05ba9b625b940cc",
+        "DOI": "10.1016/j.jfineco.2026.104337",
+        "URL": "https://www.sciencedirect.com/science/article/pii/S0304405X2600108X",
+        "ISSN": "0304-405X",
+        "page": "104337",
+        "type": "article-journal",
+        "title": "Short versus long-run demand elasticities in asset pricing",
+        "author": [
+         {
+          "given": "Philippe",
+          "family": "Van Der Beck"
+         }
+        ],
+        "issued": {
+         "date-parts": [
+          [
+           2026,
+           10,
+           1
+          ]
+         ]
+        },
+        "volume": "184",
+        "abstract": null,
+        "dyson_id": "9ae9a3c702703e7ca05ba9b625b940cc",
+        "publisher": "Elsevier Science Sa",
+        "indexed_in": [
+         "Scopus",
+         "Medline",
+         "WoS",
+         "Scimago"
+        ],
+        "is_retracted": false,
+        "citation_count": null,
+        "container-title": "Journal of Financial Economics",
+        "sjr_best_quartile": {
+         "year": 2026,
+         "value": "Q1",
+         "source": "SCIMAGO"
+        },
+        "journalAbbreviation": "Journal of Financial Economics",
+        "container-title-short": "Journal of Financial Economics"
+       },
+       "url": "https://www.sciencedirect.com/science/article/pii/S0304405X2600108X",
+       "type": "web",
+       "title": "Short versus long-run demand elasticities in asset pricing",
+       "marker": 2,
+       "web_id": "web_17",
+       "dyson_id": "9ae9a3c702703e7ca05ba9b625b940cc",
+       "verified": true,
+       "publish_date": null,
+       "relevance_tag": "highly relevant",
+       "content_preview": "Short versus long-run demand elasticities in asset pricing",
+       "relevance_snippet": [
+        "This paper quantifies how investors’ portfolio demand responds to price changes at long horizons versus short horizons.",
+        "The estimates imply that price impacts are three times larger at quarterly horizons than in the long-run equilibrium."
+       ],
+       "relevance_reasoning": "It measures how investors’ portfolio demand adjusts to stock-price changes across horizons and links these elasticities to price impact and long-term return reversal."
+      },
+      {
+       "csl": {
+        "id": "b25984f1ec6331a0bf10350aaa3321a3",
+        "DOI": "10.1016/j.jfineco.2026.104324",
+        "URL": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X26000954?via%3Dihub",
+        "ISSN": "0304-405X",
+        "page": "104324",
+        "type": "article-journal",
+        "is_oa": true,
+        "title": "Monetary transmission and portfolio rebalancing: A cross-sectional approach",
+        "author": [
+         {
+          "given": "Xu",
+          "family": "Lu"
+         },
+         {
+          "given": "Lingxuan",
+          "family": "Wu"
+         }
+        ],
+        "issued": {
+         "date-parts": [
+          [
+           2026,
+           9,
+           1
+          ]
+         ]
+        },
+        "volume": "183",
+        "abstract": null,
+        "dyson_id": "b25984f1ec6331a0bf10350aaa3321a3",
+        "publisher": "Elsevier Science Sa",
+        "indexed_in": [
+         "Scopus",
+         "Medline",
+         "WoS",
+         "Scimago"
+        ],
+        "is_retracted": false,
+        "citation_count": 8,
+        "is_open_access": true,
+        "container-title": "Journal of Financial Economics",
+        "sjr_best_quartile": {
+         "year": 2026,
+         "value": "Q1",
+         "source": "SCIMAGO"
+        },
+        "journalAbbreviation": "Journal of Financial Economics",
+        "citations_count_dyson": 8,
+        "container-title-short": "Journal of Financial Economics"
+       },
+       "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304405X26000954?via%3Dihub",
+       "type": "web",
+       "title": "Monetary transmission and portfolio rebalancing: A cross-sectional approach",
+       "marker": 3,
+       "web_id": "web_18",
+       "dyson_id": "b25984f1ec6331a0bf10350aaa3321a3",
+       "verified": true,
+       "publish_date": null,
+       "relevance_tag": "highly relevant",
+       "content_preview": "Monetary transmission and portfolio rebalancing: A cross-sectional approach",
+       "relevance_snippet": [
+        "We show that institutional portfolio rebalancing across asset classes plays a key role in transmitting monetary shocks to the stock market.",
+        "Around FOMC announcements, _ceteris paribus_ , a stock with 10-percentage-point higher ownership by rebalancing institutions experiences an additional 3.7-basis-point loss following a 10-basis-point surprise rate hike."
+       ],
+       "relevance_reasoning": "It examines how institutional portfolio rebalancing transmits monetary-policy shocks into stock prices, estimating stronger losses for stocks with greater ownership by rebalancing institutions."
+      },
+      {
+       "csl": {
+        "id": "edit_959b194c-6494-47b4-bbab-cfa14c6e1f97",
+        "URL": "https://academic.oup.com/rfs/advance-article/doi/10.1093/rfs/hhag010/8489056",
+        "type": "webpage",
+        "title": "Algorithmic Pricing and Liquidity in Securities Markets | The Review of Financial Studies | Oxford Academic",
+        "abstract": null,
+        "dyson_id": "edit_959b194c-6494-47b4-bbab-cfa14c6e1f97"
+       },
+       "url": "https://academic.oup.com/rfs/advance-article/doi/10.1093/rfs/hhag010/8489056",
+       "type": "web",
+       "title": "Algorithmic Pricing and Liquidity in Securities Markets | The Review of Financial Studies | Oxford Academic",
+       "marker": 4,
+       "web_id": "web_7",
+       "dyson_id": "edit_959b194c-6494-47b4-bbab-cfa14c6e1f97",
+       "verified": true,
+       "publish_date": null,
+       "relevance_tag": "highly relevant",
+       "content_preview": "Algorithmic Pricing and Liquidity in Securities Markets | The Review of Financial Studies | Oxford Academic",
+       "relevance_snippet": [
+        "We study “Algorithmic Market Makers” (AMs) that use Q-learning algorithms to set prices for a risky asset.",
+        "Consequently, an increase in AMs’ profit volatility tends to result in less competitive market outcomes."
+       ],
+       "relevance_reasoning": "The paper examines how learning-based market makers set prices in securities markets and how their behavior affects competition and bid-ask spreads."
+      },
+      {
+       "csl": {
+        "id": "366f2079798037ceb9e344c4e2f7e1d7",
+        "DOI": "10.1111/jofi.70009",
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.70009",
+        "ISSN": "0022-1082, 1540-6261",
+        "page": "791-827",
+        "type": "article-journal",
+        "is_oa": true,
+        "issue": "2",
+        "title": "Institutional Investor Attention",
+        "author": [
+         {
+          "given": "Alan",
+          "family": "Kwan"
+         },
+         {
+          "given": "Yukun",
+          "family": "Liu"
+         },
+         {
+          "given": "Ben",
+          "family": "Matthies"
+         }
+        ],
+        "issued": {
+         "date-parts": [
+          [
+           "2026",
+           4
+          ]
+         ]
+        },
+        "source": "DOI.org (Crossref)",
+        "volume": "81",
+        "abstract": "ABSTRACT Using data on Internet news reading, we measure fund‐level attention to both aggregate and firm‐specific news and relate it to fund portfolio allocation decisions. In the time series, we find that funds shift attention toward macroeconomic news during periods of high aggregate volatility. Those funds that exhibit stronger attention‐reallocation patterns earn higher future returns. In the cross‐section of fund portfolios, fund attention is positively related to stock holdings. Furthermore, fund attention to a stock increases the value‐add of that position to the fund's performance. This relationship is stronger using fund attention to more value‐relevant news articles.",
+        "accessed": {
+         "date-parts": [
+          [
+           "2026",
+           12,
+           20
+          ]
+         ]
+        },
+        "dyson_id": "366f2079798037ceb9e344c4e2f7e1d7",
+        "language": "en",
+        "publisher": "Wiley",
+        "indexed_in": [
+         "Scopus",
+         "Medline",
+         "WoS",
+         "Scimago"
+        ],
+        "is_retracted": false,
+        "citation_count": 17,
+        "is_open_access": true,
+        "container-title": "The Journal of Finance",
+        "sjr_best_quartile": {
+         "year": 2026,
+         "value": "Q1",
+         "source": "SCIMAGO"
+        },
+        "journalAbbreviation": "The Journal of Finance",
+        "citations_count_dyson": 17
+       },
+       "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.70009?af=R",
+       "type": "web",
+       "title": "Institutional Investor Attention",
+       "marker": 5,
+       "web_id": "web_20",
+       "dyson_id": "366f2079798037ceb9e344c4e2f7e1d7",
+       "verified": true,
+       "publish_date": null,
+       "relevance_tag": "highly relevant",
+       "content_preview": "ABSTRACT Using data on Internet news reading, we measure fund‐level attention to both aggregate and firm‐specific news and relate it to fund portfolio allocation decisions. In the time series, we find that funds shift attention toward macroeconomic news during periods of high aggregate volatility. Those funds that exhibit stronger attention‐reallocation patterns earn higher future returns. In the cross‐section of fund portfolios, fund attention is positively related to stock holdings. Furthermore, fund attention to a stock increases the value‐add of that position to the fund's performance. This relationship is stronger using fund attention to more value‐relevant news articles.",
+       "relevance_snippet": [
+        "Using data on Internet news reading, we measure fund-level attention to both aggregate and firm-specific news and relate it to fund portfolio allocation decisions.",
+        "In the cross-section of fund portfolios, fund attention is positively related to stock holdings. Furthermore, fund attention to a stock increases the value-add of that position to the fund's performance."
+       ],
+       "relevance_reasoning": "Examines how institutional investors’ attention to news relates to stock holdings, portfolio decisions, and fund performance."
+      },
+      {
+       "csl": {
+        "id": "edit_466ad09f-c93e-4472-a2ac-8cf57ba19593",
+        "URL": "https://academic.oup.com/rfs/article/39/10/3191/8739216",
+        "type": "webpage",
+        "title": "What Hundreds of Economic News Events Say About Belief Overreaction in the Stock Market | The Review of Financial Studies | Oxford Academic",
+        "abstract": null,
+        "dyson_id": "edit_466ad09f-c93e-4472-a2ac-8cf57ba19593"
+       },
+       "url": "https://academic.oup.com/rfs/article/39/10/3191/8739216",
+       "type": "web",
+       "title": "What Hundreds of Economic News Events Say About Belief Overreaction in the Stock Market | The Review of Financial Studies | Oxford Academic",
+       "marker": 6,
+       "web_id": "web_23",
+       "dyson_id": "edit_466ad09f-c93e-4472-a2ac-8cf57ba19593",
+       "verified": true,
+       "publish_date": null,
+       "relevance_tag": "highly relevant",
+       "content_preview": "What Hundreds of Economic News Events Say About Belief Overreaction in the Stock Market | The Review of Financial Studies | Oxford Academic",
+       "relevance_snippet": [
+        "We measure the nature and severity of a variety of belief distortions in market reactions to hundreds of economic news events",
+        "We find that investors systematically overreact to perceptions about multiple fundamental shocks, a phenomenon we show often dampens rather than amplifies market volatility"
+       ],
+       "relevance_reasoning": "It examines how investors’ beliefs about economic shocks shape stock-market reactions to news and volatility, directly studying financial-market behavior."
+      },
+      {
+       "csl": {
+        "id": "edit_74169602-ebae-4e98-8a42-4368656bafbd",
+        "URL": "https://academic.oup.com/rfs/article/38/12/3461/8280528",
+        "type": "webpage",
+        "title": "Passive Investing and the Rise of Mega-Firms | The Review of Financial Studies | Oxford Academic",
+        "abstract": null,
+        "dyson_id": "edit_74169602-ebae-4e98-8a42-4368656bafbd"
+       },
+       "url": "https://academic.oup.com/rfs/article/38/12/3461/8280528",
+       "type": "web",
+       "title": "Passive Investing and the Rise of Mega-Firms | The Review of Financial Studies | Oxford Academic",
+       "marker": 7,
+       "web_id": "web_14",
+       "dyson_id": "edit_74169602-ebae-4e98-8a42-4368656bafbd",
+       "verified": true,
+       "publish_date": null,
+       "relevance_tag": "highly relevant",
+       "content_preview": "Passive Investing and the Rise of Mega-Firms | The Review of Financial Studies | Oxford Academic",
+       "relevance_snippet": [
+        "We study how passive investing affects asset prices.",
+        "Flows into passive funds disproportionately raise the stock prices of the economy’s largest firms, especially those large firms in high demand by noise traders."
+       ],
+       "relevance_reasoning": "It studies how passive fund flows affect stock prices, including why flows can raise the largest firms’ prices and lift the aggregate market."
+      },
+      {
+       "csl": {
+        "id": "55c7df0d63e932d787e0ff905134b717",
+        "DOI": "10.59576/sr.1188",
+        "URL": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1188.pdf",
+        "ISSN": "2836-3817",
+        "type": "report",
+        "is_oa": true,
+        "title": "Intraday Price Pressure and Order Flow Around U.S. Treasury Auctions",
+        "author": [
+         {
+          "given": "Michael J",
+          "family": "Fleming"
+         },
+         {
+          "given": "Weiling",
+          "family": "Liu"
+         },
+         {
+          "given": "Giang",
+          "family": "Nguyen"
+         }
+        ],
+        "issued": {
+         "date-parts": [
+          [
+           2026,
+           3,
+           1
+          ]
+         ]
+        },
+        "abstract": "Using thirty-three years of intraday Treasury data, we provide the first high-frequency evidence on auction-day price pressure: yields rise in the hours before auction and reverse afterward. This pressure strengthens when dealers face tighter risk-bearing constraints and weakens when investor demand is stronger or more elastic. More importantly, net order flow dominates in explaining the pressure, providing the first direct evidence that trading transmits dealer constraints into prices. Despite concerns about dealer capacity amid rapid federal debt growth, price pressure has not increased in recent years, partly because non-dealer participants now absorb more auction supply and ease dealers’ intermediation burden.",
+        "dyson_id": "55c7df0d63e932d787e0ff905134b717",
+        "publisher": "Federal Reserve Bank of New York",
+        "is_retracted": false,
+        "citation_count": 1,
+        "is_open_access": true,
+        "container-title": "Staff reports",
+        "citations_count_dyson": 1
+       },
+       "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1188.pdf",
+       "type": "web",
+       "title": "Intraday Price Pressure and Order Flow Around U.S. Treasury Auctions",
+       "marker": 8,
+       "web_id": "web_1",
+       "dyson_id": "55c7df0d63e932d787e0ff905134b717",
+       "verified": true,
+       "publish_date": null,
+       "relevance_tag": "highly relevant",
+       "content_preview": "Using thirty-three years of intraday Treasury data, we provide the first high-frequency evidence on auction-day price pressure: yields rise in the hours before auction and reverse afterward. This pressure strengthens when dealers face tighter risk-bearing constraints and weakens when investor demand is stronger or more elastic. More importantly, net order flow dominates in explaining the pressure, providing the first direct evidence that trading transmits dealer constraints into prices. Despite concerns about dealer capacity amid rapid federal debt growth, price pressure has not increased in recent years, partly because non-dealer participants now absorb more auction supply and ease dealers’ intermediation burden.",
+       "relevance_snippet": [
+        "Using 33 years of intraday Treasury data, we provide the first high-frequency evidence on auction-day price pressure: yields rise in the hours before auction and reverse afterward.",
+        "This pressure strengthens when dealers face tighter risk-bearing constraints and weakens when investor demand is stronger or more elastic."
+       ],
+       "relevance_reasoning": "It examines Treasury-market price movements around auctions and how dealer constraints and investor demand shape the market impact of new issuance."
+      },
+      {
+       "csl": {
+        "id": "52af721254cc317ba760422aa23f8bb3",
+        "DOI": "10.3386/w35431",
+        "URL": "https://www.nber.org/papers/w35431",
+        "type": "article",
+        "genre": "Working Paper",
+        "is_oa": true,
+        "title": "Assessing the Benefits of Optimized Agentic AI Systems for Asset Pricing",
+        "author": [
+         {
+          "given": "Ralph S. J.",
+          "family": "Koijen"
+         },
+         {
+          "given": "Bradford",
+          "family": "Levy"
+         }
+        ],
+        "issued": {
+         "date-parts": [
+          [
+           "2026",
+           7
+          ]
+         ]
+        },
+        "number": "35431",
+        "source": "National Bureau of Economic Research",
+        "abstract": "Evaluating optimized AI systems for asset pricing is fundamentally difficult for two reasons. First, models are trained on all data, implying that any backtest or analysis using historical data suffers from look-ahead bias. In addition, markets are reflexive — as investors adopt AI, prices adjust — which may erode the very patterns the AI system was trained to exploit. We introduce a real-time, out-of-sample benchmark designed to sidestep both problems. The benchmark measures how well AI systems can explain contemporaneous stock returns around earnings announcements using only information available at announcement time, including the text of the announcement itself. Applying this benchmark to a range of agentic AI systems — which extract structured signals from earnings call transcripts and optimize over those signals — we find that the best-optimized systems more than double the explained variation in returns relative to standard benchmarks (R2 increasing from 8% to close to 20%). We show that AI-based optimization can deliver efficiency gains relative to traditional machine learning methods while also improving interpretability as our approach produces human-readable economic mechanisms that explain price movements. These learned rules can be compared to the drivers of realized returns in existing asset pricing models to identify missing sources of variation in a data-driven, self-evolving way that integrates empirical learning with economic structure. We release an SDK for researchers to improve on our results. Saturating this benchmark would represent fundamental progress in understanding how capital markets process firm-level information. Institutional subscribers to the NBER working paper series, and residents of developing countries may download this paper without additional charge at www.nber.org.",
+        "accessed": {
+         "date-parts": [
+          [
+           "2026",
+           12,
+           20
+          ]
+         ]
+        },
+        "dyson_id": "52af721254cc317ba760422aa23f8bb3",
+        "publisher": "National Bureau of Economic Research",
+        "indexed_in": [
+         "Medline"
+        ],
+        "is_retracted": false,
+        "is_open_access": true,
+        "container-title": "SSRN Electronic Journal",
+        "collection-title": "Working Paper Series"
+       },
+       "url": "https://www.nber.org/papers/w35431",
+       "type": "web",
+       "title": "Assessing the Benefits of Optimized Agentic AI Systems for Asset Pricing",
+       "marker": 9,
+       "web_id": "web_12",
+       "dyson_id": "52af721254cc317ba760422aa23f8bb3",
+       "verified": true,
+       "publish_date": null,
+       "relevance_tag": "highly relevant",
+       "content_preview": "Evaluating optimized AI systems for asset pricing is fundamentally difficult for two reasons. First, models are trained on all data, implying that any backtest or analysis using historical data suffers from look-ahead bias. In addition, markets are reflexive — as investors adopt AI, prices adjust — which may erode the very patterns the AI system was trained to exploit. We introduce a real-time, out-of-sample benchmark designed to sidestep both problems. The benchmark measures how well AI systems can explain contemporaneous stock returns around earnings announcements using only information available at announcement time, including the text of the announcement itself. Applying this benchmark to a range of agentic AI systems — which extract structured signals from earnings call transcripts and optimize over those signals — we find that the best-optimized systems more than double the explained variation in returns relative to standard benchmarks (R2 increasing from 8% to close to 20%). We show that AI-based optimization can deliver efficiency gains relative to traditional machine learning methods while also improving interpretability as our approach produces human-readable economic mechanisms that explain price movements. These learned rules can be compared to the drivers of realized returns in existing asset pricing models to identify missing sources of variation in a data-driven, self-evolving way that integrates empirical learning with economic structure. We release an SDK for researchers to improve on our results. Saturating this benchmark would represent fundamental progress in understanding how capital markets process firm-level information. Institutional subscribers to the NBER working paper series, and residents of developing countries may download this paper without additional charge at www.nber.org.",
+       "relevance_snippet": [
+        "which extract structured signals from earnings call transcripts and optimize over those signals",
+        "the best-optimized systems more than double the explained variation in returns relative to standard benchmarks (R2 increasing from 8% to close to 20%)",
+        "Saturating this benchmark would represent fundamental progress in understanding how capital markets process firm-level information."
+       ],
+       "relevance_reasoning": "Studies asset pricing by testing how AI systems use earnings-call signals to explain return variation and identify mechanisms behind capital-market price movements."
+      }
+     ],
+     "cleanup_marker": "<citation_index>"
+    },
+    "total_papers": 41,
+    "has_in_flight_checks": false,
+    "in_flight_checks_count": 0,
+    "check_types_summary": []
+   }
+  ],
+  "meta": {
+   "page": 1,
+   "limit": 30,
+   "total_pages": 1,
+   "total_count": 1,
+   "search_time_ms": 0
+  }
+ }
+}

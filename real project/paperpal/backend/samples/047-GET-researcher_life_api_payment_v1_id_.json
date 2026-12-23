@@ -1,0 +1,14 @@
+{
+ "method": "GET",
+ "host": "researcher.life",
+ "path": "/api/payment/v1/{id}",
+ "response": {
+  "status": 200,
+  "data": {
+   "coupon_amount": "$0",
+   "message": "Invite a friend to Paperpal and earn $10 when they upgrade to Prime. Refer now!",
+   "coupon_available_message": "",
+   "coupon_expired_on": null
+  }
+ }
+}

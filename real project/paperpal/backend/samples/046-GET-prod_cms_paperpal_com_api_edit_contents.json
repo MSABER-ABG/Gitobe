@@ -1,0 +1,4404 @@
+{
+ "method": "GET",
+ "host": "prod-cms.paperpal.com",
+ "path": "/api/edit-contents",
+ "response": {
+  "data": [
+   {
+    "id": 509,
+    "attributes": {
+     "name": "Plans page",
+     "route": "/plans",
+     "createdAt": "2026-12-17T15:47:48.058Z",
+     "updatedAt": "2026-12-17T15:47:55.778Z",
+     "publishedAt": "2026-12-17T15:47:55.059Z",
+     "vuid": "01bc3857-6fc3-4d4c-b40c-d52d351e1586",
+     "versionNumber": 133,
+     "versionComment": null,
+     "isVisibleInListView": true,
+     "locale": "en",
+     "pageData": [
+      {
+       "id": 438,
+       "__component": "translation.plans-page",
+       "prim_plan_title": "Keep Writing, Keep Saving! ",
+       "free_plan_title": "Plans that progress with your research",
+       "pause_subscription_title": "You have currently <span style='color:#EBA800'>paused</span> your membership",
+       "prime_feature_title": "Pro-rata discount will be applied on checkout for your unused balance.",
+       "monthly_pack_name": "Monthly",
+       "last_purchase_label": "Last Purchase ",
+       "next_renewal_label": "Next Renewal",
+       "quarterly_pack_name": "Quarterly",
+       "quarterly_plan_pitch": "<b>Get 3 Months for the Price of 2! </b> Switch to the Quarterly Plan  and save up to {{amount}}  compared to your current plan.",
+       "annual_pack_name": "Annual",
+       "annual_plan_pitch": "Same Prime features — {{savingPercent}}% cheaper when you commit annually.",
+       "quarterly_billing_text": "Billed {{price}} every 3 months",
+       "annual_billing_text": "Billed {{price}} once a year",
+       "upgrade_plan_title": null,
+       "current_plan_btn": "Current plan",
+       "switch_now_btn": "Upgrade",
+       "redirect_edit_web_notification": "In order to purchase Paperpal Prime and enjoy our premium benefits, please log into <br /> <a href=\"https://edit.paperpal.com/\">edit.paperpal.com</a>.   In case of any queries, you can reach out to us at <a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a>",
+       "china_notification": "In order to purchase Paperpal Prime and enjoy our premium benefits, please log into <br /> our web app for China at <a href=\"https://paperpal.editage.cn/\">paperpal.editage.cn</a>. as you are linked to our China app during  <br /> sign up. In case of any queries, you can reach out to us at <a href=\"mailto:demo.user3@example.test\">demo.user3@example.test </a>.",
+       "default_china_notification": "In order to purchase Paperpal Prime and enjoy our premium benefits, please write to us <br /> at <a href=\"mailto:demo.user3@example.test\">demo.user3@example.test </a> so that we can assist you further.",
+       "onetime_to_recurring_label": "Hi {{userName}}, your access to Paperpal ends on {{formattedExpiryDate}}. Renew now for uninterrupted writing support—only <span style=\"text-decoration: line-through;\">{{annualPrice}} </span>{{discountPrice}} / year ({{scheduleDiscountPercent}}% off). That's just \n{{effectivePricePerMonth}} / month to stay ahead in your writing.",
+       "schedule_renewal_btn": "Renew Now",
+       "compare_plans_btn": "See full feature comparison ↓",
+       "annual_plan_pitch_without_save": "Move to Paperpal's Annual Plan like <b>80%</b> of our power users and continue boosting your writing efficiency!",
+       "quarterly_plan_pitch_without_save": "50% of our prime users end up using Paperpal for more than 1 month. Switch to our Quarterly plan!",
+       "benefit_point_1": "<b>100% money back guarantee </b>",
+       "benefit_point_2": "<b>Pause anytime</b>",
+       "benefit_point_3": "<b>Cancel anytime</b>",
+       "japan_benefit_1": "<b>Postpaid/University payment option</b>",
+       "china_benefit_1": "<b>WeChat Payment</b>",
+       "china_benefit_2": "<b>E-Fapiao invoicing</b>",
+       "testimonial_title": "Why every academic prefers Paperpal",
+       "testimonial_subtitle": "4M+ academics <img src=\"https://cdn.paperpal.com/assets/images/pricing/heart.svg\" alt=\"heart icon\" /> Paperpal | Rated Excellent  <img src=\"https://cdn.paperpal.com/assets/images/pricing/star.svg\" alt=\"star icon\" /> on Trustpilot",
+       "testimonial_content_1": "<mark> “Paperpal is good in context and content understanding, </mark> thereby helping to identify mistakes and oversights. <b  style=\"font-weight: 500;\"> I strongly advise this AI tool </b> for students, researchers, and content writers.”",
+       "testimonial_author_1": "Bamgboye Taiwo Temitope",
+       "testimonial_author_detail_1": "Doctoral Researcher, University of Oulu",
+       "testimonial_content_2": "Paperpal Copilot is a game-changer for academics like me. <mark> It generates outlines, rewrites text effectively and ensures the correct academic tone. </mark> Highly recommended for academics.” ",
+       "testimonial_author_2": "Dr Amina Yonis",
+       "testimonial_author_detail_2": "Academic & Founder of The Page Doctor",
+       "resume_membership_btn": "Resume Membership",
+       "membership_pause_badge": "<span   style=\"height: 20px; background-color: #F5F8FF; color: #0054F1; border-radius: 4px; border: 1px solid #0054F1; font-size: 12px; font-weight: 700; padding: 0px 10px;\">MEMBERSHIP PAUSED </span>",
+       "prime_badge": "CURRENT PLAN",
+       "current_plan_label": "Current plan",
+       "post_payment_nudge": "Now <b> Pay later (Institution/University Payment)</b> option also available at checkout",
+       "get_started_label": "Get started",
+       "teams_prime_label": null,
+       "teams_prime_cta": null,
+       "get_annual_btn": "Get Annual",
+       "back_btn": "Back",
+       "select_plan_title": "Select your pack",
+       "select_plan_subtitle": null,
+       "save_label": "Save",
+       "best_value_badge": "BEST VALUE",
+       "post_payment_label": "<b>University/Institute payment</b> option available for the annual plan",
+       "payment_btn_differential": "Continue to pay <span style=\"text-decoration: line-through; font-size: 19px; line-height: 24px; font-weight: 400; color: #FFFFFF;\"> {{strikeOffAmount}}</span> <b>{{discountedPrice}}</b>",
+       "payment_btn": " Continue to pay {{price}}",
+       "payment_label_differential": "<span style=\"text-decoration: line-through; font-size: 14px\">{{effectivePricePerMonth}}</span>\n<span style=\"font-size: 20px; line-height: 32px; color: #051E57; font-weight: 700; text-align: left;\">{{discountedEffectivePricePerMonth}}</span>\n<span style=\"font-size: 14px\">per month</span>\n",
+       "payment_label": "<b style=\"font-size: 20px; line-height: 32px; color: #051E57; font-weight: 700;\">  {{price}} </b>  <span style=\"font-size: 14px\"> per month </span>",
+       "tax_label": "Displayed price includes 10% consumption tax",
+       "discount_price_subtag_annual": "Pay <span style=\"text-decoration: line-through; font-size: 14px\"> {{strikeOffAmount}}</span> {{discountedPrice}} once a year",
+       "total_price_subtag_quarterly": "Pay {{totalPrice}} every 3 months",
+       "discount_price_subtag_quarterly": "Pay <span style=\"text-decoration: line-through; font-size: 14px\"> {{strikeOffAmount}}</span> {{discountedPrice}} every 3 months",
+       "total_price_subtag_annual": "Pay {{totalPrice}} once a year",
+       "total_price_subtag_china": "Pay {{totalPrice}} once",
+       "discount_price_subtag_china": "Pay <span style=\"text-decoration: line-through; font-size: 14px\"> {{strikeOffAmount}}</span> <b>{{discountedPrice}}</b> once",
+       "discount_banner_no_autoapply_no_campaign": null,
+       "discount_banner_no_autoapply": null,
+       "discount_banner_with_autoapply_no_campaign": null,
+       "discount_banner_with_autoapply": null,
+       "duration_banner_no_campaign": null,
+       "duration_banner": null,
+       "discount_note_china": null,
+       "discount_note_row": null,
+       "duration_note_china": null,
+       "duration_note_row": null,
+       "ind_benefit_1": "<b>Payments via UPI available</b>",
+       "tax_statement": "Taxes applicable at checkout",
+       "note_china": "<b>Note: </b> Have a discount code? Enter it on the next page at checkout.",
+       "editage_card_info_plan": "Pay with Editage card and utilise your balance",
+       "editage_card_info_select_plan": "Pay with Editage card and utilise your balance. Available at checkout.",
+       "kor_benefit_1": "Local payment & invoicing",
+       "two_year_pack_name": "Paperpal Prime 2 Year",
+       "three_year_pack_name": "Paperpal Prime 3 Year",
+       "onetime_purchase_label": "End date",
+       "multi_Year_Benefit_1": "No auto-renewal",
+       "multi_Year_Benefit_2": "Get all future features at no extra cost",
+       "upgrade_two_year_plan_text": "2 year plan",
+       "upgrade_two_year_plan_description": "Switch to the 2 year plan and save up to <b>{{amount}}</b> compared to your current plan.",
+       "upgrade_two_year_billing_text": "Billed {{totalAmount}} every 2 year",
+       "upgrade_three_year_plan_text": "3 year plan",
+       "upgrade_three_year_plan_description": "More savings with a long-term plan. Switch to the 3 year plan and save up to <b>{{amount}}</b> compared to your current plan.",
+       "upgrade_three_year_billing_text": "Billed {{totalAmount}} every 3 year",
+       "membership_pause_requested_badge": "<span   style=\"height: 20px; background-color: #F5F8FF; color: #0054F1; border-radius: 4px; border: 1px solid #0054F1; font-size: 12px; font-weight: 700; padding: 0px 10px;\">MEMBERSHIP PAUSE REQUESTED </span>",
+       "discount_off_text": null,
+       "contact_us": null,
+       "expiring_on_label": "Expiring On",
+       "monthly_renewal_note": "Auto-renews monthly. Cancel anytime (no charge for the next billing cycle)",
+       "quarterly_renewal_note": "Auto-renews quarterly. Cancel anytime (no charge for the next billing cycle)",
+       "annual_renewal_note": "One-year subscription, no auto-renewal."
+      }
+     ],
+     "strapiComponent": [
+      {
+       "id": 2435,
+       "__component": "pricing.pricing-summary",
+       "title": null,
+       "titleMarkColor": null,
+       "subTitle": "Trusted by 5M+ researchers and students worldwide",
+       "monthlyTabText": "Monthly",
+       "quaterlyTabText": null,
+       "yearlyTabText": "Annual  <span style=\"font-size: 14px; font-weight: 500; color: #089738; line-height: 15px;\"> Save {{YEARLY_SAVING_PERCENTAGE}}% </span>",
+       "showDifferentialTag": null,
+       "partner": "IND",
+       "countryTaxStringMapper": null,
+       "pricingSummaryVariant": null,
+       "isTitleH1": true,
+       "sectionId": null,
+       "isBtnHiddenOnMobile": null,
+       "scrollMobileSubTitle": false,
+       "cardLayoutVariant": "slickCard",
+       "bannerText": null,
+       "productName": null,
+       "tabOrder": "reverse",
+       "toggleTabsTheme": "tabsSlick",
+       "toggleButtonSize": "small",
+       "yearlyDiscountText": null,
+       "toggleButtonAlignment": null,
+       "saleRibbonText": "SALE",
+       "discountedMonthlyDescription": "per month, billed annually",
+       "targetCountrySegment": null,
+       "markStartColor": null,
+       "markEndColor": null,
+       "button": null,
+       "pricingCard": [
+        {
+         "id": 7040,
+         "cardVariant": "free",
+         "href": null,
+         "trackingName": null,
+         "subTag": " / mo",
+         "annualPlanDescription": "No credit card required",
+         "quarterlyPlanDescription": null,
+         "monthlyPlanDescription": "No credit card required",
+         "cardTitle": "<span style=\"color: #051E57; font-size: 18px; font-style: normal; font-weight: 700; line-height: 40px;\">Free</span>",
+         "cardIcon": "https://cdn.paperpal.com/assets/images/icons/paperpal-grey-icon.svg",
+         "badgeText": null,
+         "teamsContactUsText": null,
+         "teamsContactHref": null,
+         "monthlyTabText": null,
+         "quarterlyTabText": null,
+         "yearlyTabText": null,
+         "savingAmount": null,
+         "subDescription": null,
+         "savingAmountText": null,
+         "compactCardBg": null,
+         "showPrice": null,
+         "stickyBadge": null,
+         "cardSubTitle": "<p class=\"c-bDNkfX c-bDNkfX-fZAZlL-size-small\"><span style=\"display:block\">Try every tool, get to know Paperpal</span><span style=\"display:block; line-height:24px; color:#ffffff\">&nbsp;</span></p>",
+         "annualBadgeText": null,
+         "monthlyBadgeText": null,
+         "quarterlyBadgeText": null,
+         "button": {
+          "id": 78482,
+          "text": "Current plan",
+          "href": null,
+          "color": "secondary",
+          "variant": "light",
+          "size": null,
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         },
+         "priceCount": null,
+         "featureList": [
+          {
+           "id": 41432,
+           "title": "Checks",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47932,
+             "title": "200 edits / mo Grammar"
+            },
+            {
+             "id": 47934,
+             "title": "Lite Report Plagiarism"
+            },
+            {
+             "id": 47935,
+             "title": "Preview AI detection"
+            },
+            {
+             "id": 47937,
+             "title": "Lite Report Journal Desk Checks<br><span style=\"color:white;height:24px;background:white;\">&nbsp;</span><br><span style=\"color:white;height:24px;background:white;\">&nbsp;</span>"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41435,
+           "title": "Agents<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47936,
+             "title": "Limited Usage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41433,
+           "title": "Writing & Polishing",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47939,
+             "title": "5 / day Paraphrase, Trim, Translate, AI Review + more"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41438,
+           "title": "Research & Library<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47938,
+             "title": "5 / day Research Q&A + Citation lookup"
+            },
+            {
+             "id": 47940,
+             "title": "5 files / mo Chat with papers"
+            },
+            {
+             "id": 47942,
+             "title": "300 MB Library storage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41434,
+           "title": "Illustrate <mark>Beta</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47941,
+             "title": "Limited AI-assisted  figure generation"
+            },
+            {
+             "id": 47943,
+             "title": "PNG download"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          }
+         ]
+        },
+        {
+         "id": 7039,
+         "cardVariant": "prime",
+         "href": null,
+         "trackingName": null,
+         "subTag": " / mo",
+         "annualPlanDescription": "{{PRICE}} Billed annually",
+         "quarterlyPlanDescription": null,
+         "monthlyPlanDescription": "{{PRICE}} Billed monthly",
+         "cardTitle": "<span style=\"color: #051E57; font-size: 18px; font-style: normal; font-weight: 700; line-height: 40px;\">Prime</span>",
+         "cardIcon": "https://cdn.paperpal.com/assets/images/icons/prime.svg",
+         "badgeText": "<span style=\"display: flex;align-items: center;background-color: #1C4DC0;border-radius: 4px; padding: 2px 8px;color: white; font-size: 10px;line-height: 13.5px; font-weight: 500; letter-spacing: 0.45px; text-transform: uppercase;\">Best value</span>",
+         "teamsContactUsText": null,
+         "teamsContactHref": null,
+         "monthlyTabText": null,
+         "quarterlyTabText": null,
+         "yearlyTabText": null,
+         "savingAmount": null,
+         "subDescription": "{{countryTaxStringMapper}}",
+         "savingAmountText": null,
+         "compactCardBg": null,
+         "showPrice": null,
+         "stickyBadge": null,
+         "cardSubTitle": "For academic writing and coursework all year round",
+         "annualBadgeText": null,
+         "monthlyBadgeText": null,
+         "quarterlyBadgeText": null,
+         "button": {
+          "id": 78483,
+          "text": "Choose Prime",
+          "href": "{{redirect_to_checkout}}",
+          "color": "primary",
+          "variant": "solid",
+          "size": "medium",
+          "trackingName": "Continue to payment",
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         },
+         "priceCount": null,
+         "featureList": [
+          {
+           "id": 41437,
+           "title": "Checks",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47944,
+             "title": "<b>20k edits / mo</b> Grammar + Consistency"
+            },
+            {
+             "id": 47947,
+             "title": "<b>10k words / mo</b> Plagiarism"
+            },
+            {
+             "id": 47945,
+             "title": "<b>25k words / mo</b> AI Detection"
+            },
+            {
+             "id": 47946,
+             "title": "<b>Lite report</b> Journal Desk Checks "
+            },
+            {
+             "id": 47949,
+             "title": "<b>10k words / mo</b> Reference Check<br><span style=“color:white;height:24px;background:white;“>&nbsp;</span>"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41436,
+           "title": "Agents<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47948,
+             "title": "<b>10X</b> more usage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41441,
+           "title": "Writing & Polishing",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47951,
+             "title": "<b>500 / mo</b> Paraphrase, Trim, Translate, AI Review + more"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41439,
+           "title": "Research & Library<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47952,
+             "title": "<b>500 / mo</b> Q&A + Citation lookup"
+            },
+            {
+             "id": 47950,
+             "title": "<b>150 files / mo</b> Chat with papers"
+            },
+            {
+             "id": 47953,
+             "title": "<b>2 GB</b> Library storage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41442,
+           "title": "Illustrate <mark>Beta</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47954,
+             "title": "<b>Full</b> AI-assisted figure generation"
+            },
+            {
+             "id": 47957,
+             "title": "<b>High-res</b> SVG exports"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          }
+         ]
+        },
+        {
+         "id": 7032,
+         "cardVariant": "pro",
+         "href": null,
+         "trackingName": null,
+         "subTag": " / mo",
+         "annualPlanDescription": "{{PRICE}} Billed annually",
+         "quarterlyPlanDescription": null,
+         "monthlyPlanDescription": "{{PRICE}} Billed monthly",
+         "cardTitle": "<span style=\"color: #051E57; font-size: 18px; font-style: normal; font-weight: 700; line-height: 40px;\">Pro</span>",
+         "cardIcon": "https://cdn.paperpal.com/assets/images/pro_icon.webp",
+         "badgeText": null,
+         "teamsContactUsText": null,
+         "teamsContactHref": null,
+         "monthlyTabText": null,
+         "quarterlyTabText": null,
+         "yearlyTabText": null,
+         "savingAmount": null,
+         "subDescription": "{{countryTaxStringMapper}}",
+         "savingAmountText": null,
+         "compactCardBg": null,
+         "showPrice": null,
+         "stickyBadge": null,
+         "cardSubTitle": "For high-stakes work - papers, theses, clinical documents",
+         "annualBadgeText": null,
+         "monthlyBadgeText": null,
+         "quarterlyBadgeText": null,
+         "button": {
+          "id": 78484,
+          "text": "Choose Pro",
+          "href": "{{redirect_to_checkout}}",
+          "color": "secondaryBlue",
+          "variant": "solid",
+          "size": "medium",
+          "trackingName": "Continue to payment",
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         },
+         "priceCount": null,
+         "featureList": [
+          {
+           "id": 41407,
+           "title": "Checks",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47853,
+             "title": "<b>Unlimited</b> edits Grammar + Consistency"
+            },
+            {
+             "id": 47854,
+             "title": "<b>30k words / mo</b> Plagiarism"
+            },
+            {
+             "id": 47855,
+             "title": "<b>Unlimited</b> AI Detection"
+            },
+            {
+             "id": 47856,
+             "title": "<b>Unlimited Full report </b>Journal Desk Checks"
+            },
+            {
+             "id": 47857,
+             "title": "<b>30k words / mo</b> AI Peer Review<mark>NEW</mark>"
+            },
+            {
+             "id": 47858,
+             "title": "<b>30k words / mo</b> Reference Check"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41403,
+           "title": "Agents<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47860,
+             "title": "<b>Unlimited</b> Usage (Promotional Period)"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41406,
+           "title": "Writing & Polishing",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47859,
+             "title": "<b>Unlimited</b> Paraphrase, Trim, Translate, AI Review + more"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41405,
+           "title": "Research & Library<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47861,
+             "title": "<b>Unlimited</b> Research Q&A + Citation lookup"
+            },
+            {
+             "id": 47862,
+             "title": "<b>500 files / mo</b> Chat with papers"
+            },
+            {
+             "id": 47866,
+             "title": "<b>10 GB</b> Library storage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41408,
+           "title": "Illustrate <mark>Beta</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47865,
+             "title": "<b>Full</b> AI-assisted figure generation"
+            },
+            {
+             "id": 47863,
+             "title": "<b>High-res</b> SVG exports"
+            },
+            {
+             "id": 47864,
+             "title": "<b>Custom</b> expert-designed illustration"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          }
+         ]
+        }
+       ],
+       "benefit": [],
+       "offerBanner": null,
+       "iconTab": null
+      },
+      {
+       "id": 2434,
+       "__component": "pricing.pricing-summary",
+       "title": null,
+       "titleMarkColor": null,
+       "subTitle": "Trusted by 5M+ researchers and students worldwide",
+       "monthlyTabText": "Monthly",
+       "quaterlyTabText": null,
+       "yearlyTabText": "Annual  <span style=\"font-size: 14px; font-weight: 500; color: #089738; line-height: 15px;\"> Save {{YEARLY_SAVING_PERCENTAGE}}% </span>",
+       "showDifferentialTag": null,
+       "partner": "ENG",
+       "countryTaxStringMapper": null,
+       "pricingSummaryVariant": null,
+       "isTitleH1": true,
+       "sectionId": null,
+       "isBtnHiddenOnMobile": null,
+       "scrollMobileSubTitle": false,
+       "cardLayoutVariant": "slickCard",
+       "bannerText": null,
+       "productName": null,
+       "tabOrder": "reverse",
+       "toggleTabsTheme": "tabsSlick",
+       "toggleButtonSize": "small",
+       "yearlyDiscountText": null,
+       "toggleButtonAlignment": null,
+       "saleRibbonText": "SALE",
+       "discountedMonthlyDescription": "per month, billed annually",
+       "targetCountrySegment": null,
+       "markStartColor": null,
+       "markEndColor": null,
+       "button": null,
+       "pricingCard": [
+        {
+         "id": 7029,
+         "cardVariant": "free",
+         "href": null,
+         "trackingName": null,
+         "subTag": " / mo",
+         "annualPlanDescription": "No credit card required",
+         "quarterlyPlanDescription": null,
+         "monthlyPlanDescription": "No credit card required",
+         "cardTitle": "<span style=\"color: #051E57; font-size: 18px; font-style: normal; font-weight: 700; line-height: 40px;\">Free</span>",
+         "cardIcon": "https://cdn.paperpal.com/assets/images/icons/paperpal-grey-icon.svg",
+         "badgeText": null,
+         "teamsContactUsText": null,
+         "teamsContactHref": null,
+         "monthlyTabText": null,
+         "quarterlyTabText": null,
+         "yearlyTabText": null,
+         "savingAmount": null,
+         "subDescription": null,
+         "savingAmountText": null,
+         "compactCardBg": null,
+         "showPrice": null,
+         "stickyBadge": null,
+         "cardSubTitle": "<p class=\"c-bDNkfX c-bDNkfX-fZAZlL-size-small\"><span style=\"display:block\">Try every tool, get to know Paperpal</span><span style=\"display:block; line-height:24px; color:#ffffff\">&nbsp;</span></p>",
+         "annualBadgeText": null,
+         "monthlyBadgeText": null,
+         "quarterlyBadgeText": null,
+         "button": {
+          "id": 78485,
+          "text": "Current plan",
+          "href": null,
+          "color": "secondary",
+          "variant": "light",
+          "size": null,
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         },
+         "priceCount": null,
+         "featureList": [
+          {
+           "id": 41394,
+           "title": "Checks",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47830,
+             "title": "200 edits / mo Grammar"
+            },
+            {
+             "id": 47832,
+             "title": "Lite Report Plagiarism"
+            },
+            {
+             "id": 47831,
+             "title": "Preview AI detection"
+            },
+            {
+             "id": 47833,
+             "title": "Lite Report Journal Desk Checks<br><span style=\"color:white;height:24px;background:white;\">&nbsp;</span>"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41395,
+           "title": "Agents<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47836,
+             "title": "Limited Usage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41397,
+           "title": "Writing & Polishing",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47834,
+             "title": "5 / day Paraphrase, Trim, Translate, AI Review + more"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41396,
+           "title": "Research & Library<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47835,
+             "title": "5 / day Research Q&A + Citation lookup"
+            },
+            {
+             "id": 47838,
+             "title": "5 files / mo Chat with papers"
+            },
+            {
+             "id": 47837,
+             "title": "300 MB Library storage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41399,
+           "title": "Illustrate <mark>Beta</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47841,
+             "title": "Limited AI-assisted  figure generation"
+            },
+            {
+             "id": 47840,
+             "title": "PNG download"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          }
+         ]
+        },
+        {
+         "id": 7036,
+         "cardVariant": "prime",
+         "href": null,
+         "trackingName": null,
+         "subTag": " / mo",
+         "annualPlanDescription": "{{PRICE}} Billed annually",
+         "quarterlyPlanDescription": null,
+         "monthlyPlanDescription": "{{PRICE}} Billed monthly",
+         "cardTitle": "<span style=\"color: #051E57; font-size: 18px; font-style: normal; font-weight: 700; line-height: 40px;\">Prime</span>",
+         "cardIcon": "https://cdn.paperpal.com/assets/images/icons/prime.svg",
+         "badgeText": null,
+         "teamsContactUsText": null,
+         "teamsContactHref": null,
+         "monthlyTabText": null,
+         "quarterlyTabText": null,
+         "yearlyTabText": null,
+         "savingAmount": null,
+         "subDescription": null,
+         "savingAmountText": null,
+         "compactCardBg": null,
+         "showPrice": null,
+         "stickyBadge": null,
+         "cardSubTitle": "For academic writing and coursework all year round",
+         "annualBadgeText": null,
+         "monthlyBadgeText": null,
+         "quarterlyBadgeText": null,
+         "button": {
+          "id": 78489,
+          "text": "Choose Prime",
+          "href": "{{redirect_to_checkout}}",
+          "color": "secondaryBlue",
+          "variant": "solid",
+          "size": "medium",
+          "trackingName": "Continue to payment",
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         },
+         "priceCount": null,
+         "featureList": [
+          {
+           "id": 41421,
+           "title": "Checks",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47892,
+             "title": "<b>20k edits / mo</b> Grammar + Consistency"
+            },
+            {
+             "id": 47893,
+             "title": "<b>10k words / mo</b> Plagiarism"
+            },
+            {
+             "id": 47894,
+             "title": "<b>25k words / mo</b> AI Detection"
+            },
+            {
+             "id": 47895,
+             "title": "<b>Lite report</b> Journal Desk Checks "
+            },
+            {
+             "id": 47896,
+             "title": "<b>10k words / mo</b> Reference Check<br><span style=\"color:white;height:24px;background:white;\">&nbsp;</span>"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41420,
+           "title": "Agents<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47902,
+             "title": "<b>10X</b> more usage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41419,
+           "title": "Writing & Polishing",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47899,
+             "title": "<b>500 / mo</b> Paraphrase, Trim, Translate, AI Review + more"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41422,
+           "title": "Research & Library<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47898,
+             "title": "<b>500 / mo</b> Q&A + Citation lookup"
+            },
+            {
+             "id": 47901,
+             "title": "<b>150 files / mo</b> Chat with papers"
+            },
+            {
+             "id": 47897,
+             "title": "<b>2 GB</b> Library storage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41424,
+           "title": "Illustrate <mark>Beta</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47900,
+             "title": "<b>Full</b> AI-assisted figure generation"
+            },
+            {
+             "id": 47904,
+             "title": "<b>High-res</b> SVG exports"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          }
+         ]
+        },
+        {
+         "id": 7031,
+         "cardVariant": "pro",
+         "href": null,
+         "trackingName": null,
+         "subTag": " / mo",
+         "annualPlanDescription": "{{PRICE}} Billed annually",
+         "quarterlyPlanDescription": null,
+         "monthlyPlanDescription": "{{PRICE}} Billed monthly",
+         "cardTitle": "<span style=\"color: #051E57; font-size: 18px; font-style: normal; font-weight: 700; line-height: 40px;\">Pro</span>",
+         "cardIcon": "https://cdn.paperpal.com/assets/images/pro_icon.webp",
+         "badgeText": null,
+         "teamsContactUsText": null,
+         "teamsContactHref": null,
+         "monthlyTabText": null,
+         "quarterlyTabText": null,
+         "yearlyTabText": null,
+         "savingAmount": null,
+         "subDescription": null,
+         "savingAmountText": null,
+         "compactCardBg": null,
+         "showPrice": null,
+         "stickyBadge": null,
+         "cardSubTitle": "For high-stakes work - papers, theses, clinical documents",
+         "annualBadgeText": null,
+         "monthlyBadgeText": null,
+         "quarterlyBadgeText": null,
+         "button": {
+          "id": 78486,
+          "text": "Choose Pro",
+          "href": "{{redirect_to_checkout}}",
+          "color": "primary",
+          "variant": "solid",
+          "size": "medium",
+          "trackingName": "Continue to payment",
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         },
+         "priceCount": null,
+         "featureList": [
+          {
+           "id": 41413,
+           "title": "Checks",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47867,
+             "title": "<b>Unlimited</b> edits Grammar + Consistency"
+            },
+            {
+             "id": 47869,
+             "title": "<b>30k words / mo</b> Plagiarism"
+            },
+            {
+             "id": 47868,
+             "title": "<b>Unlimited</b> AI Detection"
+            },
+            {
+             "id": 47870,
+             "title": "<b>Unlimited Full report </b>Journal Desk Checks "
+            },
+            {
+             "id": 47871,
+             "title": "<b>30k words / mo</b> AI Peer Review<mark>NEW</mark>"
+            },
+            {
+             "id": 47875,
+             "title": "<b>30k words / mo</b> Reference Check"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41411,
+           "title": "Agents<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47874,
+             "title": "<b>Unlimited</b> Usage (Promotional Period)"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41410,
+           "title": "Writing & Polishing",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47872,
+             "title": "<b>Unlimited</b> Paraphrase, Trim, Translate, AI Review + more"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41409,
+           "title": "Research & Library<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47873,
+             "title": "<b>Unlimited</b> Research Q&A + Citation lookup"
+            },
+            {
+             "id": 47876,
+             "title": "<b>500 files / mo</b> Chat with papers"
+            },
+            {
+             "id": 47877,
+             "title": "<b>10 GB</b> Library storage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41414,
+           "title": "Illustrate <mark>Beta</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47879,
+             "title": "<b>Full</b> AI-assisted figure generation"
+            },
+            {
+             "id": 47878,
+             "title": "<b>High-res</b> SVG exports"
+            },
+            {
+             "id": 47880,
+             "title": "<b>Custom</b> expert-designed illustration"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          }
+         ]
+        }
+       ],
+       "benefit": [],
+       "offerBanner": null,
+       "iconTab": null
+      },
+      {
+       "id": 2436,
+       "__component": "pricing.pricing-summary",
+       "title": null,
+       "titleMarkColor": null,
+       "subTitle": "Trusted by 5M+ researchers and students worldwide",
+       "monthlyTabText": "Monthly",
+       "quaterlyTabText": null,
+       "yearlyTabText": "Annual  <span style=\"font-size: 14px; font-weight: 500; color: #089738; line-height: 15px;\"> Save {{YEARLY_SAVING_PERCENTAGE}}% </span>",
+       "showDifferentialTag": null,
+       "partner": "JPN",
+       "countryTaxStringMapper": null,
+       "pricingSummaryVariant": null,
+       "isTitleH1": true,
+       "sectionId": null,
+       "isBtnHiddenOnMobile": null,
+       "scrollMobileSubTitle": false,
+       "cardLayoutVariant": "slickCard",
+       "bannerText": null,
+       "productName": null,
+       "tabOrder": "reverse",
+       "toggleTabsTheme": "tabsSlick",
+       "toggleButtonSize": "small",
+       "yearlyDiscountText": null,
+       "toggleButtonAlignment": null,
+       "saleRibbonText": "SALE",
+       "discountedMonthlyDescription": "per month, billed annually",
+       "targetCountrySegment": null,
+       "markStartColor": null,
+       "markEndColor": null,
+       "button": null,
+       "pricingCard": [
+        {
+         "id": 7033,
+         "cardVariant": "free",
+         "href": null,
+         "trackingName": null,
+         "subTag": " / mo",
+         "annualPlanDescription": "No credit card required",
+         "quarterlyPlanDescription": null,
+         "monthlyPlanDescription": "No credit card required",
+         "cardTitle": "<span style=\"color: #051E57; font-size: 18px; font-style: normal; font-weight: 700; line-height: 40px;\">Free</span>",
+         "cardIcon": "https://cdn.paperpal.com/assets/images/icons/paperpal-grey-icon.svg",
+         "badgeText": null,
+         "teamsContactUsText": null,
+         "teamsContactHref": null,
+         "monthlyTabText": null,
+         "quarterlyTabText": null,
+         "yearlyTabText": null,
+         "savingAmount": null,
+         "subDescription": null,
+         "savingAmountText": null,
+         "compactCardBg": null,
+         "showPrice": null,
+         "stickyBadge": null,
+         "cardSubTitle": "<p class=\"c-bDNkfX c-bDNkfX-fZAZlL-size-small\"><span style=\"display:block\">Try every tool, get to know Paperpal</span><span style=\"display:block; line-height:24px; color:#ffffff\">&nbsp;</span></p>",
+         "annualBadgeText": null,
+         "monthlyBadgeText": null,
+         "quarterlyBadgeText": null,
+         "button": {
+          "id": 78488,
+          "text": "Current plan",
+          "href": null,
+          "color": "secondary",
+          "variant": "light",
+          "size": null,
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         },
+         "priceCount": null,
+         "featureList": [
+          {
+           "id": 41412,
+           "title": "Checks",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47881,
+             "title": "200 edits / mo Grammar"
+            },
+            {
+             "id": 47884,
+             "title": "Lite Report Plagiarism"
+            },
+            {
+             "id": 47882,
+             "title": "Preview AI detection"
+            },
+            {
+             "id": 47883,
+             "title": "Lite Report Journal Desk Checks<br><span style=\"color:white;height:24px;background:white;\">&nbsp;</span><br><span style=\"color:white;height:24px;background:white;\">&nbsp;</span>"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41415,
+           "title": "Agents<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47885,
+             "title": "Limited Usage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41417,
+           "title": "Writing & Polishing",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47886,
+             "title": "5 / day Paraphrase, Trim, Translate, AI Review + more"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41416,
+           "title": "Research & Library<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47887,
+             "title": "5 / day Research Q&A + Citation lookup"
+            },
+            {
+             "id": 47890,
+             "title": "5 files / mo Chat with papers"
+            },
+            {
+             "id": 47889,
+             "title": "300 MB Library storage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41418,
+           "title": "Illustrate <mark>Beta</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47888,
+             "title": "Limited AI-assisted  figure generation"
+            },
+            {
+             "id": 47891,
+             "title": "PNG download"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          }
+         ]
+        },
+        {
+         "id": 7030,
+         "cardVariant": "prime",
+         "href": null,
+         "trackingName": null,
+         "subTag": " / mo",
+         "annualPlanDescription": "{{PRICE}} Billed annually",
+         "quarterlyPlanDescription": null,
+         "monthlyPlanDescription": "{{PRICE}} Billed monthly",
+         "cardTitle": "<span style=\"color: #051E57; font-size: 18px; font-style: normal; font-weight: 700; line-height: 40px;\">Prime</span>",
+         "cardIcon": "https://cdn.paperpal.com/assets/images/icons/prime.svg",
+         "badgeText": null,
+         "teamsContactUsText": null,
+         "teamsContactHref": null,
+         "monthlyTabText": null,
+         "quarterlyTabText": null,
+         "yearlyTabText": null,
+         "savingAmount": null,
+         "subDescription": null,
+         "savingAmountText": null,
+         "compactCardBg": null,
+         "showPrice": null,
+         "stickyBadge": null,
+         "cardSubTitle": "For academic writing and coursework all year round",
+         "annualBadgeText": null,
+         "monthlyBadgeText": null,
+         "quarterlyBadgeText": null,
+         "button": {
+          "id": 78487,
+          "text": "Choose Prime",
+          "href": "{{redirect_to_checkout}}",
+          "color": "secondaryBlue",
+          "variant": "solid",
+          "size": "medium",
+          "trackingName": "Continue to payment",
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         },
+         "priceCount": null,
+         "featureList": [
+          {
+           "id": 41400,
+           "title": "Checks",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47839,
+             "title": "<b>20k edits / mo</b> Grammar + Consistency"
+            },
+            {
+             "id": 47843,
+             "title": "<b>10k words / mo</b> Plagiarism"
+            },
+            {
+             "id": 47842,
+             "title": "<b>25k words / mo</b> AI Detection"
+            },
+            {
+             "id": 47844,
+             "title": "<b>Lite report</b> Journal Desk Checks "
+            },
+            {
+             "id": 47846,
+             "title": "<b>10k words / mo</b> Reference Check<br><span style=\"color:white;height:24px;background:white;\">&nbsp;</span>"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41398,
+           "title": "Agents<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47845,
+             "title": "<b>10X</b> more usage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41401,
+           "title": "Writing & Polishing",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47847,
+             "title": "<b>500 / mo</b> Paraphrase, Trim, Translate, AI Review + more"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41402,
+           "title": "Research & Library<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47848,
+             "title": "<b>500 / mo</b> Q&A + Citation lookup"
+            },
+            {
+             "id": 47850,
+             "title": "<b>150 files / mo</b> Chat with papers"
+            },
+            {
+             "id": 47849,
+             "title": "<b>2 GB</b> Library storage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41404,
+           "title": "Illustrate <mark>Beta</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47851,
+             "title": "<b>Full</b> AI-assisted figure generation"
+            },
+            {
+             "id": 47852,
+             "title": "<b>High-res</b> SVG exports"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          }
+         ]
+        },
+        {
+         "id": 7038,
+         "cardVariant": "pro",
+         "href": null,
+         "trackingName": null,
+         "subTag": " / mo",
+         "annualPlanDescription": "{{PRICE}} Billed annually",
+         "quarterlyPlanDescription": null,
+         "monthlyPlanDescription": "{{PRICE}} Billed monthly",
+         "cardTitle": "<span style=\"color: #051E57; font-size: 18px; font-style: normal; font-weight: 700; line-height: 40px;\">Pro</span>",
+         "cardIcon": "https://cdn.paperpal.com/assets/images/pro_icon.webp",
+         "badgeText": null,
+         "teamsContactUsText": null,
+         "teamsContactHref": null,
+         "monthlyTabText": null,
+         "quarterlyTabText": null,
+         "yearlyTabText": null,
+         "savingAmount": null,
+         "subDescription": null,
+         "savingAmountText": null,
+         "compactCardBg": null,
+         "showPrice": null,
+         "stickyBadge": null,
+         "cardSubTitle": "For high-stakes work - papers, theses, clinical documents",
+         "annualBadgeText": null,
+         "monthlyBadgeText": null,
+         "quarterlyBadgeText": null,
+         "button": {
+          "id": 78493,
+          "text": "Choose Pro",
+          "href": "{{redirect_to_checkout}}",
+          "color": "primary",
+          "variant": "solid",
+          "size": "medium",
+          "trackingName": "Continue to payment",
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         },
+         "priceCount": null,
+         "featureList": [
+          {
+           "id": 41443,
+           "title": "Checks",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47956,
+             "title": "<b>Unlimited</b> edits Grammar + Consistency"
+            },
+            {
+             "id": 47955,
+             "title": "<b>30k words / mo</b> Plagiarism"
+            },
+            {
+             "id": 47960,
+             "title": "<b>Unlimited</b> AI Detection"
+            },
+            {
+             "id": 47959,
+             "title": "<b>Unlimited Full report </b>Journal Desk Checks "
+            },
+            {
+             "id": 47962,
+             "title": "<b>30k words / mo</b> AI Peer Review<mark>NEW</mark>"
+            },
+            {
+             "id": 47958,
+             "title": "<b>30k words / mo</b> Reference Check"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41440,
+           "title": "Agents<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47961,
+             "title": "<b>Unlimited</b> Usage (Promotional Period)"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41446,
+           "title": "Writing & Polishing",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47964,
+             "title": "<b>Unlimited</b> Paraphrase, Trim, Translate, AI Review + more"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41444,
+           "title": "Research & Library<mark>NEW</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47966,
+             "title": "<b>Unlimited</b> Research Q&A + Citation lookup"
+            },
+            {
+             "id": 47963,
+             "title": "<b>500 files / mo</b> Chat with papers"
+            },
+            {
+             "id": 47967,
+             "title": "<b>10 GB</b> Library storage"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41445,
+           "title": "Illustrate <mark>Beta</mark>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47965,
+             "title": "<b>Full</b> AI-assisted figure generation"
+            },
+            {
+             "id": 47968,
+             "title": "<b>High-res</b> SVG exports"
+            },
+            {
+             "id": 47969,
+             "title": "<b>Custom</b> expert-designed illustration"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          }
+         ]
+        }
+       ],
+       "benefit": [],
+       "offerBanner": null,
+       "iconTab": null
+      },
+      {
+       "id": 2437,
+       "__component": "pricing.pricing-summary",
+       "title": null,
+       "titleMarkColor": null,
+       "subTitle": "Trusted by 5M+ researchers and students worldwide",
+       "monthlyTabText": null,
+       "quaterlyTabText": null,
+       "yearlyTabText": null,
+       "showDifferentialTag": false,
+       "partner": "CHN",
+       "countryTaxStringMapper": null,
+       "pricingSummaryVariant": null,
+       "isTitleH1": true,
+       "sectionId": null,
+       "isBtnHiddenOnMobile": null,
+       "scrollMobileSubTitle": true,
+       "cardLayoutVariant": null,
+       "bannerText": null,
+       "productName": null,
+       "tabOrder": null,
+       "toggleTabsTheme": null,
+       "toggleButtonSize": null,
+       "yearlyDiscountText": null,
+       "toggleButtonAlignment": null,
+       "saleRibbonText": "SALE",
+       "discountedMonthlyDescription": null,
+       "targetCountrySegment": null,
+       "markStartColor": null,
+       "markEndColor": null,
+       "button": {
+        "id": 78507,
+        "text": null,
+        "href": null,
+        "color": null,
+        "variant": null,
+        "size": null,
+        "trackingName": null,
+        "dataId": null,
+        "target": null,
+        "icon": null,
+        "modal": {
+         "data": null
+        }
+       },
+       "pricingCard": [
+        {
+         "id": 7037,
+         "cardVariant": "free",
+         "href": null,
+         "trackingName": null,
+         "subTag": null,
+         "annualPlanDescription": null,
+         "quarterlyPlanDescription": null,
+         "monthlyPlanDescription": null,
+         "cardTitle": "<span style=\"color: #051E57; font-size: 18px; font-style: normal; font-weight: 700; line-height: 40px;\">Free</span>",
+         "cardIcon": "https://cdn.paperpal.com/assets/images/icons/paperpal-grey-icon.svg",
+         "badgeText": null,
+         "teamsContactUsText": null,
+         "teamsContactHref": null,
+         "monthlyTabText": null,
+         "quarterlyTabText": null,
+         "yearlyTabText": null,
+         "savingAmount": null,
+         "subDescription": null,
+         "savingAmountText": null,
+         "compactCardBg": null,
+         "showPrice": null,
+         "stickyBadge": null,
+         "cardSubTitle": null,
+         "annualBadgeText": null,
+         "monthlyBadgeText": null,
+         "quarterlyBadgeText": null,
+         "button": {
+          "id": 78490,
+          "text": "Current plan",
+          "href": null,
+          "color": "secondary",
+          "variant": "light",
+          "size": null,
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         },
+         "priceCount": null,
+         "featureList": [
+          {
+           "id": 41423,
+           "title": "Chat PDF with <span> NEW </span>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47905,
+             "title": "5 uploads / month"
+            },
+            {
+             "id": 47903,
+             "title": "100 pages / file"
+            },
+            {
+             "id": 47906,
+             "title": "1200 AI words / day"
+            },
+            {
+             "id": 47907,
+             "title": "Chat with max 5 PDFs"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41385,
+           "title": "200 suggestions / month of Language Editing <br><br>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41425,
+           "title": "5 uses / day of writing features",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47909,
+             "title": "Rewrite (Paraphrase, Trim + more)"
+            },
+            {
+             "id": 47908,
+             "title": "Predictive Writing"
+            },
+            {
+             "id": 47910,
+             "title": "Translate"
+            },
+            {
+             "id": 47911,
+             "title": "AI Review"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41386,
+           "title": "7,000 words / month of Plagiarism checks (Standard report)",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41387,
+           "title": "Free Journal submission  summary report",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41384,
+           "title": "5 AI scans / day. Up to 1,200 words per scan. <span> NEW </span>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [],
+           "modalData": {
+            "data": null
+           }
+          }
+         ]
+        },
+        {
+         "id": 7035,
+         "cardVariant": "corporate-essential",
+         "href": null,
+         "trackingName": null,
+         "subTag": null,
+         "annualPlanDescription": null,
+         "quarterlyPlanDescription": null,
+         "monthlyPlanDescription": null,
+         "cardTitle": "<span style=\"color: #051E57; font-size: 18px; font-style: normal; font-weight: 700; line-height: 40px;\">Essentials</span>",
+         "cardIcon": "https://cdn.paperpal.com/assets/images/icons/paperpal-grey-icon.svg",
+         "badgeText": null,
+         "teamsContactUsText": null,
+         "teamsContactHref": null,
+         "monthlyTabText": null,
+         "quarterlyTabText": null,
+         "yearlyTabText": null,
+         "savingAmount": null,
+         "subDescription": null,
+         "savingAmountText": null,
+         "compactCardBg": null,
+         "showPrice": null,
+         "stickyBadge": null,
+         "cardSubTitle": null,
+         "annualBadgeText": null,
+         "monthlyBadgeText": null,
+         "quarterlyBadgeText": null,
+         "button": {
+          "id": 78491,
+          "text": "Current plan",
+          "href": null,
+          "color": "secondary",
+          "variant": "light",
+          "size": null,
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         },
+         "priceCount": null,
+         "featureList": [
+          {
+           "id": 41388,
+           "title": "<b> Unlimited suggestions </b> for Language Editing + Consistency",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41428,
+           "title": "10 uses / day of writing features",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47912,
+             "title": "Rewrite (Paraphrase, Trim + more)"
+            },
+            {
+             "id": 47915,
+             "title": " Predictive Writing"
+            },
+            {
+             "id": 47913,
+             "title": " Translate"
+            },
+            {
+             "id": 47914,
+             "title": "AI Review "
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41426,
+           "title": "Chat PDF with <span> NEW </span>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47917,
+             "title": "5 uploads / month"
+            },
+            {
+             "id": 47916,
+             "title": "100 pages / file"
+            },
+            {
+             "id": 47918,
+             "title": "1200 AI words / day"
+            },
+            {
+             "id": 47919,
+             "title": "Chat with max 5 PDFs"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41389,
+           "title": "7,000 words / month of Plagiarism checks (Standard report)",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41391,
+           "title": "Free Journal submission  summary report",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41390,
+           "title": "5 AI scans / day. Up to 1,200 words per scan. <span> NEW </span>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [],
+           "modalData": {
+            "data": null
+           }
+          }
+         ]
+        },
+        {
+         "id": 7034,
+         "cardVariant": "prime",
+         "href": "/plans-upgrade",
+         "trackingName": null,
+         "subTag": "onwards",
+         "annualPlanDescription": null,
+         "quarterlyPlanDescription": null,
+         "monthlyPlanDescription": null,
+         "cardTitle": "<span style=\"color: #051E57; font-size: 18px; font-style: normal; font-weight: 700; line-height: 40px;\">Prime</span>",
+         "cardIcon": "https://cdn.paperpal.com/assets/images/icons/prime.svg",
+         "badgeText": "<span style=\"background-color: #E1EBFF;border-radius: 12px; padding: 5px 10px;display: inline-flex\"><img src=\"https://cdn.paperpal.com/assets/images/icons/bolt.svg\" alt=\"blot icon\" style=\"margin-right:4px\"/>6k new users joined in just 24 hrs!</span>",
+         "teamsContactUsText": null,
+         "teamsContactHref": null,
+         "monthlyTabText": null,
+         "quarterlyTabText": null,
+         "yearlyTabText": null,
+         "savingAmount": null,
+         "subDescription": null,
+         "savingAmountText": null,
+         "compactCardBg": null,
+         "showPrice": null,
+         "stickyBadge": null,
+         "cardSubTitle": null,
+         "annualBadgeText": null,
+         "monthlyBadgeText": null,
+         "quarterlyBadgeText": null,
+         "button": {
+          "id": 78492,
+          "text": "Unlock professional capabilities",
+          "href": "/plans-upgrade",
+          "color": "primary",
+          "variant": "solid",
+          "size": "medium",
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         },
+         "priceCount": null,
+         "featureList": [
+          {
+           "id": 41431,
+           "title": "Chat PDF with <span> NEW </span>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47920,
+             "title": "250 uploads / month"
+            },
+            {
+             "id": 47921,
+             "title": "5X more pages / file"
+            },
+            {
+             "id": 47925,
+             "title": "Unlimited AI words"
+            },
+            {
+             "id": 47923,
+             "title": "Chat with up to 10 PDFs"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41430,
+           "title": "Advanced Language Capability",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47924,
+             "title": "Unlimited language refinement + consistency enhancement"
+            },
+            {
+             "id": 47922,
+             "title": "More rigorous academic expression (stronger logic + precise terminology)"
+            },
+            {
+             "id": 47926,
+             "title": "Consistent formal academic style (journal-ready adaptation)"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41427,
+           "title": "Advanced Writing Capability",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47927,
+             "title": "Unlimited AI-assisted writing (ideal for long-form content)"
+            },
+            {
+             "id": 47928,
+             "title": "Advanced intelligent continuation (stronger cross-paragraph logic and contextual reasoning)"
+            },
+            {
+             "id": 47929,
+             "title": "Enhanced literature synthesis (more stable and coherent structured content generation)"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41429,
+           "title": "Advanced Plagiarism Check + Submission Capability",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [
+            {
+             "id": 47930,
+             "title": "10,000 words / month plagiarism check (detailed report + highlighted comparison)"
+            },
+            {
+             "id": 47931,
+             "title": "Unlimited submission readiness checks (aligned with major journal requirements)"
+            },
+            {
+             "id": 47933,
+             "title": "Automatic identification of citation-format and structural issues"
+            }
+           ],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41392,
+           "title": "<b> Unlimited </b> AI scans. Up to 10,000 words per scan <span> NEW </span>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [],
+           "modalData": {
+            "data": null
+           }
+          },
+          {
+           "id": 41393,
+           "title": "<b> 10,000 words / month </b> of Reference checks <span> NEW </span>",
+           "modalTrigger": null,
+           "isDivider": null,
+           "featureListIcon": null,
+           "subFeatureList": [],
+           "modalData": {
+            "data": null
+           }
+          }
+         ]
+        }
+       ],
+       "benefit": [],
+       "offerBanner": null,
+       "iconTab": null
+      },
+      {
+       "id": 533,
+       "__component": "platform-section.platform-section",
+       "title": "Paperpal Works Where You Read & Write",
+       "description": "No new tabs. No copy-pasting. Just seamless writing support, right where you are.",
+       "statisticsImage": null,
+       "statisticsImageAlt": null,
+       "statisticsContent": null,
+       "sectionBackground": "linear-gradient(161.815deg, rgb(193, 213, 254) 1.8745%, rgb(237, 243, 255) 31.346%, rgb(246, 246, 243) 56.139%, rgb(255, 224, 230) 91.116%, rgb(251, 223, 198) 99.176%)",
+       "logoStripFadeColors": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 50%, rgba(0, 0, 0, 0) 100%)",
+       "partner": null,
+       "markStartColor": null,
+       "markEndColor": null,
+       "buttons": [],
+       "logoStrip": {
+        "id": 2920,
+        "title": null,
+        "bgColor": null,
+        "textColor": null,
+        "logoStripTheme": "default",
+        "logoHeight": 60,
+        "logos": [
+         {
+          "id": 47292,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/adobe-pdf.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47291,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/chatgpt.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47293,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/claude.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47294,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/etsy.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47295,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/gemini.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47296,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/google-scholar.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47297,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/grok.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47298,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/ieee.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47302,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/medium.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47299,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/nature.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47301,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/notion.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47300,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/overleaf.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47303,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/pubmed.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47310,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/researchgate.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47308,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/springer-nature.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47305,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/substack.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47304,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/wikipedia.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47306,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/wiley.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47307,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/wolters-kluwer.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         },
+         {
+          "id": 47309,
+          "logoUrl": "https://cdn.paperpal.com/assets/images/logo/x.svg",
+          "href": null,
+          "altText": null,
+          "trackingName": null
+         }
+        ]
+       },
+       "iconList": {
+        "id": 498,
+        "bgColor": null,
+        "textColor": null,
+        "sectionSize": "none",
+        "alignCenterOnMobile": false,
+        "partner": null,
+        "sectionWidth": null,
+        "alignment": "center",
+        "direction": null,
+        "isDivder": true,
+        "dividerColor": "#CAD5E7",
+        "listPadding": 20,
+        "background": null,
+        "listTheme": null,
+        "listItem": [
+         {
+          "id": 1696,
+          "icon": "https://cdn.paperpal.com/assets/images/icons/icon-word.png",
+          "label": "<span style=\"font-size:16px;font-weight:500;display:inline-block;width: 100%;text-align: left;\">MS Word Add-in</span>",
+          "iconWidth": 42,
+          "iconAlt": "icon word",
+          "href": null,
+          "platformKey": null
+         },
+         {
+          "id": 1697,
+          "icon": "https://cdn.paperpal.com/assets/images/icons/icon-chrome.png",
+          "label": "<span style=\"font-size:16px;font-weight:500;display:inline-block;width: 100%;text-align: left;\">Chrome Extension</span><br> <span style=\"font-size:13px; font-weight:400;\">Supports Google Docs and Overleaf</span>",
+          "iconWidth": 40,
+          "iconAlt": "chrome",
+          "href": null,
+          "platformKey": null
+         },
+         {
+          "id": 1698,
+          "icon": "https://cdn.paperpal.com/assets/images/icons/icon-edge.png",
+          "label": "<span style=\"font-size:16px;font-weight:500;display:inline-block;width: 100%;text-align: left;\">Microsoft Edge</span><br> <span style=\"font-size:13px; font-weight:400;\">Supports Google Docs and Overleaf</span>",
+          "iconWidth": 40,
+          "iconAlt": "edge",
+          "href": null,
+          "platformKey": null
+         }
+        ]
+       }
+      },
+      {
+       "id": 999,
+       "__component": "pricing.institutional-plan",
+       "title": "Bring your Enterprise/Institution on board",
+       "description": "Simplify access management, collaborate through shared libraries, and unlock institution-wide pricing for your teams. Contact us to start your free trial.",
+       "iconUrl": "https://cdn.paperpal.com/assets/images/pricing/university-plan-image.webp",
+       "iconAltText": "education",
+       "isIndividualSection": false,
+       "cardTheme": "slickCard",
+       "sectionPadding": "xs",
+       "sectionWidth": 1030,
+       "partner": null,
+       "button": {
+        "id": 78480,
+        "text": "Get in Touch",
+        "href": "mailto:demo.user4@example.test",
+        "color": "secondary",
+        "variant": null,
+        "size": null,
+        "trackingName": null,
+        "dataId": null,
+        "target": null,
+        "icon": null,
+        "modal": {
+         "data": null
+        }
+       }
+      },
+      {
+       "id": 630,
+       "__component": "pricing.plan-section",
+       "tag": null,
+       "packIcon": null,
+       "packName": null,
+       "title": "Multi-year Saver Plan",
+       "description": "Save more in the long run with a one-time multi-year purchase.",
+       "partner": null,
+       "sectionId": null,
+       "cardTheme": "slickCard",
+       "bottomInfoText": null,
+       "sectionPadding": "xs",
+       "sectionWidth": 1030,
+       "packIconWidth": 74,
+       "targetCountrySegment": null,
+       "button": {
+        "id": 78506,
+        "text": "Continue to pay {{price}}",
+        "href": "#",
+        "color": null,
+        "variant": null,
+        "size": null,
+        "trackingName": null,
+        "dataId": null,
+        "target": null,
+        "icon": null,
+        "modal": {
+         "data": null
+        }
+       },
+       "packToggle": [
+        {
+         "id": 87,
+         "tierName": "prime",
+         "label": "Prime",
+         "iconName": "prime"
+        },
+        {
+         "id": 88,
+         "tierName": "pro",
+         "label": "Pro",
+         "iconName": "pro"
+        }
+       ],
+       "pricingButton": [
+        {
+         "id": 1347,
+         "packMachineName": null,
+         "planDuration": "2 year",
+         "savingLabel": "Save {{savingPercentage}}% ",
+         "tag": null,
+         "partialPaymentDescription": "{{PRICE}} <span>/mo</span>",
+         "fullPaymentDescription": "<span>Pay {{PRICE}} one time</span>",
+         "tierName": "prime"
+        },
+        {
+         "id": 1345,
+         "packMachineName": null,
+         "planDuration": "3 year",
+         "savingLabel": "Save {{savingPercentage}}% ",
+         "tag": null,
+         "partialPaymentDescription": "{{PRICE}} <span>/mo</span>",
+         "fullPaymentDescription": "<span>Pay {{PRICE}} one time</span>",
+         "tierName": "prime"
+        },
+        {
+         "id": 1346,
+         "packMachineName": null,
+         "planDuration": "2 year",
+         "savingLabel": "Save {{savingPercentage}}% ",
+         "tag": null,
+         "partialPaymentDescription": "{{PRICE}} <span>/mo</span>",
+         "fullPaymentDescription": "<span>Pay {{PRICE}} one time</span>",
+         "tierName": "pro"
+        },
+        {
+         "id": 1348,
+         "packMachineName": null,
+         "planDuration": "3 year",
+         "savingLabel": "Save {{savingPercentage}}% ",
+         "tag": null,
+         "partialPaymentDescription": "{{PRICE}} <span>/mo</span>",
+         "fullPaymentDescription": "<span>Pay {{PRICE}} one time</span>",
+         "tierName": "pro"
+        }
+       ],
+       "iconListItem": [
+        {
+         "id": 5183,
+         "iconName": "coins",
+         "title": "Get all future features at no extra cost",
+         "geoTitle": null
+        },
+        {
+         "id": 5182,
+         "iconName": "repeat",
+         "title": "No auto-renewal",
+         "geoTitle": null
+        },
+        {
+         "id": 5184,
+         "iconName": "moneyBillWave",
+         "title": "Utilize your academic funds",
+         "geoTitle": null
+        }
+       ]
+      },
+      {
+       "id": 3214,
+       "__component": "testimonial.testimonial-section",
+       "bgColor": "#f5f8ff",
+       "textColor": "dark",
+       "title": "Why every academic prefers Paperpal",
+       "titleAlignment": "center",
+       "titleMarkColor": null,
+       "showTrustpilotRating": null,
+       "trustpilotRatingNumber": null,
+       "cardBgColor": null,
+       "cardTextColor": "dark",
+       "showInCarousel": true,
+       "subText": null,
+       "sectionId": null,
+       "partner": null,
+       "markStartColor": null,
+       "markEndColor": null,
+       "button": null,
+       "testimonials": [
+        {
+         "id": 26673,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"I can't recommend Paperpal enough for teachers. My students can now <mark>refine writing and grammar without losing their unique style and I can give efficient feedback so they learn faster.</mark> Paperpal has saved time and elevated my classroom assignments.\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Dimitrios Gkaveras",
+         "authorDetails": "Professor, Leonteios Nea Smyrni, Greece",
+         "authorImage": null,
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26674,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">“My article was not that good. <mark>After putting it through Paperpal, now the article has been accepted for publication.</mark>\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Cristiane Titto",
+         "authorDetails": "Professor, Université Paris Cité, Sorbonne, Paris",
+         "authorImage": "https://cdn.paperpal.com/assets/images/testimonial/cristiane.webp",
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26675,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"Paperpal has revolutionized my writing! It takes my ideas and adds in its magic and makes it so much better. <mark>I can't consider working on my writing without the help of Paperpal.</mark>\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Jenny Dee",
+         "authorDetails": "Teacher, University of Technology, Sydney",
+         "authorImage": "https://cdn.paperpal.com/assets/images/testimonial/jenny-dee.webp",
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26676,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"I write about 5-8 emails per day for the US team. <mark>I love how Paperpal makes sentences sound personal, yet academic, unlike ChatGPT,</mark> which makes sentences very hard and formal.\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Cristina Martin",
+         "authorDetails": "Digital Analyst, e-commerce, Molson Coors, Romania",
+         "authorImage": "https://cdn.paperpal.com/assets/images/testimonial/cristina-martin.webp",
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26677,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"As a researcher and professor, <mark>I like Paperpal for its editing quality and comprehensive features for writing and submitting journal manuscripts.</mark> I recommend it to my undergraduate and graduate students.\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Ricardo Cobucci",
+         "authorDetails": "Professor, Potiguar University, Brazil",
+         "authorImage": "https://cdn.paperpal.com/assets/images/testimonial/ricardo.webp",
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26678,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"Paperpal has saved me from grammar mistakes and possible bad grades as a student. It <mark>doesn’t make mistakes like Grammarly and has always perfectly edited every essay.</mark> I highly recommend Paperpal, it has helped me immensely through high school and college.\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Talia Kim",
+         "authorDetails": "Student, USA",
+         "authorImage": null,
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26682,
+         "content": "\"<span style=\"font-size: 16px; line-height: 24px\">Ever since I’ve been using Paperpal I haven’t received one mark against my grammar. I went from getting B’s on my papers to A’s. <mark>Now instead of dreading writing papers, I look forward to it because of Paperpal.</mark>\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Angela Jones",
+         "authorDetails": "Student, Southern New Hampshire University, USA",
+         "authorImage": "https://cdn.paperpal.com/assets/images/testimonial/angela-jones.webp",
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26681,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"<mark>Paperpal doesn't just edit my writing; it boosts my confidence.</mark> With Paperpal, I feel assured that my arguments are well-structured, my language is clear and concise, and my paper meets the high standards of academic publishing.\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Darryl Sutphin",
+         "authorDetails": "Graduate Student, Georgia Institute of Technology, USA ",
+         "authorImage": "https://cdn.paperpal.com/assets/images/testimonial/darryl-sutphin.webp",
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26679,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"Paperpal has increased my productivity and made it easier to finalize ideas and projects. <mark>Paperpal also corrects my non-native English to sound professional and academic.</mark> I highly recommend it to everyone from students to experienced researchers.\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Ivan Šitum",
+         "authorDetails": "PhD Student, Univesity Hospital Center Zagreb, Croatia ",
+         "authorImage": "https://cdn.paperpal.com/assets/images/testimonial/ivan-situm.webp",
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26680,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"<mark>Paperpal helped me cut down several hours in finding, reading, and verifying research articles.</mark> This freed-up time is now better allocated to essential tasks like securing more work and contracts.\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "James Lembeck",
+         "authorDetails": "Senior Researcher, Colorado Therapeutic Enterprises, USA",
+         "authorImage": null,
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26683,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"<mark>With Paperpal, I can think and write confidently without any reservations </mark> knowing that it will articulate my ideas clearly. Paperpal is invaluable for researchers looking to enhance their writing skills and communicate more effectively.\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Soha Elzalabany",
+         "authorDetails": "Mid-career Researcher, American University in Cairo, Egypt ",
+         "authorImage": "https://cdn.paperpal.com/assets/images/testimonial/soha-elzalabany.webp",
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26684,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"As a researcher, proofreading with <mark>Paperpal's language suggestions comes in handy in ensuring timely delivery of manuscripts</mark> and stress-free collaboration with international partners.\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Wilson Gbedema",
+         "authorDetails": "PhD Student, Knust, Ghana",
+         "authorImage": "https://cdn.paperpal.com/assets/images/testimonial/wilson-gbedema.webp",
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26685,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"I have tried a lot of AIs and by far Paperpal has given me what I prefer— high-quality academic writing. It <mark>makes fact-checking easy and offers the right writing and editing support</mark> needed in the academic domain.\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": " Jaclyn Azuela",
+         "authorDetails": "Professor, University of the Immaculate Conception, Philippines",
+         "authorImage": "https://cdn.paperpal.com/assets/images/testimonial/jaclyn-azuela.webp",
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26686,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"I was amazed at how Paperpal helped me develop a new research proposal. <mark>The Research and Cite features dramatically reduced the time spent on literature search</mark> and the detailed editing mode fine-tuned my draft for submission.\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Dr. Greg Carey",
+         "authorDetails": "Former Lecturer, Finders University, Australia",
+         "authorImage": "https://cdn.paperpal.com/assets/images/testimonial/greg-carey.webp",
+         "contentMarkEndColor": "#ffffff"
+        },
+        {
+         "id": 26687,
+         "content": "<span style=\"font-size: 16px; line-height: 24px\">\"I started using Paperpal for my final year project write up and literature review. It provides <mark>academic language changes that no other assistive technology I have used has been able to provide.</mark> I would recommend Paperpal to anyone writing essays or papers in an academic setting.\"</span>",
+         "contentMarkStartColor": "#ffffff",
+         "authorName": "Jessica Campbell",
+         "authorDetails": "Pharmacy Student, Queens University Belfast, United Kingdom",
+         "authorImage": null,
+         "contentMarkEndColor": "#ffffff"
+        }
+       ]
+      },
+      {
+       "id": 497,
+       "__component": "icon-list.icon-list",
+       "bgColor": null,
+       "textColor": "dark",
+       "sectionSize": "xs",
+       "alignCenterOnMobile": true,
+       "partner": null,
+       "sectionWidth": null,
+       "alignment": "center",
+       "direction": null,
+       "isDivder": true,
+       "dividerColor": "#5E96EF",
+       "listPadding": 20,
+       "background": "linear-gradient(90deg, #FEE1E7 0%, #C8DAFF 100%)",
+       "listTheme": null,
+       "listItem": [
+        {
+         "id": 1695,
+         "icon": "https://cdn.paperpal.com/assets/images/icons/graduation-cap-brown.svg",
+         "label": "<span style=\"color: #051E57; font-size: 18px; font-weight: 500\">Used by 5M+ Academics worldwide</span>",
+         "iconWidth": 16,
+         "iconAlt": "Academics",
+         "href": null,
+         "platformKey": null
+        },
+        {
+         "id": 1693,
+         "icon": "https://cdn.paperpal.com/assets/images/icons/shield-check.svg",
+         "label": "<span style=\"color: #051E57; font-size: 18px; font-weight: 500\">Perfected 10B+ words of academic text</span>",
+         "iconWidth": 18,
+         "iconAlt": "academic",
+         "href": null,
+         "platformKey": null
+        },
+        {
+         "id": 1694,
+         "icon": "https://cdn.paperpal.com/assets/images/icons/icon-star.svg",
+         "label": "<span style=\"color: #051E57; font-size: 18px; font-weight: 500\">Rated Excellent on Trustpilot</span>",
+         "iconWidth": 16,
+         "iconAlt": null,
+         "href": null,
+         "platformKey": null
+        }
+       ]
+      },
+      {
+       "id": 1271,
+       "__component": "pricing.table-section",
+       "bgColor": null,
+       "textColor": null,
+       "tableTag": null,
+       "tableTagTextColor": null,
+       "tableTagBgColor": null,
+       "featureHeading": "Plans",
+       "partner": "ENG",
+       "sectionId": null,
+       "title": "Compare plans, feature by feature",
+       "subTitle": null,
+       "monthlyTabText": "Monthly",
+       "quaterlyTabText": null,
+       "yearlyTabText": "Annual",
+       "tableTheme": "slickTable",
+       "sectionPadding": "sm",
+       "sectionBg": "#F4F6FB",
+       "sectionWidth": 1140,
+       "bottomInfo": null,
+       "toggleButtonSize": "tiny",
+       "yearlyDiscountText": "SAVE {{YEARLY_SAVING_PERCENTAGE}}%",
+       "targetCountrySegment": null,
+       "billingAnnuallyText": null,
+       "content": [
+        {
+         "id": 10001,
+         "iconName": null,
+         "title": "Checks",
+         "description": null,
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": null,
+         "primePlanDetail": null,
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": "Unlimited",
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21520,
+           "iconName": null,
+           "title": "Grammar & language suggestions",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "200 edits / mo",
+           "primePlanDetail": "20k edits / mo",
+           "toolTipContent": "Get real-time, subject-specific suggestions to polish your text",
+           "corporateEssentialPlanIcon": "faCheckSolid",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/language-checks.webp",
+           "toolTipImageAlt": "Grammar & language suggestions",
+           "proPlanIcon": null,
+           "proPlanDetail": "Unlimited"
+          },
+          {
+           "id": 21522,
+           "iconName": null,
+           "title": "Consistency Checks",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "-",
+           "primePlanDetail": "Unlimited",
+           "toolTipContent": "Remove inconsistencies from your document",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/consistency.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "Unlimited"
+          },
+          {
+           "id": 21523,
+           "iconName": null,
+           "title": "Plagiarism Check",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "Lite Report",
+           "primePlanDetail": "10k words / mo",
+           "toolTipContent": "Similarity score, colour-coded results and side-by-side comparisons to sources",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/plagiarism.webp",
+           "toolTipImageAlt": "Plagiarism Check",
+           "proPlanIcon": null,
+           "proPlanDetail": "30k words / mo"
+          },
+          {
+           "id": 21521,
+           "iconName": null,
+           "title": "AI Detection",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "Limited Preview",
+           "primePlanDetail": "25k words / mo",
+           "toolTipContent": "AI markers with colour-coded results and section-level view",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/ai-detector.webp",
+           "toolTipImageAlt": "AI Detection",
+           "proPlanIcon": null,
+           "proPlanDetail": "Unlimited"
+          },
+          {
+           "id": 21526,
+           "iconName": null,
+           "title": "Journal fit",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "Lite Report",
+           "primePlanDetail": "Lite Report",
+           "toolTipContent": "Avoid language & technical oversights to meet journal submission standards",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/technical-checks.webp",
+           "toolTipImageAlt": "Journal fit",
+           "proPlanIcon": null,
+           "proPlanDetail": "Unlimited + Full Report"
+          },
+          {
+           "id": 21525,
+           "iconName": null,
+           "title": "Reference Check",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "-",
+           "primePlanDetail": "10k words / mo",
+           "toolTipContent": "Verify reference accuracy, credibility, and relevance before submission.",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/reference-checker/reference-checker-tooltip.webp",
+           "toolTipImageAlt": "Reference Check",
+           "proPlanIcon": null,
+           "proPlanDetail": "30k words / mo"
+          }
+         ]
+        },
+        {
+         "id": 9999,
+         "iconName": null,
+         "title": "Agents<mark>New<mark>",
+         "description": null,
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": null,
+         "primePlanDetail": null,
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": null,
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21524,
+           "iconName": null,
+           "title": "Research & Writing Agents",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "Limited",
+           "primePlanDetail": "10X more usage",
+           "toolTipContent": "Chat with academic agents to Brainstorm, write, refine, query documents, and search with citations",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/pricing/ai-chat-tooltip.png",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "Unlimited usage <br>(promotional period)"
+          }
+         ]
+        },
+        {
+         "id": 10000,
+         "iconName": null,
+         "title": "Write & Polish",
+         "description": null,
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": null,
+         "primePlanDetail": null,
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": null,
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21527,
+           "iconName": null,
+           "title": "Paraphrase, Trim, Translate,<br/>AI Review + more",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "5 uses / day",
+           "primePlanDetail": "500 / mo",
+           "toolTipContent": "Use Paraphrase, Trim, Academic Tone, or Synonyms",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/rewrite.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "Unlimited"
+          },
+          {
+           "id": 21528,
+           "iconName": null,
+           "title": "Version history",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-gray.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "primePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />"
+          },
+          {
+           "id": 21529,
+           "iconName": null,
+           "title": "Export document",
+           "description": "docx and pdf",
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-gray.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "primePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />"
+          },
+          {
+           "id": 21530,
+           "iconName": null,
+           "title": "Share document",
+           "description": "up to 5 collaborators",
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-gray.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "primePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />"
+          }
+         ]
+        },
+        {
+         "id": 10004,
+         "iconName": null,
+         "title": "Research, Read & Manage References",
+         "description": null,
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": null,
+         "primePlanDetail": null,
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": null,
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21531,
+           "iconName": null,
+           "title": "Ask questions, cite text",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "5 uses / day",
+           "primePlanDetail": "500 / mo",
+           "toolTipContent": "Get science-backed answers to your research questions",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/research.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "Unlimited"
+          },
+          {
+           "id": 21533,
+           "iconName": null,
+           "title": "Chat with papers",
+           "description": "Supports multiple pdfs",
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "5 files / mo",
+           "primePlanDetail": "150 files / mo",
+           "toolTipContent": "Ask questions, take notes, get detailed summaries, and extract key insights from your PDFs",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/unlimited-interactions-v2.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "500 files / mo"
+          },
+          {
+           "id": 21532,
+           "iconName": null,
+           "title": "Library Cloud Storage",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "300 MB",
+           "primePlanDetail": "2 GB",
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "10 GB"
+          },
+          {
+           "id": 21535,
+           "iconName": null,
+           "title": "Citation formatting",
+           "description": "APA, MLA + 10,000 styles",
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "Plain text",
+           "primePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "toolTipContent": "Cite across 10,000+ styles",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/cite.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />"
+          },
+          {
+           "id": 21537,
+           "iconName": null,
+           "title": "Automated bibliography",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "-",
+           "primePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />"
+          },
+          {
+           "id": 21538,
+           "iconName": null,
+           "title": "Web Importer",
+           "description": "Chrome & Edge",
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-gray.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "primePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />"
+          }
+         ]
+        },
+        {
+         "id": 10003,
+         "iconName": null,
+         "title": "Illustrate<mark>Beta</mark>",
+         "description": null,
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": null,
+         "primePlanDetail": null,
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": null,
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21536,
+           "iconName": null,
+           "title": "AI-assisted figure generation",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "Limited",
+           "primePlanDetail": "Full",
+           "toolTipContent": "Create scientifically accurate infographics, graphical abstracts, posters, and more with expert designed illustrations and editable SVG export.",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/pricing/aI-assisted-figure-generation.png",
+           "toolTipImageAlt": "AI-assisted figure generation",
+           "proPlanIcon": null,
+           "proPlanDetail": "Full"
+          },
+          {
+           "id": 21534,
+           "iconName": null,
+           "title": "High-resolution SVG exports",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "-",
+           "primePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />"
+          },
+          {
+           "id": 21539,
+           "iconName": null,
+           "title": "25,000+ expert designed illustrations",
+           "description": "With full copyright",
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "-",
+           "primePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />"
+          },
+          {
+           "id": 21540,
+           "iconName": null,
+           "title": "Custom expert - designed illustration",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "-",
+           "primePlanDetail": "-",
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "1 / mo"
+          }
+         ]
+        },
+        {
+         "id": 10002,
+         "iconName": null,
+         "title": "Other Benefits",
+         "description": null,
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": null,
+         "primePlanDetail": null,
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": null,
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21541,
+           "iconName": null,
+           "title": "Faster editing speed",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "-",
+           "primePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />"
+          },
+          {
+           "id": 21542,
+           "iconName": null,
+           "title": "Early access to new features",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "-",
+           "primePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />"
+          },
+          {
+           "id": 21543,
+           "iconName": null,
+           "title": "Weekly live AMA sessions",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "-",
+           "primePlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />",
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": "<img src=\"https://cdn.paperpal.com/assets/images/icons/tick-blue.svg\" alt=\"tick\" style=\"width:12px;height:19px;vertical-align:middle;\" />"
+          }
+         ]
+        }
+       ],
+       "planHeading": [
+        {
+         "id": 3627,
+         "planCard": "free",
+         "title": "Free",
+         "subTag": null,
+         "button": {
+          "id": 78494,
+          "text": "Current plan",
+          "href": null,
+          "color": "secondary",
+          "variant": "light",
+          "size": null,
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         }
+        },
+        {
+         "id": 3628,
+         "planCard": "corporate-essential",
+         "title": "Essentials",
+         "subTag": null,
+         "button": {
+          "id": 78495,
+          "text": "Current Plan",
+          "href": null,
+          "color": "secondary",
+          "variant": "light",
+          "size": null,
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         }
+        },
+        {
+         "id": 3630,
+         "planCard": "prime",
+         "title": "Prime",
+         "subTag": null,
+         "button": {
+          "id": 78496,
+          "text": "Continue to pay  {{PRICE}}",
+          "href": "{{redirect_to_checkout}}",
+          "color": "secondaryBlue",
+          "variant": "solid",
+          "size": "medium",
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         }
+        },
+        {
+         "id": 3633,
+         "planCard": "pro",
+         "title": "Pro",
+         "subTag": null,
+         "button": {
+          "id": 78497,
+          "text": "Continue to pay {{PRICE}}",
+          "href": "{{redirect_to_checkout}}",
+          "color": "primary",
+          "variant": "solid",
+          "size": "medium",
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": 1270,
+       "__component": "pricing.table-section",
+       "bgColor": null,
+       "textColor": null,
+       "tableTag": "<img src=\"https://cdn.paperpal.com/assets/images/academics-avatars.svg\" alt=\"user icon\" style=\"height: 22px;\"/> 14,500+ users are giving their writing a winning edge with Paperpal Prime",
+       "tableTagTextColor": null,
+       "tableTagBgColor": null,
+       "featureHeading": "Plans ",
+       "partner": "CHN",
+       "sectionId": null,
+       "title": "Compare plans, feature by feature",
+       "subTitle": null,
+       "monthlyTabText": null,
+       "quaterlyTabText": null,
+       "yearlyTabText": null,
+       "tableTheme": "slickTable",
+       "sectionPadding": "sm",
+       "sectionBg": "#F4F6FB",
+       "sectionWidth": 1080,
+       "bottomInfo": null,
+       "toggleButtonSize": "tiny",
+       "yearlyDiscountText": null,
+       "targetCountrySegment": null,
+       "billingAnnuallyText": null,
+       "content": [
+        {
+         "id": 10005,
+         "iconName": null,
+         "title": "<b>EDIT</b>",
+         "description": "Polish your text to make it error-free and consistent",
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": "200 uses / month",
+         "primePlanDetail": "Unlimited",
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": "Unlimited",
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21544,
+           "iconName": "feather",
+           "title": "Language suggestions ",
+           "description": null,
+           "freePlanIcon": "faCheckSolid",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": "Get real-time, subject-specific suggestions to polish your text\n",
+           "corporateEssentialPlanIcon": "faCheckSolid",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/language-checks.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21546,
+           "iconName": "feather",
+           "title": "Consistency check",
+           "description": null,
+           "freePlanIcon": "circleXmark",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": "Remove inconsistencies from your document",
+           "corporateEssentialPlanIcon": "faCheckSolid",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/consistency.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21549,
+           "iconName": "feather",
+           "title": "UK-US Spelling & Style ",
+           "description": null,
+           "freePlanIcon": "faCheckSolid",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": "Tailor your editing results for British or American English",
+           "corporateEssentialPlanIcon": "faCheckSolid",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/us-uk-spelling.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21548,
+           "iconName": "feather",
+           "title": "Editing modes",
+           "description": null,
+           "freePlanIcon": "faCheckSolid",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": "Choose between Essential, Extensive and Experimental editing modes",
+           "corporateEssentialPlanIcon": "faCheckSolid",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/editing-modes.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          }
+         ]
+        },
+        {
+         "id": 10011,
+         "iconName": null,
+         "title": "<b>WRITE</b>",
+         "description": "Generative AI assistance for your writing",
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": "5 uses / day",
+         "primePlanDetail": "Unlimited",
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": "10 uses / day",
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21547,
+           "iconName": "repeat",
+           "title": "Rewrite",
+           "description": null,
+           "freePlanIcon": "faCheckSolid",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": "Use Paraphrase, Trim, Academic Tone, or Synonyms",
+           "corporateEssentialPlanIcon": "faCheckSolid",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/rewrite.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21545,
+           "iconName": "sparkles",
+           "title": "Predictive Writing",
+           "description": null,
+           "freePlanIcon": "faCheckSolid",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": "Get context-relevant text suggestions to eliminate writer’s block",
+           "corporateEssentialPlanIcon": "faCheckSolid",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/predictive-writing.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21552,
+           "iconName": "globe",
+           "title": "Translate ",
+           "description": null,
+           "freePlanIcon": "faCheckSolid",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": "Context-sensitive translation across  30+ languages",
+           "corporateEssentialPlanIcon": "faCheckSolid",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/translate.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21550,
+           "iconName": "windowRestore",
+           "title": "Templates",
+           "description": "Generate Title, Abstract, Research Article Outlines, Topic Suggestions & More",
+           "freePlanIcon": "faCheckSolid",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": "Generate titles, abstracts, outlines, and more",
+           "corporateEssentialPlanIcon": "faCheckSolid",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/templates.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21551,
+           "iconName": "bolt",
+           "title": "AI Review",
+           "description": "Get instant feedback to strengthen your writing",
+           "freePlanIcon": "faCheckSolid",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": "Get instant, actionable feedback with a virtual coach",
+           "corporateEssentialPlanIcon": "faCheckSolid",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/ai-review.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          }
+         ]
+        },
+        {
+         "id": 10008,
+         "iconName": null,
+         "title": "Chat PDF <span> NEW </span>",
+         "description": null,
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": null,
+         "primePlanDetail": null,
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": null,
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21553,
+           "iconName": "messageSmile",
+           "title": "Chat with multiple PFDs",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "5 uploads / month, 100 pages / file",
+           "primePlanDetail": "250 uploads / month, 5x more pages / file",
+           "toolTipContent": "Ask questions, take notes, get detailed summaries, and extract key insights from your PDFs",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": "5 uploads / month, 100 pages / file",
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/unlimited-interactions-v2.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21554,
+           "iconName": "messageSmile",
+           "title": "Related Papers",
+           "description": null,
+           "freePlanIcon": "circleXmark",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": "Browse relevant literature and chat with available PDFs",
+           "corporateEssentialPlanIcon": "circleXmark",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/related-papers.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21556,
+           "iconName": "messageSmile",
+           "title": "Copy with citations",
+           "description": null,
+           "freePlanIcon": "circleXmark",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": "Copy text excerpts along with the citation of the source",
+           "corporateEssentialPlanIcon": "circleXmark",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/copy-with-citations.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          }
+         ]
+        },
+        {
+         "id": 10007,
+         "iconName": null,
+         "title": "<b>AI DETECTION</b>",
+         "description": null,
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": null,
+         "primePlanDetail": null,
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": null,
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21555,
+           "iconName": "search",
+           "title": "AI scans",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "5 scans / day. 1,200 words/scan",
+           "primePlanDetail": "Unlimited scans. 10,000 words/scan",
+           "toolTipContent": "AI markers with colour-coded results and section-level view",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/ai-detector.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          }
+         ]
+        },
+        {
+         "id": 10006,
+         "iconName": null,
+         "title": "<b>PLAGIARISM CHECK</b>",
+         "description": null,
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": null,
+         "primePlanDetail": null,
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": null,
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21558,
+           "iconName": "fileMagnifyingGlass",
+           "title": "Plagiarism report",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "7000 words / month (Standard Report)",
+           "primePlanDetail": "10,000 words / month (Detailed Report)",
+           "toolTipContent": "Similarity score, colour-coded results and side-by-side comparisons to sources",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": "7000 words / month (Standard Report)",
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/plagiarism.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          }
+         ]
+        },
+        {
+         "id": 10010,
+         "iconName": null,
+         "title": "<b>REFERENCES</b> <span> NEW </span>",
+         "description": null,
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": null,
+         "primePlanDetail": null,
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": null,
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21559,
+           "iconName": "fileCheck",
+           "title": "Reference checks",
+           "description": null,
+           "freePlanIcon": "circleXmark",
+           "primePlanIcon": null,
+           "freePlanDetail": null,
+           "primePlanDetail": "10,000 words / month",
+           "toolTipContent": "Verify reference accuracy, credibility, and relevance before submission.",
+           "corporateEssentialPlanIcon": "circleXmark",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/reference-checker/reference-checker-tooltip.webp",
+           "toolTipImageAlt": "reference-checker-tooltip",
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          }
+         ]
+        },
+        {
+         "id": 10009,
+         "iconName": null,
+         "title": "<b>JOURNAL SUBMISSION READINESS</b>",
+         "description": null,
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": null,
+         "primePlanDetail": null,
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": "\\",
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21557,
+           "iconName": "fileCheck",
+           "title": "Technical & Language Checks",
+           "description": null,
+           "freePlanIcon": null,
+           "primePlanIcon": null,
+           "freePlanDetail": "Summary Report",
+           "primePlanDetail": "Detailed Report + Edited File",
+           "toolTipContent": "Avoid language & technical oversights to meet journal submission standards",
+           "corporateEssentialPlanIcon": null,
+           "corporateEssentialPlanDetail": "Summary Report",
+           "toolTipImage": "https://cdn.paperpal.com/assets/images/technical-checks.webp",
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          }
+         ]
+        },
+        {
+         "id": 10012,
+         "iconName": null,
+         "title": "<b>OTHER BENEFITS AND FEATURES</b> ",
+         "description": null,
+         "freePlanIcon": null,
+         "primePlanIcon": null,
+         "freePlanDetail": null,
+         "primePlanDetail": null,
+         "toolTipContent": null,
+         "corporateEssentialPlanIcon": null,
+         "corporateEssentialPlanDetail": null,
+         "sectionId": null,
+         "subContent": [
+          {
+           "id": 21560,
+           "iconName": "shield",
+           "title": "No training on your data",
+           "description": null,
+           "freePlanIcon": "faCheckSolid",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": "faCheckSolid",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21561,
+           "iconName": "rabbitRunning",
+           "title": "Access to faster speed for suggestions",
+           "description": null,
+           "freePlanIcon": "circleXmark",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": "circleXmark",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21563,
+           "iconName": "stars",
+           "title": "Early access to new features",
+           "description": null,
+           "freePlanIcon": "circleXmark",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": "circleXmark",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21562,
+           "iconName": "CirclePlay",
+           "title": "Weekly live AMA sessions",
+           "description": null,
+           "freePlanIcon": "circleXmark",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": null,
+           "corporateEssentialPlanIcon": "circleXmark",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          },
+          {
+           "id": 21564,
+           "iconName": "UserCheck",
+           "title": "Free Editage Account",
+           "description": null,
+           "freePlanIcon": "faCheckSolid",
+           "primePlanIcon": "circleCheck",
+           "freePlanDetail": null,
+           "primePlanDetail": null,
+           "toolTipContent": "Access to free AI tools such as Journal Finder, Literature Finder & more.",
+           "corporateEssentialPlanIcon": "faCheckSolid",
+           "corporateEssentialPlanDetail": null,
+           "toolTipImage": null,
+           "toolTipImageAlt": null,
+           "proPlanIcon": null,
+           "proPlanDetail": null
+          }
+         ]
+        }
+       ],
+       "planHeading": [
+        {
+         "id": 3631,
+         "planCard": "free",
+         "title": "Free",
+         "subTag": null,
+         "button": {
+          "id": 78498,
+          "text": "Current plan",
+          "href": null,
+          "color": "secondary",
+          "variant": "light",
+          "size": null,
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         }
+        },
+        {
+         "id": 3632,
+         "planCard": "corporate-essential",
+         "title": "Essentials",
+         "subTag": null,
+         "button": {
+          "id": 78499,
+          "text": "Current Plan",
+          "href": null,
+          "color": "secondary",
+          "variant": "light",
+          "size": null,
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         }
+        },
+        {
+         "id": 3629,
+         "planCard": "prime",
+         "title": "Prime",
+         "subTag": "onwards",
+         "button": {
+          "id": 78500,
+          "text": "Get started",
+          "href": null,
+          "color": null,
+          "variant": null,
+          "size": null,
+          "trackingName": null,
+          "dataId": null,
+          "target": null,
+          "icon": null,
+          "modal": {
+           "data": null
+          }
+         }
+        }
+       ]
+      },
+      {
+       "id": 5251,
+       "__component": "faq.faq",
+       "title": "Frequently Asked Questions",
+       "titleMarkColor": null,
+       "bgColor": null,
+       "textColor": "dark",
+       "hoverBgColor": null,
+       "partner": "ENG",
+       "sectionId": null,
+       "textBelowButton": null,
+       "bottomImage": null,
+       "bottomImageAlt": null,
+       "bottomImageTitle": null,
+       "bottomImageWidth": null,
+       "closeAllByDefault": null,
+       "button": {
+        "id": 78503,
+        "text": null,
+        "href": null,
+        "color": null,
+        "variant": null,
+        "size": null,
+        "trackingName": null,
+        "dataId": null,
+        "target": null,
+        "icon": null,
+        "modal": {
+         "data": null
+        }
+       },
+       "content": [
+        {
+         "id": 50829,
+         "question": "Do you bill in local currencies? What are the available invoice types?",
+         "answer": "We offer billing in local currencies. We plan to support more currencies and invoicing options in future. Write to us at <a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a> with your requirements so that we can consider this down the road."
+        },
+        {
+         "id": 50830,
+         "question": "What are the payment methods available?",
+         "answer": "We support payments via debit, credit or prepaid card through Stripe’s Payment Platform."
+        },
+        {
+         "id": 50831,
+         "question": "Do you offer student discounts?",
+         "answer": "Yes, we offer discounts for students if you are signed up with your institution email address and recommend your institution purchase a Paperpal license. You can cc us on your recommendation email or forward the email to <a href=\"mailto:demo.user4@example.test\">demo.user4@example.test</a>."
+        },
+        {
+         "id": 50834,
+         "question": "I have a discount code to purchase Paperpal paid plans, how can I apply it?",
+         "answer": "You can apply the discount code at checkout."
+        },
+        {
+         "id": 50833,
+         "question": "Will my subscription be auto-renewed upon expiry?",
+         "answer": "Yes, your subscription will auto-renew upon expiry unless you wish to cancel the same. Users who sign up for a subscription will be billed on either a monthly or annual cycle, depending on what was selected at time of purchase. The card details you enter will be stored on Stripe, and you will be automatically charged on the chosen payment method at the beginning of each new billing cycle. To cancel your subscription at any point in time, you can navigate to the &#34;Membership & Billing&#34; page. If you are facing any difficulties, please reach out to us at <a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a>."
+        },
+        {
+         "id": 50832,
+         "question": "Do unused monthly word limits and credits roll over?",
+         "answer": "All monthly limits reset on the 1st of the following month. Unused limits from the previous month exhaust at the end of the month and are not carried forward."
+        },
+        {
+         "id": 50835,
+         "question": "Can I cancel my subscription once I purchase?",
+         "answer": "You can choose to cancel your subscription at any point of time, if you wish to do so. If cancellation is done within 30 days of purchase for first-time annual subscription, and 7 days of purchase for first-time monthly subscription, you will be eligible for a refund. After the mentioned period, no refunds will be provided. Your subscription will continue until its expiry. To cancel your subscription at any point in time, you can navigate to the &#34;Membership & Billing&#34; page. If you are facing any difficulties, please reach out to us at\n<a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a>."
+        },
+        {
+         "id": 50836,
+         "question": "Can I upgrade from monthly to yearly plan?",
+         "answer": "Yes, you can. Navigate to the &#34;Membership & Billing&#34; page in your Paperpal account and click on &#34;Upgrade to Paperpal paid plans (Annual)&#34;. The balance amount from your monthly plan will be adjusted pro rata against your payment for the yearly plan."
+        },
+        {
+         "id": 50841,
+         "question": "How can I purchase Paperpal licenses for my university or institution?",
+         "answer": "If you are a university or institution looking to purchase Paperpal for your students or employees, we can help you with customised solutions. For more information, write to us at <a href=\"mailto:demo.user4@example.test\">demo.user4@example.test</a>\n"
+        },
+        {
+         "id": 50837,
+         "question": "Can I pause my subscription & how does it work?",
+         "answer": "You do have the option to pause your subscription. The pause will take effect once your current subscription term expires and will delay your subscription renewal date as long as the pause is in effect. The pause option appears on the <a href=\"https://billing.editage.com/ja/payment-billing-history\" target=\"_blank\">Membership & Billing</a> page. "
+        }
+       ]
+      },
+      {
+       "id": 5252,
+       "__component": "faq.faq",
+       "title": "Frequently Asked Questions",
+       "titleMarkColor": null,
+       "bgColor": null,
+       "textColor": null,
+       "hoverBgColor": null,
+       "partner": "JPN",
+       "sectionId": null,
+       "textBelowButton": null,
+       "bottomImage": null,
+       "bottomImageAlt": null,
+       "bottomImageTitle": null,
+       "bottomImageWidth": null,
+       "closeAllByDefault": null,
+       "button": {
+        "id": 78502,
+        "text": null,
+        "href": null,
+        "color": null,
+        "variant": null,
+        "size": null,
+        "trackingName": null,
+        "dataId": null,
+        "target": null,
+        "icon": null,
+        "modal": {
+         "data": null
+        }
+       },
+       "content": [
+        {
+         "id": 50838,
+         "question": "Do you bill in local currencies? What are the available invoice types?",
+         "answer": "For customers purchasing from our Japan store, we offer billing in JPY and the Japanese tax invoice (見積書・納品書・請求書一式) post successful payment ."
+        },
+        {
+         "id": 50839,
+         "question": "What are the payment methods available?",
+         "answer": "We support payments via debit, credit, or prepaid card through Stripe’s Payment Platform. We also have a Pay Later option that is available exclusively for users who would like their university or institution to make a payment on their behalf. You need to submit a payment proof within 60 days from the date of your subscription."
+        },
+        {
+         "id": 50840,
+         "question": "Can I pay using Public Funds?",
+         "answer": "If you wish to purchase a subscription using public funds, please write to us at \n<a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a>"
+        },
+        {
+         "id": 50842,
+         "question": "Do you offer student discounts?",
+         "answer": "Yes, we offer discounts for students if you are signed up with your institution email address and recommend your institution purchase a Paperpal license. You can cc us on your recommendation email or forward the email to <a href=\"mailto:demo.user4@example.test\">demo.user4@example.test</a>"
+        },
+        {
+         "id": 50843,
+         "question": "I have a discount code to purchase Paperpal paid plans, how can I apply it?",
+         "answer": "You can apply the discount code at checkout."
+        },
+        {
+         "id": 50844,
+         "question": "Are taxes included in the price?",
+         "answer": "We charge an additional 10% Consumption Tax. This amount is added to the subscription price."
+        },
+        {
+         "id": 50845,
+         "question": "Will my subscription be auto-renewed upon expiry?",
+         "answer": "Yes, your monthly and annual subscriptions will auto-renew upon expiry unless you wish to cancel the same. Users who sign up for a subscription will be billed on either a monthly or annual cycle, depending on what was selected at time of purchase. The card details you enter will be stored on Stripe, and you will be automatically charged on the chosen payment method at the beginning of each new billing cycle. \n<br /><br /> To cancel your subscription at any point in time, you can navigate to the &#34;Membership & Billing&#34; page. If you are facing any difficulties, please reach out to us at <a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a>\n<br /> <br />If you use the institute/university payment option for the annual plan, your plan will not be auto-renewed as we do not save your card details."
+        },
+        {
+         "id": 50846,
+         "question": "Do unused monthly word limits and credits roll over?",
+         "answer": "All monthly limits reset on the 1st of the following month. Unused limits from the previous month exhaust at the end of the month and are not carried forward."
+        },
+        {
+         "id": 50847,
+         "question": "Can I cancel my subscription once I purchase?",
+         "answer": "You can choose to cancel your subscription at any point of time, if you wish to do so. If cancellation is done within 30 days of purchase for first-time annual subscription, and 7 days of purchase for first-time monthly subscription, you will be eligible for a refund. After the mentioned period, no refunds will be provided. Your subscription will continue until its expiry. To cancel your subscription at any point in time, you can navigate to the &#34;Membership & Billing&#34; page. If you are facing any difficulties, please reach out to us at <a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a>.\n <br /> <br />If you use the institute/university payment option for the annual plan, you will not be eligible to cancel the subscription or request for a refund."
+        },
+        {
+         "id": 50848,
+         "question": "Can I upgrade from monthly to yearly plan?",
+         "answer": "Yes, you can. Navigate to the &#34;Membership & Billing&#34; page in your Paperpal account and click on &#34;Upgrade to Paperpal paid plans (Annual)&#34;. The balance amount from your monthly plan will be adjusted pro rata against your payment for the yearly plan."
+        },
+        {
+         "id": 50849,
+         "question": "How does the pay later option work?",
+         "answer": "The Pay Later option is available exclusively for users who would like their university or institution to make a payment on their behalf. This is a one-time payment for the paperpal annual plan, and not a recurring subscription. You have 60 days from the date of subscription to complete the payment process, during which you will have access to all included premium features. If the payment is not completed within 60 days, you will lose access to the premium features. Once your institute/university initiates the payment, you can notify us of the same on the &#34; <a href=\"https://payment.researcher.life/payment-billing-history\">\nMembership & Billing </a> &#34; page that can be accessed from the Paperpal accounts page."
+        },
+        {
+         "id": 50861,
+         "question": "How do I submit the payment proof?",
+         "answer": "You have 60 days from the date of subscription to complete the payment process while having access to all the premium features. Once your institute/university initiates the payment, you can notify us of the same on the &#34; <a href=\"https://payment.researcher.life/payment-billing-history\">\n          Membership & Billing </a> &#34; page that can be accessed from the Paperpal accounts page. You need to enter the expected payment date and the transaction ID. The\n payment status will be verified at our end manually and may take between 1-2 business weeks. Once we verify the payment, you will receive a confirmation on your registered email with the payment receipt attached. The subscription will get extended for a full year, from the initial date that you had signed up for."
+        },
+        {
+         "id": 50850,
+         "question": "What happens if you miss sharing payment proof for your opted plan within the specified period?",
+         "answer": "If the payment is not completed within 60 days, we will cancel your Paperpal paid plans membership and you will lose access to the premium features. If there is any issue regarding the payment or you require any support, please contact us at <a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a>"
+        },
+        {
+         "id": 50851,
+         "question": "How can I purchase Paperpal licenses for my university or institution?",
+         "answer": "If you are a university or institution looking to purchase Paperpal for your students or employees, we can help you with customised solutions. For more information, write to us at <a href=\"mailto:demo.user4@example.test\">demo.user4@example.test</a>\n"
+        },
+        {
+         "id": 50852,
+         "question": "Can I pause my subscription & how does it work?",
+         "answer": "You do have the option to pause your subscription. The pause will take effect once your current subscription term expires and will delay your subscription renewal date as long as the pause is in effect. The pause option appears on the <a href=\"https://billing.editage.com/ja/payment-billing-history\" target=\"_blank\">Membership & Billing</a> page. "
+        }
+       ]
+      },
+      {
+       "id": 5254,
+       "__component": "faq.faq",
+       "title": "Frequently Asked Questions",
+       "titleMarkColor": null,
+       "bgColor": null,
+       "textColor": null,
+       "hoverBgColor": null,
+       "partner": "CHN",
+       "sectionId": null,
+       "textBelowButton": null,
+       "bottomImage": null,
+       "bottomImageAlt": null,
+       "bottomImageTitle": null,
+       "bottomImageWidth": null,
+       "closeAllByDefault": null,
+       "button": {
+        "id": 78505,
+        "text": null,
+        "href": null,
+        "color": null,
+        "variant": null,
+        "size": null,
+        "trackingName": null,
+        "dataId": null,
+        "target": null,
+        "icon": null,
+        "modal": {
+         "data": null
+        }
+       },
+       "content": [
+        {
+         "id": 50853,
+         "question": "Do you bill in local currencies? What are the available invoice types?",
+         "answer": "Yes, we offer billing in local currencies. We offer E-Fapiao invoices to individuals."
+        },
+        {
+         "id": 50854,
+         "question": "Can I get an E-fapiao for my purchase?",
+         "answer": "Yes, you can apply for an within 30 days after your date of purchase. You can apply for it on the \n<a href=\"https://billing.editage.cn\">Membership & Billing</a> page, which can be accessed from the Paperpal Accounts page. We currently only offer individual E-Fapiao and a revision of the E-Fapiao is not permitted."
+        },
+        {
+         "id": 50855,
+         "question": "What are the payment methods available?",
+         "answer": "We offer WeChat payment for our plans."
+        },
+        {
+         "id": 50856,
+         "question": "Will my Paperpal paid plans membership be auto-renewed upon expiry?",
+         "answer": "No, we only offer one-time plans, and we won’t auto-renew your membership upon expiry. You can re-purchase the plan of your choice after your current plan expires."
+        },
+        {
+         "id": 50858,
+         "question": "Do offer student discounts?",
+         "answer": "Yes, we offer discounts for students if you are signed up with your institution email address and recommend your institution to purchase a Paperpal license. You can cc us on your recommendation email or forward the email to <a href=\"mailto:demo.user5@example.test\"> demo.user3@example.test </a>"
+        },
+        {
+         "id": 50857,
+         "question": "I have a discount code to purchase Paperpal paid plans, how can I apply it?",
+         "answer": "You can enter the discount code at checkout."
+        },
+        {
+         "id": 50859,
+         "question": "Do unused monthly word limits and credits roll over?",
+         "answer": "All monthly limits reset on the 1st of the following month. Unused limits from the previous month exhaust at the end of the month and are not carried forward."
+        },
+        {
+         "id": 50860,
+         "question": "Can I cancel my subscription after purchase?",
+         "answer": "You can cancel for a full refund within 7 days of purchase for the 3 month and 6 month plan and within 30 days of purchase for the 12 month plan. After this period, you won’t have the option to cancel. To cancel your membership, you can navigate to the <a href=\"https://billing.editage.cn\"> Membership & Billing</a> page. If you face any difficulties, please reach out to us at <a href=\"mailto:demo.user3@example.test\">demo.user3@example.test</a>"
+        },
+        {
+         "id": 50862,
+         "question": "How can I purchase Paperpal licenses for my university or institution?",
+         "answer": "If you are a university or institution looking to purchase Paperpal for your students or employees, we can help you with customised solutions. For more information, write to us at <a href=\"mailto:demo.user4@example.test\">demo.user4@example.test</a>\n"
+        }
+       ]
+      },
+      {
+       "id": 5253,
+       "__component": "faq.faq",
+       "title": "Frequently Asked Questions",
+       "titleMarkColor": null,
+       "bgColor": null,
+       "textColor": "dark",
+       "hoverBgColor": null,
+       "partner": "IND",
+       "sectionId": null,
+       "textBelowButton": null,
+       "bottomImage": null,
+       "bottomImageAlt": null,
+       "bottomImageTitle": null,
+       "bottomImageWidth": null,
+       "closeAllByDefault": null,
+       "button": {
+        "id": 78504,
+        "text": null,
+        "href": null,
+        "color": null,
+        "variant": null,
+        "size": null,
+        "trackingName": null,
+        "dataId": null,
+        "target": null,
+        "icon": null,
+        "modal": {
+         "data": null
+        }
+       },
+       "content": [
+        {
+         "id": 50863,
+         "question": "Do you bill in local currencies? What are the available invoice types?",
+         "answer": "Yes, we offer a GST invoice to all our Indian users. "
+        },
+        {
+         "id": 50866,
+         "question": "What are the payment methods available?",
+         "answer": "We support payments via UPI, debit, credit and prepaid card through Razorpay. "
+        },
+        {
+         "id": 50868,
+         "question": "Do you offer student discounts?",
+         "answer": "Yes, we offer discounts for students if you are signed up with your institution email address and recommend your institution purchase a Paperpal license. You can cc us on your recommendation email or forward the email to <a href=\"mailto:demo.user4@example.test\">demo.user4@example.test</a>."
+        },
+        {
+         "id": 50864,
+         "question": "I have a discount code to purchase Paperpal paid plans, how can I apply it?",
+         "answer": "You can apply the discount code at checkout."
+        },
+        {
+         "id": 50867,
+         "question": "Will my subscription be auto-renewed upon expiry?",
+         "answer": "Yes, your subscription will auto-renew upon expiry unless you wish to cancel the same. Users who sign up for a subscription will be billed on either a monthly or annual cycle, depending on what was selected at time of purchase. The card details you enter will be stored on Stripe, and you will be automatically charged on the chosen payment method at the beginning of each new billing cycle. To cancel your subscription at any point in time, you can navigate to the &#34;Membership & Billing&#34; page. If you are facing any difficulties, please reach out to us at <a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a>."
+        },
+        {
+         "id": 50865,
+         "question": "Do unused monthly word limits and credits roll over?",
+         "answer": "All monthly limits reset on the 1st of the following month. Unused limits from the previous month exhaust at the end of the month and are not carried forward."
+        },
+        {
+         "id": 50872,
+         "question": "Can I cancel my subscription once I purchase?",
+         "answer": "You can choose to cancel your subscription at any point of time, if you wish to do so. If cancellation is done within 30 days of purchase for first-time annual subscription, and 7 days of purchase for first-time monthly subscription, you will be eligible for a refund. After the mentioned period, no refunds will be provided. Your subscription will continue until its expiry. To cancel your subscription at any point in time, you can navigate to the &#34;Membership & Billing&#34; page. If you are facing any difficulties, please reach out to us at\n<a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a>."
+        },
+        {
+         "id": 50870,
+         "question": "How can I purchase Paperpal licenses for my university or institution?",
+         "answer": "If you are a university or institution looking to purchase Paperpal for your students or employees, we can help you with customised solutions. For more information, write to us at <a href=\"mailto:demo.user4@example.test\">demo.user4@example.test</a>\n"
+        }
+       ]
+      },
+      {
+       "id": 5250,
+       "__component": "faq.faq",
+       "title": "Frequently Asked Questions",
+       "titleMarkColor": null,
+       "bgColor": null,
+       "textColor": "dark",
+       "hoverBgColor": null,
+       "partner": "KOR",
+       "sectionId": null,
+       "textBelowButton": null,
+       "bottomImage": null,
+       "bottomImageAlt": null,
+       "bottomImageTitle": null,
+       "bottomImageWidth": null,
+       "closeAllByDefault": null,
+       "button": null,
+       "content": [
+        {
+         "id": 50871,
+         "question": "Do you bill in local currencies? What are the available invoice types?",
+         "answer": "We offer billing in local currencies. We plan to support more currencies and invoicing options in future. Write to us at <a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a> with your requirements so that we can consider this down the road."
+        },
+        {
+         "id": 50869,
+         "question": "What are the payment methods available?",
+         "answer": "We support payments via debit, credit or prepaid card through Inicis Payment Platform."
+        },
+        {
+         "id": 50873,
+         "question": "Do you offer student discounts?",
+         "answer": "Yes, we offer discounts for students if you are signed up with your institution email address and recommend your institution purchase a Paperpal license. You can cc us on your recommendation email or forward the email to <a href=\"mailto:demo.user4@example.test\">demo.user4@example.test</a>."
+        },
+        {
+         "id": 50874,
+         "question": "I have a discount code to purchase Paperpal paid plans, how can I apply it?",
+         "answer": "You can apply the discount code at checkout."
+        },
+        {
+         "id": 50875,
+         "question": "Will my subscription be auto-renewed upon expiry?",
+         "answer": "Yes, your subscription will auto-renew upon expiry unless you wish to cancel the same. Users who sign up for a subscription will be billed on either a monthly or annual cycle, depending on what was selected at time of purchase. The card details you enter will be stored on Stripe, and you will be automatically charged on the chosen payment method at the beginning of each new billing cycle. To cancel your subscription at any point in time, you can navigate to the &#34;Membership & Billing&#34; page. If you are facing any difficulties, please reach out to us at <a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a>."
+        },
+        {
+         "id": 50876,
+         "question": "Do unused monthly word limits and credits roll over?",
+         "answer": "All monthly limits reset on the 1st of the following month. Unused limits from the previous month exhaust at the end of the month and are not carried forward."
+        },
+        {
+         "id": 50879,
+         "question": "Can I cancel my subscription once I purchase?",
+         "answer": "You can choose to cancel your subscription at any point of time, if you wish to do so. If cancellation is done within 30 days of purchase for first-time annual subscription, and 7 days of purchase for first-time monthly subscription, you will be eligible for a refund. After the mentioned period, no refunds will be provided. Your subscription will continue until its expiry. To cancel your subscription at any point in time, you can navigate to the &#34;Membership & Billing&#34; page. If you are facing any difficulties, please reach out to us at\n<a href=\"mailto:demo.user2@example.test\">demo.user2@example.test</a>."
+        },
+        {
+         "id": 50878,
+         "question": "Can I upgrade from monthly to yearly plan?",
+         "answer": "Yes, you can. Navigate to the &#34;Membership & Billing&#34; page in your Paperpal account and click on &#34;Upgrade to Paperpal paid plans (Annual)&#34;. The balance amount from your monthly plan will be adjusted pro rata against your payment for the yearly plan."
+        },
+        {
+         "id": 50877,
+         "question": "How can I purchase Paperpal licenses for my university or institution?",
+         "answer": "If you are a university or institution looking to purchase Paperpal for your students or employees, we can help you with customised solutions. For more information, write to us at <a href=\"mailto:demo.user4@example.test\">demo.user4@example.test</a>\n"
+        }
+       ]
+      },
+      {
+       "id": 1224,
+       "__component": "pricing.teams-section",
+       "title": "Paperpal for Teams",
+       "description": "<b>Get the best discounts on your annual subscription</b> by purchasing for a group!",
+       "groupTextLeft": "Select the size of your group",
+       "groupTextRight": "Bigger the group, higher the discount!",
+       "contactText": "Write to us at <a href=\"mailto:demo.user3@example.test\" className={TextLink()}>demo.user3@example.test</a> to get a customised quote for your requirement",
+       "detailContent": "<b>How it works:</b><ol><li>After you complete your purchase, you will receive activation codes for your purchases along with a comprehensive guide on email.</li><li>Share the code and guide with each user who you want to provide access to.</li><li>Once you complete the steps mentioned in the guide, go to <a href='https://paperpal.editage.cn/login' target='_blank'>paperpal.editage.cn/login</a> to start writing!</li></ol>\n<br>For more questions on how team purchases work, <a target='_blank' href='https://support.paperpal.com/support/solutions/folders/3000022457'>check our FAQ's here</a>.",
+       "disountText": "Each of you will save {{discountPercentage}}% on the Paperpal prime annual plan worth {{planPrice}} and get it at just {{discountedPrice}}",
+       "groupTitle": null,
+       "partner": "CHN",
+       "sectionId": null,
+       "sectionPadding": null,
+       "sectionWidth": 1030,
+       "paymentBtn": {
+        "id": 78481,
+        "text": "Complete purchase",
+        "href": null,
+        "color": "primary",
+        "variant": null,
+        "size": null,
+        "trackingName": null,
+        "dataId": null,
+        "target": null,
+        "icon": null,
+        "modal": {
+         "data": null
+        }
+       },
+       "copyEmailBtn": {
+        "id": 78501,
+        "text": "Copy email address",
+        "href": null,
+        "color": null,
+        "variant": "link",
+        "size": null,
+        "trackingName": null,
+        "dataId": null,
+        "target": null,
+        "icon": null,
+        "modal": {
+         "data": null
+        }
+       }
+      },
+      {
+       "id": 641,
+       "__component": "pricing.anchor-link",
+       "shadowColor": "#EDF2FA",
+       "bgColor": "#ffffff",
+       "textColor": null,
+       "sectionName": "sticky-banner",
+       "partner": null,
+       "anchorLinkItem": [
+        {
+         "id": 955,
+         "icon": "https://cdn.paperpal.com/assets/images/pricing/multiyear-plan-image.webp",
+         "iconAltText": "multi year icon",
+         "title": "Multi-year plan",
+         "detail": "Pay once, save long-term",
+         "scrollToId": "multi-year-plan-section",
+         "hideOnPrime": true,
+         "trackingName": null
+        },
+        {
+         "id": 954,
+         "icon": "https://cdn.paperpal.com/assets/images/pricing/university-plan-image.webp",
+         "iconAltText": "enterprice plan icon",
+         "title": "Enterprise plan",
+         "detail": "Built for instituitions",
+         "scrollToId": "institutional-plan-section",
+         "hideOnPrime": null,
+         "trackingName": null
+        }
+       ]
+      },
+      {
+       "id": 640,
+       "__component": "pricing.anchor-link",
+       "shadowColor": "#EDF2FA",
+       "bgColor": "#ffffff",
+       "textColor": null,
+       "sectionName": "sticky-banner",
+       "partner": "CHN",
+       "anchorLinkItem": [
+        {
+         "id": 956,
+         "icon": "https://cdn.paperpal.com/assets/images/icons/teams-icon.svg",
+         "iconAltText": "teams plan icon",
+         "title": "Teams plan",
+         "detail": "Bigger groups, bigger savings",
+         "scrollToId": "teams-purchase",
+         "hideOnPrime": false,
+         "trackingName": null
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

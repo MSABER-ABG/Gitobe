@@ -1,0 +1,8 @@
+{
+ "method": "POST",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/ai-chat/start-conversation",
+ "response": {
+  "conversationId": "5dafb98a-8c63-4d54-a56d-c9ec4b614e5f"
+ }
+}

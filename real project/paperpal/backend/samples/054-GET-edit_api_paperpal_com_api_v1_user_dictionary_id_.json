@@ -1,0 +1,13 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/user-dictionary/{id}",
+ "response": [
+  "W:W_Typ_Spel",
+  "W:HYPH:Compnd_Adj_Hyph",
+  "W:ORTH:W_Typ_Capi",
+  "W:PUCT:M_Typ_Punc_Hyph",
+  "W:PUCT:W_Typ_Punc_Hyph",
+  "W:PUCT:E_Typ_Punc_Hyph"
+ ]
+}

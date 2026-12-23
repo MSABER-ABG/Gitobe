@@ -1,0 +1,180 @@
+{
+ "method": "POST",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/user/tour/status",
+ "requestSample": "{\"features\":[\"REVERSE_TRIAL_ONBOARDING_POPUP\",\"REVERSE_TRIAL_EXPIRED_POPUP\",\"CHAT_PDF_UPGRADE_MODAL_SHOWN\",\"DOCUMENT_MIGRATED\",\"TIP_TAP_DOCUMENT_CREATED\",\"TIP_TAP_COACHMARK_SEEN\",\"LANGUAGE_USED\",\"PARAPHRASE_USED\",\"MAKE_ACADEMIC_USED\",\"PLAGIARISM_USED\",\"CHAT_PDF_USED\",\"TRIM_USED\",\"RESEARCH_USED\",\"AI_REVIEW_USED\",\"RESEARCH_ARTICLE_USED\",\"OUTLINES_USED\",\"REWRITE_USED\",\"TRANSLATE_USED\",\"WRITE_USED\",\"WRITE_NOTES_USED\",\"TIP_TAP_NUDGE_SHOWN\",\"RESEARCH_DOCUMENT_UPLOADED\",\"MULTI_PDF_NUDGE_SEEN\",\"MULTI_YEAR_TOGGLE_CLICKED\",\"LIBRARY_ONBOARDING\",\"AI_DETECTION_COMING_SOON_CLICKED\",\"REFERENCE_CHECKER_COMING",
+ "response": [
+  {
+   "feature": "REVERSE_TRIAL_ONBOARDING_POPUP",
+   "status": false
+  },
+  {
+   "feature": "REVERSE_TRIAL_EXPIRED_POPUP",
+   "status": false
+  },
+  {
+   "feature": "CHAT_PDF_UPGRADE_MODAL_SHOWN",
+   "status": false
+  },
+  {
+   "feature": "DOCUMENT_MIGRATED",
+   "status": false
+  },
+  {
+   "feature": "TIP_TAP_DOCUMENT_CREATED",
+   "status": false
+  },
+  {
+   "feature": "TIP_TAP_COACHMARK_SEEN",
+   "status": false
+  },
+  {
+   "feature": "LANGUAGE_USED",
+   "status": false
+  },
+  {
+   "feature": "PARAPHRASE_USED",
+   "status": false
+  },
+  {
+   "feature": "MAKE_ACADEMIC_USED",
+   "status": false
+  },
+  {
+   "feature": "PLAGIARISM_USED",
+   "status": false
+  },
+  {
+   "feature": "CHAT_PDF_USED",
+   "status": false
+  },
+  {
+   "feature": "TRIM_USED",
+   "status": false
+  },
+  {
+   "feature": "RESEARCH_USED",
+   "status": false
+  },
+  {
+   "feature": "AI_REVIEW_USED",
+   "status": false
+  },
+  {
+   "feature": "RESEARCH_ARTICLE_USED",
+   "status": false
+  },
+  {
+   "feature": "OUTLINES_USED",
+   "status": false
+  },
+  {
+   "feature": "REWRITE_USED",
+   "status": false
+  },
+  {
+   "feature": "TRANSLATE_USED",
+   "status": false
+  },
+  {
+   "feature": "WRITE_USED",
+   "status": false
+  },
+  {
+   "feature": "WRITE_NOTES_USED",
+   "status": false
+  },
+  {
+   "feature": "TIP_TAP_NUDGE_SHOWN",
+   "status": false
+  },
+  {
+   "feature": "RESEARCH_DOCUMENT_UPLOADED",
+   "status": false
+  },
+  {
+   "feature": "MULTI_PDF_NUDGE_SEEN",
+   "status": false
+  },
+  {
+   "feature": "MULTI_YEAR_TOGGLE_CLICKED",
+   "status": false
+  },
+  {
+   "feature": "LIBRARY_ONBOARDING",
+   "status": false
+  },
+  {
+   "feature": "AI_DETECTION_COMING_SOON_CLICKED",
+   "status": false
+  },
+  {
+   "feature": "REFERENCE_CHECKER_COMING_SOON_CLICKED",
+   "status": false
+  },
+  {
+   "feature": "KICKSTART_YOUR_JOURNEY_COMPLETED",
+   "status": false
+  },
+  {
+   "feature": "WORD_ADDIN_GAMIFICATION_REWARD_CLAIMED",
+   "status": false
+  },
+  {
+   "feature": "WORD_ADDIN_GAMIFICATION_COMING_SOON_CLICKED",
+   "status": false
+  },
+  {
+   "feature": "AI_DETECTION_UNLIMITED_DAY_WELCOME_MODAL_SHOWN",
+   "status": false
+  },
+  {
+   "feature": "DOWNLOAD_TRACK_CHANGES_NUDGE_SEEN",
+   "status": false
+  },
+  {
+   "feature": "HAS_SEEN_HEALTH_CHECKS_DRAWER",
+   "status": false
+  },
+  {
+   "feature": "HAS_SEEN_NEW_CHECKS_NUDGE",
+   "status": false
+  },
+  {
+   "feature": "HAS_SEEN_JOURNAL_FIT_NUDGE",
+   "status": false
+  },
+  {
+   "feature": "HAS_USED_AI_CHAT",
+   "status": false
+  },
+  {
+   "feature": "WEB_IMPORTER_COMING_SOON_CLICKED",
+   "status": false
+  },
+  {
+   "feature": "ZOTERO_COMING_SOON_CLICKED",
+   "status": false
+  },
+  {
+   "feature": "DESK_CHECKS_COMING_SOON_CLICKED",
+   "status": false
+  },
+  {
+   "feature": "PRIME_IMPROVEMENTS_MODAL_SHOWN",
+   "status": false
+  },
+  {
+   "feature": "HAS_SEEN_IA_REVAMP_COACHMARK",
+   "status": true
+  },
+  {
+   "feature": "HAS_SEEN_IA_REVAMP_COACHMARK_WORD",
+   "status": false
+  },
+  {
+   "feature": "HAS_SEEN_IA_REVAMP_COACHMARK_EXTENSION",
+   "status": false
+  }
+ ]
+}

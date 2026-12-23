@@ -1,0 +1,1 @@
+import{j as s}from"./app-BCqLpY4t.js";function e(){return s.jsx("div",{className:"page-loader",children:s.jsxs("div",{className:"dots",children:[s.jsx("div",{className:"dot"}),s.jsx("div",{className:"dot"}),s.jsx("div",{className:"dot"})]})})}export{e as default};

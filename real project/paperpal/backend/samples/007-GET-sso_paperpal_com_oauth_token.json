@@ -1,0 +1,8 @@
+{
+ "method": "GET",
+ "host": "sso.paperpal.com",
+ "path": "/oauth/token",
+ "response": {
+  "access_token": "REDACTED.TOKEN.REMOVED"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/user/notification-tray",
+ "response": {
+  "userNotificationTray": [],
+  "unreadNotificationsCount": 0
+ }
+}

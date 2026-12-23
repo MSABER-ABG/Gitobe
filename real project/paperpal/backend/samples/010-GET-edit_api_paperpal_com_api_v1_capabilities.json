@@ -1,0 +1,41 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/capabilities",
+ "response": {
+  "data": {
+   "LS_DOWNTIME_EDIT_ENABLED": false,
+   "AI_DETECTION_MODEL_BE": false,
+   "IS_LIBRARY_ENABLED": true,
+   "SHOW_CHAT_PDF_UPGRADE_MODAL": true,
+   "IS_DASHBOARD_REVAMP_ENABLED": true,
+   "LS_DOWNTIME_BANNER_ENABLED": false,
+   "ENABLE_LIBRARY_IMPORT": true,
+   "ENABLE_IMPORT_CITATIONS": true,
+   "AB_PAYWALL_REWRITE": true,
+   "IS_JOURNAL_FIT_ENABLED_IN_CHECKS": true,
+   "HAS_RUN_HEALTH_CHECK_ONCE": false,
+   "PEGASUS_MODE": true,
+   "AI_REVIEW_MODEL_SERIES_BE": false,
+   "PEGASUS_MODE_BE": false,
+   "ENABLE_NEW_CHECKOUT": false,
+   "ENABLE_DUPLICATES_IN_LIBRARY": false,
+   "ENABLE_AI_CHAT": true,
+   "ENABLE_DOC_HEALTH_CHECK": true,
+   "LLM_MODEL_SERIES_BE": false,
+   "ENABLE_API_SEGMENTATION": true,
+   "ENABLE_AI_PEER_REVIEW": true,
+   "ENABLE_TWO_STEP_PLAN_SELECTION": false,
+   "IS_HEALTH_CHECK_V1_USER": false,
+   "ENABLE_AI_ILLUSTRATE": true,
+   "SHOW_HEALTH_CHECKS_ON_RHS": true,
+   "RESEARCH_CITE_TO_AGENTS": false,
+   "DETECT_REFERENCES_ON_IMPORT": true,
+   "ENABLE_MULTI_PDF_CHAT": true,
+   "IS_IA_REVAMP_ENABLED": true,
+   "ENABLE_TWO_STEP_PLAN_SELECTION_DIFF": false,
+   "IS_ELIGIBLE_FOR_PARTIAL_REVIEW": false,
+   "PRICING_CHANGES_RELEASE": false
+  }
+ }
+}

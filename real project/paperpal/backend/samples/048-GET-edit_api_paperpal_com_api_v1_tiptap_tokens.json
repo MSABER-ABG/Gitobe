@@ -1,0 +1,11 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/tiptap/tokens",
+ "response": {
+  "collaborationToken": "REDACTED.TOKEN.REMOVED",
+  "convertToken": "REDACTED.TOKEN.REMOVED",
+  "aiToken": "REDACTED.TOKEN.REMOVED",
+  "ownerSsoUserId": 11808867
+ }
+}

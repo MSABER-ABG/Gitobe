@@ -1,0 +1,16 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/draft/{id}",
+ "response": {
+  "documentId": "d4e90959-5415-4082-9aa2-fd121534b190",
+  "creationTime": 1797804285643,
+  "latestUpdate": 1797805864788,
+  "snippet": "",
+  "title": "My first document",
+  "content": [],
+  "editorType": "TIPTAP",
+  "collaborators": [],
+  "reviewNudgeShown": false
+ }
+}

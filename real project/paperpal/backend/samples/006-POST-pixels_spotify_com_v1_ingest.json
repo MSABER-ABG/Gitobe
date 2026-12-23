@@ -1,0 +1,9 @@
+{
+ "method": "POST",
+ "host": "pixels.spotify.com",
+ "path": "/v1/ingest",
+ "requestSample": "{\"batch\":[{\"pid\":\"eb9da62f292841b1b74fe6e424620ae3\",\"sid\":\"8b46581b7be64ea1aed400395e537138\",\"events\":[{\"action\":\"view\",\"time\":1797990623.995,\"group\":null,\"label\":null,\"experiment\":null,\"body\":{\"url\":\"https://edit.paperpal.com/\",\"referrer\":\"\",\"inIframe\":false,\"windowWidth\":1280,\"windowHeight\":813,\"timezoneOffset\":300,\"trigger_source\":\"manual\",\"viewParams\":{}}}],\"uid\":\"30cec477f303435b9baf592d18e93f91\",\"time\":1797990624.002,\"pixel_version\":\"2.6.1-b\",\"pixel_id\":\"a2ce6440a19447d593509fe57bb195e3\"}]}",
+ "response": {
+  "response": "a2ce6440a19447d593509fe57bb195e3"
+ }
+}

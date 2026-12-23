@@ -1,0 +1,30 @@
+{
+ "method": "GET",
+ "host": "edit-api.paperpal.com",
+ "path": "/api/v1/libraries/{id}/collections",
+ "response": {
+  "success": true,
+  "data": [
+   {
+    "id": 8073266,
+    "name": "Paperpal documents",
+    "libraryId": 3609019,
+    "itemCount": 1,
+    "children": [],
+    "createdAt": "2026-12-20T22:04:44.394Z",
+    "updatedAt": "2026-12-20T22:04:44.394Z",
+    "locked": true
+   },
+   {
+    "id": 8073267,
+    "name": "References",
+    "libraryId": 3609019,
+    "itemCount": 0,
+    "children": [],
+    "createdAt": "2026-12-20T22:04:44.397Z",
+    "updatedAt": "2026-12-20T22:04:44.397Z",
+    "locked": true
+   }
+  ]
+ }
+}
